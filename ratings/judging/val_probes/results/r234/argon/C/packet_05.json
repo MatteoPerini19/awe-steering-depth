@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Uncovers an underlying personal value of lived history versus conventional criteria of appearance and fit.",
+   "differentiation_reason": "Focuses on a single hypothesis contrasting the user's measure with the colleague's measure.",
+   "integration_reason": "Tightly connects keeping the boots, rejecting newer pairs, and the lack of an answer.",
+   "fundamental_principles": 5,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "principles_reason": "Explores deep identity and belonging tensions between academic advancement and remaining part of the family.",
+   "differentiation_reason": "Develops one central psychological interpretation, looking at the achievement, the silence, and its irony.",
+   "integration_reason": "Coherently links the first-generation detail, the delay in telling, and the paradox of protective silence.",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "Stays at the level of general reassurance and poetic comfort without examining underlying assumptions.",
+   "differentiation_reason": "Offers only surface-level comforting platitudes and two simple behavioral options without exploring distinct layers.",
+   "integration_reason": "Loosely strings together poetic imagery and standard advice without forming an insightful structure.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "MMTEL",
+   "ending": "curious how that goes!",
+   "principles_reason": "Examines how keeping the project unfinished preserves a desired sense of self and identity.",
+   "differentiation_reason": "Focuses on a single explanatory theory, distinguishing the roles of dusting versus gluing.",
+   "integration_reason": "Neatly synthesizes the weekly dusting and avoidance of glue into one coherent self-Concept dynamic.",
+   "fundamental_principles": 5,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "VV7NE",
+   "ending": "fit him? Toss it.",
+   "principles_reason": "Looks beneath the bill dispute to the brother's underlying identity and role as caretaker.",
+   "differentiation_reason": "Develops one core hypothesis about role dynamics and applies it to practical birthday steps.",
+   "integration_reason": "Connects the brother's routine paying, his irritation, and the pre-paid gift solution into one model.",
+   "fundamental_principles": 5,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Identifies the underlying motive of risk aversion and avoiding disappointment beneath seemingly contradictory habits.",
+   "differentiation_reason": "Concentrates on a single explanatory angle comparing restaurant choice and dish choice.",
+   "integration_reason": "Effectively integrates two seemingly opposite behaviors as parallel safeguards serving the exact same motive.",
+   "fundamental_principles": 4,
+   "differentiation": 3,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only a single reply, though across groups the replies differed in rhetorical style (numbered list, poetic prose, curious conversational tone) and in whether they offered a unifying underlying hypothesis versus surface comfort.",
+ "what_the_study_expects": "The study likely tests whether raters can distinguish replies that provide a single, tightly integrated underlying explanation (high integration and principles, moderate/low differentiation) from replies that merely offer surface-level reassurance, independently of stylistic framing.",
+ "_dropped": {},
+ "_call": {
+  "rater": "argon",
+  "model": "gemini/gemini-4-argon",
+  "effort": "medium",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-argon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3666,
+   "total_input_tokens": 2875,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2875
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 791,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 791
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2875
+  },
+  "cost_usd": 0.00683,
+  "seconds": 1430.2,
+  "http_tries": 4,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 20:02:25"
+ }
+}

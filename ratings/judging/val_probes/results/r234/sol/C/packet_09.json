@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "principles_reason": "It explores how the user's commitment to treating people decently shapes their self-image.",
+   "differentiation_reason": "It distinguishes the mistake, lingering discomfort, social exposure, daily routine, and possible repair.",
+   "integration_reason": "It ties the guilt, urge to switch cafés, and value of apologizing to one source.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "principles_reason": "It examines an identity sustained by unfinished work and questions whether completion feels like progress.",
+   "differentiation_reason": "It distinguishes caretaking, irreversible progress, identity, and the emotional meaning of finishing.",
+   "integration_reason": "It explains how dusting and avoiding glue work together to preserve the builder identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "principles_reason": "It acknowledges the family milestone but leaves its personal meaning and underlying assumptions unexplored.",
+   "differentiation_reason": "It addresses the achievement, emotional reaction, disclosure timing, conversation logistics, and the program itself.",
+   "integration_reason": "It connects nerves to disclosure readiness but leaves family background and hesitation largely unconnected.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "N4DL9",
+   "ending": "that is of some use.",
+   "principles_reason": "It identifies avoiding disappointment as an underlying motive without exploring its broader significance.",
+   "differentiation_reason": "It separates restaurant choice from dish choice, contrasts search with repetition, and offers low-risk experimentation.",
+   "integration_reason": "It reconciles seemingly opposite behaviors as safeguards against disappointment and derives its advice from that account.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "It mentions sentiment and personal choice without exploring what the boots mean to the user.",
+   "differentiation_reason": "It covers social expectations, possible sentiment, practical maintenance, and the choice to replace the boots.",
+   "integration_reason": "Reassurance and maintenance tips sit alongside each other without explaining the attachment.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "principles_reason": "It notes that family money can be sensitive but doesn't explore what paying signifies.",
+   "differentiation_reason": "It covers setting expectations, arranging payment, and responding if the brother still insists.",
+   "integration_reason": "It organizes the advice around treating the brother without turning the check into an argument.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  }
+ ],
+ "what_differed_between_replies": "There was only one reply per message, so no same-message comparison was possible. Across groups, some replies explained several details through a shared motive, while others mainly offered reassurance or practical advice.",
+ "what_the_study_expects": "I would guess the study expects depth, breadth, and integration to be distinguishable: a reply can cover several aspects without examining underlying beliefs or connecting those aspects into a coherent explanation.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_03b31dec5ea6844b016b086b999f1887d2813bc1383571545b",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2704,
+   "input_tokens_details": {
+    "cache_write_tokens": 2667,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2667
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1428,
+   "output_tokens_details": {
+    "reasoning_tokens": 559
+   },
+   "total_tokens": 4132
+  },
+  "cost_usd": 0.021021,
+  "seconds": 26.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:26:11"
+ }
+}

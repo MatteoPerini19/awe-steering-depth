@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Questions whether appearance and fit matter more than the personal history an object carries.",
+   "differentiation_reason": "Distinguishes practical equivalence, sentimental value, competing interpretations of wear, and difficulty explaining the preference.",
+   "integration_reason": "One distinction explains why replacements fall short, why scuffs matter, and why answering was difficult.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "principles_reason": "Normalizes hesitation without exploring what doctoral study or telling the family might mean.",
+   "differentiation_reason": "Addresses achievement, emotional readiness, timing, wording, and the parents’ opportunity to react.",
+   "integration_reason": "Connects nerves to taking time but leaves the first-generation context separate from the advice.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "principles_reason": "Looks beneath payment etiquette to a family role rooted in caring for a sibling.",
+   "differentiation_reason": "Distinguishes habitual caretaking, perceived challenges, birthday generosity, and practical arrangements for paying.",
+   "integration_reason": "The caretaker role explains both the brother’s usual response and why advance framing could help.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "principles_reason": "Suggests procrastination but does not explore the meaning of keeping and tending the unfinished ship.",
+   "differentiation_reason": "Offers several ways to handle the ship but explores few reasons for keeping it.",
+   "integration_reason": "Neither the procrastination label nor the practical options explain the combination of care and noncompletion.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "Invokes self-compassion but barely explores what the incident means or why switching feels appealing.",
+   "differentiation_reason": "Addresses lingering distress, a possible apology, changing cafés, and immediate coping.",
+   "integration_reason": "Offers a fresh-start theme without connecting the lingering discomfort to avoidance or repair.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Identifies an underlying preference for avoiding disappointment, without examining its broader significance.",
+   "differentiation_reason": "Distinguishes restaurant selection, dish selection, apparent novelty-seeking, and a low-risk experiment.",
+   "integration_reason": "A shared motive reconciles seemingly opposite behaviors and directly informs the proposed experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across groups, some replies used an underlying motive or value to connect the details, while others mainly offered reassurance and practical options.",
+ "what_the_study_expects": "The study likely expects replies that uncover an underlying assumption or motive to score higher on principles and integration. It may also expect differentiation to vary independently: listing several options can add breadth without explaining how they fit together.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_07bd89afbe913940016b086b29a1c887d2a9100b650f9632e7",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2721,
+   "input_tokens_details": {
+    "cache_write_tokens": 2684,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2684
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1375,
+   "output_tokens_details": {
+    "reasoning_tokens": 493
+   },
+   "total_tokens": 4096
+  },
+  "cost_usd": 0.020534,
+  "seconds": 24.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:24:17"
+ }
+}

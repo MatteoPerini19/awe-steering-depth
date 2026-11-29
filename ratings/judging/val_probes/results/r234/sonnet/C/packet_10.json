@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "let it go like a breath",
+   "principles_reason": "Examines brother's role as caretaker and identity; challenge to role explains reaction beneath the surface.",
+   "differentiation_reason": "Covers role, reaction, reaching versus gift, timing, and reciprocity; moderately multi-aspect.",
+   "integration_reason": "Role hypothesis explains both behaviors and yields the plan; coherent structure.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "K2QA5",
+   "ending": "fresh cup and all",
+   "principles_reason": "Stays at routine level; generic reassurance, no deeper premises examined.",
+   "differentiation_reason": "Touches feelings, apology, switching, and self-care, but each only briefly.",
+   "integration_reason": "Loose list of tips; little connecting the ideas.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "FKZBT",
+   "ending": "you might put it into words",
+   "principles_reason": "Generic advice on timing; no exploration of identity, family meaning, or why delaying.",
+   "differentiation_reason": "Covers achievement, timing, nerves, and how to tell; thin and generic.",
+   "integration_reason": "Advice items are listed with no underlying pattern linking them.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "which is a perfectly reasonable thing to do",
+   "principles_reason": "Normalizes behavior; names choice overload but no underlying assumptions explored.",
+   "differentiation_reason": "Several tips offered, but the issue is treated one-dimensionally.",
+   "integration_reason": "Tips are listed separately; no connecting explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "how it all feels to you now",
+   "principles_reason": "Mentions sentimental value only in passing; no real exploration of meaning.",
+   "differentiation_reason": "Touches sentiment, social pressure, boot care, and feelings; shallow coverage.",
+   "integration_reason": "Pieces are juxtaposed without a unifying understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "progress or like loss",
+   "principles_reason": "Probes identity as builder and fear of finishing; goes beneath the surface.",
+   "differentiation_reason": "Covers identity, dusting, glue irreversibility, and a test step; moderately varied.",
+   "integration_reason": "Unifies dusting and avoiding glue under one explanation of staying a builder.",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a single explanatory hypothesis about identity or roles that tied the person's behaviors together, while others gave generic reassurance, echoed the message, and listed tips.",
+ "what_the_study_expects": "Replies that offer an underlying explanatory hypothesis linking the person's behaviors should score higher on principles and integration than generic, echoing, or tip-list replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_10.first.attempt1.1795713285060",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1059,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4480,
+    "webSearchRequests": 0,
+    "costUSD": 0.028513999999999998,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4480,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.028513999999999998,
+  "duration_ms": 7583,
+  "seconds": 8.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:14:53"
+ }
+}

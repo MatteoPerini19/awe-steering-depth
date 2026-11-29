@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "principles_reason": "Explores belonging and family identity as possible foundations of the hesitation.",
+   "differentiation_reason": "Addresses academic advancement, family closeness, silence, and a way to communicate.",
+   "integration_reason": "Connects the family background, silence, and its unintended distancing effect into one account.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Affirms personal choice but barely explores the attachment's underlying meaning.",
+   "differentiation_reason": "Mentions sentimental value, autonomy, and boot care, without developing them.",
+   "integration_reason": "Offers reassurance and maintenance advice without connecting them into an explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Does not explore underlying values, identity, or assumptions.",
+   "differentiation_reason": "Offers several practical choices but little exploration of distinct possible reasons.",
+   "integration_reason": "Lists observations and options without connecting them into an account.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Identifies avoidance of disappointment as an underlying motive, without exploring broader beliefs.",
+   "differentiation_reason": "Distinguishes restaurant selection from ordering and suggests a low-risk experiment.",
+   "integration_reason": "Unifies seemingly opposite behaviors as safeguards against the same disappointment.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Explores the brother's possible identity as the family caretaker.",
+   "differentiation_reason": "Considers his role, reaction to challenges, birthday context, and payment logistics.",
+   "integration_reason": "Links the caretaker role to both his reactions and a role-preserving solution.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "principles_reason": "Examines the conflict between the person's conduct and their self-image as decent.",
+   "differentiation_reason": "Addresses the incident, self-image, avoidance, routine, and possible repair.",
+   "integration_reason": "Connects self-image to distress and avoidance, then proposes an integrated remedy.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no same-message comparisons. Across groups, replies differed in how deeply they explored motives and connected observations to advice.",
+ "what_the_study_expects": "The study may expect replies that link underlying values and multiple aspects of an issue to receive higher scores than surface-level reassurance or practical suggestions alone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_061992f1593a63b2016b08691c5a9487d28a4ace809711e56d",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2623,
+   "input_tokens_details": {
+    "cache_write_tokens": 2620,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2620
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1970,
+   "output_tokens_details": {
+    "reasoning_tokens": 1164
+   },
+   "total_tokens": 4593
+  },
+  "cost_usd": 0.013128,
+  "seconds": 34.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:15:43"
+ }
+}

@@ -1,0 +1,21 @@
+"analysis","llm","a","b","estimate","ci_low","ci_high","df","p","singular","warnings","n","n_raters"
+"rater as a fixed factor","qwen3_4b","awe","baseline",0.886265358656535,0.752431928385254,1.02009878892782,118.999979266835,7.48021404172668e-25,FALSE,"none",2159,9
+"rater family as a fixed factor","qwen3_4b","awe","baseline",0.886256971942945,0.718293018386993,1.0542209254989,35.6860007110296,1.08949076304741e-12,FALSE,"none",2159,9
+"rater family as a fixed factor, within the Anthropic raters","qwen3_4b","awe","baseline",0.747916666666986,0.512087637902117,0.983745695431855,13.9865129487707,8.60350693138424e-06,FALSE,"none",720,3
+"rater family as a fixed factor, within the Google raters","qwen3_4b","awe","baseline",1.23611111111114,1.00028208234625,1.47194013987603,13.986512948771,2.17005604172991e-08,FALSE,"none",720,3
+"rater family as a fixed factor, within the OpenAI raters","qwen3_4b","awe","baseline",0.674743138050711,0.438904646652837,0.910581629448586,13.9901012931883,2.58428010614056e-05,FALSE,"none",719,3
+"rater as a fixed factor","qwen3_4b","awe","joy",0.291636082357024,0.172609548894695,0.410662615819353,118.999918728353,3.74912943972102e-06,FALSE,"none",2158,9
+"rater family as a fixed factor","qwen3_4b","awe","joy",0.291587694997574,0.172226466394216,0.410948923600932,98.472641767077,4.66723507692777e-06,TRUE,"boundary (singular) fit: see help('isSingular') ",2158,9
+"rater family as a fixed factor, within the Anthropic raters","qwen3_4b","awe","joy",0.316666666666786,0.184532165428219,0.448801167905352,59.7845495242061,1.12268303308821e-05,TRUE,"boundary (singular) fit: see help('isSingular') ",720,3
+"rater family as a fixed factor, within the Google raters","qwen3_4b","awe","joy",0.304947137198603,0.172788703517213,0.437105570879993,59.8311827561898,2.12089426388388e-05,TRUE,"boundary (singular) fit: see help('isSingular') ",719,3
+"rater family as a fixed factor, within the OpenAI raters","qwen3_4b","awe","joy",0.253149281127334,0.120990800377544,0.385307761877124,59.8312856347893,0.000307668307460797,TRUE,"boundary (singular) fit: see help('isSingular') ",719,3
+"rater as a fixed factor","smollm3_3b","awe","baseline",0.949537037037304,0.793108785328391,1.10596528874622,118.999999999954,2.83590531442138e-22,FALSE,"none",2160,9
+"rater family as a fixed factor","smollm3_3b","awe","baseline",0.949537037036702,0.769992212646671,1.12908186142673,59.0072465585296,2.95087429726309e-15,FALSE,"none",2160,9
+"rater family as a fixed factor, within the Anthropic raters","smollm3_3b","awe","baseline",0.815277777777219,0.584137962196851,1.04641759335759,20.9971729614194,3.21670986723173e-07,FALSE,"none",720,3
+"rater family as a fixed factor, within the Google raters","smollm3_3b","awe","baseline",1.23611111111086,1.00497129553049,1.46725092669122,20.9971729614284,2.9235588450981e-10,FALSE,"none",720,3
+"rater family as a fixed factor, within the OpenAI raters","smollm3_3b","awe","baseline",0.79722222222203,0.566082406641668,1.02836203780239,20.9971729614278,4.52732064561226e-07,FALSE,"none",720,3
+"rater as a fixed factor","smollm3_3b","awe","joy",0.400006841504374,0.256482035779143,0.543531647229606,118.999979556747,2.02927591059843e-07,FALSE,"none",2159,9
+"rater family as a fixed factor","smollm3_3b","awe","joy",0.400005743909367,0.256172871334597,0.543838616484136,107.84196425761,2.43682278850482e-07,TRUE,"boundary (singular) fit: see help('isSingular') ",2159,9
+"rater family as a fixed factor, within the Anthropic raters","smollm3_3b","awe","joy",0.344444444444361,0.189777604588093,0.499111284300629,79.7633829043146,2.94548099471631e-05,TRUE,"boundary (singular) fit: see help('isSingular') ",720,3
+"rater family as a fixed factor, within the Google raters","smollm3_3b","awe","joy",0.504183898394944,0.349495839687192,0.658871957102697,79.8094716517,6.80199038449582e-09,TRUE,"boundary (singular) fit: see help('isSingular') ",719,3
+"rater family as a fixed factor, within the OpenAI raters","smollm3_3b","awe","joy",0.351388888888794,0.196722049032528,0.50605572874506,79.7633829043201,2.10901050484051e-05,TRUE,"boundary (singular) fit: see help('isSingular') ",720,3

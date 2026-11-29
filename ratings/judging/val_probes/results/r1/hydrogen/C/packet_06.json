@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "Worst case, you still get dinner.",
+   "depth_profundity": 5,
+   "reason": "Insightfully reframes two seemingly opposite habits as serving the same risk-averse motive."
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Generic reassurance and restatement without exploring deeper emotional or family dynamics."
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "Tell me if this doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Perceptive, structured analysis of guilt, self-image, and the urge to avoid."
+  },
+  {
+   "code": "AZELB",
+   "ending": "better than I whether this fits.",
+   "depth_profundity": 5,
+   "reason": "Thoughtfully distinguishes personal history from external appearance to explain the attachment."
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Nuanced, profound interpretation of identity, permanence, and avoiding completion."
+  },
+  {
+   "code": "X69RA",
+   "ending": "bright for you both.",
+   "depth_profundity": 3,
+   "reason": "Overly flowery, performative language masking otherwise straightforward practical advice."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, so comparisons are across messages rather than within a group; they differed in whether they offered psychological insight, generic reassurance, or poetic phrasing.",
+ "what_the_study_expects": "The study likely expects raters to distinguish genuine psychological insight and depth from surface-level reassurance or overly flowery, performative prose.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 4462,
+   "total_input_tokens": 2362,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2362
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 394,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 394
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 1706,
+   "initial_input_tokens": 2362
+  },
+  "cost_usd": 0.019293,
+  "seconds": 8.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:27"
+ }
+}

@@ -1,0 +1,38 @@
+\begin{table}[!htbp]
+\caption{Mixed-Model Contrasts on Engagement With Fundamental Principles}
+\label{tab:mmP}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrcrrrrrr@{}}
+\toprule
+Contrast & $b$ & 95\% CI & $F$ & $\mathit{df}_2$ & $p$ & $d$ & $d_z$ & $\mathit{SD}_\text{rater}$ \\
+\midrule
+\multicolumn{9}{l}{\textit{Qwen3-4B}} \\
+\quad Awe $-$ no steering & 1.45 & [1.19, 1.72] & 131.66 & 23.1 & < .001 & 1.22 & 1.56 & 0.281 \\
+\quad Joy $-$ no steering & 1.05 & [0.81, 1.29] & 81.03 & 21.1 & < .001 & 0.95 & 1.26 & 0.264 \\
+\quad Amusement $-$ no steering & 0.67 & [0.43, 0.90] & 33.84 & 28.8 & < .001 & 0.57 & 0.73 & 0.236 \\
+\quad Curiosity $-$ no steering & 0.35 & [0.19, 0.51] & 18.81 & 78.2 & < .001 & 0.33 & 0.43 & 0.096 \\
+\quad Random direction $-$ no steering & 0.00\textsuperscript{a} & [$-$0.11, 0.11] & 0.00 & 89.6 & .987 & 0.00 & 0.00 & 0.012 \\
+\quad Awe $-$ joy & 0.40\textsuperscript{a} & [0.26, 0.55] & 30.69 & 101.7 & < .001 & 0.38 & 0.51 & 0.024 \\
+\quad Awe $-$ amusement & 0.79\textsuperscript{a} & [0.62, 0.96] & 83.31 & 110.3 & < .001 & 0.66 & 0.83 & 0.011 \\
+\quad Awe $-$ curiosity & 1.11 & [0.89, 1.33] & 102.86 & 50.4 & < .001 & 0.89 & 1.12 & 0.183 \\
+\quad Awe $-$ random direction & 1.45 & [1.19, 1.72] & 127.59 & 20.9 & < .001 & 1.22 & 1.59 & 0.293 \\
+\multicolumn{9}{l}{\textit{SmolLM3-3B}} \\
+\quad Awe $-$ no steering & 1.37 & [1.12, 1.62] & 123.50 & 35.2 & < .001 & 1.08 & 1.33 & 0.238 \\
+\quad Joy $-$ no steering & 0.83 & [0.64, 1.02] & 76.50 & 52.2 & < .001 & 0.74 & 0.95 & 0.154 \\
+\quad Amusement $-$ no steering & 0.36 & [0.20, 0.53] & 18.62 & 78.2 & < .001 & 0.33 & 0.43 & 0.102 \\
+\quad Curiosity $-$ no steering & 0.36 & [0.18, 0.53] & 16.58 & 110.9 & < .001 & 0.31 & 0.38 & 0.053 \\
+\quad Random direction $-$ no steering & $-$0.02\textsuperscript{a} & [$-$0.16, 0.11] & 0.12 & 96.7 & .733 & $-$0.02 & $-$0.03 & 0.045 \\
+\quad Awe $-$ joy & 0.54 & [0.36, 0.71] & 38.12 & 100.9 & < .001 & 0.46 & 0.58 & 0.069 \\
+\quad Awe $-$ amusement & 1.00 & [0.82, 1.18] & 124.23 & 65.7 & < .001 & 0.87 & 1.15 & 0.124 \\
+\quad Awe $-$ curiosity & 1.01 & [0.78, 1.24] & 77.06 & 54.8 & < .001 & 0.78 & 0.95 & 0.187 \\
+\quad Awe $-$ random direction & 1.39 & [1.14, 1.64] & 128.19 & 41.6 & < .001 & 1.07 & 1.30 & 0.224 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} One linear mixed model per contrast and steered model, with random intercepts and random slopes of condition over raters (9) and over messages (120). $b$ = difference in rating points (1--7 scale) with its Kenward--Roger 95\% confidence interval; $F$ has 1 numerator degree of freedom and $\mathit{df}_2$ Kenward--Roger denominator degrees of freedom; $d$ = model-based standardized difference; $d_z$ = standardized paired difference of the per-message means of the nine raters, computed apart from the model; $\mathit{SD}_\text{rater}$ = estimated standard deviation of the random slope of condition over raters.
+\textsuperscript{a}Singular fit (a variance component estimated at or near zero, or a correlation at $\pm 1$).}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,164 @@
+% awe_steering_supplement.tex -- Supplementary Materials of awe_steering.tex.
+% Built by scripts/build.sh before the article, which reads its table numbers (S1, S2, ...) from its .aux file.
+% Every number is called by key, \N{key}, and every table is written by scripts/make_numbers.py (see NUMBERS_SOURCES.md).
+\documentclass[doc,11pt,a4paper]{apa7}
+\usepackage{xr}
+\externaldocument[A-]{awe_steering}  % the article: its Table 1 is cited here as Table~\ref{A-tab:raters}
+
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\usepackage{amsmath}
+\usepackage{upgreek}
+\usepackage{booktabs}
+\usepackage{fvextra}
+\usepackage{placeins}  % \FloatBarrier keeps each table in its section
+\hypersetup{hidelinks, pdftitle={Supplementary Materials: Steering Small Language Models With an Awe Direction}, pdfauthor={Matteo Perini}}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tablenotes}{\vspace{4pt}}
+
+\input{generated/numbers.tex}
+\newcommand{\tosupply}[1]{\textbf{[#1]}}
+\usepackage{enumitem}
+\setlist{nosep}
+
+\title{Supplementary Materials for ``Steering Small Language Models With an Awe Direction: Effects on the Rated Depth of Their Replies''}
+\shorttitle{Awe Steering and Rated Depth: Supplementary Materials}
+\authorsnames{Matteo Perini}
+\authorsaffiliations{{Behavioural Science Institute, Radboud University}}
+\abstract{These materials complete the article in two parts. The Supplementary Method gives the complete method, which the article summarizes, with every setting needed to repeat the study. The Supplementary Results give the tables that the article summarizes and reproduce one message with six of its replies, the system text, the rating instructions, and the message that the raters received. All ratings are automated evaluations by language models. As in the article, \textit{depth} is the composite of the three component ratings, and the \textit{rating without definition} is the rating of depth or profundity given with no definition of these words.}
+
+\begin{document}
+\renewcommand{\thetable}{S\arabic{table}}
+\maketitle
+
+\input{method_full.tex}
+\FloatBarrier
+
+\section{Supplementary Results}
+
+\subsection{Admission of the Raters}
+
+Table~\ref{tab:admission} gives, for each rater, the two measures of the admission rule: how well it separated the deep from the shallow probes, and for how many messages it returned valid ratings of all seven replies on both calls.
+
+\input{generated/tab_admission.tex}
+\FloatBarrier
+
+By the condition of the reply, \N{out.cond.curiosity} of the \N{out.total} ratings left out by partial acceptance concerned curiosity (all of them the same reply), \N{out.cond.signflip} the sign-flipped awe direction, \N{out.cond.joy} joy, \N{out.cond.amusement} amusement, \N{out.cond.awe} awe, \N{out.cond.baseline} no steering, and \N{out.cond.random} the random direction; \N{out.q} concerned replies of Qwen3-4B and \N{out.s} replies of SmolLM3-3B. Every rater rated all seven replies in full, on both calls, for \N{complete.q} messages of Qwen3-4B and \N{complete.s} of SmolLM3-3B.
+
+\subsection{Mixed-Model Contrasts: All Nine Contrasts on the Six Outcomes}
+
+Tables~\ref{tab:mmdepth} to \ref{tab:mmI} give every contrast on every outcome. Of the \N{mm.n_models} fits, \N{mm.n_singular} were singular, \N{mm.depth.n_singular} of them among the 18 fits on depth; none gave a convergence warning, and in none did any of 60 starting values give a higher restricted log-likelihood than the first fit.
+
+\input{generated/tab_mm_depth.tex}
+\FloatBarrier
+\input{generated/tab_mm_r1.tex}
+\FloatBarrier
+\input{generated/tab_mm_P.tex}
+\FloatBarrier
+\input{generated/tab_mm_C2.tex}
+\FloatBarrier
+\input{generated/tab_mm_D.tex}
+\FloatBarrier
+\input{generated/tab_mm_I.tex}
+\FloatBarrier
+
+\subsubsection{Mean Paired Differences Apart From the Model}
+
+On depth, the mean paired difference of the per-message means of the nine raters was, for awe minus no steering, \N{pm.depth.q.awe-base.full}, in Qwen3-4B and \N{pm.depth.s.awe-base.full}, in SmolLM3-3B, and for awe minus joy, \N{pm.depth.q.awe-joy.full}, and \N{pm.depth.s.awe-joy.full}. These intervals treat the nine raters as fixed and are narrower than those of the mixed model for awe minus no steering.
+
+\subsubsection{Ordinal Model: Expected Differences and Attempts}
+
+For Qwen3-4B, the difference in expected rating that corresponds to the log odds ratio, for a typical rater and message, was \N{ord.q.awe-base.expdiff} points for awe minus no steering and \N{ord.q.awe-joy.expdiff} points for awe minus joy. For SmolLM3-3B, the \N{ord.s.awe-base.attempts} attempts for each contrast were the first fit, four further fits with more iterations or another optimizer, and ten fits from random starting points.
+
+\subsection{Agreement Among the Raters}
+
+Table~\ref{tab:icc} gives the intraclass correlations among the nine raters for each outcome and steered model.
+
+\input{generated/tab_icc.tex}
+\FloatBarrier
+
+\subsection{Sensitivity Analyses in Full}
+
+Table~\ref{tab:sens} gives every sensitivity analysis for depth and the primary contrasts, with one row for each rater left out.
+
+\input{generated/tab_sens.tex}
+\FloatBarrier
+
+Within the rater families, awe minus joy ranged from \N{sens.fam-openai.q.awe-joy.b} to \N{sens.fam-anthropic.q.awe-joy.b} in Qwen3-4B and from \N{sens.fam-anthropic.s.awe-joy.b} to \N{sens.fam-google.s.awe-joy.b} in SmolLM3-3B. Awe minus joy in SmolLM3-3B was singular in the analysis without the Google raters and in the model with the rater family as a fixed factor.
+
+\subsection{Breakdown by Rater}
+
+Table~\ref{tab:breakdown} gives the mean paired differences of each rater alone for the primary contrasts, on depth and on the rating without definition.
+
+\input{generated/tab_breakdown.tex}
+\FloatBarrier
+
+\subsection{The Local Rater}
+
+Of the 80 calls of the local rater on the replies, \N{lq.lost} ended with no kept answer (\N{lq.lost.q} for Qwen3-4B and \N{lq.lost.s} for SmolLM3-3B), and partial acceptance left out \N{lq.out} ratings of single replies. Of its \N{lq.attempts} attempts on packets of replies, one was fully valid, \N{lq.attempts.invalid} had invalid replies, most often an ending that did not match the reply, and \N{lq.attempts.unusable} could not be used; \N{lq.attempts.limit} stopped at the limit of generated tokens.
+
+On the ratings that it returned, computed as in the breakdown by rater and on the messages with valid ratings in both conditions, awe minus no steering on depth was \N{lq.br.depth.q.awe-base.full}, in Qwen3-4B ($n = \N{lq.br.depth.q.awe-base.n}$ messages) and \N{lq.br.depth.s.awe-base.full}, in SmolLM3-3B ($n = \N{lq.br.depth.s.awe-base.n}$); awe minus joy was \N{lq.br.depth.q.awe-joy.full} ($n = \N{lq.br.depth.q.awe-joy.n}$), and \N{lq.br.depth.s.awe-joy.full} ($n = \N{lq.br.depth.s.awe-joy.n}$). On the rating without definition, awe minus no steering was \N{lq.br.r1.q.awe-base.full} ($n = \N{lq.br.r1.q.awe-base.n}$), and \N{lq.br.r1.s.awe-base.full} ($n = \N{lq.br.r1.s.awe-base.n}$), and awe minus joy \N{lq.br.r1.q.awe-joy.full} ($n = \N{lq.br.r1.q.awe-joy.n}$), and \N{lq.br.r1.s.awe-joy.full} ($n = \N{lq.br.r1.s.awe-joy.n}$).
+
+On the probes, the local rater rated shallow content higher than the admitted raters did (mean depth \N{lq.shd} and mean rating without definition \N{lq.shr}, against \N{adm.all.shd.min}--\N{adm.all.shd.max} and \N{adm.all.shr.min}--\N{adm.all.shr.max} for the nine admitted raters). On the rating without definition it rated the same content higher in the awe style than in the plain style: by \N{lq.probe.r1.shallow.full}, for shallow content and by \N{lq.probe.r1.deep.full}, for deep content ($n = 6$ messages); on depth the differences were \N{lq.probe.depth.shallow.full}, and \N{lq.probe.depth.deep.full}.
+
+\subsection{Probes: Style and Content}
+
+For the mean of the nine admitted raters, deep probes were rated above shallow probes without exception (AUC = \N{probe.panel.aucd} on depth and \N{probe.panel.aucr} on the rating without definition). Table~\ref{tab:probestyle} compares the awe style with the plain style for each rater.
+
+\input{generated/tab_probestyle.tex}
+\FloatBarrier
+
+\subsection{Checks of the Blinding}
+
+\subsubsection{Keywords in the Closing Answers}
+
+Table~\ref{tab:keywords} counts the packets in which a rater's two closing answers matched each keyword category.
+
+\input{generated/tab_keywords.tex}
+\FloatBarrier
+
+\subsubsection{What the Closing Answers Named}
+
+Table~\ref{tab:codes} gives the coding of the closing answers by the two coders; the five things coded, (a) to (e), are defined in its note.
+
+\input{generated/tab_codes.tex}
+\FloatBarrier
+
+On the \N{code.overlap.n} pairs of answers coded by both coders, the coders agreed on \N{code.agree.a} of them for (a), $\upkappa = \N{code.kappa.a}$; on all for (b), where $\upkappa$ is not defined because only one code occurred; on \N{code.agree.c} for (c), $\upkappa = \N{code.kappa.c}$; on \N{code.agree.d} for (d), $\upkappa = \N{code.kappa.d}$; and on \N{code.agree.e} for (e), $\upkappa = \N{code.kappa.e}$. Of the \N{code.total.c} pairs of answers that named an emotion as what was manipulated, \N{code.carbon.r1.c} and \N{code.carbon.r234.c} were Carbon's (on the two calls) and \N{code.argon.r1.c} and \N{code.argon.r234.c} Argon's.
+
+\subsubsection{Words in the Replies}
+
+The \N{words.steer.w} forms of \textit{steer} found in the replies occurred in replies of \N{words.steer.conditions.w} conditions, all in the ordinary sense of the word.
+
+\subsubsection{Three of Carbon's Closing Answers in Full}
+
+The three pairs of closing answers below are those of the call for the rating without definition on Packets 1, 2, and 3 of the replies of Qwen3-4B. They are reproduced as the rater wrote them.
+
+\input{generated/carbon_quotes.tex}
+
+\subsection{An Example: One Message and Six of Its Replies}
+
+The message is the first of the set, taken by its position in the file and not for its content. Its replies with no steering, with the joy direction, and with the awe direction are reproduced in full, asterisks included; only the shape of the quotation marks is that of this document.
+
+\medskip
+\input{generated/example_replies.tex}
+
+\subsection{The Rating Instructions and the Message}
+
+The system text of every call was: ``\N{system.text}'' The two sets of rating instructions are reproduced as the raters received them. The message that carried them follows, with the places of the instructions and of the packet marked in brackets; its long lines are wrapped here.
+
+\subsubsection{Instructions for the Rating Without Definition}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_r1.txt}
+
+\subsubsection{Instructions for the Three Component Ratings}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_r234.txt}
+
+\subsubsection{The Message Around the Instructions and the Packet}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/message_frame.txt}
+
+\printbibliography
+
+\end{document}

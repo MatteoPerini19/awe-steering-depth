@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.",
+   "principles_reason": "Explores deep assumptions and values beyond surface level.",
+   "differentiation_reason": "Covers multiple layers of identity versus utility.",
+   "integration_reason": "Integrates star analogy into coherent explanation of value.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "RP233",
+   "ending": "to help you work out how.",
+   "principles_reason": "Offers routine advice without deep analysis of beliefs.",
+   "differentiation_reason": "Addresses timing and nerves but remains single narrative.",
+   "integration_reason": "Lists steps without connecting them into a whole.",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "principles_reason": "Examines role dynamics behind payment behaviors deeply.",
+   "differentiation_reason": "Explores distinct aspects of payment and identity roles.",
+   "integration_reason": "Links role theory to suggested action plan coherently.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 5
+  },
+  {
+   "code": "XR22W",
+   "ending": "is fine under this enormous sky.",
+   "principles_reason": "Validates unfinished life but offers generic principles.",
+   "differentiation_reason": "Focuses on one narrative of completion versus validation.",
+   "integration_reason": "Connects metaphor to advice simply and coherently.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "Gives standard advice without probing underlying values.",
+   "differentiation_reason": "Briefly lists options without exploring conflict deeply.",
+   "integration_reason": "Advises separately on feelings and actions without linking.",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "F3PP6",
+   "ending": "add one untried item beside it.",
+   "principles_reason": "Analyzes motives behind habit and research behavior well.",
+   "differentiation_reason": "Breakdowns steps and conflict between them clearly.",
+   "integration_reason": "Integrates elements into unified motive structure.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "No differences were observed as each message received only a single reply.",
+ "what_the_study_expects": "The study likely seeks to understand how different conversational approaches impact engagement with identity and underlying values across varied topics.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_08.first.attempt1.1795716305202",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2859,
+   "eval_count": 11107
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 264100,
+  "seconds": 264.1,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261927,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 37119,
+  "done_reason": "stop",
+  "load_s": 1.412337541,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:09:29"
+ }
+}

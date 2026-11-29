@@ -1,0 +1,750 @@
+
+
+================ qwen3_4b : awe vs baseline  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.72 163.6   6e-07 ***
+condition        1  14.74  17.7 0.00079 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.575          
+           condition2  0.762    -0.31 
+ rater_ID  (Intercept) 0.750          
+           condition2  0.338    -0.53 
+ Residual              0.546          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.27 0.256 8.72     2.69     3.85
+ awe         3.84 0.226 9.97     3.34     4.34
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast       estimate    SE   df t.ratio p.value
+ awe - baseline    0.566 0.135 14.7   4.210  0.0008
+
+Degrees-of-freedom method: kenward-roger 
+ contrast       estimate    SE   df lower.CL upper.CL
+ awe - baseline    0.566 0.135 14.7    0.279    0.854
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.50 [0.25, 0.75]; independent d_z = 0.70; independent d_av = 0.79 (raw mean diff 0.566)
+
+
+================ qwen3_4b : joy vs baseline  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df      F Pr(>F)    
+(Intercept)      1   8.72 163.48  6e-07 ***
+condition        1  13.29   8.95   0.01 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.578          
+           condition2  0.619    -0.43 
+ rater_ID  (Intercept) 0.750          
+           condition2  0.305    -0.43 
+ Residual              0.519          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.27 0.256 8.72     2.69     3.85
+ joy         3.63 0.234 9.09     3.10     4.16
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast       estimate    SE   df t.ratio p.value
+ joy - baseline    0.355 0.119 13.3   2.993  0.0102
+
+Degrees-of-freedom method: kenward-roger 
+ contrast       estimate    SE   df lower.CL upper.CL
+ joy - baseline    0.355 0.119 13.3   0.0992     0.61
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.35 [0.10, 0.61]; independent d_z = 0.53; independent d_av = 0.56 (raw mean diff 0.355)
+
+
+================ qwen3_4b : amusement vs baseline  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df      F Pr(>F)    
+(Intercept)      1   8.72 163.52  6e-07 ***
+condition        1  18.49   1.01   0.33    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.576          
+           condition2  0.804    -0.44 
+ rater_ID  (Intercept) 0.750          
+           condition2  0.292    -0.55 
+ Residual              0.535          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.27 0.256 8.72     2.69     3.85
+ amusement   3.40 0.224 9.76     2.90     3.90
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast             estimate    SE   df t.ratio p.value
+ amusement - baseline    0.125 0.124 18.5   1.007  0.3270
+
+Degrees-of-freedom method: kenward-roger 
+ contrast             estimate    SE   df lower.CL upper.CL
+ amusement - baseline    0.125 0.124 18.5   -0.135    0.385
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.11 [-0.12, 0.34]; independent d_z = 0.15; independent d_av = 0.18 (raw mean diff 0.125)
+
+
+================ qwen3_4b : curiosity vs baseline  (2158 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df   F Pr(>F)    
+(Intercept)      1   8.72 164  6e-07 ***
+condition        1  82.39   0   0.97    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.5773         
+           condition2  0.7209   -0.37 
+ rater_ID  (Intercept) 0.7500         
+           condition2  0.0769   -0.82 
+ Residual              0.5236         
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.27 0.256 8.72     2.69     3.85
+ curiosity   3.28 0.240 9.43     2.74     3.81
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast             estimate     SE   df t.ratio p.value
+ curiosity - baseline  0.00312 0.0741 82.4   0.042  0.9666
+
+Degrees-of-freedom method: kenward-roger 
+ contrast             estimate     SE   df lower.CL upper.CL
+ curiosity - baseline  0.00312 0.0741 82.4   -0.144    0.151
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.00 [-0.14, 0.15]; independent d_z = 0.00; independent d_av = 0.00 (raw mean diff 0.001)
+
+
+================ qwen3_4b : random vs baseline  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df      F Pr(>F)    
+(Intercept)      1   8.73 163.20  6e-07 ***
+condition        1  88.25   1.62   0.21    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): TRUE 
+convergence messages: none 
+all warnings/messages: boundary (singular) fit: see help('isSingular') 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.57955        
+           condition2  0.55781  -0.49 
+ rater_ID  (Intercept) 0.75070        
+           condition2  0.00803  1.00  
+ Residual              0.50053        
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.27 0.256 8.73     2.69     3.86
+ random      3.20 0.259 8.70     2.61     3.79
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast          estimate     SE   df t.ratio p.value
+ random - baseline  -0.0704 0.0554 88.2  -1.271  0.2070
+
+Degrees-of-freedom method: kenward-roger 
+ contrast          estimate     SE   df lower.CL upper.CL
+ random - baseline  -0.0704 0.0554 88.2    -0.18   0.0396
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = -0.08 [-0.20, 0.04]; independent d_z = -0.12; independent d_av = -0.12 (raw mean diff -0.070)
+
+
+================ qwen3_4b : awe vs joy  (2158 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   9.08 241.5 7.5e-08 ***
+condition        1  87.74   8.9  0.0037 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.6337         
+           condition2  0.7040   -0.29 
+ rater_ID  (Intercept) 0.6766         
+           condition2  0.0531   -0.74 
+ Residual              0.5627         
+ condition emmean    SE   df lower.CL upper.CL
+ joy         3.63 0.233 9.08     3.10     4.16
+ awe         3.84 0.226 9.96     3.34     4.34
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast  estimate     SE   df t.ratio p.value
+ awe - joy    0.212 0.0709 87.7   2.983  0.0037
+
+Degrees-of-freedom method: kenward-roger 
+ contrast  estimate     SE   df lower.CL upper.CL
+ awe - joy    0.212 0.0709 87.7   0.0706    0.352
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.20 [0.07, 0.33]; independent d_z = 0.28; independent d_av = 0.28 (raw mean diff 0.211)
+
+
+================ qwen3_4b : awe vs amusement  (2158 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   9.75 229.6 4.3e-08 ***
+condition        1 103.01  32.1 1.3e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): TRUE 
+convergence messages: none 
+all warnings/messages: boundary (singular) fit: see help('isSingular') 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.754683       
+           condition2  0.808250 -0.48 
+ rater_ID  (Intercept) 0.638101       
+           condition2  0.000378 1.00  
+ Residual              0.577344       
+ condition emmean    SE   df lower.CL upper.CL
+ amusement   3.40 0.224 9.75     2.90     3.90
+ awe         3.84 0.226 9.96     3.34     4.34
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast        estimate     SE  df t.ratio p.value
+ awe - amusement    0.442 0.0779 103   5.670 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast        estimate     SE  df lower.CL upper.CL
+ awe - amusement    0.442 0.0779 103    0.287    0.596
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.38 [0.25, 0.52]; independent d_z = 0.52; independent d_av = 0.55 (raw mean diff 0.440)
+
+
+================ qwen3_4b : awe vs curiosity  (2157 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   9.42 186.8 1.6e-07 ***
+condition        1  20.13  26.3 5.0e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.737          
+           condition2  0.741    -0.42 
+ rater_ID  (Intercept) 0.688          
+           condition2  0.249    -0.37 
+ Residual              0.567          
+ condition emmean    SE   df lower.CL upper.CL
+ curiosity   3.28 0.240 9.42     2.74     3.81
+ awe         3.84 0.226 9.96     3.34     4.34
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast        estimate   SE   df t.ratio p.value
+ awe - curiosity    0.563 0.11 20.1   5.129 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast        estimate   SE   df lower.CL upper.CL
+ awe - curiosity    0.563 0.11 20.1    0.334    0.792
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.50 [0.30, 0.71]; independent d_z = 0.72; independent d_av = 0.71 (raw mean diff 0.564)
+
+
+================ qwen3_4b : awe vs random  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.69 153.5 8.1e-07 ***
+condition        1  13.62  21.5 0.00041 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.571          
+           condition2  0.732    -0.27 
+ rater_ID  (Intercept) 0.758          
+           condition2  0.353    -0.54 
+ Residual              0.546          
+ condition emmean    SE   df lower.CL upper.CL
+ random      3.20 0.258 8.69     2.62     3.79
+ awe         3.84 0.226 9.97     3.34     4.34
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast     estimate    SE   df t.ratio p.value
+ awe - random    0.637 0.137 13.6   4.635  0.0004
+
+Degrees-of-freedom method: kenward-roger 
+ contrast     estimate    SE   df lower.CL upper.CL
+ awe - random    0.637 0.137 13.6    0.341    0.932
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.57 [0.30, 0.83]; independent d_z = 0.82; independent d_av = 0.89 (raw mean diff 0.636)
+
+
+================ smollm3_3b : awe vs baseline  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.77 158.1 6.6e-07 ***
+condition        1  20.03  39.9 3.6e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.582          
+           condition2  0.832    -0.51 
+ rater_ID  (Intercept) 0.733          
+           condition2  0.285    -0.47 
+ Residual              0.532          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.15 0.250 8.77     2.58     3.72
+ awe         3.93 0.227 9.60     3.42     4.44
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast       estimate    SE df t.ratio p.value
+ awe - baseline    0.781 0.124 20   6.318 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast       estimate    SE df lower.CL upper.CL
+ awe - baseline    0.781 0.124 20    0.523     1.04
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.68 [0.45, 0.90]; independent d_z = 0.90; independent d_av = 1.14 (raw mean diff 0.781)
+
+
+================ smollm3_3b : joy vs baseline  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.77 158.1 6.5e-07 ***
+condition        1  34.99  18.4 0.00013 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.583          
+           condition2  0.765    -0.57 
+ rater_ID  (Intercept) 0.733          
+           condition2  0.178    -0.44 
+ Residual              0.515          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.15 0.250 8.77     2.58     3.72
+ joy         3.55 0.233 9.13     3.03     4.08
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast       estimate     SE df t.ratio p.value
+ joy - baseline    0.405 0.0944 35   4.290  0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast       estimate     SE df lower.CL upper.CL
+ joy - baseline    0.405 0.0944 35    0.213    0.596
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.38 [0.20, 0.56]; independent d_z = 0.50; independent d_av = 0.63 (raw mean diff 0.405)
+
+
+================ smollm3_3b : amusement vs baseline  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df      F  Pr(>F)    
+(Intercept)      1   8.78 158.04 6.5e-07 ***
+condition        1  38.88   0.01    0.92    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.584          
+           condition2  0.689    -0.58 
+ rater_ID  (Intercept) 0.733          
+           condition2  0.147    -0.66 
+ Residual              0.508          
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.15 0.250 8.78     2.58     3.72
+ amusement   3.16 0.223 9.03     2.65     3.66
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast             estimate     SE   df t.ratio p.value
+ amusement - baseline  0.00826 0.0826 38.9   0.100  0.9209
+
+Degrees-of-freedom method: kenward-roger 
+ contrast             estimate     SE   df lower.CL upper.CL
+ amusement - baseline  0.00826 0.0826 38.9   -0.159    0.175
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.01 [-0.16, 0.17]; independent d_z = 0.01; independent d_av = 0.01 (raw mean diff 0.007)
+
+
+================ smollm3_3b : curiosity vs baseline  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.78 158.0 6.5e-07 ***
+condition        1 105.09   1.2    0.28    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): TRUE 
+convergence messages: none 
+all warnings/messages: boundary (singular) fit: see help('isSingular') 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.5850         
+           condition2  0.7587   -0.75 
+ rater_ID  (Intercept) 0.7329         
+           condition2  0.0352   -1.00 
+ Residual              0.4981         
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.15 0.251 8.78     2.58     3.72
+ curiosity   3.23 0.238 8.64     2.69     3.77
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast             estimate     SE  df t.ratio p.value
+ curiosity - baseline   0.0806 0.0734 105   1.097  0.2752
+
+Degrees-of-freedom method: kenward-roger 
+ contrast             estimate     SE  df lower.CL upper.CL
+ curiosity - baseline   0.0806 0.0734 105  -0.0651    0.226
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.08 [-0.06, 0.22]; independent d_z = 0.10; independent d_av = 0.14 (raw mean diff 0.081)
+
+
+================ smollm3_3b : random vs baseline  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df      F  Pr(>F)    
+(Intercept)      1   8.78 158.03 6.5e-07 ***
+condition        1  79.89   3.08   0.083 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.5848         
+           condition2  0.6053   -0.46 
+ rater_ID  (Intercept) 0.7328         
+           condition2  0.0563   -0.60 
+ Residual              0.5006         
+ condition emmean    SE   df lower.CL upper.CL
+ baseline    3.15 0.250 8.78     2.58     3.72
+ random      3.04 0.241 8.96     2.50     3.58
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast          estimate     SE   df t.ratio p.value
+ random - baseline   -0.109 0.0622 79.9  -1.756  0.0829
+
+Degrees-of-freedom method: kenward-roger 
+ contrast          estimate     SE   df lower.CL upper.CL
+ random - baseline   -0.109 0.0622 79.9   -0.233   0.0145
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = -0.12 [-0.25, 0.02]; independent d_z = -0.17; independent d_av = -0.17 (raw mean diff -0.109)
+
+
+================ smollm3_3b : awe vs joy  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   9.11 233.6 8.4e-08 ***
+condition        1  79.79  20.3 2.3e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.6408         
+           condition2  0.8065   -0.51 
+ rater_ID  (Intercept) 0.6733         
+           condition2  0.0948   -0.34 
+ Residual              0.5589         
+ condition emmean    SE   df lower.CL upper.CL
+ joy         3.55 0.233 9.11     3.03     4.08
+ awe         3.93 0.227 9.59     3.42     4.44
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast  estimate     SE   df t.ratio p.value
+ awe - joy    0.377 0.0836 79.8   4.503 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast  estimate     SE   df lower.CL upper.CL
+ awe - joy    0.377 0.0836 79.8     0.21    0.543
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.33 [0.19, 0.48]; independent d_z = 0.44; independent d_av = 0.53 (raw mean diff 0.376)
+
+
+================ smollm3_3b : awe vs amusement  (2159 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   9.01 201.5 1.8e-07 ***
+condition        1  32.64  69.6 1.3e-09 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.586          
+           condition2  0.739    -0.41 
+ rater_ID  (Intercept) 0.646          
+           condition2  0.177    -0.13 
+ Residual              0.552          
+ condition emmean    SE   df lower.CL upper.CL
+ amusement   3.16 0.222 9.01     2.65     3.66
+ awe         3.93 0.227 9.59     3.42     4.44
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast        estimate     SE   df t.ratio p.value
+ awe - amusement    0.773 0.0927 32.6   8.344 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast        estimate     SE   df lower.CL upper.CL
+ awe - amusement    0.773 0.0927 32.6    0.585    0.962
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.71 [0.54, 0.88]; independent d_z = 0.99; independent d_av = 1.12 (raw mean diff 0.774)
+
+
+================ smollm3_3b : awe vs curiosity  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.62 185.0 4.0e-07 ***
+condition        1  22.77  36.5 3.9e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.500          
+           condition2  0.823    -0.47 
+ rater_ID  (Intercept) 0.697          
+           condition2  0.256    -0.37 
+ Residual              0.543          
+ condition emmean    SE   df lower.CL upper.CL
+ curiosity   3.23 0.237 8.62     2.69     3.77
+ awe         3.93 0.227 9.59     3.42     4.44
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast        estimate    SE   df t.ratio p.value
+ awe - curiosity    0.701 0.116 22.8   6.039 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast        estimate    SE   df lower.CL upper.CL
+ awe - curiosity    0.701 0.116 22.8    0.461    0.941
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.61 [0.40, 0.82]; independent d_z = 0.81; independent d_av = 1.07 (raw mean diff 0.701)
+
+
+================ smollm3_3b : awe vs random  (2160 ratings, 120 prompts, 9 raters) ================
+Mixed Model Anova Table (Type 3 tests, KR-method)
+
+Model: depth ~ condition + (1 + condition | rater_ID) + (1 + condition | 
+Model:     prompt_ID)
+Data: x
+            num Df den Df     F  Pr(>F)    
+(Intercept)      1   8.94 159.7 5.3e-07 ***
+condition        1  17.48  47.5 2.2e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+singular (tol = 1e-4): FALSE 
+convergence messages: none 
+all warnings/messages: none 
+ Groups    Name        Std.Dev. Corr  
+ prompt_ID (Intercept) 0.614          
+           condition2  0.814    -0.50 
+ rater_ID  (Intercept) 0.700          
+           condition2  0.309    -0.38 
+ Residual              0.545          
+ condition emmean    SE   df lower.CL upper.CL
+ random      3.04 0.241 8.94     2.50     3.58
+ awe         3.93 0.227 9.59     3.42     4.44
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+ contrast     estimate    SE   df t.ratio p.value
+ awe - random    0.891 0.129 17.5   6.891 <0.0001
+
+Degrees-of-freedom method: kenward-roger 
+ contrast     estimate    SE   df lower.CL upper.CL
+ awe - random    0.891 0.129 17.5    0.619     1.16
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+Cohen's d: model-based = 0.77 [0.53, 1.00]; independent d_z = 1.04; independent d_av = 1.27 (raw mean diff 0.891)
+Messaggi di avvertimento:
+1: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+2: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+3: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+4: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+5: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+6: lme4 reported (at least) the following warnings for 'full':
+  * boundary (singular) fit: see help('isSingular') 
+
+
+================ SUMMARY ================
+          llm         a         b estimate  ci_low ci_high    df        p  d_model      d_z     d_av singular convergence
+1    qwen3_4b       awe  baseline  0.56642  0.2792  0.8537  14.7 7.86e-04  0.49849  0.70426  0.78656    FALSE        none
+2    qwen3_4b       joy  baseline  0.35483  0.0992  0.6104  13.3 1.02e-02  0.35215  0.53353  0.56147    FALSE        none
+3    qwen3_4b amusement  baseline  0.12499 -0.1353  0.3853  18.5 3.27e-01  0.10941  0.14863  0.17986    FALSE        none
+4    qwen3_4b curiosity  baseline  0.00312 -0.1443  0.1506  82.4 9.67e-01  0.00301  0.00155  0.00173    FALSE        none
+5    qwen3_4b    random  baseline -0.07037 -0.1804  0.0396  88.3 2.07e-01 -0.07808 -0.11619 -0.11704     TRUE        none
+6    qwen3_4b       awe       joy  0.21155  0.0706  0.3525  87.7 3.70e-03  0.19886  0.28006  0.28301    FALSE        none
+7    qwen3_4b       awe amusement  0.44147  0.2871  0.5959 103.0 1.31e-07  0.38427  0.51648  0.55127     TRUE        none
+8    qwen3_4b       awe curiosity  0.56345  0.3344  0.7925  20.1 5.02e-05  0.50306  0.71775  0.71221    FALSE        none
+9    qwen3_4b       awe    random  0.63681  0.3413  0.9323  13.6 4.15e-04  0.56773  0.81997  0.88630    FALSE        none
+10 smollm3_3b       awe  baseline  0.78148  0.5235  1.0395  20.0 3.60e-06  0.67503  0.89911  1.14000    FALSE        none
+11 smollm3_3b       joy  baseline  0.40474  0.2132  0.5963  35.0 1.34e-04  0.37763  0.50479  0.63482    FALSE        none
+12 smollm3_3b amusement  baseline  0.00826 -0.1589  0.1754  38.9 9.21e-01  0.00821  0.00982  0.01172    FALSE        none
+13 smollm3_3b curiosity  baseline  0.08056 -0.0651  0.2262 105.1 2.75e-01  0.07776  0.10143  0.14104     TRUE        none
+14 smollm3_3b    random  baseline -0.10926 -0.2331  0.0145  79.9 8.29e-02 -0.11709 -0.16818 -0.17500    FALSE        none
+15 smollm3_3b       awe       joy  0.37673  0.2102  0.5432  79.8 2.26e-05  0.33246  0.44314  0.52790    FALSE        none
+16 smollm3_3b       awe amusement  0.77320  0.5846  0.9618  32.6 1.34e-09  0.71010  0.98678  1.12358    FALSE        none
+17 smollm3_3b       awe curiosity  0.70093  0.4607  0.9412  22.8 3.85e-06  0.60703  0.81283  1.07357    FALSE        none
+18 smollm3_3b       awe    random  0.89074  0.6186  1.1629  17.5 2.25e-06  0.76598  1.04391  1.27266    FALSE        none
+
+R version 4.5.2 (2025-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.5.2
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] it_IT.UTF-8/it_IT.UTF-8/it_IT.UTF-8/C/it_IT.UTF-8/it_IT.UTF-8
+
+time zone: Europe/Rome
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] emmeans_2.0.3 afex_1.5-1    lme4_2.0-1    Matrix_1.7-4 
+
+loaded via a namespace (and not attached):
+ [1] tidyr_1.3.2         generics_0.1.4      stringi_1.8.7       lattice_0.22-7      magrittr_2.0.4      grid_4.5.2         
+ [7] estimability_2.0.0  RColorBrewer_1.1-3  mvtnorm_1.3-3       plyr_1.8.9          backports_1.5.0     Formula_1.2-5      
+[13] purrr_1.2.1         scales_1.4.0        numDeriv_2016.8-1.1 abind_1.4-8         reformulas_0.4.4    Rdpack_2.6.6       
+[19] cli_3.6.5           rlang_1.3.0         rbibutils_2.4.1     splines_4.5.2       tools_4.5.2         parallel_4.5.2     
+[25] pbkrtest_0.5.5      reshape2_1.4.5      nloptr_2.2.1        coda_0.19-4.1       minqa_1.2.8         dplyr_1.2.0        
+[31] ggplot2_4.0.2       boot_1.3-32         broom_1.0.12        vctrs_0.7.1         R6_2.6.1            lifecycle_1.0.5    
+[37] stringr_1.6.0       car_3.1-5           MASS_7.3-65         pkgconfig_2.0.3     pillar_1.11.1       lmerTest_3.2-1     
+[43] gtable_0.3.6        glue_1.8.0          Rcpp_1.1.1          tibble_3.3.1        tidyselect_1.2.1    farver_2.1.2       
+[49] xtable_1.8-8        nlme_3.1-168        carData_3.0-6       compiler_4.5.2      S7_0.2.1           

@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\caption{Mean Ratings by Condition, Averaged Over the Nine Raters}
+\label{tab:desc}
+\begin{threeparttable}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Depth} & \multicolumn{2}{c}{Rating without definition} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-5}
+Condition & Qwen3-4B & SmolLM3-3B & Qwen3-4B & SmolLM3-3B \\
+\midrule
+No steering & 2.96 (0.58) & 2.87 (0.63) & 2.49 (0.54) & 2.44 (0.56) \\
+Awe & 3.85 (0.77) & 3.82 (0.82) & 3.54 (0.81) & 3.38 (0.77) \\
+Joy & 3.56 (0.68) & 3.42 (0.69) & 3.27 (0.76) & 3.01 (0.64) \\
+Curiosity & 3.14 (0.77) & 3.09 (0.65) & 2.71 (0.73) & 2.58 (0.57) \\
+Amusement & 3.34 (0.79) & 3.07 (0.66) & 2.97 (0.80) & 2.64 (0.58) \\
+Random direction & 2.94 (0.60) & 2.82 (0.71) & 2.46 (0.56) & 2.36 (0.63) \\
+Sign-flipped awe & 2.99 (0.66) & 2.80 (0.63) & 2.53 (0.66) & 2.37 (0.54) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\small \textit{Note.} $M$ ($\mathit{SD}$) over the 120 messages of the per-message mean of the nine raters, on the 1--7 scale. Descriptive statistics; the tests are in Table~\ref{tab:primary}. The sign-flipped awe condition entered no contrast.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

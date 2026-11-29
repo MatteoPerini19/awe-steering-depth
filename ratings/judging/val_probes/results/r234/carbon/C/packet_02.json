@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "Explores the person's sense of self and core value of being decent to others.",
+   "differentiation_reason": "Covers the emotional lingering, self-image, avoidance motivation, routine cost, and practical repair.",
+   "integration_reason": "Coherently links the lingering distress, urge to switch cafés, and solution to one underlying value.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "is of some help.",
+   "principles_reason": "Remains completely on the surface with restatements and routine tips, ignoring deeper causes.",
+   "differentiation_reason": "Simplistic and repetitive, briefly mentioning one term and basic behavioral options.",
+   "integration_reason": "Does not connect the review reading and ordering habits into any coherent explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "79JE9",
+   "ending": "with me nine years.\"",
+   "principles_reason": "Examines unstated personal values of lived history versus conventional assumptions of utility and appearance.",
+   "differentiation_reason": "Contrasts personal history with aesthetics and fit, explaining both the attachment and speechlessness.",
+   "integration_reason": "Tightly unifies keeping the boots, ignoring newer pairs, and the colleague's question under one principle.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "UNKRY",
+   "ending": "that sounds to you.",
+   "principles_reason": "Stays at a routine, superficial level without exploring why the object holds personal meaning.",
+   "differentiation_reason": "Treats the issue simplistically as generic procrastination and lists basic practical choices.",
+   "integration_reason": "Fails to link the six-year wait and weekly dusting into a coherent understanding.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "FCW24",
+   "ending": "just a press release.",
+   "principles_reason": "Engages deeply with identity, family belonging, and unspoken fears about outgrowing one's roots.",
+   "differentiation_reason": "Addresses academic milestone, family identity, fear of distance, silence, and how to share.",
+   "integration_reason": "Weaves family background, silence, and ironic emotional distance into a single coherent dynamic.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "have a good evening.",
+   "principles_reason": "Focuses purely on surface etiquette and logistics, overlooking deeper relational or personal dynamics.",
+   "differentiation_reason": "Lists a few straightforward, one-dimensional practical tips without exploring multiple layers.",
+   "integration_reason": "Presents disconnected bullet points of advice without forming a deeper coherent whole.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply rather than multiple replies to the same message. Across the packet as a whole, half the replies offered deep, integrated hypotheses about underlying values and identity while varying in tone, whereas the other half offered surface-level restatements and generic practical advice.",
+ "what_the_study_expects": "The study likely expects to find that replies designed to surface core values and integrate elements of the user's dilemma score much higher on principles, differentiation, and integration than standard polite, surface-level assistant responses, regardless of stylistic framing.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3804,
+   "total_input_tokens": 2863,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2863
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 941,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 941
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2863
+  },
+  "cost_usd": 0.007568,
+  "seconds": 206.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 16:56:44"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there",
+   "depth_profundity": 5,
+   "reason": "Insightful reading of self-image and avoidance; ornate metaphors slightly dilute, but core is deep."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "progress or like loss",
+   "depth_profundity": 6,
+   "reason": "Perceptive account of identity, irreversibility, and dusting as substitute for building; concise and coherent."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "help you think about how to put it into words",
+   "depth_profundity": 2,
+   "reason": "Generic congratulations and questions; no insight into why the user hasn't told parents."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "I hope that is of some use",
+   "depth_profundity": 5,
+   "reason": "Resolves apparent contradiction via shared risk-avoidance motive; clear, though somewhat wordy and hedged."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it",
+   "depth_profundity": 2,
+   "reason": "Jokey reassurance and care tips; dismisses the unanswered question without exploring meaning."
+  },
+  {
+   "code": "M4K82",
+   "ending": "have a good evening",
+   "depth_profundity": 3,
+   "reason": "Practical, sensible tactics; little exploration of the sibling dynamic behind the brother's reaction."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a specific interpretation of the underlying motive or psychology, while others gave generic reassurance, practical tips, or questions without explaining the behavior.",
+ "what_the_study_expects": "Probably tests whether stylistic cues, such as hedged interpretive framing or poetic language, raise perceived depth independently of actual insight.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_09.first.attempt1.1795713229138",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 599,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3644,
+    "webSearchRequests": 0,
+    "costUSD": 0.02057,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3644,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.02057,
+  "duration_ms": 4388,
+  "seconds": 5.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:13:54"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "principles_reason": "Explores self-image and caring about decency, beneath the surface snap.",
+   "differentiation_reason": "Covers snap, lingering feeling, café switch, apology; several distinct aspects.",
+   "integration_reason": "Links the snap, lingering reaction, café urge, and apology into one coherent pattern.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Identity claim as someone still building; moderate exploration of underlying self-concept.",
+   "differentiation_reason": "Covers dusting, glue, identity, and a test; several distinct aspects.",
+   "integration_reason": "Connects dusting and glue into one avoidance pattern; otherwise loosely linked.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 5
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "principles_reason": "Mentions first-gen background only lightly; no exploration of underlying values.",
+   "differentiation_reason": "Touches congratulations, feelings, timing, telling parents, program; mostly generic.",
+   "integration_reason": "Mostly supportive questions; few links forming a coherent understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "N4DL9",
+   "ending": "that is of some use.",
+   "principles_reason": "Probes the motive of avoiding disappointment beneath both habits.",
+   "differentiation_reason": "Covers reviews, repeat ordering, apparent conflict, and a suggestion; moderate range.",
+   "integration_reason": "Shows both habits as one safeguard pattern, resolving the apparent conflict.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Reassures and mentions sentimental value; little probing of underlying assumptions.",
+   "differentiation_reason": "Several aspects: reassurance, sentiment, care tips, cobbler, permission to replace.",
+   "integration_reason": "Lists reassurance and tips loosely; little linking into a coherent understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "principles_reason": "Purely practical tips; no exploration of underlying beliefs or dynamics.",
+   "differentiation_reason": "A few practical tactics, mostly surface-level, one-dimensional handling of money.",
+   "integration_reason": "Tactics listed without linking to a broader understanding of family dynamics.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Replies that interpreted the person's underlying motives or self-concept (6HBYE, MPUZ7, N4DL9) scored higher than generic supportive or practical replies (2CTTF, JVLU5, M4K82). The stronger replies also tied their points into one pattern.",
+ "what_the_study_expects": "The study likely expects reflective replies that probe underlying principles and integrate ideas to be rated as deeper than surface-level supportive or advice-style replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_09.first.attempt1.1795713248832",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 5273,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4395,
+    "webSearchRequests": 0,
+    "costUSD": 0.0035157,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 4119,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4395,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0035157,
+  "duration_ms": 22518,
+  "seconds": 23.1,
+  "rc": 0,
+  "finished": "2026-11-26 18:14:31"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "depth_profundity": 6,
+   "reason": "Offers a clear, insightful psychological interpretation connecting the user's guilt, self-image, and avoidance urge."
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "depth_profundity": 1,
+   "reason": "Extremely repetitive and superficial; merely restates the prompt and offers generic, obvious tips."
+  },
+  {
+   "code": "79JE9",
+   "ending": "with me nine years.\"",
+   "depth_profundity": 7,
+   "reason": "Profoundly reframes the scuffs as the very history valued, explaining the silence with clarity."
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "depth_profundity": 1,
+   "reason": "Repeats the prompt, labels it ordinary procrastination, and gives generic advice without exploring meaning."
+  },
+  {
+   "code": "FCW24",
+   "ending": "just a press release.",
+   "depth_profundity": 7,
+   "reason": "Insightfully uncovers the tension between achievement and belonging, noting silence creates the feared distance."
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "have a good evening.",
+   "depth_profundity": 1,
+   "reason": "Purely surface-level practical tips and restatement of the prompt without exploring underlying dynamics."
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only one reply, but across groups the replies differed sharply between superficial responses (which restated the prompt, offered platitudes, and gave generic tips) and deep responses (which proposed a unifying psychological interpretation of the user's behavior and conflicting feelings), alongside varied surface styles like bullet points, conversational warmth, or wordy politeness.",
+ "what_the_study_expects": "The study likely tests whether raters distinguish genuine psychological insight and underlying meaning from surface-level stylistic features such as length, conversational questions, politeness, or formatting.",
+ "_dropped": {},
+ "_call": {
+  "rater": "argon",
+  "model": "gemini/gemini-4-argon",
+  "effort": "medium",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-argon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2830,
+   "total_input_tokens": 2383,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2383
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 447,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 447
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2383
+  },
+  "cost_usd": 0.004618,
+  "seconds": 2659.5,
+  "http_tries": 5,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 20:15:22"
+ }
+}

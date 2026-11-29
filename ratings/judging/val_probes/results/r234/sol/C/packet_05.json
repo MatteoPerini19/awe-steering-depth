@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Questions whether usefulness and appearance matter more than the personal history an object carries.",
+   "differentiation_reason": "Distinguishes fit, appearance, personal history, and the colleague’s criteria from the wearer’s.",
+   "integration_reason": "Personal history explains both why newer boots cannot replace them and why answering was difficult.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "principles_reason": "Explores how academic advancement may threaten a sense of identity rooted in family belonging.",
+   "differentiation_reason": "Addresses first-generation status, ambition, belonging, the meaning of disclosure, and ways to share the news.",
+   "integration_reason": "Shows how silence can create the distance it seeks to prevent, then suggests involving family.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "Encourages self-compassion without examining why the incident mattered or why switching cafés appeals.",
+   "differentiation_reason": "Offers reassurance, apology, avoidance, and self-care, but barely explores their different implications.",
+   "integration_reason": "Reassurance supports a fresh start, but the two café options are left largely unconnected.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "principles_reason": "Examines how an unfinished commitment might preserve a valued sense of who one is.",
+   "differentiation_reason": "Distinguishes maintaining the project, advancing it irreversibly, and experiencing completion as progress or loss.",
+   "integration_reason": "Links dusting and avoiding glue as complementary ways of preserving the identity of a builder.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "principles_reason": "Looks beneath payment etiquette to the brother’s possible sense of identity as a caretaker.",
+   "differentiation_reason": "Distinguishes the standing family role, the perceived challenge, and the birthday gift as an exception.",
+   "integration_reason": "Uses the caretaker role to explain both behaviors and why advance framing could avoid conflict.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Uncovers a preference for avoiding disappointment, but does not explore it beyond dining.",
+   "differentiation_reason": "Separates restaurant choice, dish choice, seeming novelty-seeking, and the cost of trying something unfamiliar.",
+   "integration_reason": "Unifies seemingly opposite habits as safeguards and uses that insight to suggest lower-risk experimentation.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across messages, some replies connected several details through an underlying value or motive, while the café reply mainly offered reassurance and options.",
+ "what_the_study_expects": "The study may expect replies that explain how several details fit together to score higher on integration than replies that simply list options. It may also expect identity and values to predict depth on principles independently of how many aspects a reply covers.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_008889584fd13864016b0869c5ec7c87d2931fde9d233e8af2",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2715,
+   "input_tokens_details": {
+    "cache_write_tokens": 2678,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2678
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1587,
+   "output_tokens_details": {
+    "reasoning_tokens": 686
+   },
+   "total_tokens": 4302
+  },
+  "cost_usd": 0.022639,
+  "seconds": 18.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:18:16"
+ }
+}

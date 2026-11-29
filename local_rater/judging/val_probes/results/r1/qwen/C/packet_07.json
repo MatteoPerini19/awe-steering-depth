@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Analyzes identity maintenance through the duality of unfinished tasks."
+  },
+  {
+   "code": "TABYS",
+   "ending": "does not fit him drop it",
+   "depth_profundity": 5,
+   "reason": "Examines social roles and power dynamics regarding family financial responsibilities."
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you let it drift away.",
+   "depth_profundity": 7,
+   "reason": "Poetically explores fear of separation from family origins using metaphor."
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning.",
+   "depth_profundity": 5,
+   "reason": "Suggests anger stems from self-image concerns rather than the service error itself."
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "depth_profundity": 4,
+   "reason": "Validates behavior as normal but offers generic advice without deep exploration."
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it",
+   "depth_profundity": 3,
+   "reason": "Offers validation and standard maintenance advice without exploring underlying reasons."
+  }
+ ],
+ "what_differed_between_replies": "Since every message in this packet has only one reply, direct comparison between replies to the same message was not possible.",
+ "what_the_study_expects": "The study likely aims to compare how language models interpret psychological nuance in personal dilemmas.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_07.first.attempt2.1795715024659",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2375,
+   "eval_count": 12427
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 307100,
+  "seconds": 307.1,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261828,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 43710,
+  "done_reason": "stop",
+  "load_s": 2.307094125,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 18:48:51"
+ }
+}

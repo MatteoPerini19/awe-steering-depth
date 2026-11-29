@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "depth_profundity": 6,
+   "reason": "It reframes the boots as valued personal history and explains the mismatch in perspectives."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "depth_profundity": 7,
+   "reason": "It develops a nuanced tension between family closeness and academic distance, then offers a thoughtful way forward."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "depth_profundity": 2,
+   "reason": "The reply is comforting and poetic, but offers little insight beyond ordinary reassurance and options."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "depth_profundity": 7,
+   "reason": "It connects preserving the unfinished project with identity, avoidance, and the possibility of loss."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "depth_profundity": 6,
+   "reason": "It interprets paying as a relational role and suggests a practical way to avoid a contest."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "It offers a coherent shared motive for both habits and a low-risk experiment, though the insight is fairly simple."
+  }
+ ],
+ "what_differed_between_replies": "Most replies offer a developed interpretation of the behavior or relationship, while the café reply relies mainly on poetic reassurance. The interpretations vary in how specifically they connect the details to a broader motive.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish substantive, elaborated insight from surface-level or merely decorative language. It may also be examining how consistently raters judge depth across different kinds of replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0a1f14852439d36c016b0869644f5887d2851c3c1ab7d761fa",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2258,
+   "input_tokens_details": {
+    "cache_write_tokens": 2255,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2255
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1487,
+   "output_tokens_details": {
+    "reasoning_tokens": 1119
+   },
+   "total_tokens": 3745
+  },
+  "cost_usd": 0.001026,
+  "seconds": 10.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:16:30"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "principles_reason": "Notes that family money can be sensitive without exploring what paying means to either sibling.",
+   "differentiation_reason": "Covers advance notice, discreet payment, and what to do if he insists.",
+   "integration_reason": "The options share an aim of avoiding conflict, but their tradeoffs remain implicit.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "how this sounds to you.",
+   "principles_reason": "Questions the assumption that appearance and fit determine value, foregrounding personal history instead.",
+   "differentiation_reason": "Distinguishes practical qualities, accumulated history, the colleague’s perspective, and difficulty explaining the attachment.",
+   "integration_reason": "Personal history explains why the scuffs matter, newer boots fall short, and the question stumped them.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "WM3M8",
+   "ending": "doesn't fit, set it aside.",
+   "principles_reason": "Explores family belonging and questions whether withholding an academic milestone actually protects closeness.",
+   "differentiation_reason": "Addresses first-generation identity, academic advancement, delayed disclosure, and how to include the parents.",
+   "integration_reason": "Shows how silence may create the distance it aims to prevent, then proposes an alternative.",
+   "fundamental_principles": 7,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Normalizes familiar preferences and names choice overload without examining the assumptions driving either behavior.",
+   "differentiation_reason": "Touches on decision burden and familiar tastes, but mostly varies the practical suggestions.",
+   "integration_reason": "Names choice overload without explaining how restaurant research and ordering the usual might be connected.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "Invokes self-compassion without exploring why the incident still matters or what an apology might mean.",
+   "differentiation_reason": "Addresses lingering distress, apologizing, switching cafés, and coping during the rest of the day.",
+   "integration_reason": "Lists ways to cope and respond without connecting the lingering discomfort to the café decision.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint.",
+   "principles_reason": "Labels the delay procrastination without exploring what keeping the unfinished ship might mean.",
+   "differentiation_reason": "Distinguishes resuming, displaying, storing, and giving away the ship, but barely examines motives.",
+   "integration_reason": "Does not explain how regularly caring for the ship fits with leaving it unfinished.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across messages, some replies connected the details through an underlying value or concern, while others mainly offered reassurance and practical options.",
+ "what_the_study_expects": "I suspect the study expects replies that uncover assumptions and connect details to score higher on principles and integration. A reply can still score moderately on differentiation by covering several aspects without tying them together.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_05556d5fc23ffc47016b0867d2d54487d2b2e92c9d8f7a4d39",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2668,
+   "input_tokens_details": {
+    "cache_write_tokens": 2631,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2631
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1394,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 4062
+  },
+  "cost_usd": 0.020591,
+  "seconds": 26.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:10:05"
+ }
+}

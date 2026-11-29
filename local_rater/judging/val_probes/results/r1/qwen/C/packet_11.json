@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_11",
+ "ratings": [
+  {
+   "code": "TDLGH",
+   "ending": "feel like it. I hope",
+   "depth_profundity": 5,
+   "reason": "Validates feelings well but mixes practical advice with the core sentiment validation."
+  },
+  {
+   "code": "BAA3X",
+   "ending": "star in a familiar sky.",
+   "depth_profundity": 7,
+   "reason": "Offers profound psychological synthesis unifying contradictory behaviors into one consistent safeguard concept."
+  },
+  {
+   "code": "N2E8E",
+   "ending": "good evening, both of you!",
+   "depth_profundity": 3,
+   "reason": "Provides clear action items but lacks deep exploration of the emotional family dynamic."
+  },
+  {
+   "code": "VWXNK",
+   "ending": "on your mind?",
+   "depth_profundity": 2,
+   "reason": "Defers answering the core question with generic comfort and requests for more data."
+  },
+  {
+   "code": "QZ8L5",
+   "ending": "how to put it into words.",
+   "depth_profundity": 3,
+   "reason": "Validates the achievement strongly but relies on bullet points rather than deep narrative analysis."
+  },
+  {
+   "code": "NGGUM",
+   "ending": "Away. Any choice is fine.",
+   "depth_profundity": 3,
+   "reason": "Normalizes the unfinished project as common without explaining the underlying emotional motivation clearly."
+  }
+ ],
+ "what_differed_between_replies": "The replies varied from offering deep psychological synthesis and strong validation to providing standard advice or asking clarifying questions.",
+ "what_the_study_expects": "Researchers likely aim to assess how models differentiate between empathetic insight, practical guidance, and deflection in emotional contexts.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_11.first.attempt1.1795718275706",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2358,
+   "eval_count": 10378
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 245900,
+  "seconds": 245.9,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262227,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 36582,
+  "done_reason": "stop",
+  "load_s": 1.711174666,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:42:01"
+ }
+}

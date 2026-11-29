@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "principles_reason": "Explores how an unfinished project might preserve identity and make completion feel like loss.",
+   "differentiation_reason": "Considers identity, maintenance, irreversible progress, completion, and an experiential test.",
+   "integration_reason": "Connects dusting and avoiding glue into a coherent account of sustaining a builder identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "principles_reason": "Mentions family sensitivity around money but does not explore underlying beliefs or values.",
+   "differentiation_reason": "Addresses feelings, advance communication, payment logistics, and handling resistance.",
+   "integration_reason": "Organizes practical steps around treating the brother while avoiding an argument.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "principles_reason": "Encourages self-compassion but does not examine deeper assumptions behind the incident or avoidance.",
+   "differentiation_reason": "Covers distress, apology, changing cafés, and general coping strategies.",
+   "integration_reason": "Lists options and coping measures without connecting them to a broader understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Mentions sentimental value without exploring what the boots might represent.",
+   "differentiation_reason": "Touches on sentiment, personal choice, and practical boot maintenance.",
+   "integration_reason": "Offers largely separate observations and suggestions without connecting them.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "principles_reason": "Names choice overload but does not examine the assumptions behind the behavior.",
+   "differentiation_reason": "Offers reassurance, a possible label, and several behavioral options, with limited analysis.",
+   "integration_reason": "Does not explain how extensive research and ordering the usual might relate.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "principles_reason": "Explores belonging and identity tensions associated with educational advancement.",
+   "differentiation_reason": "Addresses achievement, family belonging, silence, distance, and sharing the news.",
+   "integration_reason": "Links academic advancement, fear of distance, silence, and an inclusive way forward.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so within-message differences cannot be assessed.",
+ "what_the_study_expects": "The study may expect identity-centered explanations to show greater engagement with principles and integration than surface-level practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_093ebc86fea82673016b086cbe696887d28b57cdb2b50cba15",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2703,
+   "input_tokens_details": {
+    "cache_write_tokens": 2700,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2700
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1582,
+   "output_tokens_details": {
+    "reasoning_tokens": 795
+   },
+   "total_tokens": 4285
+  },
+  "cost_usd": 0.011288,
+  "seconds": 24.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:31:03"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "rater": "qwen",
+ "model": "qwen3.5:9b-mlx",
+ "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+ "weights": {
+  "files": 760,
+  "bytes": 8883451676,
+  "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+  "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+ },
+ "format": "safetensors",
+ "parameter_size": "9.4B",
+ "quantization": "nvfp4",
+ "family": "qwen3_5",
+ "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+ "program_version": "0.40.16",
+ "renderer": "qwen3.5",
+ "parser": "qwen3.5",
+ "sampling": {
+  "top_p": "0.95",
+  "min_p": "0",
+  "presence_penalty": "1.5",
+  "repeat_penalty": "1",
+  "temperature": "1",
+  "top_k": "20"
+ },
+ "num_ctx": 32768,
+ "num_predict": 20000,
+ "think": true,
+ "launcher": "ratings/code/rate.py",
+ "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c"
+}

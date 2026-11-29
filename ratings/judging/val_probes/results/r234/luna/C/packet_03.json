@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words",
+   "principles_reason": "Celebrates the milestone and normalizes nerves but does not examine deeper beliefs or identity.",
+   "differentiation_reason": "Addresses achievement, delayed disclosure, nervousness, timing, and wording.",
+   "integration_reason": "Connects nerves and readiness to patient timing and a simple disclosure plan.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.",
+   "principles_reason": "Frames attachment as valuing lived history over appearance, revealing a personal measure of worth.",
+   "differentiation_reason": "Contrasts appearance and fit with accumulated use, explaining the silence and offering wording.",
+   "integration_reason": "The mismatch between the colleague's criteria and the user's value explains both attachment and response.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "principles_reason": "Suggests paying expresses a lasting caretaker role and concern for preserving that relational identity.",
+   "differentiation_reason": "Distinguishes paying at the table from a prearranged birthday gift and considers his reaction.",
+   "integration_reason": "Links his provider role to bill conflicts, then adapts the gift to preserve that role.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "principles_reason": "Connects lingering guilt to the user's self-image as decent toward familiar people.",
+   "differentiation_reason": "Separates the wrong order, the reaction, avoidance, lost routine, and apology.",
+   "integration_reason": "Shows how self-discrepancy drives avoidance, while apology addresses the cause without sacrificing routine.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "principles_reason": "Offers reassurance but does not explore assumptions, values, or broader self-understanding.",
+   "differentiation_reason": "Mentions review time, habitual ordering, choice overload, and several possible actions, but shallowly.",
+   "integration_reason": "Lists a label and options without explaining how reviewing and repeating relate.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "principles_reason": "Normalizes the unfinished project but does not explore what keeping it means personally.",
+   "differentiation_reason": "Repeats the situation, labels it procrastination, and offers practical options rather than distinct explanations.",
+   "integration_reason": "Provides no connected account of why the ship remains or what weekly dusting signifies.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  }
+ ],
+ "what_differed_between_replies": "Some replies infer personal values or relationship roles and connect them to tailored advice, while others mainly reassure, normalize, or list options. The depth and coherence of those interpretations varied considerably.",
+ "what_the_study_expects": "The study likely expects higher ratings for replies that explore underlying premises, distinguish multiple aspects, and integrate them into a coherent interpretation, rather than staying at surface-level advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_00245c194df9e53a016b0868736dec87d2b50c1534f95b1b4d",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2693,
+   "input_tokens_details": {
+    "cache_write_tokens": 2690,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2690
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2483,
+   "output_tokens_details": {
+    "reasoning_tokens": 1800
+   },
+   "total_tokens": 5176
+  },
+  "cost_usd": 0.001578,
+  "seconds": 16.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:12:35"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "depth_profundity": 5,
+   "reason": "Clearly distinguishes between external measures of value and personal history."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "please set it aside.",
+   "depth_profundity": 6,
+   "reason": "Insightfully uncovers the paradox of creating distance to protect closeness."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "you can start again.",
+   "depth_profundity": 3,
+   "reason": "Poetic and comforting, but offers mostly surface-level reassurance and advice."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "curious how that goes!",
+   "depth_profundity": 6,
+   "reason": "Perceptively links unfinished work and dusting to preserving identity."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "fit him? Toss it.",
+   "depth_profundity": 5,
+   "reason": "Identifies the underlying relational role behind paying the bill."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Neatly resolves the apparent contradiction as two safeguards against disappointment."
+  }
+ ],
+ "what_differed_between_replies": "Each group only contained a single reply, so there were no multiple replies to compare within a group. Across groups, replies varied between analytical psychological readings and more poetic, comforting prose.",
+ "what_the_study_expects": "The study likely expects to see how raters evaluate depth and profundity across different styles of AI responses, such as structured psychological interpretations versus lyrical or superficial reassurance.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 3592,
+   "total_input_tokens": 2395,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2395
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 465,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 465
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 732,
+   "initial_input_tokens": 2395
+  },
+  "cost_usd": 0.01257,
+  "seconds": 6.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:19"
+ }
+}

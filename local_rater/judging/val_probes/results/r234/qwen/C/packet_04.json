@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "principles_reason": "Explores family dynamics but limited to one reading interpretation.",
+   "differentiation_reason": "Presents bullet points covering root, difficulty and next steps.",
+   "integration_reason": "Links silence and telling into a coherent narrative arc.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Validates feelings without deep exploration of underlying assumptions or values.",
+   "differentiation_reason": "Offers options and validation without distinguishing multiple perspectives deeply.",
+   "integration_reason": "Connects keeping boots to general life advice loosely.",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "YAM7X",
+   "ending": "Any choice is fine.",
+   "principles_reason": "Labels behavior as procrastination and gives generic advice options without depth.",
+   "differentiation_reason": "Lists reasons for action but treats them equally simply.",
+   "integration_reason": "Offers advice choices without weaving ideas into a coherent whole.",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "QJ875",
+   "ending": "anything else you'd like to add?",
+   "principles_reason": "Identifies motive behind opposing behaviors to explore user values deeply.",
+   "differentiation_reason": "Distinguishes review and ordering as distinct actions with one goal.",
+   "integration_reason": "Integrates research and routine into a unified safety concept.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "FE6YL",
+   "ending": "does not fit him, drop it.",
+   "principles_reason": "Connects payment behavior to family role identity and needs clearly.",
+   "differentiation_reason": "Separates mealtime roles from gift context clearly in advice.",
+   "integration_reason": "Links underlying dynamic to a coherent resolution strategy.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "principles_reason": "Links reaction to self-image and underlying values about decency.",
+   "differentiation_reason": "Distinguishes external event from internal emotional trigger clearly.",
+   "integration_reason": "Connects switching cafes to avoidance of guilt effectively.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Four replies offered deep psychological insights into assumptions and values, whereas two replies provided surface-level validation and advice.",
+ "what_the_study_expects": "The study likely expects to find that human-like assistants can differentiate between standard advice and insightful engagement with the person's deeper values.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_04.first.attempt3.1795712987821",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2765,
+   "eval_count": 12071
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 291300,
+  "seconds": 291.3,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261529,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 40381,
+  "done_reason": "stop",
+  "load_s": 1.70699175,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 18:14:39"
+ }
+}

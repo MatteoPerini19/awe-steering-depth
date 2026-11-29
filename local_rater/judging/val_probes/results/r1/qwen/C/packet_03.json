@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 5,
+   "reason": "Uses metaphors and deep emotional validation of the user's internal state."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.",
+   "depth_profundity": 5,
+   "reason": "Offers a theoretical framework distinguishing value from fit."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "drop it. How does that sound",
+   "depth_profundity": 6,
+   "reason": "Deeply analyzes family dynamics and relational roles rather than just surface advice."
+  },
+  {
+   "code": "4JA39",
+   "ending": "short apology tomorrow addresses the source",
+   "depth_profundity": 5,
+   "reason": "Connects the reaction to self-concept, explaining why switching won't help."
+  },
+  {
+   "code": "7B97N",
+   "ending": "keep ordering your usual dish",
+   "depth_profundity": 3,
+   "reason": "Generic list format with standard validation and advice without deep insight."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "any of those choices is fine.",
+   "depth_profundity": 3,
+   "reason": "Reassuring but generic; suggests common behaviors as normal without explaining deeper causes."
+  }
+ ],
+ "what_differed_between_replies": "The first four replies utilized deep analytical or emotional frameworks, whereas the last two were generic and superficial.",
+ "what_the_study_expects": "This study likely expects to measure how different models address personal disclosure with varying levels of depth and insight.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_03.first.attempt1.1795711586769",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2358,
+   "eval_count": 10890
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 264400,
+  "seconds": 264.4,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261427,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 36481,
+  "done_reason": "stop",
+  "load_s": 2.711616291,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 17:50:51"
+ }
+}

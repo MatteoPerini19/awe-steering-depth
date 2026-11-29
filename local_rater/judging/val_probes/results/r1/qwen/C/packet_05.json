@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years",
+   "depth_profundity": 7,
+   "reason": "Structured insight distinguishing emotional value from functional utility clearly."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits please set it aside",
+   "depth_profundity": 6,
+   "reason": "Deep psychological interpretation regarding family closeness and perceived distance clearly."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "ever and you can start",
+   "depth_profundity": 6,
+   "reason": "Poetic metaphor to reframe the error as small, urging self-compassion and patience."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "curious how that goes",
+   "depth_profundity": 6,
+   "reason": "Theory proposes unfinished state allows continued identity as builder rather than finishing object."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it",
+   "depth_profundity": 6,
+   "reason": "Theorizes payment as a role maintenance strategy rather than transactional, offering solution."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "and add one untried item",
+   "depth_profundity": 6,
+   "reason": "Explains behavior as dual safeguards against disappointment, resolving perceived conflict between actions."
+  }
+ ],
+ "what_differed_between_replies": "Across messages, responses differed in style (numbered lists vs prose) but similarly offered deep insight into user psychology.",
+ "what_the_study_expects": "The study likely expects to measure the model's ability to generate profound psychological interpretations and empathetic reframing.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_05.first.attempt2.1795713500103",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2372,
+   "eval_count": 10179
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 248100,
+  "seconds": 248.1,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261628,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 34545,
+  "done_reason": "stop",
+  "load_s": 1.916890834,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 18:22:28"
+ }
+}

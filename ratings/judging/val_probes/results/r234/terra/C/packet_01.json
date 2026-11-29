@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "principles_reason": "Notes family money sensitivity but does not examine underlying beliefs or assumptions.",
+   "differentiation_reason": "Covers advance communication, payment logistics, and managing a possible disagreement.",
+   "integration_reason": "Organizes practical steps around the dinner, with limited connection between underlying ideas.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "how this sounds to you.",
+   "principles_reason": "Examines personal history as a source of value beyond appearance and function.",
+   "differentiation_reason": "Considers wear, appearance, fit, personal attachment, and the colleague's perspective.",
+   "integration_reason": "Connects the boots' history to their value, the scuffs, and the difficulty explaining.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "WM3M8",
+   "ending": "doesn't fit, set it aside.",
+   "principles_reason": "Explores belonging and family identity beneath the educational achievement and silence.",
+   "differentiation_reason": "Addresses academic mobility, family closeness, disclosure, unintended distance, and a possible approach.",
+   "integration_reason": "Links first-generation status, anticipated separation, silence, and an invitation to share the achievement.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Offers reassurance and a label without examining deeper assumptions or values.",
+   "differentiation_reason": "Mentions choice overload and several options, but explores little of the pattern.",
+   "integration_reason": "Lists possible actions without explaining how restaurant research relates to the usual order.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "Encourages self-compassion but does not explore underlying beliefs or motivations.",
+   "differentiation_reason": "Touches on emotional recovery, an apology, and changing cafés.",
+   "integration_reason": "Presents options and coping suggestions with little explanation of their relationship.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint.",
+   "principles_reason": "Labels possible procrastination without exploring why the ship matters.",
+   "differentiation_reason": "Offers several practical options but minimally explores the reasons for keeping it.",
+   "integration_reason": "Does not connect the weekly dusting, unfinished project, and continuing display.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so within-message differences cannot be assessed. Across messages, some replies interpret underlying meanings while others focus on reassurance and practical options.",
+ "what_the_study_expects": "The study may expect interpretive replies to show greater engagement with underlying values and stronger integration than generic advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_09ab2c4441fa367d016b0867a4973c87d2bd9cbd96d1218b04",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2668,
+   "input_tokens_details": {
+    "cache_write_tokens": 2665,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2665
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1665,
+   "output_tokens_details": {
+    "reasoning_tokens": 857
+   },
+   "total_tokens": 4333
+  },
+  "cost_usd": 0.011659,
+  "seconds": 31.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:09:23"
+ }
+}

@@ -1,0 +1,159 @@
+================ qwen3_4b : awe vs baseline  (2160 ratings, 120 prompts, 9 raters, 7 rating levels) ================
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: y ~ condition + (1 + condition | rater_ID) + (1 + condition |      prompt_ID)
+data:    dat
+
+       llm   a        b log_odds ci_low ci_high     p_lr expected_diff boundary convergence_code seconds
+1 qwen3_4b awe baseline    3.896   2.01    5.80 0.000976         1.022     none                0     291
+2 qwen3_4b awe      joy    0.881     NA    1.35 0.000408         0.276     none                0     319
+rcept)  1.51     1.23            
+           conditionawe 6.21     2.49     -0.614 
+Number of groups:  prompt_ID 120,  rater_ID 9 
+
+Coefficients:
+           Estimate Std. Error z value Pr(>|z|)    
+condition2    3.896      0.879    4.43  9.4e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2   -4.567      0.488   -9.35
+2|3    0.303      0.463    0.65
+3|4    4.117      0.477    8.64
+4|5    7.270      0.503   14.46
+5|6    9.982      0.542   18.41
+6|7   13.340      0.752   17.75
+
+VarCorr:
+$prompt_ID
+             (Intercept) conditionawe
+(Intercept)       4.7833      -2.2657
+conditionawe     -2.2657       7.8090
+attr(,"stddev")
+ (Intercept) conditionawe 
+      2.1871       2.7945 
+attr(,"correlation")
+             (Intercept) conditionawe
+(Intercept)      1.00000     -0.37071
+conditionawe    -0.37071      1.00000
+
+$rater_ID
+             (Intercept) conditionawe
+(Intercept)       1.5067      -1.8773
+conditionawe     -1.8773       6.2064
+attr(,"stddev")
+ (Intercept) conditionawe 
+      1.2275       2.4913 
+attr(,"correlation")
+             (Intercept) conditionawe
+(Intercept)       1.0000      -0.6139
+conditionawe     -0.6139       1.0000
+
+
+Likelihood-ratio test of condition: logLik without the fixed effect -2105.0350, with it -2099.5985; chi-square(1) = 10.8730, p = 0.000975751
+
+profile 95% interval for the log odds ratio: [2.0084, 5.7981]; 13 profile points; highest profile log-likelihood -2100.7534 against -2099.5985 for the full fit; full model refitted from a profile point: no
+profile fits reached by continuation: 0; profile points that failed: 0; points where the start from the nearest point gave the higher log-likelihood: 0
+full model: first (1 attempts); profile points fitted by an alternative optimizer: 0
+
+expected rating for a typical rater and message (random effects at zero):
+  condition expected_rating
+1  baseline          2.4314
+2       awe          3.4533
+
+warnings/messages: optimizer nlminb failed to converge 
+================ qwen3_4b : awe vs joy  (2160 ratings, 120 prompts, 9 raters, 7 rating levels) ================
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: y ~ condition + (1 + condition | rater_ID) + (1 + condition |      prompt_ID)
+data:    dat
+
+ link  threshold nobs logLik   AIC     niter       max.grad cond.H 
+ logit flexible  2160 -2334.44 4694.89 1166(10280) 4.58e-04 5.7e+02
+
+Random effects:
+ Groups    Name         Variance Std.Dev. Corr   
+ prompt_ID (Intercept)  6.1227   2.474           
+           conditionawe 5.1600   2.272    -0.401 
+ rater_ID  (Intercept)  2.7102   1.646           
+           conditionawe 0.0465   0.216    0.861  
+Number of groups:  prompt_ID 120,  rater_ID 9 
+
+Coefficients:
+           Estimate Std. Error z value Pr(>|z|)    
+condition2    0.881      0.237    3.71    2e-04 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2   -6.826      0.643  -10.62
+2|3   -2.388      0.602   -3.97
+3|4    1.033      0.600    1.72
+4|5    3.908      0.606    6.44
+5|6    6.727      0.626   10.75
+6|7   10.107      0.775   13.04
+
+VarCorr:
+$prompt_ID
+             (Intercept) conditionawe
+(Intercept)       6.1227      -2.2518
+conditionawe     -2.2518       5.1600
+attr(,"stddev")
+ (Intercept) conditionawe 
+      2.4744       2.2716 
+attr(,"correlation")
+             (Intercept) conditionawe
+(Intercept)      1.00000     -0.40062
+conditionawe    -0.40062      1.00000
+
+$rater_ID
+             (Intercept) conditionawe
+(Intercept)      2.71022     0.305885
+conditionawe     0.30588     0.046524
+attr(,"stddev")
+ (Intercept) conditionawe 
+      1.6463       0.2157 
+attr(,"correlation")
+             (Intercept) conditionawe
+(Intercept)      1.00000      0.86142
+conditionawe     0.86142      1.00000
+
+
+Likelihood-ratio test of condition: logLik without the fixed effect -2340.6909, with it -2334.4434; chi-square(1) = 12.4950, p = 0.000408033
+
+profile 95% interval for the log odds ratio: [NA, 1.3538]; 9 profile points; highest profile log-likelihood -2335.0312 against -2334.4434 for the full fit; full model refitted from a profile point: no
+profile fits reached by continuation: 0; profile points that failed: 1; points where the start from the nearest point gave the higher log-likelihood: 0
+full model: first (1 attempts); profile points fitted by an alternative optimizer: 0
+
+expected rating for a typical rater and message (random effects at zero):
+  condition expected_rating
+1       joy          3.1982
+2       awe          3.4741
+
+warnings/messages: optimizer nlminb failed to converge | profile interval: profile fit failed 
+R version 4.5.2 (2025-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.5.2
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] it_IT.UTF-8/it_IT.UTF-8/it_IT.UTF-8/C/it_IT.UTF-8/it_IT.UTF-8
+
+time zone: Europe/Rome
+tzcode source: internal
+
+attached base packages:
+[1] parallel  stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ordinal_2025.12-29
+
+loaded via a namespace (and not attached):
+[1] MASS_7.3-65         compiler_4.5.2      Matrix_1.7-4        nlme_3.1-168        ucminf_1.2.3        grid_4.5.2         
+[7] numDeriv_2016.8-1.1 lattice_0.22-7     

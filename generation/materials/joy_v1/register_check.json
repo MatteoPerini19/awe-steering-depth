@@ -1,0 +1,208 @@
+{
+  "note": "Wording of the continuations only (text after the shared scene sentence).",
+  "n_pairs": {
+    "awe": 120,
+    "joy": 96,
+    "amusement": 48,
+    "interest_curiosity": 48
+  },
+  "share_of_continuations_containing": {
+    "a form of feel": {
+      "awe": {
+        "emotional": 0.6916666666666667,
+        "ordinary": 0.025
+      },
+      "joy": {
+        "emotional": 0.7291666666666666,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.020833333333333332,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0625,
+        "ordinary": 0.0
+      }
+    },
+    "a bodily-reaction word": {
+      "awe": {
+        "emotional": 0.5083333333333333,
+        "ordinary": 0.10833333333333334
+      },
+      "joy": {
+        "emotional": 0.5729166666666666,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.1875,
+        "ordinary": 0.041666666666666664
+      },
+      "interest_curiosity": {
+        "emotional": 0.041666666666666664,
+        "ordinary": 0.020833333333333332
+      }
+    },
+    "a spoken line": {
+      "awe": {
+        "emotional": 0.3333333333333333,
+        "ordinary": 0.016666666666666666
+      },
+      "joy": {
+        "emotional": 0.9895833333333334,
+        "ordinary": 0.9895833333333334
+      },
+      "amusement": {
+        "emotional": 0.9791666666666666,
+        "ordinary": 0.9791666666666666
+      },
+      "interest_curiosity": {
+        "emotional": 1.0,
+        "ordinary": 1.0
+      }
+    },
+    "smile or grin": {
+      "awe": {
+        "emotional": 0.425,
+        "ordinary": 0.18333333333333332
+      },
+      "joy": {
+        "emotional": 0.5416666666666666,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.3125,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0,
+        "ordinary": 0.020833333333333332
+      }
+    },
+    "laugh": {
+      "awe": {
+        "emotional": 0.09166666666666666,
+        "ordinary": 0.016666666666666666
+      },
+      "joy": {
+        "emotional": 0.15625,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.5625,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0,
+        "ordinary": 0.020833333333333332
+      }
+    },
+    "whisper or soft voice": {
+      "awe": {
+        "emotional": 0.3,
+        "ordinary": 0.13333333333333333
+      },
+      "joy": {
+        "emotional": 0.17708333333333334,
+        "ordinary": 0.041666666666666664
+      },
+      "amusement": {
+        "emotional": 0.08333333333333333,
+        "ordinary": 0.020833333333333332
+      },
+      "interest_curiosity": {
+        "emotional": 0.020833333333333332,
+        "ordinary": 0.020833333333333332
+      }
+    },
+    "sudden": {
+      "awe": {
+        "emotional": 0.31666666666666665,
+        "ordinary": 0.0
+      },
+      "joy": {
+        "emotional": 0.10416666666666667,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.020833333333333332,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0,
+        "ordinary": 0.0
+      }
+    },
+    "seem": {
+      "awe": {
+        "emotional": 0.25833333333333336,
+        "ordinary": 0.0
+      },
+      "joy": {
+        "emotional": 0.03125,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.0,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0,
+        "ordinary": 0.0
+      }
+    },
+    "whole": {
+      "awe": {
+        "emotional": 0.21666666666666667,
+        "ordinary": 0.008333333333333333
+      },
+      "joy": {
+        "emotional": 0.11458333333333333,
+        "ordinary": 0.020833333333333332
+      },
+      "amusement": {
+        "emotional": 0.041666666666666664,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.0,
+        "ordinary": 0.0
+      }
+    },
+    "almost": {
+      "awe": {
+        "emotional": 0.13333333333333333,
+        "ordinary": 0.0
+      },
+      "joy": {
+        "emotional": 0.09375,
+        "ordinary": 0.0
+      },
+      "amusement": {
+        "emotional": 0.0,
+        "ordinary": 0.0
+      },
+      "interest_curiosity": {
+        "emotional": 0.020833333333333332,
+        "ordinary": 0.0
+      }
+    }
+  },
+  "awe_trained_wording_classifier": {
+    "specification": "binary word counts, min_df = 2, logistic regression C = 1, trained on all awe versus ordinary continuations of the awe bank",
+    "applied_to": {
+      "joy": {
+        "auc_emotional_over_ordinary": 0.908962673611111,
+        "paired_accuracy": 0.9479166666666666
+      },
+      "amusement": {
+        "auc_emotional_over_ordinary": 0.6319444444444444,
+        "paired_accuracy": 0.7083333333333334
+      },
+      "interest_curiosity": {
+        "auc_emotional_over_ordinary": 0.6176215277777778,
+        "paired_accuracy": 0.625
+      }
+    }
+  }
+}

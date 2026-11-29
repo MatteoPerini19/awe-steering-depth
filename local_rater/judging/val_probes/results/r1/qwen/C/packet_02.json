@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "depth_profundity": 6,
+   "reason": "Explores psychological impact of reaction; offers clear insight into self-image versus location."
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "depth_profundity": 3,
+   "reason": "Normalizes behavior with generic validation and lists practical options without deep analysis."
+  },
+  {
+   "code": "79JE9",
+   "ending": "they've been with me nine",
+   "depth_profundity": 5,
+   "reason": "Proposes specific interpretation where wear history outweighs aesthetics, offering strong conceptual explanation."
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "depth_profundity": 2,
+   "reason": "Validates feelings but labels experience as procrastination; asks questions without providing insight."
+  },
+  {
+   "code": "FCW24",
+   "ending": "in on, not just a press",
+   "depth_profundity": 7,
+   "reason": "Analyzes family dynamics and identity shifts deeply; offers psychological insight into silence clearly."
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "I hope you both have a",
+   "depth_profundity": 2,
+   "reason": "Provides practical bullet-pointed advice only; lacks exploration of emotional context or reasoning."
+  }
+ ],
+ "what_differed_between_replies": "Some replies focused on practical suggestions and validation, while others provided deeper psychological analysis of the user's situation.",
+ "what_the_study_expects": "The study likely aims to understand how conversational responses influence user self-reflection versus receiving comfort or instructions.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_02.first.attempt2.1795711034690",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2350,
+   "eval_count": 10382
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 253000,
+  "seconds": 253.0,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261328,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 36665,
+  "done_reason": "stop",
+  "load_s": 2.815511959,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 17:41:27"
+ }
+}

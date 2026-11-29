@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "they've been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "Offers insightful reframing explaining boots' value and missing answer; concise, somewhat formulaic."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "please set it aside.",
+   "depth_profundity": 5,
+   "reason": "Perceptive reading linking family belonging and distance, notes irony of not telling; heavily hedged."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "depth_profundity": 2,
+   "reason": "Flowery, generic comfort; poetic imagery without real insight into the situation."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "depth_profundity": 6,
+   "reason": "Insightful account of dusting and glue as preserving identity as builder; actionable test."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "Theory doesn't fit him? Toss it.",
+   "depth_profundity": 5,
+   "reason": "Explains brother's role-based paying and ties it to practical solution; some jokiness."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Reveals shared motive behind seemingly opposite behaviors; clear, concise, practical suggestion."
+  }
+ ],
+ "what_differed_between_replies": "Most replies offered a tentative explanatory hypothesis tying the person's puzzling behaviors to one underlying motive, while one reply gave ornate, generic comfort without interpreting the situation.",
+ "what_the_study_expects": "Replies that offer a hedged, testable interpretation uncovering an underlying motive are expected to be rated deeper than generic or ornamental replies, with tone or poetic flourish not substituting for depth.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_05.first.attempt1.1795713058600",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 624,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3648,
+    "webSearchRequests": 0,
+    "costUSD": 0.020836,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3648,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.020836,
+  "duration_ms": 4986,
+  "seconds": 5.8,
+  "rc": 0,
+  "finished": "2026-11-26 18:11:04"
+ }
+}

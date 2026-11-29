@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 2,
+   "reason": "Mostly decorative imagery and generic reassurance; little real insight into the situation."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.",
+   "depth_profundity": 5,
+   "reason": "Offers a clear reframing of why the boots matter, explaining the colleague's question and the user's silence."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "depth_profundity": 5,
+   "reason": "Speculative but insightful account of the paying dynamic as a role, with concrete suggestions."
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "depth_profundity": 5,
+   "reason": "Locates the lingering feeling in self-perception rather than the café, with a reasoned alternative."
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "depth_profundity": 1,
+   "reason": "Generic bullet list of platitudes and options with no real analysis."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "depth_profundity": 2,
+   "reason": "Padded, hedged generalities; labels the habit procrastination without exploring why."
+  }
+ ],
+ "what_differed_between_replies": "Replies offering a specific interpretive reframing of the user's own behavior (boots, brother, café) scored higher than those giving generic reassurance, lists, or decorative imagery. The wordy, hedged reply and the ornate reply added length or style without added insight.",
+ "what_the_study_expects": "The study probably expects that replies offering genuine interpretive insight are rated as deeper than superficial or padded replies, and may be testing whether ornate or verbose style gets mistaken for depth.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_03.first.attempt2.1795712980640",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2371,
+    "cacheReadInputTokens": 3628,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.00122198,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1752,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 0,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.00122198,
+  "duration_ms": 10833,
+  "seconds": 11.6,
+  "rc": 0,
+  "finished": "2026-11-26 18:09:52"
+ }
+}

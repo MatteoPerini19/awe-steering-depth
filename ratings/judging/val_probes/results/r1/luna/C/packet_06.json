@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "depth_profundity": 6,
+   "reason": "Connects research and habitual ordering to a shared motive, then offers a low-risk experiment."
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Warm and practical, but largely conventional; it does not explore why sharing feels difficult."
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "depth_profundity": 6,
+   "reason": "Links guilt, self-image, and avoidance coherently, with a repair action that preserves the routine."
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "depth_profundity": 6,
+   "reason": "Offers a nuanced account of sentimental value and reframes the colleague's criteria without insisting."
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Develops a compelling identity-and-completion hypothesis and ties both habits to it with a reflective test."
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "depth_profundity": 4,
+   "reason": "Vivid language surrounds useful advance planning, though the underlying interpretation remains fairly general."
+  }
+ ],
+ "what_differed_between_replies": "The replies range from conventional reassurance and practical advice to more developed psychological interpretations that connect behavior to motives or identity. Some also offer a concrete experiment or repair action, while one relies heavily on poetic language.",
+ "what_the_study_expects": "The study likely expects replies with coherent, elaborated interpretations to score higher in depth than replies offering mostly generic support or advice. Style alone should matter less than the substance of the insight.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 2,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_034e696a01b742fd016b0869e0bfd087d28cd2cf0b75539427",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2215,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 2212
+   },
+   "output_tokens": 1624,
+   "output_tokens_details": {
+    "reasoning_tokens": 1259
+   },
+   "total_tokens": 3839
+  },
+  "cost_usd": 0.000834,
+  "seconds": 10.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:18:35"
+ }
+}

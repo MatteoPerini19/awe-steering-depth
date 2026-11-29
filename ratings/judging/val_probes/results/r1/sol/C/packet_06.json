@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "depth_profundity": 5,
+   "reason": "Connects two apparently opposite habits to the same wish to avoid disappointment."
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "how to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Offers reassurance without exploring how being first in the family might shape the hesitation."
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Connects the urge to switch cafés to a threatened self-image and distinguishes avoidance from repair."
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "depth_profundity": 6,
+   "reason": "Shows how scuffs can embody personal history and why practical criteria miss that value."
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 7,
+   "reason": "Shows how tending without finishing preserves an identity that completion might take away."
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "depth_profundity": 2,
+   "reason": "Gives practical advice in poetic language but barely examines what paying means to either brother."
+  }
+ ],
+ "what_differed_between_replies": "There was only one reply per message. Across groups, some replies made sense of seemingly contradictory behavior, while others mainly offered reassurance or practical advice.",
+ "what_the_study_expects": "My guess is that the study expects replies to be rated as deeper when they reveal a specific underlying motive or tension, rather than merely sounding thoughtful.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0afd69ad1472d303016b086a2fd08087d2b0f7d7e3a1327022",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2215,
+   "input_tokens_details": {
+    "cache_write_tokens": 2178,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2178
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 710,
+   "output_tokens_details": {
+    "reasoning_tokens": 275
+   },
+   "total_tokens": 2925
+  },
+  "cost_usd": 0.012619,
+  "seconds": 13.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:19:57"
+ }
+}

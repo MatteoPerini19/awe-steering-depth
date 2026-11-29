@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "depth_profundity": 5,
+   "reason": "Offers a clear, insightful reframe: the scuffs carry nine years of meaning, explaining the colleague's gap."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "depth_profundity": 6,
+   "reason": "Explores belonging, family distance, and the tension in not telling, with nuance and a constructive way forward."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "depth_profundity": 2,
+   "reason": "Mostly generic comfort and lyrical imagery; little real insight into why the snap happened."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "depth_profundity": 5,
+   "reason": "Interprets dusting and gluing as ways of staying the builder; well elaborated, though speculative."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "depth_profundity": 5,
+   "reason": "Proposes a meaningful account of the bill contest as a role; practical, with a moderately developed theory."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Reconciles apparent opposites as one safeguard against disappointment; insightful but compact."
+  }
+ ],
+ "what_differed_between_replies": "Replies differed in how far they went beyond surface advice to offer an underlying psychological interpretation. BBTZS and the interpretive replies (7HBGT, MMTEL, VV7NE, 2M4CV) explained motives with some nuance, while UMWGL relied on generic comfort and decorative imagery.",
+ "what_the_study_expects": "The study likely expects depth ratings to track how much each reply offers an underlying interpretation or insight into the person's motives, versus generic or superficial advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_05.first.attempt1.1795713063811",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2054,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3669,
+    "webSearchRequests": 0,
+    "costUSD": 0.001761,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1395,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3669,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.001761,
+  "duration_ms": 9707,
+  "seconds": 10.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:11:14"
+ }
+}

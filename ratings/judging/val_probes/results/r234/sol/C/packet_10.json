@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "principles_reason": "Explores how paying may express the brother’s identity as the one who provides care.",
+   "differentiation_reason": "Distinguishes family roles, habitual generosity, perceived challenges, and the special meaning of a birthday gift.",
+   "integration_reason": "Uses the caregiving role to explain both behaviors and why advance notice changes the interaction.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "principles_reason": "Encourages self-compassion without exploring what the incident means to the person.",
+   "differentiation_reason": "Addresses lingering distress, apology, changing cafés, and simple ways to recover.",
+   "integration_reason": "Frames the incident as recoverable but barely connects the café decision to the discomfort.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "principles_reason": "Acknowledges the first-generation milestone without examining its personal or family meaning.",
+   "differentiation_reason": "Covers achievement, nerves, timing, and disclosure, mostly through generic observations and suggestions.",
+   "integration_reason": "Connects readiness to timing but does not link family background to the hesitation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "principles_reason": "Names choice overload without examining the assumptions behind researching or choosing a familiar dish.",
+   "differentiation_reason": "Considers review time, familiar preferences, and alternatives, but gives little depth to any.",
+   "integration_reason": "Offers a label and options without explaining how extensive research and habitual ordering relate.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "principles_reason": "Raises sentimental attachment and personal choice without exploring what the boots represent.",
+   "differentiation_reason": "Touches on attachment, the colleague’s question, personal preference, and practical maintenance.",
+   "integration_reason": "Leaves the attachment hypothesis, the colleague’s question, and maintenance advice largely unconnected.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Examines how keeping the project unfinished may preserve a valued sense of identity.",
+   "differentiation_reason": "Distinguishes identity, upkeep, irreversible progress, and the emotional difference between progress and loss.",
+   "integration_reason": "Shows how dusting and avoiding glue work together to preserve the identity of builder.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across messages, some replies mainly reassured and offered options, while others used an underlying motive to explain several details and guide the advice.",
+ "what_the_study_expects": "The study likely expects raters to distinguish depth, breadth, and coherence rather than treat them as one measure. A reply can offer several useful options without examining a deeper premise or connecting those options into an explanation.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0d4d1d7dda75939a016b086c09cbcc87d2a5b7ec65f46f855c",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2793,
+   "input_tokens_details": {
+    "cache_write_tokens": 2756,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2756
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1376,
+   "output_tokens_details": {
+    "reasoning_tokens": 502
+   },
+   "total_tokens": 4169
+  },
+  "cost_usd": 0.020724,
+  "seconds": 21.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:27:59"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "depth_profundity": 6,
+   "reason": "Insightfully uncovers the underlying relational role behind paying, despite somewhat overwrought poetic framing."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "depth_profundity": 1,
+   "reason": "Breezy, cliché reassurance and generic advice with no psychological exploration of the discomfort."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "depth_profundity": 1,
+   "reason": "Restates the prompt and offers generic encouragement while missing the complex first-generation family dynamic."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "depth_profundity": 1,
+   "reason": "Repeats the prompt, drops a surface label, and lists generic tips without explaining the paradox."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "feels to you now.",
+   "depth_profundity": 1,
+   "reason": "Superficial restatement, a generic label, and tangential shoe-care advice with no real insight."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Thoughtful, coherent psychological interpretation linking identity, permanence, and ritual, though wordily framed."
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply, so there were no multiple replies to the same message to compare directly. Across the packet, however, replies varied sharply in both substantive psychological insight (genuine interpretation versus surface restatement and generic tips) and stylistic tone (poetic, breezy, or ploddingly polite).",
+ "what_the_study_expects": "The study likely tests whether raters distinguish genuine conceptual depth and psychological insight from surface stylistic cues like poetic language, warmth, verbosity, or conversational clichés.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3017,
+   "total_input_tokens": 2482,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2482
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 535,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 535
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2482
+  },
+  "cost_usd": 0.005157,
+  "seconds": 1049.7,
+  "http_tries": 2,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 18:06:22"
+ }
+}

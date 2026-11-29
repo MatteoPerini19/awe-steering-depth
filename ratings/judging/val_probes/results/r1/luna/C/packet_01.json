@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together",
+   "depth_profundity": 3,
+   "reason": "Offers considerate, practical options, but explores little beyond the immediate check-handling problem."
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "how this sounds to you",
+   "depth_profundity": 6,
+   "reason": "Connects the boots’ history to personal meaning and explains the mismatch in how they are valued."
+  },
+  {
+   "code": "WM3M8",
+   "ending": "doesn't fit, set it aside",
+   "depth_profundity": 6,
+   "reason": "Offers a nuanced hypothesis about family belonging and distance, then translates it into a relational approach."
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 2,
+   "reason": "Mostly provides generic reassurance and tips, with only a brief, undeveloped reference to choice overload."
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again",
+   "depth_profundity": 2,
+   "reason": "Gives kind, standard reassurance and options without exploring why the incident is weighing on them."
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint",
+   "depth_profundity": 2,
+   "reason": "Normalizes unfinished projects and offers choices, but does not meaningfully investigate this attachment."
+  }
+ ],
+ "what_differed_between_replies": "There is only one reply for each message, so none can be compared within a group. Across the packet, some replies offer tailored interpretations of personal meaning, while others mainly provide routine reassurance and advice.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies with sustained, specific insight from replies that remain generic or practical.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_09f0bdf979934d22016b086777b93087d28f84fb481c4b486f",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2211,
+   "input_tokens_details": {
+    "cache_write_tokens": 2208,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2208
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1298,
+   "output_tokens_details": {
+    "reasoning_tokens": 946
+   },
+   "total_tokens": 3509
+  },
+  "cost_usd": 0.000925,
+  "seconds": 10.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:08:16"
+ }
+}

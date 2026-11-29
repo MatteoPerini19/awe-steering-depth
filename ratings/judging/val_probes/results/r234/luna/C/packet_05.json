@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "principles_reason": "It frames lived history, rather than appearance, as the value underlying the attachment.",
+   "differentiation_reason": "It considers personal history, competing standards, the colleague’s framing, and a possible answer.",
+   "integration_reason": "It coherently links the boots’ history and scuffs to the mismatch in how they are valued.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "BBTZS",
+   "ending": "please set it aside.",
+   "principles_reason": "It explores belonging and family closeness as underlying values shaping the person’s response to academic success.",
+   "differentiation_reason": "It addresses family identity, academic distance, delayed disclosure, and how to share the news.",
+   "integration_reason": "It connects the offer and nondisclosure through one tension: pursuing achievement while protecting closeness.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "It offers general self-compassion but does not examine deeper assumptions or personal principles.",
+   "differentiation_reason": "It covers guilt, apology, changing cafés, and self-care, though briefly and simply.",
+   "integration_reason": "It loosely connects the mistake and lingering feelings to options for moving forward.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "principles_reason": "It interprets the unfinished project as tied to an identity the person may want to preserve.",
+   "differentiation_reason": "It distinguishes identity, dusting, avoiding irreversible glue, and the possible meaning of finishing.",
+   "integration_reason": "It unifies the habits as ways to maintain the project without ending the identity of builder.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "principles_reason": "It suggests the brother’s caregiving role may shape his attachment to paying.",
+   "differentiation_reason": "It addresses his role, reaction to the bill, advance planning, and a future turn to pay.",
+   "integration_reason": "It connects his reaction to the bill with preserving his role through a planned birthday gift.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "2M4CV",
+   "ending": "add one untried item beside it.",
+   "principles_reason": "It identifies avoiding disappointment as a motive, but stays focused on this specific choice.",
+   "differentiation_reason": "It contrasts research and routine ordering, then offers a gradual way to experiment.",
+   "integration_reason": "It clearly reframes both behaviors as safeguards against disappointment at different stages.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered interpretations of underlying motives or identity and connected several details into a coherent pattern; others focused more on reassurance or practical options. The replies also varied in how many distinct aspects they addressed.",
+ "what_the_study_expects": "The study likely expects ratings of how deeply each reply engages underlying principles, how many aspects it covers, and how well it integrates them. Replies with coherent, multi-layered interpretations would likely score higher on those dimensions.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0a3fc956c7d1e6af016b08696edab887d2ada2d63aa73c90d4",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2715,
+   "input_tokens_details": {
+    "cache_write_tokens": 2712,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2712
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1946,
+   "output_tokens_details": {
+    "reasoning_tokens": 1205
+   },
+   "total_tokens": 4661
+  },
+  "cost_usd": 0.001312,
+  "seconds": 13.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:16:44"
+ }
+}

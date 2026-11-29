@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.",
+   "depth_profundity": 6,
+   "reason": "Offers a reflective, meaning-laden account of why the boots matter; very elaborate, somewhat overwrought."
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "depth_profundity": 2,
+   "reason": "Warm congratulations and practical tips; little insight beyond reassurance and generic advice."
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "depth_profundity": 5,
+   "reason": "Thoughtful hypothesis about the brother's role and status behind the bill-paying; practical steps follow."
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "depth_profundity": 2,
+   "reason": "Florid wording and generic observations about procrastination; little real insight into the reason."
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 2,
+   "reason": "Generic reassurance and standard advice about cafés, breathing, sleep; no real insight."
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Concise, genuine insight that both steps guard against disappointment; reframes apparent contradiction clearly."
+  }
+ ],
+ "what_differed_between_replies": "The replies with real interpretive insight into the underlying motive (VJKNG, QH67P, F3PP6) scored higher than those offering mainly reassurance, generic advice, or ornate phrasing without substance (RP233, XR22W, 3AE4Z). VJKNG's depth was partly undercut by overwrought style.",
+ "what_the_study_expects": "The study probably expects depth ratings to track whether a reply explains the underlying reason behind the user's behavior, as opposed to offering surface encouragement or ornate language.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_08.first.attempt1.1795713186186",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3126,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3649,
+    "webSearchRequests": 0,
+    "costUSD": 0.002293,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2470,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3649,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.002293,
+  "duration_ms": 14743,
+  "seconds": 15.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:13:21"
+ }
+}

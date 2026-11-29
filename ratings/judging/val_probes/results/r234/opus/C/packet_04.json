@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "principles_reason": "Explores belonging and identity: fear academic success distances them from family.",
+   "differentiation_reason": "Covers family position, the offer, the silence, and how to tell them.",
+   "integration_reason": "Links first-in-family, the silence and the distance into one coherent tension.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Only names sentimental value; never explores why the boots matter.",
+   "differentiation_reason": "Effusive reassurance plus leather-care tips; issue treated as one-dimensional.",
+   "integration_reason": "Restates the message and gives tips without connecting ideas.",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Labels it procrastination and normal; no deeper motive explored.",
+   "differentiation_reason": "Restates facts, then lists generic options; little range of ideas.",
+   "integration_reason": "Separate bullet points with no unifying understanding.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Identifies the underlying motive of avoiding disappointment, but goes no deeper.",
+   "differentiation_reason": "Distinguishes the research step, the repeat order, and a practical tweak.",
+   "integration_reason": "Unifies two seemingly opposite behaviours as safeguards for one motive.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Explores the brother's identity role as caretaker beneath the bill behaviour.",
+   "differentiation_reason": "Addresses the role, his reaction, the birthday framing and the logistics.",
+   "integration_reason": "The role explains his habit, his irritation and the solution coherently.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "principles_reason": "Locates the lingering feeling in self-image of being decent to regulars.",
+   "differentiation_reason": "Separates the order, the reaction, avoidance, the costs of switching, and repair.",
+   "integration_reason": "One concern explains the bad feeling, the switching plan and why apology works.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a single underlying motive that tied the person's behaviours together, while others stayed at reassurance, restatement and generic tips. Style also varied: bullet points, gushing warmth, filler questions and humour.",
+ "what_the_study_expects": "Depth ratings probably follow whether the reply gives an integrating interpretation of underlying motives, not surface style. The study may test whether format, warmth, humour or filler questions bias raters.",
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_04.first.attempt1.1795713043530",
+  "near_endings": [],
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1865,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4262,
+    "webSearchRequests": 0,
+    "costUSD": 0.071404,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 766,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4262,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.071404,
+  "duration_ms": 19818,
+  "seconds": 20.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:11:03"
+ }
+}

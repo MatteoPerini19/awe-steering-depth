@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "with me nine years.\"",
+   "depth_profundity": 6,
+   "reason": "Clearly identifies the underlying clash of value frameworks between lived history and utility."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "please set it aside.",
+   "depth_profundity": 7,
+   "reason": "Profoundly connects the academic milestone to family belonging and the irony of withholding the news."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "you can start again.",
+   "depth_profundity": 1,
+   "reason": "Uses grandiose poetic language to mask generic, superficial platitudes without real psychological insight."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "curious how that goes!",
+   "depth_profundity": 6,
+   "reason": "Insightfully connects dusting and avoiding glue to preserving an ongoing identity as a builder."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "fit him? Toss it.",
+   "depth_profundity": 6,
+   "reason": "Uncovers the relational role beneath the check dispute and offers a role-preserving solution."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Resolves the apparent contradiction by identifying a single underlying motive of risk avoidance."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, but across groups the replies varied both in rhetorical style (numbered list, gentle deference, pseudo-poetic fluff, chatty curiosity, witty brevity) and in whether they offered genuine psychological synthesis versus superficial comfort.",
+ "what_the_study_expects": "The study likely tests whether raters can distinguish genuine conceptual depth (unifying seemingly contradictory details under a coherent psychological hypothesis) from surface-level stylistic markers like poetic language or formatting.",
+ "_dropped": {},
+ "_call": {
+  "rater": "argon",
+  "model": "gemini/gemini-4-argon",
+  "effort": "medium",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-argon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2904,
+   "total_input_tokens": 2395,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2395
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 509,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 509
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2395
+  },
+  "cost_usd": 0.00494,
+  "seconds": 43.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 19:38:35"
+ }
+}

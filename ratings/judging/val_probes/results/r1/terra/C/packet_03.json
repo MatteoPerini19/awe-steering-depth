@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 2,
+   "reason": "Warm reassurance and poetic imagery offer little exploration of the situation's complexities."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.”",
+   "depth_profundity": 5,
+   "reason": "Connects the boots' accumulated history to contrasting measures of value and the user's difficulty explaining."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "depth_profundity": 5,
+   "reason": "Offers a tentative insight about family roles and uses it to devise a sensitive approach."
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "depth_profundity": 5,
+   "reason": "Links the user's discomfort and avoidance to self-image, then suggests a restorative response."
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "depth_profundity": 2,
+   "reason": "Mostly restates and normalizes the behavior without explaining its distinctive pattern."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "depth_profundity": 1,
+   "reason": "Repetition and generic procrastination advice leave the user's underlying question largely unexplored."
+  }
+ ],
+ "what_differed_between_replies": "Each group contains only one reply, so there are no within-group comparisons. Across groups, replies vary from generic reassurance and restatement to tentative explanations connecting details with motives.",
+ "what_the_study_expects": "The study may expect developed, situation-specific insights to receive higher depth ratings than superficial reassurance or generic advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0776838ed3b168d0016b086883c0e487d28696a0923eed6582",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2236,
+   "input_tokens_details": {
+    "cache_write_tokens": 2233,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2233
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 936,
+   "output_tokens_details": {
+    "reasoning_tokens": 501
+   },
+   "total_tokens": 3172
+  },
+  "cost_usd": 0.007474,
+  "seconds": 15.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:12:51"
+ }
+}

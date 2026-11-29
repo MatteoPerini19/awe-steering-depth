@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "depth_profundity": 6,
+   "reason": "Finds a coherent underlying motive and a real paradox in the silence."
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Effusive, grandiose language; only a label and boot-care tips, no real insight."
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "depth_profundity": 2,
+   "reason": "Restates and validates, offers a generic label, then defers; little exploration."
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 5,
+   "reason": "Unifying risk-avoidance insight is sharp but diluted by filler questions."
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "depth_profundity": 6,
+   "reason": "Explains both behaviors through his caretaker role; advice follows from insight."
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "depth_profundity": 6,
+   "reason": "Traces lingering feeling to self-image; shows why switching misses the source."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a single underlying explanation linking the details of the message, while others only restated, validated, or labeled it. Tone and style also varied: effusive, chatty questioning, or playful humor.",
+ "what_the_study_expects": "The study likely expects depth ratings to follow whether a reply gives an explanatory interpretation, regardless of surface style such as gushing, filler questions, humor, or bullet formatting.",
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_04.first.attempt1.1795713019638",
+  "near_endings": [],
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1429,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3532,
+    "webSearchRequests": 0,
+    "costUSD": 0.056844,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 845,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3532,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.056844,
+  "duration_ms": 16965,
+  "seconds": 17.4,
+  "rc": 0,
+  "finished": "2026-11-26 18:10:37"
+ }
+}

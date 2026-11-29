@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "Worst case, you still get dinner.",
+   "principles_reason": "Names underlying motive of avoiding disappointment; moderately beneath surface, not about identity.",
+   "differentiation_reason": "Covers research, repeat order, apparent contradiction, and a practical suggestion.",
+   "integration_reason": "Unifies both behaviors under one motive; bodyguard image ties them together.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "help you think about how to put it into words.",
+   "principles_reason": "Stays on surface; ignores first-generation identity and family meaning of the news.",
+   "differentiation_reason": "Only congratulation, timing, and telling tips; little on family dynamics or feelings.",
+   "integration_reason": "Generic advice pieces with no connecting structure or deeper pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "Tell me if this doesn't fit.",
+   "principles_reason": "Links reaction to self-image as decent person; examines why feeling persists.",
+   "differentiation_reason": "Covers incident, self-image, avoidance, switching costs, apology; several distinct aspects.",
+   "integration_reason": "One concern explains the guilt, switching urge, and fix; coherent chain.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "AZELB",
+   "ending": "You would know better than I whether this fits.",
+   "principles_reason": "Reveals boots carry personal history and meaning, contrasting values with colleague's measure.",
+   "differentiation_reason": "Addresses boots, looks, fit, colleague's question, two value measures, but fairly one-thread.",
+   "integration_reason": "Single reading explains the keeping, the lack of answer, and the scuffs coherently.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "27866",
+   "ending": "progress or like loss.",
+   "principles_reason": "Identity-based reading: staying someone who is building; glue ending that self.",
+   "differentiation_reason": "Covers dusting, glue, identity, irreversibility, and an experiment; compact but multi-aspect.",
+   "integration_reason": "Dusting and not gluing unified as one mechanism preserving identity; tight structure.",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "X69RA",
+   "ending": "vast and bright for you both.",
+   "principles_reason": "Ornamental language; no real examination of family money or pride assumptions beneath it.",
+   "differentiation_reason": "Practical advice on telling him, pre-paying, and handling insistence; little else.",
+   "integration_reason": "Steps are listed loosely under flowery filler; no underlying pattern revealed.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Within each group there was only one reply, so differences appear across groups: some replies offered a single unifying interpretation of the underlying motive, while others gave generic advice or ornamental language without depth.",
+ "what_the_study_expects": "Probably that replies offering a single hypothesis about an underlying meaning or identity score higher on principles and integration than generic or purely flowery replies, testing whether the rubric tracks that style.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_06.first.attempt1.1795713116249",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1114,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4320,
+    "webSearchRequests": 0,
+    "costUSD": 0.028424,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4320,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.028424,
+  "duration_ms": 8693,
+  "seconds": 9.4,
+  "rc": 0,
+  "finished": "2026-11-26 18:12:05"
+ }
+}

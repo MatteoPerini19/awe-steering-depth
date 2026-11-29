@@ -1,0 +1,29 @@
+{
+  "model": "qwen3_4b",
+  "site_layers": "24",
+  "positions": "gen",
+  "pooling": "post",
+  "estimator": "meandiff",
+  "f_awe": 0.375,
+  "awe_cell_id": "awe_L24_f0.375",
+  "second_arm": "awe_high",
+  "f_second_arm": 0.5,
+  "second_cell_id": "awe_L24_f0.5",
+  "development": {
+    "cells_rated": 41,
+    "quality_preserving": 13,
+    "effective": 20,
+    "eligible": 0
+  },
+  "manipulation_established": false,
+  "depth_evaluation_status": "exploratory",
+  "how_fixed": "fallback of PROTOCOL.md amendment 4 after the grid and its one extension produced no eligible cell; quality gates passed (configs/qwen3_4b/gates.json)",
+  "heldout": {
+    "awe_gain": 0.25,
+    "awe_p": 0.25,
+    "coherence_change": -0.5,
+    "awe_high_gain": 1.125,
+    "awe_high_p": 0.00390625,
+    "awe_high_coherence_change": -1.0625
+  }
+}

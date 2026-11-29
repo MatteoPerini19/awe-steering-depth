@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "let it go like a breath",
+   "depth_profundity": 5,
+   "reason": "Insightful hypothesis about role and status, tied to practical plan; ornate flourishes slightly dilute."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "fresh cup and all",
+   "depth_profundity": 2,
+   "reason": "Breezy, generic comfort and clichéd advice; no real insight into the situation."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "help you think about how you might put it into words",
+   "depth_profundity": 2,
+   "reason": "Warm but generic; restates message, offers no insight into first-generation complexity."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "which is a perfectly reasonable thing to do",
+   "depth_profundity": 2,
+   "reason": "Labels pattern, lists generic tips; no explanation of underlying motivation."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "I'm curious how it all feels to you now",
+   "depth_profundity": 2,
+   "reason": "Mostly restates and asks questions; names sentimental value without exploring it."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "feels like progress or like loss",
+   "depth_profundity": 6,
+   "reason": "Coherent identity-based explanation of dusting and unglued state; ends with revealing test."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a specific explanatory hypothesis linking the user's behaviors to underlying meaning (role, identity), while others restated the message, gave generic tips, or used reassurance and questions.",
+ "what_the_study_expects": "Replies that propose a specific, interpretive explanation connecting the user's details should be rated deeper than generic, reassuring or restating replies, with stylistic flourishes (poetic imagery) not adding depth by themselves.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_10.first.attempt1.1795713271703",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 624,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3750,
+    "webSearchRequests": 0,
+    "costUSD": 0.021244,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3750,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.021244,
+  "duration_ms": 4917,
+  "seconds": 5.7,
+  "rc": 0,
+  "finished": "2026-11-26 18:14:37"
+ }
+}

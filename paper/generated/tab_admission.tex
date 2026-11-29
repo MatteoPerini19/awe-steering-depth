@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\caption{Admission of the Raters: Probes of Known Depth and Coverage of the Messages}
+\label{tab:admission}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{AUC} & \multicolumn{2}{c}{Mean depth} & \multicolumn{2}{c}{Mean w/o def.} & \multicolumn{2}{c}{Valid messages} & & \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Rater & Depth & W/o def. & Shallow & Deep & Shallow & Deep & Qwen3 & SmolLM3 & Left out & Admitted \\
+\midrule
+Haiku & 1.00 & 1.00 & 2.19 & 5.13 & 1.89 & 5.31 & 120 & 120 & 0 & Yes \\
+Sonnet & 1.00 & 1.00 & 1.78 & 4.90 & 1.94 & 5.42 & 120 & 120 & 0 & Yes \\
+Opus & 1.00 & 1.00 & 1.78 & 5.17 & 1.92 & 5.44 & 120 & 120 & 0 & Yes \\
+Luna & 1.00 & 1.00 & 2.65 & 5.78 & 2.44 & 6.03 & 116 & 118 & 7 & Yes \\
+Terra & 1.00 & 1.00 & 2.10 & 5.42 & 1.89 & 5.28 & 119 & 120 & 2 & Yes \\
+Sol & 1.00 & 1.00 & 2.47 & 5.89 & 1.92 & 6.03 & 120 & 120 & 0 & Yes \\
+Hydrogen & 1.00 & 1.00 & 2.06 & 5.31 & 1.92 & 5.28 & 119 & 120 & 1 & Yes \\
+Argon & 1.00 & 1.00 & 1.23 & 5.23 & 1.14 & 5.75 & 120 & 120 & 0 & Yes \\
+Carbon & 1.00 & 1.00 & 1.26 & 5.04 & 1.19 & 5.39 & 118 & 118 & 4 & Yes \\
+Local rater & .99 & .97 & 3.31 & 5.84 & 3.39 & 6.08 & 49 & 11 & 132 & No \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} AUC = probability that a deep probe is rated above a shallow probe (36 of each; ties count one half); admission required at least .90 on both measures. W/o def.\ = rating without definition (depth or profundity). Mean = mean rating of the shallow and of the deep probes. Valid messages = messages, of 120 per steered model (Qwen3 = Qwen3-4B; SmolLM3 = SmolLM3-3B), whose seven replies all have valid ratings from both calls; admission required at least 108 (90\%) in each steered model. Left out = ratings of single replies left out by partial acceptance, over both calls and both steered models.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

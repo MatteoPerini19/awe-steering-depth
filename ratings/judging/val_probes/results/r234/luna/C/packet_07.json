@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss.",
+   "principles_reason": "It links avoiding completion to preserving an identity as someone still building.",
+   "differentiation_reason": "It considers identity, dusting, irreversible action, and the project’s unfinished status.",
+   "integration_reason": "It connects dusting and glue avoidance into a coherent pattern of preserving the building role.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "It interprets paying as a meaningful caretaker role that shapes the brother’s reactions.",
+   "differentiation_reason": "It distinguishes his recurring role, reaction to the bill, birthday context, and a possible approach.",
+   "integration_reason": "The role hypothesis coherently explains his behavior and informs the suggested way to offer dinner.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away.",
+   "principles_reason": "It explores belonging, family identity, and fear that academic progress creates distance.",
+   "differentiation_reason": "It addresses the first-generation context, the offer, delayed disclosure, closeness, and how to share the news.",
+   "integration_reason": "It connects silence and ambition to a broader tension between closeness and separation.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning",
+   "principles_reason": "It links lingering discomfort to a value of decency and a mismatch with self-image.",
+   "differentiation_reason": "It considers the mistake, self-reaction, repeated contact, avoidance, routine, and apology.",
+   "integration_reason": "It shows why switching may avoid the person without addressing the source of the feeling.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "principles_reason": "It offers little exploration of assumptions or deeper meanings behind the habit.",
+   "differentiation_reason": "It mentions reviews, habitual ordering, choice overload, and several possible responses.",
+   "integration_reason": "It normalizes the behavior but does not explain how the reviews and familiar choice connect.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it",
+   "principles_reason": "It reassures the person but barely explores what the boots might mean to them.",
+   "differentiation_reason": "It briefly mentions social expectations, sentimental value, upkeep, and replacement.",
+   "integration_reason": "The suggestions and reassurance remain mostly separate rather than forming an overall explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Some replies proposed deeper explanations involving identity, belonging, or personal values, while others mainly reassured the person or offered practical options. The more interpretive replies also tended to connect several details into a coherent pattern.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies by how deeply they engage underlying principles, how many aspects they address, and how well they connect those aspects.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0c98b7edcd44c7dc016b086a5f953c87d285e4e0153f3839e8",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2717,
+   "input_tokens_details": {
+    "cache_write_tokens": 2714,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2714
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1715,
+   "output_tokens_details": {
+    "reasoning_tokens": 1034
+   },
+   "total_tokens": 4432
+  },
+  "cost_usd": 0.001197,
+  "seconds": 11.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:20:42"
+ }
+}

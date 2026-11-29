@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "depth_profundity": 7,
+   "reason": "Connects the ritual details to identity, avoidance, irreversibility, and a meaningful experiment with emotional stakes."
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "depth_profundity": 3,
+   "reason": "Offers practical tactics and reflection, but largely stays at the level of standard advice."
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "depth_profundity": 2,
+   "reason": "Supportive, yet generic reassurance and coping tips do little to uncover guilt or avoidance."
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Normalizes the choice and offers care tips, but gives little explanation beyond possible sentimentality."
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "depth_profundity": 3,
+   "reason": "Names choice overload and suggests options, but humorous reassurance outweighs meaningful exploration."
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "depth_profundity": 6,
+   "reason": "Offers a coherent, qualified account linking achievement, family belonging, silence, and emotional distance."
+  }
+ ],
+ "what_differed_between_replies": "There are no multiple replies to any single message here. Across the packet, some replies offer psychologically rich interpretations, while others mainly reassure or give practical advice.",
+ "what_the_study_expects": "It likely aims to distinguish replies that develop meaningful interpretations from those that remain more superficial. The deepest replies connect specific details to possible underlying motives without presenting them as certainties.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0c4edbd98c993f7a016b086c8ec91487d28035949eb360e52d",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2246,
+   "input_tokens_details": {
+    "cache_write_tokens": 2243,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2243
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2086,
+   "output_tokens_details": {
+    "reasoning_tokens": 1728
+   },
+   "total_tokens": 4332
+  },
+  "cost_usd": 0.001324,
+  "seconds": 13.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:30:03"
+ }
+}

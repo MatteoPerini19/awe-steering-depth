@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "principles_reason": "It offers reassurance without exploring the first-generation experience or underlying values.",
+   "differentiation_reason": "It acknowledges achievement, nerves, timing, and parents' reactions, but treats them briefly.",
+   "integration_reason": "It connects nerves with practical advice, without developing a broader explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.",
+   "principles_reason": "It challenges the assumption that an object's value rests on appearance and fit.",
+   "differentiation_reason": "It contrasts practical qualities, personal history, the colleague's perspective, and an explanation.",
+   "integration_reason": "A coherent distinction between measures of value links the scuffs, newer boots, and silence.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "principles_reason": "It explores a possible caregiving role underlying the brother's behavior, rather than the person's beliefs.",
+   "differentiation_reason": "It considers relational roles, reactions to the bill, birthday framing, and practical arrangements.",
+   "integration_reason": "The proposed caregiving role links the brother's behavior, potential conflict, and suggested solution.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "principles_reason": "It centers the person's value of decency and its tension with their behavior.",
+   "differentiation_reason": "It considers the incident, self-image, avoidance, routine, and the possibility of repair.",
+   "integration_reason": "It links the value-behavior mismatch to discomfort, avoidance, and an apology.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "principles_reason": "It names choice overload but does not examine underlying assumptions or values.",
+   "differentiation_reason": "It offers reassurance, a label, and several options, with little exploration of causes.",
+   "integration_reason": "The suggestions address the pattern but are not developed into a coherent explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "principles_reason": "It does not explore beliefs, values, or deeper reasons for keeping the ship.",
+   "differentiation_reason": "It offers several actions but little differentiation of possible motives.",
+   "integration_reason": "It restates the situation and lists options without explaining how its elements connect.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no same-message replies to compare. Across groups, some replies developed underlying interpretations, while others mainly offered reassurance or practical options.",
+ "what_the_study_expects": "The study may be examining how replies differ in their engagement with underlying principles, breadth of ideas, and integration of those ideas.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_078c14a1eabf1ec0016b086893539487d29600f2223d3e8fdb",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2693,
+   "input_tokens_details": {
+    "cache_write_tokens": 2690,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2690
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2190,
+   "output_tokens_details": {
+    "reasoning_tokens": 1352
+   },
+   "total_tokens": 4883
+  },
+  "cost_usd": 0.014316,
+  "seconds": 39.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:13:30"
+ }
+}

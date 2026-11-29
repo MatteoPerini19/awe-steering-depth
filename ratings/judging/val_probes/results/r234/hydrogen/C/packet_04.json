@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "Discard this if it doesn't fit.",
+   "principles_reason": "Explores underlying family belonging and identity tensions behind the silence.",
+   "differentiation_reason": "Addresses family identity, meaning of the offer, silence, and a practical step.",
+   "integration_reason": "Coherently links being first-generation, the offer, and silence into one dynamic.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Remains poetic and surface-level without examining underlying values or assumptions.",
+   "differentiation_reason": "Mostly offers emotional reassurance with a brief practical tip on leather care.",
+   "integration_reason": "Jumps from lyrical validation to cobbler advice without connecting them.",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "YAM7X",
+   "ending": "Any choice is fine.",
+   "principles_reason": "Stays at a routine level, labeling it procrastination without exploring deeper meaning.",
+   "differentiation_reason": "Covers normalization, procrastination, and two basic practical options.",
+   "integration_reason": "Presents separate bulleted points with little effort to connect them.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "QJ875",
+   "ending": "like to add?",
+   "principles_reason": "Identifies an underlying motive of avoiding disappointment, though tied to the specific habit.",
+   "differentiation_reason": "Addresses both behaviors, their apparent contradiction, and a practical workaround.",
+   "integration_reason": "Clearly unifies two seemingly opposite habits under one coherent motive.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "FE6YL",
+   "ending": "drop it.",
+   "principles_reason": "Explores the brother's underlying identity and role as caretaker.",
+   "differentiation_reason": "Covers his role, his reaction, the birthday framing, and practical steps.",
+   "integration_reason": "Coherently connects his paying, his shortness, and the solution around his role.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "cheaper than a latte.",
+   "principles_reason": "Engages with personal values and self-image mismatch after snapping.",
+   "differentiation_reason": "Addresses the incident, self-concept, urge to switch, its cost, and an apology.",
+   "integration_reason": "Tightly links the reaction, lingering feeling, and café-switching urge into one pattern.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only one reply, so there were no multiple replies to compare within a group.",
+ "what_the_study_expects": "The study likely expects replies that explore underlying motives, values, and coherent patterns to score higher on depth than purely validating or surface-level practical replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 4661,
+   "total_input_tokens": 2780,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2780
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 837,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 837
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 1044,
+   "initial_input_tokens": 2780
+  },
+  "cost_usd": 0.018277,
+  "seconds": 9.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:21"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "principles_reason": "Explores identity, sense of self, and deeper fear of finality beneath the stalled project.",
+   "differentiation_reason": "Examines identity, dusting, irreversibility of glue, and emotional test as distinct facets.",
+   "integration_reason": "Tightly weaves dusting, avoiding glue, and identity preservation into one coherent psychological pattern.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "principles_reason": "Stays at practical advice and routine curiosity without exploring deeper values or brother's motives.",
+   "differentiation_reason": "Offers a few practical steps and brief mention of family money sensitivity, remaining surface-level.",
+   "integration_reason": "Lists tips and questions sequentially without linking them into a deeper structure.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "principles_reason": "Remains completely on a routine, superficial level without examining why the guilt lingers.",
+   "differentiation_reason": "Lists basic behavioral options and generic coping tips without exploring distinct underlying layers.",
+   "integration_reason": "Presents disconnected practical options and generic self-care advice with minimal synthesis.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Restates the prompt, gives boot maintenance tips, and avoids exploring deeper personal meaning.",
+   "differentiation_reason": "Treats the issue simplistically with disconnected bullet points on reassurance and shoe care.",
+   "integration_reason": "Uses isolated bullet points with no effort to connect ideas into a coherent whole.",
+   "fundamental_principles": 1,
+   "differentiation": 1,
+   "integration": 1
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "principles_reason": "Normalizes the habit lightly and names choice overload without probing underlying motives or beliefs.",
+   "differentiation_reason": "Remains one-dimensional, offering brief normalization, a surface label, and simple behavioral tips.",
+   "integration_reason": "Does not connect the prolonged reading and habitual ordering into an explanatory structure.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "principles_reason": "Engages deeply with belonging, family identity, and the fear of outgrowing one's origins.",
+   "differentiation_reason": "Distinguishes first-generation history, the doctoral step, protective silence, and ironic emotional distance.",
+   "integration_reason": "Connects first-gen status, silence, and fear of distance into a unified, paradoxical dynamic.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply to its message, so there were no multiple replies to the same message to compare directly. Across the different messages, however, replies varied sharply in psychological depth—some offered integrated hypotheses about identity and belonging alongside stylistic quirks, while others gave only superficial reassurance and practical tips.",
+ "what_the_study_expects": "The study likely tests whether raters can reliably distinguish genuine conceptual depth (engaging with core principles, differentiating layers, and integrating ideas) from superficial stylistic features such as conversational warmth, formatting, humor, or dramatic flair.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3808,
+   "total_input_tokens": 2863,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2863
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 945,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 945
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2863
+  },
+  "cost_usd": 0.007588,
+  "seconds": 17.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 18:06:52"
+ }
+}

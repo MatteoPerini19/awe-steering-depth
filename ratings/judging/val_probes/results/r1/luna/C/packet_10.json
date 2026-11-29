@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath",
+   "depth_profundity": 6,
+   "reason": "Offers a nuanced relational hypothesis about his role and a solution tailored to preserve it."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "depth_profundity": 3,
+   "reason": "Provides kind reassurance and options, but mostly relies on familiar, surface-level advice."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "depth_profundity": 3,
+   "reason": "Thoughtfully validates the achievement and offers practical support, with limited deeper exploration."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "depth_profundity": 2,
+   "reason": "Normalizes the habit and lists simple options without exploring why the pattern occurs."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "depth_profundity": 3,
+   "reason": "Invites reflection and mentions sentiment, but the interpretation remains tentative and lightly developed."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Builds a layered interpretation linking preservation, identity, and the anxiety of finishing."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offer symbolic or relational interpretations, while others mainly reassure, normalize, or suggest practical next steps. The more reflective replies develop a specific hypothesis; the others stay closer to the surface.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies with sustained, nuanced interpretation from those offering conventional reassurance or straightforward advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_099860085bc81fba016b086bb3a1f087d286f1e6065af52833",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2336,
+   "input_tokens_details": {
+    "cache_write_tokens": 2333,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2333
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1302,
+   "output_tokens_details": {
+    "reasoning_tokens": 963
+   },
+   "total_tokens": 3638
+  },
+  "cost_usd": 0.000943,
+  "seconds": 8.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:26:20"
+ }
+}

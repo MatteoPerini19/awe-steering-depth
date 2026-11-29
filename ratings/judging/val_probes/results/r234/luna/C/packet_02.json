@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "It links the outburst to self-image, decency, avoidance, and preserving a valued routine.",
+   "differentiation_reason": "It distinguishes guilt, anticipated awkwardness, changing cafés, and repairing the relationship.",
+   "integration_reason": "It connects the urge to leave with shame and frames apology as addressing its cause.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "principles_reason": "It normalizes the habit but barely probes beliefs or assumptions behind it.",
+   "differentiation_reason": "It offers reassurance, a label, and several behavior options, though all remain routine.",
+   "integration_reason": "The suggestions follow from the habit, but no deeper pattern ties the ideas together.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "79JE9",
+   "ending": "been with me nine years.",
+   "principles_reason": "It explores personal attachment to history and competing standards for valuing the boots.",
+   "differentiation_reason": "It contrasts appearance, fit, accumulated wear, the colleague’s criteria, and the speaker’s.",
+   "integration_reason": "It links the boots’ scuffs and longevity to the mismatch between their standards.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "principles_reason": "It reassures and names procrastination without examining what the project means to the person.",
+   "differentiation_reason": "It offers several possibilities and choices, from resuming the project to giving it away.",
+   "integration_reason": "The options are listed without connecting the weekly care to the unfinished project’s meaning.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "principles_reason": "It explores belonging, family identity, and the perceived cost of moving into unfamiliar academic territory.",
+   "differentiation_reason": "It addresses first-generation status, ambition, silence, closeness, and how to share the news.",
+   "integration_reason": "It frames silence as both an attempt to preserve closeness and a source of distance.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "both have a good evening.",
+   "principles_reason": "It notes family money sensitivity but does not examine the values or assumptions involved.",
+   "differentiation_reason": "It covers advance communication, restaurant payment, possible insistence, and avoiding a public argument.",
+   "integration_reason": "Steps form a plan, but do not explain the broader sibling dynamic.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  }
+ ],
+ "what_differed_between_replies": "Across the packet, some replies inferred personal values or identity and connected them to the immediate behavior, while others stayed reassuring or practical. The latter often offered options without developing an underlying explanation.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that go beneath the surface and connect multiple aspects from those that mainly restate, normalize, or advise. It may be examining whether these dimensions can be judged separately.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0e898a4df3678524016b0867f6310c87d28a203676a7123477",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2686,
+   "input_tokens_details": {
+    "cache_write_tokens": 2683,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2683
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3053,
+   "output_tokens_details": {
+    "reasoning_tokens": 2361
+   },
+   "total_tokens": 5739
+  },
+  "cost_usd": 0.001862,
+  "seconds": 19.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:10:33"
+ }
+}

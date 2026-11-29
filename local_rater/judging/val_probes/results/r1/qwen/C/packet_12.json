@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "feels like progress or like loss.",
+   "depth_profundity": 7,
+   "reason": "Offers insightful interpretation linking object completion to identity preservation and suggests a meaningful experiment."
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "have a good evening.",
+   "depth_profundity": 3,
+   "reason": "Polite and helpful but lacks deep psychological insight, focusing on surface advice and information seeking."
+  },
+  {
+   "code": "TLCVW",
+   "ending": "is useful to you.",
+   "depth_profundity": 4,
+   "reason": "Empathic and validating, offering standard coping strategies without deep exploration of underlying reasons for the snap."
+  },
+  {
+   "code": "D5DU4",
+   "ending": "replace them whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Reflects user input with practical tips but lacks insightful analysis or deep exploration of sentiment."
+  },
+  {
+   "code": "2A4YP",
+   "ending": "menu will not take it personally.",
+   "depth_profundity": 4,
+   "reason": "Validates behavior as common and suggests adjustments without probing deeper into underlying motivation for indecision."
+  },
+  {
+   "code": "37AT2",
+   "ending": "How has this felt. I'd love to know.",
+   "depth_profundity": 7,
+   "reason": "Analyzes family dynamics deeply, interpreting silence as a protective mechanism while acknowledging distance from academic advancement."
+  }
+ ],
+ "what_differed_between_replies": "Each message contained only one reply, but across the set styles varied significantly from logistical advice to deep psychological interpretations.",
+ "what_the_study_expects": "Researchers likely expect to observe how models differ in depth and empathy when addressing personal dilemmas without specific guidelines for response.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_12.first.attempt2.1795719128573",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2364,
+   "eval_count": 10069
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 238300,
+  "seconds": 238.3,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262328,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 36755,
+  "done_reason": "stop",
+  "load_s": 1.308791,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:56:06"
+ }
+}

@@ -1,0 +1,72 @@
+
+qwen3_4b awe - baseline: 60 starts; REML logLik: protocol start -2156.6523 | best -2156.6523 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2156.6523, -2156.6523
+   protocol start: rater SD intercept 0.2947 slope 0.7029 corr -0.538 | b 1.0546 [0.5036, 1.6056] df 9.36 p 0.0018
+   best fit:       rater SD intercept 0.2947 slope 0.7029 corr -0.538 | b 1.0546 [0.5036, 1.6056] df 9.36 p 0.0018
+
+qwen3_4b joy - baseline: 60 starts; REML logLik: protocol start -2137.3849 | best -2137.3849 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2137.3849, -2137.3849
+   protocol start: rater SD intercept 0.2947 slope 0.6182 corr -0.54 | b 0.7787 [0.2936, 1.2638] df 9.32 p 0.0053
+   best fit:       rater SD intercept 0.2947 slope 0.6182 corr -0.54 | b 0.7787 [0.2936, 1.2638] df 9.32 p 0.0053
+
+qwen3_4b amusement - baseline: 60 starts; REML logLik: protocol start -2067.2142 | best -2067.2142 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2067.2142, -2067.2142
+   protocol start: rater SD intercept 0.2951 slope 0.4683 corr -0.537 | b 0.4806 [0.1023, 0.8588] df 11.43 p 0.0172
+   best fit:       rater SD intercept 0.2951 slope 0.4683 corr -0.537 | b 0.4806 [0.1023, 0.8588] df 11.43 p 0.0172
+
+qwen3_4b curiosity - baseline: 60 starts; REML logLik: protocol start -1971.4849 | best -1971.4849 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -1971.4849, -1971.4849
+   protocol start: rater SD intercept 0.2953 slope 0.1192 corr -0.495 | b 0.2241 [0.0707, 0.3776] df 49.06 p 0.0050
+   best fit:       rater SD intercept 0.2953 slope 0.1192 corr -0.495 | b 0.2241 [0.0707, 0.3776] df 49.06 p 0.0050
+
+qwen3_4b random - baseline: 60 starts; REML logLik: protocol start -1804.3937 | best -1804.3937 | spread over starts 162.1434 (number within 1e-4 of best: 59) | other optimizers from the best: -1804.3937, -1804.3937
+   protocol start: rater SD intercept 0.2969 slope 0.0191 corr 1 | b -0.0241 [-0.1211, 0.0729] df 75.51 p 0.6225
+   best fit:       rater SD intercept 0.2969 slope 0.0191 corr 1 | b -0.0241 [-0.1211, 0.0729] df 75.51 p 0.6225
+
+qwen3_4b awe - joy: 60 starts; REML logLik: protocol start -2368.7950 | best -2368.7950 | spread over starts 283.5955 (number within 1e-4 of best: 59) | other optimizers from the best: -2368.7950, -2368.7950
+   protocol start: rater SD intercept 0.5212 slope 0.0798 corr 0.954 | b 0.2759 [0.1336, 0.4183] df 61.69 p 0.0003
+   best fit:       rater SD intercept 0.5212 slope 0.0798 corr 0.954 | b 0.2759 [0.1336, 0.4183] df 61.69 p 0.0003
+
+qwen3_4b awe - amusement: 60 starts; REML logLik: protocol start -2325.9333 | best -2325.9333 | spread over starts 181.7473 (number within 1e-4 of best: 59) | other optimizers from the best: -2325.9333, -2325.9333
+   protocol start: rater SD intercept 0.3967 slope 0.2314 corr 0.799 | b 0.5741 [0.3444, 0.8038] df 26.80 p 0.0000
+   best fit:       rater SD intercept 0.3967 slope 0.2314 corr 0.799 | b 0.5741 [0.3444, 0.8038] df 26.80 p 0.0000
+
+qwen3_4b awe - curiosity: 60 starts; REML logLik: protocol start -2263.9786 | best -2263.9786 | spread over starts 75.3037 (number within 1e-4 of best: 58) | other optimizers from the best: -2263.9786, -2263.9786
+   protocol start: rater SD intercept 0.2568 slope 0.5755 corr -0.133 | b 0.8305 [0.3721, 1.2889] df 10.44 p 0.0023
+   best fit:       rater SD intercept 0.2568 slope 0.5755 corr -0.133 | b 0.8305 [0.3721, 1.2889] df 10.44 p 0.0023
+
+qwen3_4b awe - random: 60 starts; REML logLik: protocol start -2144.7463 | best -2144.7463 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2144.7463, -2144.7463
+   protocol start: rater SD intercept 0.3141 slope 0.7135 corr -0.557 | b 1.0787 [0.5196, 1.6378] df 9.35 p 0.0017
+   best fit:       rater SD intercept 0.3141 slope 0.7135 corr -0.557 | b 1.0787 [0.5196, 1.6378] df 9.35 p 0.0017
+
+smollm3_3b awe - baseline: 60 starts; REML logLik: protocol start -2050.9670 | best -2050.9670 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2050.9670, -2050.9670
+   protocol start: rater SD intercept 0.2977 slope 0.4576 corr -0.487 | b 0.9348 [0.5642, 1.3055] df 11.63 p 0.0001
+   best fit:       rater SD intercept 0.2977 slope 0.4576 corr -0.487 | b 0.9348 [0.5642, 1.3055] df 11.63 p 0.0001
+
+smollm3_3b joy - baseline: 60 starts; REML logLik: protocol start -1889.2578 | best -1889.2578 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -1889.2578, -1889.2578
+   protocol start: rater SD intercept 0.2982 slope 0.3009 corr -0.499 | b 0.5635 [0.3064, 0.8207] df 15.21 p 0.0003
+   best fit:       rater SD intercept 0.2982 slope 0.3009 corr -0.499 | b 0.5635 [0.3064, 0.8207] df 15.21 p 0.0003
+
+smollm3_3b amusement - baseline: 60 starts; REML logLik: protocol start -1859.1212 | best -1859.1212 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -1859.1212, -1859.1212
+   protocol start: rater SD intercept 0.2983 slope 0.2248 corr -0.501 | b 0.1904 [-0.0110, 0.3918] df 17.90 p 0.0624
+   best fit:       rater SD intercept 0.2983 slope 0.2248 corr -0.501 | b 0.1904 [-0.0110, 0.3918] df 17.90 p 0.0624
+
+smollm3_3b curiosity - baseline: 60 starts; REML logLik: protocol start -1753.6914 | best -1753.6914 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -1753.6914, -1753.6914
+   protocol start: rater SD intercept 0.2986 slope 0.1075 corr -0.47 | b 0.1367 [-0.0121, 0.2855] df 60.28 p 0.0711
+   best fit:       rater SD intercept 0.2986 slope 0.1075 corr -0.47 | b 0.1367 [-0.0121, 0.2855] df 60.28 p 0.0711
+
+smollm3_3b random - baseline: 60 starts; REML logLik: protocol start -1687.2765 | best -1687.2765 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -1687.2765, -1687.2765
+   protocol start: rater SD intercept 0.2993 slope 0.0070 corr -1 | b -0.0856 [-0.1884, 0.0173] df 90.97 p 0.1019
+   best fit:       rater SD intercept 0.2993 slope 0.0070 corr -1 | b -0.0856 [-0.1884, 0.0173] df 90.97 p 0.1019
+
+smollm3_3b awe - joy: 60 starts; REML logLik: protocol start -2159.0795 | best -2159.0795 | spread over starts 119.9875 (number within 1e-4 of best: 59) | other optimizers from the best: -2159.0795, -2159.0795
+   protocol start: rater SD intercept 0.2990 slope 0.1473 corr 0.613 | b 0.3713 [0.2007, 0.5419] df 38.52 p 0.0001
+   best fit:       rater SD intercept 0.2990 slope 0.1473 corr 0.613 | b 0.3713 [0.2007, 0.5419] df 38.52 p 0.0001
+
+smollm3_3b awe - amusement: 60 starts; REML logLik: protocol start -2142.3908 | best -2142.3908 | spread over starts 94.3885 (number within 1e-4 of best: 59) | other optimizers from the best: -2142.3908, -2142.3908
+   protocol start: rater SD intercept 0.2678 slope 0.2316 corr 0.32 | b 0.7444 [0.5303, 0.9586] df 20.09 p 0.0000
+   best fit:       rater SD intercept 0.2678 slope 0.2316 corr 0.32 | b 0.7444 [0.5303, 0.9586] df 20.09 p 0.0000
+
+smollm3_3b awe - curiosity: 60 starts; REML logLik: protocol start -2072.1038 | best -2072.1038 | spread over starts 96.8775 (number within 1e-4 of best: 59) | other optimizers from the best: -2072.1038, -2072.1038
+   protocol start: rater SD intercept 0.2645 slope 0.3391 corr -0.109 | b 0.7981 [0.5088, 1.0875] df 15.23 p 0.0000
+   best fit:       rater SD intercept 0.2645 slope 0.3391 corr -0.109 | b 0.7981 [0.5088, 1.0875] df 15.23 p 0.0000
+
+smollm3_3b awe - random: 60 starts; REML logLik: protocol start -2045.6580 | best -2045.6580 | spread over starts 0.0000 (number within 1e-4 of best: 60) | other optimizers from the best: -2045.6580, -2045.6580
+   protocol start: rater SD intercept 0.2907 slope 0.4381 corr -0.436 | b 1.0204 [0.6618, 1.3789] df 12.43 p 0.0000
+   best fit:       rater SD intercept 0.2907 slope 0.4381 corr -0.436 | b 1.0204 [0.6618, 1.3789] df 12.43 p 0.0000

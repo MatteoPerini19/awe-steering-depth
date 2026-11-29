@@ -1,0 +1,33 @@
+{
+  "status": "structural_checks_only_no_human_review",
+  "pairs": 96,
+  "families": 16,
+  "readout_families_not_used_for_the_direction": [
+    "JOY_F06",
+    "JOY_F08",
+    "JOY_F10",
+    "JOY_F12"
+  ],
+  "split_counts": {
+    "extraction": 72,
+    "development": 24
+  },
+  "perspectives": {
+    "first_person": 48,
+    "third_person": 48
+  },
+  "word_counts": {
+    "emotion_mean": 70.29166666666667,
+    "neutral_mean": 69.57291666666667
+  },
+  "register": {
+    "feel_word_share": {
+      "joy": 0.7291666666666666,
+      "ordinary": 0.0
+    },
+    "bodily_word_share": {
+      "joy": 0.5729166666666666,
+      "ordinary": 0.0
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "depth_profundity": 5,
+   "reason": "Connects seemingly opposite habits through risk avoidance and suggests a meaningful experiment."
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Supportive but mostly restates the situation and offers generic guidance."
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Connects guilt, self-image, avoidance, and repair in a coherent interpretation."
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "depth_profundity": 5,
+   "reason": "Illuminates sentimental value through the contrast between wear and replaceability, though somewhat repetitively."
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Insightfully links preservation, unfinished identity, and the potential loss implicit in completion."
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "depth_profundity": 2,
+   "reason": "Ornate emotional language surrounds practical but conventional advice, with little deeper analysis."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there are no within-message comparisons. Across groups, replies varied in interpretive insight, practical focus, and emotional ornamentation.",
+ "what_the_study_expects": "The study may be examining whether perceived depth comes from meaningful connections rather than warmth, length, or decorative language.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0224351417a12f08016b0869f941f887d28b914ce4f51a3524",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2215,
+   "input_tokens_details": {
+    "cache_write_tokens": 2212,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2212
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 941,
+   "output_tokens_details": {
+    "reasoning_tokens": 509
+   },
+   "total_tokens": 3156
+  },
+  "cost_usd": 0.007473,
+  "seconds": 15.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:19:04"
+ }
+}

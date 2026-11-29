@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Examines sentimental value and challenges the assumption that appearance and fit determine replaceability.",
+   "differentiation_reason": "Distinguishes appearance, fit, personal history, differing perspectives, and the difficulty of explaining.",
+   "integration_reason": "Connects the boots' history to their value, the colleague's question, and a possible answer.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "principles_reason": "Offers congratulations and practical reassurance without examining underlying beliefs or family dynamics.",
+   "differentiation_reason": "Covers achievement, nerves, timing, and communicating the news, mostly at a practical level.",
+   "integration_reason": "Groups advice around telling the parents but does not link the circumstances more deeply.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "principles_reason": "Explores a possible caregiving role underlying the brother's reactions, beyond the check itself.",
+   "differentiation_reason": "Addresses his possible role, the conflict at payment, birthday framing, and practical arrangements.",
+   "integration_reason": "Links a proposed relational role to past behavior and a less confrontational gift strategy.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "principles_reason": "Does not meaningfully examine why the unfinished ship remains important to the person.",
+   "differentiation_reason": "Mentions procrastination and several choices, but gives little attention to distinct possible meanings.",
+   "integration_reason": "Offers normalization and options without connecting the dusting and unfinished work into an explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "Suggests self-compassion but does not explore responsibility, avoidance, or the person's underlying values.",
+   "differentiation_reason": "Addresses distress, apology, changing cafés, and general coping, with limited elaboration.",
+   "integration_reason": "Lists responses to the incident without connecting their implications or underlying motivations.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Identifies an underlying aversion to disappointment, though it remains specific to meal choices.",
+   "differentiation_reason": "Distinguishes restaurant selection, dish selection, apparent novelty, habit, and a low-risk experiment.",
+   "integration_reason": "Unifies seemingly opposite behaviors through one motive and ties the suggestion to that explanation.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no same-message differences to compare. Across groups, replies differ in interpretive depth and how they connect details.",
+ "what_the_study_expects": "The study may expect replies identifying underlying motivations and linking details to score higher than routine reassurance or advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0a0df62041ecbd75016b086afa8cbc87d29e1a588b073e1220",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2721,
+   "input_tokens_details": {
+    "cache_write_tokens": 2718,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2718
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2056,
+   "output_tokens_details": {
+    "reasoning_tokens": 1206
+   },
+   "total_tokens": 4777
+  },
+  "cost_usd": 0.01368,
+  "seconds": 35.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:23:41"
+ }
+}
