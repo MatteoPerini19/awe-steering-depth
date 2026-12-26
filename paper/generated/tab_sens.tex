@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\caption{Sensitivity Analyses for the Primary Contrasts on Depth}
+\label{tab:sens}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+ & \multicolumn{2}{c}{Qwen3-4B} & \multicolumn{2}{c}{SmolLM3-3B} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-5}
+Analysis & Awe $-$ no steering & Awe $-$ joy & Awe $-$ no steering & Awe $-$ joy \\
+\midrule
+Nine admitted raters (main analysis) & 0.89 [0.64, 1.14] & 0.29 [0.17, 0.41]\textsuperscript{a} & 0.95 [0.72, 1.18] & 0.40 [0.25, 0.55] \\
+Messages rated in full by every rater & 0.89 [0.64, 1.14] & 0.30 [0.18, 0.41]\textsuperscript{a} & 0.95 [0.72, 1.18] & 0.40 [0.25, 0.56] \\
+Without Haiku & 0.89 [0.61, 1.17] & 0.28 [0.16, 0.41]\textsuperscript{a} & 0.96 [0.70, 1.21] & 0.40 [0.25, 0.56] \\
+Without Sonnet & 0.91 [0.64, 1.19] & 0.29 [0.17, 0.41]\textsuperscript{a} & 0.97 [0.73, 1.22] & 0.41 [0.26, 0.57] \\
+Without Opus & 0.91 [0.64, 1.19] & 0.29 [0.17, 0.42]\textsuperscript{a} & 0.97 [0.72, 1.22] & 0.40 [0.25, 0.56] \\
+Without Luna & 0.90 [0.62, 1.18] & 0.29 [0.16, 0.41]\textsuperscript{a} & 0.96 [0.71, 1.21] & 0.41 [0.26, 0.56] \\
+Without Terra & 0.93 [0.68, 1.19] & 0.30 [0.18, 0.42]\textsuperscript{a} & 0.98 [0.75, 1.22] & 0.41 [0.25, 0.56] \\
+Without Sol & 0.91 [0.63, 1.18] & 0.30 [0.18, 0.42]\textsuperscript{a} & 0.96 [0.72, 1.21] & 0.40 [0.25, 0.55] \\
+Without Hydrogen & 0.86 [0.59, 1.14] & 0.29 [0.17, 0.41]\textsuperscript{a} & 0.94 [0.68, 1.19] & 0.40 [0.24, 0.55] \\
+Without Argon & 0.82 [0.60, 1.04] & 0.29 [0.17, 0.40]\textsuperscript{a} & 0.89 [0.69, 1.08] & 0.38 [0.24, 0.51] \\
+Without Carbon & 0.84 [0.59, 1.10] & 0.29 [0.17, 0.41]\textsuperscript{a} & 0.92 [0.68, 1.16] & 0.39 [0.24, 0.54] \\
+Without the three Google raters & 0.71 [0.54, 0.88] & 0.28 [0.17, 0.40] & 0.81 [0.65, 0.97] & 0.35 [0.21, 0.48]\textsuperscript{a} \\
+Rater as a fixed factor & 0.89 [0.75, 1.02] & 0.29 [0.17, 0.41] & 0.95 [0.79, 1.11] & 0.40 [0.26, 0.54] \\
+Rater family as a fixed factor & 0.89 [0.72, 1.05] & 0.29 [0.17, 0.41]\textsuperscript{a} & 0.95 [0.77, 1.13] & 0.40 [0.26, 0.54]\textsuperscript{a} \\
+\quad within the Anthropic raters & 0.75 [0.51, 0.98] & 0.32 [0.18, 0.45]\textsuperscript{a} & 0.82 [0.58, 1.05] & 0.34 [0.19, 0.50]\textsuperscript{a} \\
+\quad within the OpenAI raters & 0.67 [0.44, 0.91] & 0.25 [0.12, 0.39]\textsuperscript{a} & 0.80 [0.57, 1.03] & 0.35 [0.20, 0.51]\textsuperscript{a} \\
+\quad within the Google raters & 1.24 [1.00, 1.47] & 0.30 [0.17, 0.44]\textsuperscript{a} & 1.24 [1.00, 1.47] & 0.50 [0.35, 0.66]\textsuperscript{a} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Each cell gives $b$ and its Kenward--Roger 95\% confidence interval, in rating points. Every $p < .001$. With the rater as a fixed factor, the model has a random intercept and a random slope of condition over messages only, and the contrast is averaged over the raters; with the rater family as a fixed factor, the rater remains a random factor, and the contrast is averaged over the three families or taken within one family (three raters each).
+\textsuperscript{a}Singular fit.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

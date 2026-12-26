@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_11",
+ "ratings": [
+  {
+   "code": "TDLGH",
+   "ending": "hope that helps a little.",
+   "principles_reason": "Validates keeping old items but offers generic maintenance advice rather than deep value analysis.",
+   "differentiation_reason": "Distinguishes between sentimental value and practical maintenance options available to the user.",
+   "integration_reason": "Connects permission to keep with actionable suggestions for maintenance or replacement seamlessly and clearly.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "BAA3X",
+   "ending": "in a familiar sky.",
+   "principles_reason": "Deeply interprets behavior as safety mechanisms against disappointment, revealing underlying psychological drivers effectively.",
+   "differentiation_reason": "Distinguishes between the search for a good place and the desire for meal quality clearly.",
+   "integration_reason": "Integrates reviews and repeat orders into a unified theory of anxiety avoidance successfully.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "N2E8E",
+   "ending": "Have a good evening, both of you!",
+   "principles_reason": "Acknowledges money sensitivity as a family issue while offering specific tactical advice on handling it.",
+   "differentiation_reason": "Addresses both the conflict and provides multiple distinct strategies for managing payment timing discreetly.",
+   "integration_reason": "Links the proposed plan coherently to avoid conflict while maintaining family rapport and peace well.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "VWXNK",
+   "ending": "What else is on your mind?",
+   "principles_reason": "Offers generic self-compassion advice and deflects deep analysis by asking the user for detail further.",
+   "differentiation_reason": "Provides two distinct actionable paths (apologize or switch) alongside general well-being suggestions for recovery.",
+   "integration_reason": "Suggests resetting through apology or change connects logically with calming advice but lacks deep synthesis.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "QZ8L5",
+   "ending": "put it into words.",
+   "principles_reason": "Lists achievement and offers timing advice but treats complex family dynamics superficially in bullet points.",
+   "differentiation_reason": "Breaks down the situation into facts, feelings, and options clearly across multiple distinct lines.",
+   "integration_reason": "Structurally connects congratulations to action items but lacks deeper narrative synthesis of the themes fully.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 4
+  },
+  {
+   "code": "NGGUM",
+   "ending": "Any choice is fine.",
+   "principles_reason": "Validates keeping unfinished work common without exploring underlying reasons or values driving this habit further.",
+   "differentiation_reason": "Mentions two choices (work or leave) but treats them as equal alternatives without deeper nuance.",
+   "integration_reason": "Connects the validation of commonality to a choice-based outcome in a coherent supportive manner well.",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 5
+  }
+ ],
+ "what_differed_between_replies": "Since each message had only one reply, direct comparison was impossible. However, responses varied significantly in depth from generic validation and simple lists (e.g., QZ8L5) to deep psychological interpretation of underlying motives (e.g., BAA3X).",
+ "what_the_study_expects": "Likely expecting insights into whether the model can surface deep user psychology versus offering generic helpful advice or standard empathetic responses across different contexts.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_11.first.attempt1.1795718522432",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2840,
+   "eval_count": 13534
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 323200,
+  "seconds": 323.2,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262227,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 47720,
+  "done_reason": "stop",
+  "load_s": 1.412549542,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:47:25"
+ }
+}

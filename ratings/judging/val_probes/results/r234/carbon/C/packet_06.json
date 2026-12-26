@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "Identifies an underlying risk-avoidance motive beneath surface habits, though only lightly tied to broader worldview.",
+   "differentiation_reason": "Focuses on two specific behaviors and one motive rather than covering many distinct aspects.",
+   "integration_reason": "Tightly links seemingly contradictory habits under one coherent explanatory pattern.",
+   "fundamental_principles": 4,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "put it into words.",
+   "principles_reason": "Remains purely on a routine, superficial level, overlooking deeper identity or family dynamics.",
+   "differentiation_reason": "Simplistic and one-dimensional, offering only generic reassurance and basic communication tips.",
+   "integration_reason": "Merely restates the prompt and lists disconnected routine suggestions without revealing any deeper pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 1,
+   "integration": 1
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "if this doesn't fit.",
+   "principles_reason": "Engages with the person's core values and sense of self beneath the immediate incident.",
+   "differentiation_reason": "Addresses multiple layers: emotional residue, self-concept, avoidance urge, routine cost, and repair.",
+   "integration_reason": "Coherently connects the reaction, lingering feeling, urge to switch, and apology through one principle.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "AZELB",
+   "ending": "I whether this fits.",
+   "principles_reason": "Examines unstated evaluative assumptions and personal values versus conventional utility measures.",
+   "differentiation_reason": "Focuses cleanly on one core contrast (lived history vs. looks/fit) rather than many angles.",
+   "integration_reason": "Synthesizes the worn boots, unused new pairs, and silence to the colleague into one structure.",
+   "fundamental_principles": 5,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "27866",
+   "ending": "progress or like loss.",
+   "principles_reason": "Explores sense of self and identity preservation beneath a routine household habit.",
+   "differentiation_reason": "Distinguishes identity, reversibility, maintenance vs. advancement, and emotional stakes, though focused on one thesis.",
+   "integration_reason": "Strongly integrates keeping, dusting, and avoiding glue into a unified psychological pattern.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "X69RA",
+   "ending": "bright for you both.",
+   "principles_reason": "Stays at a practical, superficial level despite poetic phrasing, ignoring deeper relational assumptions.",
+   "differentiation_reason": "Offers a few routine tactical steps without exploring distinct psychological or relational layers.",
+   "integration_reason": "Lists standard etiquette tips wrapped in flowery prose without connecting ideas into an underlying pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only one reply, so there were no multiple replies to the same message to compare directly; across messages, replies differed in rhetorical style (numbered list, poetic flourish, plain prose) and in whether they offered routine practical advice or a unified psychological interpretation connecting surface details.",
+ "what_the_study_expects": "The study likely tests whether raters can distinguish genuine conceptual depth—uncovering core assumptions and integrating behavior into a coherent pattern—from surface-level advice or mere stylistic elaboration like poetic language.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3643,
+   "total_input_tokens": 2842,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2842
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 801,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 801
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2842
+  },
+  "cost_usd": 0.006847,
+  "seconds": 374.7,
+  "http_tries": 2,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 17:38:01"
+ }
+}

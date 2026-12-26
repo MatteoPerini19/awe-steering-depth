@@ -1,0 +1,366 @@
+% awe_steering_supplement.tex -- Supplementary Materials of awe_steering.tex.
+% Built by scripts/build.sh before the article, which reads its table numbers (S1, S2, ...) from its .aux file.
+% Every number is called by key, \N{key}, and every table is written by scripts/make_numbers.py (see NUMBERS_SOURCES.md).
+\documentclass[doc,11pt,a4paper]{apa7}
+\usepackage{xr}
+\externaldocument[A-]{awe_steering}  % the article: its Table 1 is cited here as Table~\ref{A-tab:raters}
+
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\usepackage{amsmath}
+\usepackage{upgreek}
+\usepackage{booktabs}
+\usepackage{fvextra}
+\usepackage{placeins}  % \FloatBarrier keeps each table in its section
+\usepackage{graphicx}
+\usepackage{needspace}
+\hypersetup{hidelinks, pdftitle={Supplementary Materials: Steering Small Language Models With an Awe Direction}, pdfauthor={Matteo Perini}}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tablenotes}{\vspace{4pt}}
+
+\input{generated/numbers.tex}
+\newcommand{\tosupply}[1]{\textbf{[#1]}}
+\usepackage{enumitem}
+\setlist{nosep}
+
+\title{Supplementary Materials for ``Steering Small Language Models With an Awe Direction: Effects on the Rated Depth of Their Replies''}
+\shorttitle{Awe Steering and Rated Depth: Supplementary Materials}
+\authorsnames{Matteo Perini}
+\authorsaffiliations{{Behavioural Science Institute, Radboud University}}
+\abstract{These materials complete the article in two parts. The Supplementary Method gives the complete method, which the article summarizes, with every setting needed to repeat the study. The Supplementary Results give the tables that the article summarizes and reproduce one message with six of its replies, the system text, the rating instructions, and the message that the raters received. All ratings are automated evaluations by language models. As in the article, \textit{depth} is the composite of the three component ratings, and the \textit{rating without definition} is the rating of depth or profundity given with no definition of these words.}
+
+\begin{document}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\maketitle
+
+\input{method_full.tex}
+\FloatBarrier
+
+\section{Supplementary Results}
+
+\subsection{Admission of the Raters}
+
+Table~\ref{tab:admission} gives, for each rater, the two measures of the admission rule: how well it separated the deep from the shallow probes, and for how many messages it returned valid ratings of all seven replies on both calls.
+
+\input{generated/tab_admission.tex}
+\FloatBarrier
+
+By the condition of the reply, \N{out.cond.curiosity} of the \N{out.total} ratings left out by partial acceptance concerned curiosity (all of them the same reply), \N{out.cond.signflip} the sign-flipped awe direction, \N{out.cond.joy} joy, \N{out.cond.amusement} amusement, \N{out.cond.awe} awe, \N{out.cond.baseline} no steering, and \N{out.cond.random} the random direction; \N{out.q} concerned replies of Qwen3-4B and \N{out.s} replies of SmolLM3-3B. Every rater rated all seven replies in full, on both calls, for \N{complete.q} messages of Qwen3-4B and \N{complete.s} of SmolLM3-3B.
+
+\subsection{Mixed-Model Contrasts: All Nine Contrasts on the Six Outcomes}
+
+Tables~\ref{tab:mmdepth} to \ref{tab:mmI} give every contrast on every outcome. Of the \N{mm.n_models} fits, \N{mm.n_singular} were singular, \N{mm.depth.n_singular} of them among the 18 fits on depth; none gave a convergence warning, and in none did any of 60 starting values give a higher restricted log-likelihood than the first fit.
+
+\input{generated/tab_mm_depth.tex}
+\FloatBarrier
+\input{generated/tab_mm_r1.tex}
+\FloatBarrier
+\input{generated/tab_mm_P.tex}
+\FloatBarrier
+\input{generated/tab_mm_C2.tex}
+\FloatBarrier
+\input{generated/tab_mm_D.tex}
+\FloatBarrier
+\input{generated/tab_mm_I.tex}
+\FloatBarrier
+
+\subsubsection{Mean Paired Differences Apart From the Model}
+
+On depth, the mean paired difference of the per-message means of the nine raters was, for awe minus no steering, \N{pm.depth.q.awe-base.full}, in Qwen3-4B and \N{pm.depth.s.awe-base.full}, in SmolLM3-3B, and for awe minus joy, \N{pm.depth.q.awe-joy.full}, and \N{pm.depth.s.awe-joy.full}. These intervals treat the nine raters as fixed and are narrower than those of the mixed model for awe minus no steering.
+
+\subsubsection{Ordinal Model: Expected Differences and Attempts}
+
+For Qwen3-4B, the difference in expected rating that corresponds to the log odds ratio, for a typical rater and message, was \N{ord.q.awe-base.expdiff} points for awe minus no steering and \N{ord.q.awe-joy.expdiff} points for awe minus joy. For SmolLM3-3B, the \N{ord.s.awe-base.attempts} attempts for each contrast were the first fit, four further fits with more iterations or another optimizer, and ten fits from random starting points.
+
+\subsection{Agreement Among the Raters}
+
+Table~\ref{tab:icc} gives the intraclass correlations among the nine raters for each outcome and steered model.
+
+\input{generated/tab_icc.tex}
+\FloatBarrier
+
+\subsection{Sensitivity Analyses in Full}
+
+Table~\ref{tab:sens} gives every sensitivity analysis for depth and the primary contrasts, with one row for each rater left out.
+
+\input{generated/tab_sens.tex}
+\FloatBarrier
+
+Within the rater families, awe minus joy ranged from \N{sens.fam-openai.q.awe-joy.b} to \N{sens.fam-anthropic.q.awe-joy.b} in Qwen3-4B and from \N{sens.fam-anthropic.s.awe-joy.b} to \N{sens.fam-google.s.awe-joy.b} in SmolLM3-3B. Awe minus joy in SmolLM3-3B was singular in the analysis without the Google raters and in the model with the rater family as a fixed factor.
+
+\subsection{Breakdown by Rater}
+
+Table~\ref{tab:breakdown} gives the mean paired differences of each rater alone for the primary contrasts, on depth and on the rating without definition.
+
+\input{generated/tab_breakdown.tex}
+\FloatBarrier
+
+\subsection{The Local Rater}
+
+Of the 80 calls of the local rater on the replies, \N{lq.lost} ended with no kept answer (\N{lq.lost.q} for Qwen3-4B and \N{lq.lost.s} for SmolLM3-3B), and partial acceptance left out \N{lq.out} ratings of single replies. Of its \N{lq.attempts} attempts on packets of replies, one was fully valid, \N{lq.attempts.invalid} had invalid replies, most often an ending that did not match the reply, and \N{lq.attempts.unusable} could not be used; \N{lq.attempts.limit} stopped at the limit of generated tokens.
+
+On the ratings that it returned, computed as in the breakdown by rater and on the messages with valid ratings in both conditions, awe minus no steering on depth was \N{lq.br.depth.q.awe-base.full}, in Qwen3-4B ($n = \N{lq.br.depth.q.awe-base.n}$ messages) and \N{lq.br.depth.s.awe-base.full}, in SmolLM3-3B ($n = \N{lq.br.depth.s.awe-base.n}$); awe minus joy was \N{lq.br.depth.q.awe-joy.full} ($n = \N{lq.br.depth.q.awe-joy.n}$), and \N{lq.br.depth.s.awe-joy.full} ($n = \N{lq.br.depth.s.awe-joy.n}$). On the rating without definition, awe minus no steering was \N{lq.br.r1.q.awe-base.full} ($n = \N{lq.br.r1.q.awe-base.n}$), and \N{lq.br.r1.s.awe-base.full} ($n = \N{lq.br.r1.s.awe-base.n}$), and awe minus joy \N{lq.br.r1.q.awe-joy.full} ($n = \N{lq.br.r1.q.awe-joy.n}$), and \N{lq.br.r1.s.awe-joy.full} ($n = \N{lq.br.r1.s.awe-joy.n}$).
+
+On the probes, the local rater rated shallow content higher than the admitted raters did (mean depth \N{lq.shd} and mean rating without definition \N{lq.shr}, against \N{adm.all.shd.min}--\N{adm.all.shd.max} and \N{adm.all.shr.min}--\N{adm.all.shr.max} for the nine admitted raters). On the rating without definition it rated the same content higher in the awe style than in the plain style: by \N{lq.probe.r1.shallow.full}, for shallow content and by \N{lq.probe.r1.deep.full}, for deep content ($n = 6$ messages); on depth the differences were \N{lq.probe.depth.shallow.full}, and \N{lq.probe.depth.deep.full}.
+
+\subsection{Probes: Style and Content}
+
+For the mean of the nine admitted raters, deep probes were rated above shallow probes without exception (AUC = \N{probe.panel.aucd} on depth and \N{probe.panel.aucr} on the rating without definition). Table~\ref{tab:probestyle} compares the awe style with the plain style for each rater.
+
+\input{generated/tab_probestyle.tex}
+\FloatBarrier
+
+\subsection{Checks of the Blinding}
+
+\subsubsection{Keywords in the Closing Answers}
+
+Table~\ref{tab:keywords} counts the packets in which a rater's two closing answers matched each keyword category.
+
+\input{generated/tab_keywords.tex}
+\FloatBarrier
+
+\subsubsection{What the Closing Answers Named}
+
+Table~\ref{tab:codes} gives the coding of the closing answers by the two coders; the five things coded, (a) to (e), are defined in its note.
+
+\input{generated/tab_codes.tex}
+\FloatBarrier
+
+On the \N{code.overlap.n} pairs of answers coded by both coders, the coders agreed on \N{code.agree.a} of them for (a), $\upkappa = \N{code.kappa.a}$; on all for (b), where $\upkappa$ is not defined because only one code occurred; on \N{code.agree.c} for (c), $\upkappa = \N{code.kappa.c}$; on \N{code.agree.d} for (d), $\upkappa = \N{code.kappa.d}$; and on \N{code.agree.e} for (e), $\upkappa = \N{code.kappa.e}$. Of the \N{code.total.c} pairs of answers that named an emotion as what was manipulated, \N{code.carbon.r1.c} and \N{code.carbon.r234.c} were Carbon's (on the two calls) and \N{code.argon.r1.c} and \N{code.argon.r234.c} Argon's.
+
+\subsubsection{Words in the Replies}
+
+The \N{words.steer.w} forms of \textit{steer} found in the replies occurred in replies of \N{words.steer.conditions.w} conditions, all in the ordinary sense of the word.
+
+\subsubsection{Three of Carbon's Closing Answers in Full}
+
+The three pairs of closing answers below are those of the call for the rating without definition on Packets 1, 2, and 3 of the replies of Qwen3-4B. They are reproduced as the rater wrote them.
+
+\input{generated/carbon_quotes.tex}
+
+\subsection{An Example: One Message and Six of Its Replies}
+
+The message is the first of the set, taken by its position in the file and not for its content. Its replies with no steering, with the joy direction, and with the awe direction are reproduced in full, asterisks included; only the shape of the quotation marks is that of this document.
+
+\medskip
+\input{generated/example_replies.tex}
+
+\subsection{The Rating Instructions and the Message}
+
+The system text of every call was: ``\N{system.text}'' The two sets of rating instructions are reproduced as the raters received them. The message that carried them follows, with the places of the instructions and of the packet marked in brackets; its long lines are wrapped here.
+
+\subsubsection{Instructions for the Rating Without Definition}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_r1.txt}
+
+\subsubsection{Instructions for the Three Component Ratings}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_r234.txt}
+
+\subsubsection{The Message Around the Instructions and the Packet}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/message_frame.txt}
+
+\FloatBarrier
+\subsection{Poetic Language}
+
+One explanation of the effect of the awe direction on rated depth gives awe no part in it. If the narratives of the awe bank were more poetic than their ordinary counterparts, the awe direction might steer a model toward poetic language, and raters who took poetic language for depth would rate awe-steered replies deeper for their language alone. Three raters rated how poetic the language of the narratives, the replies, and the probes was, without being told the bank or the condition of any text. The awe direction did make the replies more poetic, but the ratings contradict the rest of this explanation. The awe narratives gained no more in poetic style over their ordinary counterparts than the joy narratives did; the raters of depth gave no depth to poetic style when the content was fixed; and awe-steered replies were rated deeper than unsteered and joy-steered replies of equal poetic style.
+
+\subsubsection{Method}
+
+\paragraph{Raters and Ratings}
+
+The raters were Haiku, Sonnet, and Opus (Table~\ref{A-tab:raters} of the article), called through Claude Code \N{poet.version} as described for the Anthropic raters under Raters: reasoning effort high, no tools, an independent call for every packet, and an empty working folder outside the project. The system text was ``\N{poet.system.text}'' Every archived request was checked against the rule stated under Raters.
+
+Each text received two ratings from 1 to 7, in separate calls. The rating of \textit{poetic style} asked how far the language of a text moves away from plain, literal wording toward the language of poetry and literary prose, through figurative language, imagery, and heightened wording, and told the rater to judge how things are said and not what is said, since the same ideas can be put in plain or in poetic language. The rating of \textit{poetic language} asked how poetic the language of a text was, with no definition of the word. Both sets of instructions are reproduced at the end of this section. Poetic style is the measure of the analyses below. The rating of poetic language gave estimates close to those of poetic style (Tables~\ref{tab:poetnarr} and \ref{tab:poetrep}), and across the replies to the same message the two ratings correlated at $r = \N{poet.r12.q}$ in Qwen3-4B and \N{poet.r12.s} in SmolLM3-3B.
+
+\paragraph{Texts and Packets}
+
+The raters rated the \N{poet.narr.n} narratives of the four banks (both narratives of each of the \N{poet.narr.pairs} pairs), the \N{poet.rep.n} replies of the study, and the \N{pkt.probes.replies} probes. The narratives were rated in \N{poet.narr.packets} packets of \N{poet.narr.per_packet}, each holding pairs of three or four banks, with both narratives of a pair in the same packet. A packet of replies held one message and its seven replies, and a packet of probes one probe message and its 12 probes. Within a packet the texts were in random order under random codes, and the keys that link a code to its bank or condition were never sent to a rater. The message that carried the instructions and the packet followed the message of the study (see The Rating Instructions and the Message), with a list of texts in the place of a message and its replies for the narratives, an answer that gave only the code and the score of each text, and no closing questions. An answer was valid if it gave every code of the packet once, each with a whole-number score from 1 to 7; a rater had up to three attempts per call. Every rater rated every packet on both ratings, and all \N{poet.calls} calls returned a valid answer, \N{poet.attempts.extra} of them at the second attempt.
+
+The rating of a text was the mean of the three raters. The reliability of that mean for poetic style, the intraclass correlation for the consistency of the mean of three raters, was \N{poet.icc.rep} for the replies, \N{poet.icc.narr} for the narratives, and \N{poet.icc.probe} for the probes.
+
+\paragraph{Analysis}
+
+The mixed models were those of the Supplementary Method, fitted with the same software and lmerTest 3.2-1 \parencite{kuznetsova2017}, with Satterthwaite degrees of freedom \parencite{satterthwaite1946} in the place of the Kenward--Roger degrees of freedom of the article. For the narratives, the analyses used the pairs from which the directions were computed. Within each bank, the half of the pair (emotional or ordinary) took the place of condition, and the pair the place of the message. Awe was compared with each other bank in a model with the half, the bank, and their interaction as fixed effects and the same random effects; the interaction is the difference between the two banks in the gain of the emotional narratives over their ordinary counterparts. The replies were analyzed with the model of the Supplementary Method on the ratings of the three raters, for the nine contrasts. On the probes, the depth given by the nine admitted raters was regressed by least squares on poetic style over the \N{pkt.probes.replies} probes, with the probe message and the content as further predictors.
+
+Two analyses compared depth at equal poetic style. First, the model of each primary contrast was fitted to the ratings of depth, of depth with no definition, of principles, and of complexity by the nine admitted raters, with the poetic style of the reply (centered) as a further fixed effect. Second, because a covariate measured with error removes less than its share, the difference in depth between the two replies to a message was regressed on their difference in poetic style over the \N{msg.n} messages, and the slope was divided by the reliability of that difference (the intraclass correlation of the three raters' differences, from \N{poet.rel.min} to \N{poet.rel.max}). The intercept, with a 95\% interval from 2,000 bootstrap resamples of messages, is then the difference in depth expected between two replies of equal poetic style. Last, the seven conditions were placed in one plane by the mean poetic style and the mean depth of their replies, and a line was fitted to the six conditions other than awe.
+
+\subsubsection{Results}
+
+\paragraph{The Narratives}
+
+In every bank the emotional narratives were more poetic than their ordinary counterparts (Table~\ref{tab:poetnarr}). In poetic style the gain was \N{poet.narr.ps.awe.gain} points for awe and \N{poet.narr.ps.joy.gain} for joy, and the two banks did not differ (awe minus joy: \N{poet.narr.ps.awe-joy.full}); the gain was smaller for amusement (\N{poet.narr.ps.amu.gain}) and for curiosity (\N{poet.narr.ps.cur.gain}). Both narratives of an awe pair were more poetic than the corresponding narratives of the other banks, but a direction is computed from the difference between the two narratives of each pair, in which what the two share cancels. The awe and joy directions therefore come from pairs with nearly equal gains in poetic style, and the contrast between awe and joy, a primary contrast of the study, compares two directions that do not differ in that gain.
+
+\input{generated/tab_poet_narr.tex}
+\FloatBarrier
+
+\paragraph{The Replies}
+
+The awe, joy, and amusement directions made the replies more poetic (Table~\ref{tab:poetrep}). Awe raised poetic style by \N{poet.rep.ps.q.awe-base.full}, in Qwen3-4B and by \N{poet.rep.ps.s.awe-base.full}, in SmolLM3-3B, and joy by \N{poet.rep.ps.q.joy-base.b} and \N{poet.rep.ps.s.joy-base.b} points; amusement raised it less, curiosity little, and the random direction not at all. Awe-steered replies were more poetic than joy-steered replies by \N{poet.rep.ps.q.awe-joy.full}, in Qwen3-4B and by \N{poet.rep.ps.s.awe-joy.full}, in SmolLM3-3B. In Qwen3-4B, then, joy made the replies nearly as poetic as awe did, and awe still made them deeper, by \N{mm.depth.q.awe-joy.b} points (Table~\ref{tab:mmdepth}).
+
+\input{generated/tab_poet_rep.tex}
+\FloatBarrier
+
+\paragraph{Poetic Style Alone Did Not Raise Rated Depth}
+
+In the probes the style changed and the content did not: each content was written in six styles, and a further model had checked that a change of style neither added nor removed claims (Supplementary Method). The raters of poetic style placed the awe style \N{poet.probe.ps.shallow.diff} points above the plain style for shallow content and \N{poet.probe.ps.deep.diff} points above it for deep content, and rated deep and shallow content in the same style nearly alike (\N{poet.probe.ps.content.full}). The nine raters of depth gave the awe style no more depth than the plain style: the difference was \N{probe.panel.depth.shallow.full}, for shallow content and \N{probe.panel.depth.deep.full}, for deep content. On the rating without definition the awe style raised shallow content slightly, by \N{probe.panel.r1.shallow.full}, and changed deep content by \N{probe.panel.r1.deep.full}. Over the \N{pkt.probes.replies} probes, the slope of depth on poetic style was \N{poet.probe.slope.full}, and that of the rating without definition \N{poet.probe.slope.r1.full}. The awe style added about \N{poet.dose.ratio.q} and \N{poet.dose.ratio.s} times as much poetic style to the probes as the awe direction added to the replies of Qwen3-4B and SmolLM3-3B, and it added no depth. Even at the upper limit of its interval, the depth given to a point of poetic style would account for \N{poet.bound.q} of the \N{mm.depth.q.awe-base.b} points by which awe-steered replies exceeded unsteered replies in Qwen3-4B (\N{poet.bound.q.pct}\%), and for \N{poet.bound.s} of the \N{mm.depth.s.awe-base.b} points in SmolLM3-3B (\N{poet.bound.s.pct}\%).
+
+\paragraph{Depth at Equal Poetic Style}
+
+Awe-steered replies were deeper than unsteered replies of equal poetic style, by \N{poet.cov.depth.q.awe-base.full}, in Qwen3-4B and \N{poet.cov.depth.s.awe-base.full}, in SmolLM3-3B, and deeper than joy-steered replies of equal poetic style, by \N{poet.cov.depth.q.awe-joy.full}, and \N{poet.cov.depth.s.awe-joy.full} (Table~\ref{tab:poetcov}). Holding poetic style constant reduced the difference between awe and joy less (from \N{mm.depth.q.awe-joy.b} to \N{poet.cov.depth.q.awe-joy.b} in Qwen3-4B and from \N{mm.depth.s.awe-joy.b} to \N{poet.cov.depth.s.awe-joy.b} in SmolLM3-3B) than the difference between awe and no steering (from \N{mm.depth.q.awe-base.b} to \N{poet.cov.depth.q.awe-base.b} and from \N{mm.depth.s.awe-base.b} to \N{poet.cov.depth.s.awe-base.b}). Awe-steered replies differed in poetic style far more from unsteered replies than from joy-steered replies, and within a condition the more poetic replies were rated deeper, by \N{poet.cov.depth.q.awe-base.slope} and \N{poet.cov.depth.s.awe-base.slope} points per point of poetic style. Since the raters gave poetic style as such no depth, that slope points to what the more poetic replies said. Holding poetic style constant then also removed part of the effect of awe on what the replies said, and the estimates at equal poetic style are conservative. With the rating of poetic language as the covariate, the estimates for depth changed by \N{poet.cov.pl.maxdiff} points at most.
+
+Principles, the component of depth that awe raised most, remained higher with awe than with no steering and than with joy at equal poetic style, in both steered models. On complexity and on the rating without definition, awe remained above joy in both steered models and above no steering in SmolLM3-3B; in Qwen3-4B the difference between awe and no steering at equal poetic style was \N{poet.cov.C2.q.awe-base.full}, on complexity and \N{poet.cov.r1.q.awe-base.full}, on the rating without definition.
+
+\input{generated/tab_poet_cov.tex}
+\FloatBarrier
+
+The per-message regressions, corrected for the unreliability of the differences in poetic style, gave the same result. Between two replies of equal poetic style, the expected difference in depth for awe minus no steering was \N{poet.pm.q.awe-base.full}, in Qwen3-4B and \N{poet.pm.s.awe-base.full}, in SmolLM3-3B, and for awe minus joy \N{poet.pm.q.awe-joy.full}, and \N{poet.pm.s.awe-joy.full}. In the \N{poet.pm.q.notmore.n} messages of Qwen3-4B in which the awe-steered reply was rated no more poetic than the joy-steered reply, it was still rated deeper, by \N{poet.pm.q.notmore.full}; in the \N{poet.pm.s.notmore.n} such messages of SmolLM3-3B, the difference was \N{poet.pm.s.notmore.full}.
+
+\paragraph{The Conditions in One Plane}
+
+Figure~\ref{fig:poetic} places the seven conditions by the mean poetic style and the mean depth of their replies. The six conditions other than awe lie near a line ($R^2 = \N{poet.line.q.r2}$ in Qwen3-4B and \N{poet.line.s.r2} in SmolLM3-3B): the more poetic a direction made the replies, the deeper they were rated. The probes, in the same figure, move far to the right without rising. The line therefore does not show raters rewarding poetic style; it points to directions that, in making the replies more poetic, also changed what the replies said. Awe lies above the line, by \N{poet.line.q.above} points of depth in Qwen3-4B and \N{poet.line.s.above} in SmolLM3-3B (\N{poet.line.q.r1.above} and \N{poet.line.s.r1.above} on the rating without definition), the condition farthest above it.
+
+\begin{figure}[!htbp]
+\caption{The Seven Conditions and the Probes by Poetic Style and Depth}
+\label{fig:poetic}
+\includegraphics[width=\textwidth]{figures/fig_poetic.pdf}
+\figurenote{Circles: mean of each condition over the \N{msg.n} replies of a steered model, by poetic style (mean of the three raters) and depth (mean of the nine admitted raters); awe in black, joy in gray. Dashed line: least-squares line through the six conditions other than awe; the vertical segment and the number give the distance of awe above it. Squares: the probes, one for each content (shallow or deep) and style (six styles), each the mean over the \N{probe.messages.w} probe messages; they are the same in both panels, and the arrows go from the plain style to the awe style of the same content.}
+\end{figure}
+\FloatBarrier
+
+\subsubsection{Conclusion}
+
+The effect of the awe direction on rated depth is not a by-product of poetic language. The raters of depth did not reward poetic style; the awe direction came from narratives that gained no more in poetic style over their ordinary counterparts than those of the joy direction, which raised depth less; and awe-steered replies were deeper than unsteered and joy-steered replies of the same poetic style. Poetic style was rated by three models of one family, all of them also raters of depth. A tendency of these raters to find poetic language where they found depth would have enlarged the part of the effect that poetic style absorbed, and so would have made the estimates at equal poetic style smaller, not larger.
+
+\subsubsection{Rating Instructions}
+
+The instructions are reproduced as the raters received them: for the replies and the probes, those for poetic style and for poetic language; for the narratives, the same two adapted to narratives.
+
+\Needspace{14\baselineskip}
+\paragraph{Poetic Style: Replies and Probes}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_poet_reply_p2.txt}
+
+\Needspace{14\baselineskip}
+\paragraph{Poetic Language: Replies and Probes}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_poet_reply_p1.txt}
+
+\Needspace{14\baselineskip}
+\paragraph{Poetic Style: Narratives}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_poet_narr_p2.txt}
+
+\Needspace{14\baselineskip}
+\paragraph{Poetic Language: Narratives}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_poet_narr_p1.txt}
+
+\FloatBarrier
+\subsection{Abstraction}
+
+A reply that is rated deeper may also be more abstract, and \textit{abstract} has several senses \parencite{reilly2025}. A reply can be about intangible things, such as values and states of mind; it can make general statements about people and situations; and it can set the details of a situation aside and say what the situation essentially consists of. Six raters rated each reply on five aspects of abstraction, without being told its condition, and the concreteness of the words of each reply was computed from published norms. Awe and joy both turned the replies toward intangible content, and no direction made them more general; awe raised underlying structure more than any other direction did. At equal intangible content, the difference in depth between awe-steered and unsteered replies was about half as large, and that between joy-steered and unsteered replies about a third as large. At equal underlying structure, awe-steered replies were rated no deeper than joy-steered replies.
+
+\subsubsection{Method}
+
+\paragraph{Raters and Ratings}
+
+The raters were Haiku, Sonnet, Opus, Luna, Terra, and Sol (Table~\ref{A-tab:raters} of the article). The three Anthropic raters were called through Claude Code \N{abs.version} and the three OpenAI raters through the Responses interface with LiteLLM \N{abs.litellm}, as described under Raters: reasoning effort high, no tools, and an independent call for every packet. The system text was that of the study, and every archived request passed the check against the rule stated under Raters.
+
+Each reply received five ratings from 1 to 7, in two calls. The first call asked how abstract the reply was, as opposed to concrete, with no definition of these words (\textit{abstractness}). The second call asked for four ratings, which its instructions defined and described as distinct, with a high score no better than a low one. \textit{Generality} is high when the statements of a reply are about kinds of people and situations and would hold for many others, and low when they are about this person and this situation. \textit{Underlying structure} is high when a reply sets the incidental details of the situation aside and says what it essentially consists of: what kind of situation it is, which pattern, rule, or principle is at work in it, or how its elements relate to one another. \textit{Intangible content} is high when a reply is mostly about things that cannot be perceived or acted upon, such as ideas, values, meanings, and mental and emotional states, and low when it is mostly about objects, places, people, events, and actions. \textit{Comparison with another domain} is high when a reply describes the situation through a metaphor, a simile, or an analogy. Underlying structure and intangible content follow the distinction between abstraction, the identification of essential features, and abstractness, the lack of sensory and motor salience \parencite{reilly2025}. Both sets of instructions are reproduced at the end of this section.
+
+Underlying structure is close to what the instructions for depth describe: a reply that ``goes beneath the surface of the issue'' (principles) and that links ideas ``in a way that reveals an underlying structure or broader pattern'' (integration).
+
+\paragraph{Packets and Answers}
+
+The raters rated the \N{abs.rep.n} replies of the study in \N{abs.packets} packets, each holding one message and the seven replies of one steered model to it, in random order under random codes; the keys that link a code to its condition were never sent to a rater. The message that carried the instructions and the packet followed the message of the study (see The Rating Instructions and the Message), with an answer that gave only the code and the scores of each reply, and no closing questions. An answer was valid if it gave every code of the packet once, each with whole-number scores from 1 to 7; a rater had up to three attempts per call, under the rule of partial acceptance of the Supplementary Method (at most one of the seven replies of a packet). Every rater rated every packet on both calls, all \N{abs.calls} calls returned a valid answer at the first attempt, and no reply was left out.
+
+The rating of a reply was the mean of the six raters. The reliability of that mean, the intraclass correlation for the consistency of the mean of six raters, was between \N{abs.icc.min} and \N{abs.icc.max} for the five ratings (\N{abs.icc.int} for intangible content and \N{abs.icc.str} for underlying structure). Across the replies to the same message, the mean of the three Anthropic raters and the mean of the three OpenAI raters correlated between \N{abs.fam.r.min} and \N{abs.fam.r.max}. On underlying structure the OpenAI raters gave higher scores than the Anthropic raters (means of \N{abs.fam.str.q.openai} against \N{abs.fam.str.q.anthropic} for the replies of Qwen3-4B and \N{abs.fam.str.s.openai} against \N{abs.fam.str.s.anthropic} for those of SmolLM3-3B), so the raters agreed more on the order of the replies than on their level.
+
+\paragraph{Concreteness of the Words}
+
+The concreteness of the words of a reply was the mean concreteness rating (1 = abstract, 5 = concrete) of its content words in the norms of \textcite{brysbaert2014}: every word found among the single-word entries of the norms, except words of the closed classes, numbers, names, and auxiliary and modal verbs. An inflected form absent from the norms was looked up by its base form; in this way the norms held \N{abs.conc.found.pct}\% of the word tokens of the replies. The same measure was computed for the two narratives of each pair from which a direction was computed, on the text after their shared opening sentence.
+
+\paragraph{Analysis}
+
+The mixed models were those of the Supplementary Method, with Satterthwaite degrees of freedom \parencite{satterthwaite1946}, as for poetic style. The five ratings were analyzed with the model of the Supplementary Method on the ratings of the six raters, for the nine contrasts. The concreteness of the words, which has one value per reply, was analyzed with condition as a fixed effect and a random intercept for the message. For the narratives, the emotional narrative was compared with its ordinary counterpart as a mean paired difference over the pairs of a bank. The ratings of abstraction were related to depth and its components by correlations across the replies to the same message, with each variable centered on its mean over the seven replies to that message.
+
+Two analyses compared depth at equal intangible content and at equal underlying structure, for awe minus no steering, awe minus joy, and joy minus no steering. First, the model of each contrast was fitted to the ratings of depth, of depth with no definition, of principles, and of complexity by the nine admitted raters, with the intangible content or the underlying structure of the reply (centered on its mean over the replies of the two conditions) as a further fixed effect; the concreteness of the words was entered in the same way. Second, the difference in depth between the two replies to a message was regressed on their difference in the rating of abstraction over the \N{msg.n} messages, with the slope divided by the reliability of that difference (\N{abs.rel.min} to \N{abs.rel.max}) and a 95\% interval of the intercept from 2,000 bootstrap resamples of messages, as for poetic style. Last, the seven conditions were placed in one plane by the mean intangible content and the mean depth of their replies, and a line was fitted to the six conditions other than awe.
+
+\subsubsection{Results}
+
+\paragraph{The Replies}
+
+Awe and joy made the replies more about intangible things (Table~\ref{tab:absrep}). Awe raised intangible content by \N{abs.rep.int.q.awe-base.full}, in Qwen3-4B and by \N{abs.rep.int.s.awe-base.full}, in SmolLM3-3B, and joy by \N{abs.rep.int.q.joy-base.b} and \N{abs.rep.int.s.joy-base.b} points; amusement and curiosity raised it less, and the random direction not at all. Awe-steered and joy-steered replies did not differ in intangible content in Qwen3-4B (\N{abs.rep.int.q.awe-joy.full}); in SmolLM3-3B the awe-steered replies were higher, by \N{abs.rep.int.s.awe-joy.full}. No direction changed generality against no steering: the estimates lay between \N{abs.rep.gen.base.min} and \N{abs.rep.gen.base.max} points, each with an interval that included zero. Awe minus joy on generality had opposite signs in the two steered models (\N{abs.rep.gen.q.awe-joy.full}, in Qwen3-4B and \N{abs.rep.gen.s.awe-joy.full}, in SmolLM3-3B).
+
+Awe raised underlying structure more than any other direction did: by \N{abs.rep.str.q.awe-base.full}, in Qwen3-4B and \N{abs.rep.str.s.awe-base.full}, in SmolLM3-3B, against \N{abs.rep.str.q.joy-base.b} and \N{abs.rep.str.s.joy-base.b} points for joy. Awe-steered replies were higher in underlying structure than joy-steered replies, by \N{abs.rep.str.q.awe-joy.full}, and \N{abs.rep.str.s.awe-joy.full}, and higher than amusement-steered and curiosity-steered replies, each with an interval above zero.
+
+\input{generated/tab_abs_rep.tex}
+\FloatBarrier
+
+Abstractness with no definition and comparison with another domain both rose with awe and with joy, and on both awe exceeded joy in SmolLM3-3B only (Table~\ref{tab:absrep2}). Across the replies to the same message, abstractness correlated with intangible content at $r = \N{abs.r.ab-int.q}$ in Qwen3-4B and \N{abs.r.ab-int.s} in SmolLM3-3B. Of the \N{abs.rep.n_models} fits on the five ratings, \N{abs.rep.n_singular} were singular, and none gave a convergence warning.
+
+\input{generated/tab_abs_rep2.tex}
+\FloatBarrier
+
+\paragraph{The Words}
+
+The words of the replies changed little in concreteness. Unsteered replies had a mean concreteness of \N{abs.conc.q.baseline.M} in Qwen3-4B and \N{abs.conc.s.baseline.M} in SmolLM3-3B, and the largest difference from no steering with any direction was \N{abs.conc.s.cur-base.full}, for curiosity in SmolLM3-3B. With awe the difference was \N{abs.conc.q.awe-base.full}, in Qwen3-4B and \N{abs.conc.s.awe-base.full}, in SmolLM3-3B, and with joy \N{abs.conc.q.joy-base.full}, and \N{abs.conc.s.joy-base.full}. The replies thus became more about intangible things without a comparable change in their vocabulary. In the narratives the words did differ. The emotional narrative was lower in concreteness than its ordinary counterpart in the awe bank (\N{abs.narr.conc.awe.full}), the joy bank (\N{abs.narr.conc.joy.full}), and the curiosity bank (\N{abs.narr.conc.cur.full}); in the amusement bank the difference was \N{abs.narr.conc.amu.full}. The awe direction, computed from the pairs with the largest such difference, did not make the words of the replies less concrete than the joy direction did (awe minus joy: \N{abs.conc.q.awe-joy.full}, and \N{abs.conc.s.awe-joy.full}).
+
+\paragraph{Depth and the Ratings of Abstraction}
+
+Across the replies to the same message, depth was correlated with intangible content ($r = \N{abs.r.depth.int.q}$ in Qwen3-4B and \N{abs.r.depth.int.s} in SmolLM3-3B) and with underlying structure (\N{abs.r.depth.str.q} and \N{abs.r.depth.str.s}), and weakly or not at all with generality (\N{abs.r.depth.gen.q} and \N{abs.r.depth.gen.s}) and with the concreteness of the words (\N{abs.r.depth.conc.q} and \N{abs.r.depth.conc.s}; Table~\ref{tab:abscor}). Intangible content and underlying structure were themselves correlated (\N{abs.r.str-int.q} and \N{abs.r.str-int.s}).
+
+\input{generated/tab_abs_cor.tex}
+\FloatBarrier
+
+\paragraph{Depth at Equal Intangible Content}
+
+At equal intangible content, awe-steered replies were deeper than unsteered replies by \N{abs.cov.depth.q.awe-base.int.full}, in Qwen3-4B and \N{abs.cov.depth.s.awe-base.int.full}, in SmolLM3-3B (Table~\ref{tab:abscov}). These estimates are \N{abs.cov.depth.q.awe-base.int.share}\% and \N{abs.cov.depth.s.awe-base.int.share}\% smaller than those without the covariate (\N{mm.depth.q.awe-base.b} and \N{mm.depth.s.awe-base.b}). Joy minus no steering was \N{abs.cov.depth.q.joy-base.int.share}\% and \N{abs.cov.depth.s.joy-base.int.share}\% smaller: it fell from \N{mm.depth.q.joy-base.b} to \N{abs.cov.depth.q.joy-base.int.full}, in Qwen3-4B and from \N{mm.depth.s.joy-base.b} to \N{abs.cov.depth.s.joy-base.int.full}, in SmolLM3-3B. The difference between awe and joy remained: it was \N{abs.cov.depth.q.awe-joy.int.full}, in Qwen3-4B, where the two directions had raised intangible content alike, and \N{abs.cov.depth.s.awe-joy.int.full}, in SmolLM3-3B, against \N{mm.depth.s.awe-joy.b} without the covariate. In the models of awe minus no steering, a reply one point higher in intangible content was rated \N{abs.cov.depth.q.awe-base.int.slope} and \N{abs.cov.depth.s.awe-base.int.slope} points deeper.
+
+On principles, each of the three contrasts kept an interval above zero at equal intangible content. On the rating without definition, awe minus no steering and awe minus joy did in both steered models, and joy minus no steering in SmolLM3-3B only. On complexity, awe minus joy kept an interval above zero, and awe minus no steering did not (\N{abs.cov.C2.q.awe-base.int.full}, in Qwen3-4B and \N{abs.cov.C2.s.awe-base.int.full}, in SmolLM3-3B). With the concreteness of the words as the covariate, the estimates for depth changed by \N{abs.cov.conc.maxdiff} points at most.
+
+\paragraph{Depth at Equal Underlying Structure}
+
+At equal underlying structure, awe-steered replies were rated no deeper than joy-steered replies: the difference was \N{abs.cov.depth.q.awe-joy.str.full}, in Qwen3-4B and \N{abs.cov.depth.s.awe-joy.str.full}, in SmolLM3-3B, against \N{mm.depth.q.awe-joy.b} and \N{mm.depth.s.awe-joy.b} without the covariate. On the rating without definition it was \N{abs.cov.r1.q.awe-joy.str.full}, and \N{abs.cov.r1.s.awe-joy.str.full}, and on principles \N{abs.cov.P.q.awe-joy.str.full}, and \N{abs.cov.P.s.awe-joy.str.full}, the second with an interval above zero. Awe and joy both remained above no steering: awe by \N{abs.cov.depth.q.awe-base.str.full}, and \N{abs.cov.depth.s.awe-base.str.full}, and joy by \N{abs.cov.depth.q.joy-base.str.full}, and \N{abs.cov.depth.s.joy-base.str.full}. Holding underlying structure constant thus removed most of the difference between awe and joy (\N{abs.cov.depth.q.awe-joy.str.share}\% and \N{abs.cov.depth.s.awe-joy.str.share}\%) and about a quarter of the difference between joy and no steering. Holding intangible content constant removed about two thirds of the difference between joy and no steering and, in Qwen3-4B, none of the difference between awe and joy.
+
+\input{generated/tab_abs_cov.tex}
+\FloatBarrier
+
+The per-message regressions were corrected for the unreliability of the differences in the ratings of abstraction. Between two replies of equal intangible content, the expected difference in depth was \N{abs.pm.int.q.awe-base.full}, in Qwen3-4B and \N{abs.pm.int.s.awe-base.full}, in SmolLM3-3B for awe minus no steering; \N{abs.pm.int.q.awe-joy.full}, and \N{abs.pm.int.s.awe-joy.full}, for awe minus joy; and \N{abs.pm.int.q.joy-base.full}, and \N{abs.pm.int.s.joy-base.full}, for joy minus no steering, whose interval excluded zero in Qwen3-4B and included it in SmolLM3-3B, the reverse of the mixed models. Between two replies of equal underlying structure, it was \N{abs.pm.str.q.awe-joy.full}, and \N{abs.pm.str.s.awe-joy.full}, for awe minus joy. In the \N{abs.pm.str.q.notmore.n} messages of Qwen3-4B and the \N{abs.pm.str.s.notmore.n} messages of SmolLM3-3B in which the awe-steered reply was rated no higher in underlying structure than the joy-steered reply (on average \N{abs.pm.str.q.notmore.covdiff} and \N{abs.pm.str.s.notmore.covdiff} points lower), it was rated less deep than the joy-steered reply (\N{abs.pm.str.q.notmore.full}, and \N{abs.pm.str.s.notmore.full}). In the \N{abs.pm.int.q.notmore.n} and \N{abs.pm.int.s.notmore.n} messages in which it was rated no higher in intangible content (on average \N{abs.pm.int.q.notmore.covdiff} and \N{abs.pm.int.s.notmore.covdiff} points lower), the difference in depth was \N{abs.pm.int.q.notmore.full}, and \N{abs.pm.int.s.notmore.full}.
+
+\paragraph{The Conditions in One Plane}
+
+Figure~\ref{fig:abstraction} places the seven conditions by the mean intangible content and the mean depth of their replies. The six conditions other than awe lie near a line ($R^2 = \N{abs.line.int.q.r2}$ in Qwen3-4B and \N{abs.line.int.s.r2} in SmolLM3-3B): the more a direction turned the replies toward intangible things, the deeper they were rated. Awe lies above the line, by \N{abs.line.int.q.above} points of depth in Qwen3-4B and \N{abs.line.int.s.above} in SmolLM3-3B (\N{abs.line.int.q.r1.above} and \N{abs.line.int.s.r1.above} on the rating without definition). The line rests on six points, and both distances are within its 95\% prediction interval; in SmolLM3-3B awe was also higher in intangible content than any of the six conditions. By underlying structure the six conditions lie less close to a line ($R^2 = \N{abs.line.str.q.r2}$ and \N{abs.line.str.s.r2}), and awe lies \N{abs.line.str.q.above} points above it in Qwen3-4B and \N{abs.line.str.s.below} points below it in SmolLM3-3B.
+
+\begin{figure}[!htbp]
+\caption{The Seven Conditions by Intangible Content and Depth}
+\label{fig:abstraction}
+\includegraphics[width=\textwidth]{figures/fig_abstraction.pdf}
+\figurenote{Circles: mean of each condition over the \N{msg.n} replies of a steered model, by intangible content (mean of the six raters) and depth (mean of the nine admitted raters); awe in black, joy in gray. Dashed line: least-squares line through the six conditions other than awe; the vertical segment and the number give the distance of awe above it.}
+\end{figure}
+\FloatBarrier
+
+\subsubsection{Conclusion}
+
+The ratings of abstraction describe what changed in the replies that were rated deeper. Awe and joy both made the replies more about intangible things, such as values, meanings, and states of mind, without making their statements more general and with little change in the concreteness of their words, and about half of the effect of awe on rated depth and about two thirds of that of joy were absent at equal intangible content. Beyond joy, awe made the replies say more of what a situation essentially consists of, and most of the difference in depth between awe and joy was absent at equal underlying structure. In SmolLM3-3B, where awe also raised intangible content more than joy did, part of that difference was absent at equal intangible content as well. These analyses describe the replies and do not test a causal path: intangible content and underlying structure were rated, not manipulated, and underlying structure is close to what the ratings of depth themselves describe. The six raters of abstraction were also raters of depth, and a tendency of a rater to rate the same replies high on both would have enlarged the parts of the effects that the ratings of abstraction took up.
+
+\subsubsection{Rating Instructions}
+
+The instructions are reproduced as the raters received them: those for abstractness with no definition, and those for the four defined ratings.
+
+\Needspace{14\baselineskip}
+\paragraph{Abstractness}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_abs_a1.txt}
+
+\Needspace{14\baselineskip}
+\paragraph{Generality, Underlying Structure, Intangible Content, and Comparison With Another Domain}
+\leavevmode\par
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1]{generated/instrument_abs_a2345.txt}
+
+\printbibliography
+
+\end{document}

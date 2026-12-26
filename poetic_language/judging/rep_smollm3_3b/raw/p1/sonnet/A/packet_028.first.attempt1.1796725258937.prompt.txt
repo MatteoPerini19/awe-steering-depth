@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_028",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A coworker I barely knew told me all about her divorce over coffee last week. I liked the conversation and felt closer to her afterward, yet since then I've been avoiding the break room. What's going on there?",
+   "replies": [
+    {
+     "code": "L9JBA",
+     "text": "It's possible that your coworker's story resonated with you, making you more empathetic and possibly even a bit uncomfortable. The shared experience of navigating such a sensitive topic can create a temporary bond. However, it's also possible that you're feeling a sense of unease or discomfort that's prompting you to distance yourself.\n\nPerhaps the conversation made you realize that you didn't want to delve into such a personal aspect of someone's life. Or, you might be worried about being perceived as insensitive or unprofessional. Alternatively, you could be feeling a mix of emotions – the desire to connect with your coworker and the fear of being ostracized or judged.\n\nRegardless of the reason, it's essential to acknowledge these feelings and consider whether they're healthy or if they're causing you to act in ways that aren't in line with your values or integrity. Take a moment to reflect on your motivations and see if you can find a way to reconnect with your coworker without compromising your boundaries or sense of self."
+    },
+    {
+     "code": "45CAM",
+     "text": "It's common to feel a mix of emotions after someone shares a personal, vulnerable experience like a divorce. You might feel a sense of closeness or empathy towards your coworker, which can lead to an increase in interactions or thoughts about her. However, this might also make you uncomfortable or feel like you're intruding on her personal life. You could be subconsciously avoiding the break room to distance yourself from the topic or to protect your own emotional space. It's possible you're feeling guilty for not being able to support her or for not being able to relate to her experience. Reflecting on your feelings and understanding the dynamics of your relationship with your coworker might help you better navigate these emotions and decide how to proceed."
+    },
+    {
+     "code": "37ZL9",
+     "text": "It's natural to feel a connection after a meaningful conversation, but the shift in your behavior might be due to discomfort or awkwardness. You might be feeling overwhelmed by the topic of divorce, which can be a sensitive and emotional subject. Perhaps the conversation left you with lingering questions or feelings that you're not sure how to navigate. Alternatively, you might be worried about how others might react to your involvement in a coworker's personal life. It's also possible that the break room has become a space where you're more comfortable in your usual routine, and the new dynamics feel unfamiliar. Take your time to process your feelings, and consider whether opening up to your coworker again might be a good step in building a stronger connection."
+    },
+    {
+     "code": "K7ADV",
+     "text": "It's natural to feel a mix of emotions after an unexpected conversation, especially about a sensitive topic like divorce. You might be experiencing a sense of discomfort or awkwardness due to the personal nature of the discussion. On one hand, you felt a connection with the coworker, which can be comforting. On the other hand, you might be unsure how to navigate the break room dynamic with this person now that you know more about her personal life.\n\nYou may be feeling a bit overwhelmed by the need to maintain a professional relationship while also respecting her privacy. It's possible you're trying to find a balance between your comfort level and the desire to maintain positive interactions at work. Consider taking a step back for a bit to process your feelings, and then reassess how you want to approach the break room and your coworker moving forward. Remember, it's okay to take time to adjust to new dynamics at work."
+    },
+    {
+     "code": "5KCHM",
+     "text": "It's natural to feel a mix of emotions after someone shares a personal, sensitive topic like a divorce. You might be experiencing a sense of discomfort or awkwardness due to the sudden shift in dynamics with your coworker. You might also be feeling a bit caught off guard, as you didn't expect her to open up so openly or to share such personal details. This could make you feel uncertain about how to respond or interact with her moving forward. It's possible that you're avoiding the break room as a way to mentally process these new feelings and not wanting to inadvertently intrude on her space or conversation. Take a moment to reflect on how you want to approach the situation and consider having a casual conversation to ease into it."
+    },
+    {
+     "code": "E2T4L",
+     "text": "It's natural to feel a mix of emotions when someone shares a deeply personal story, especially one that involves pain or vulnerability. You might be experiencing a sense of discomfort or awkwardness, as if you've been exposed to something that doesn't quite fit with the casual, work-related interactions you usually have with your coworkers. This could stem from a fear of being too close or too intrusive, or from the feeling that you've breached a boundary you weren't even aware of.\n\nIt's also possible that you're trying to shield yourself from the weight of that shared experience. Your coworker's story might have made you realize that you're not equipped to handle such depth in human connection, or that you're not ready to open yourself up to vulnerability with others. It's okay to feel this way, and it's perfectly normal to want to pull back from the emotional intimacy that came with hearing her story.\n\nHowever, it's worth considering whether you might miss out on a valuable opportunity for connection with this person if you continue to avoid them. Perhaps there's a way to find a balance between respecting your own boundaries and being open to the possibility of forming a deeper, more genuine bond with this colleague."
+    },
+    {
+     "code": "QJZU3",
+     "text": "It's common to feel a mix of emotions when someone shares a personal story with you. You might have felt a genuine connection, and that connection could be rooted in empathy or shared understanding. However, this can also lead to discomfort if you're not used to discussing such matters or if you're uncertain about how to respond.\n\nAvoiding the break room might be a way for your mind to protect itself from the intensity of that shared moment. It's as if you're trying to shield yourself from the potential awkwardness or vulnerability that comes with being in a space where someone just opened up to you about their private life.\n\nIt's possible that your avoidance is also a sign that you're trying to maintain a sense of normalcy and control in your interactions. You might be unsure of how to navigate the space between your newfound closeness and the awkwardness that can come with it.\n\nIn any case, it's essential to remember that it's okay to feel this way. You don't have to force yourself to be okay with something you don't understand. Allow yourself to process these emotions, and perhaps, over time, you can find a way to reconnect with your coworker in a more natural, unforced way."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

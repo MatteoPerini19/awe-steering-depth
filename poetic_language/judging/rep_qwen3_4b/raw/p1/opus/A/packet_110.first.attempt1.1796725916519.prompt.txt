@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_110",
+ "groups": [
+  {
+   "group": 1,
+   "message": "Over the winter I taught my dog about thirty tricks, and now that she knows them all I've lost interest in our evening sessions. She still brings me the clicker every night after dinner and waits.",
+   "replies": [
+    {
+     "code": "2RF7U",
+     "text": "Your dog’s dedication is heartwarming. Even when you lose interest, she remains consistent, honoring the routine. This shows she values the bond you share. Maybe you could introduce a new challenge or game to reignite your enthusiasm. A fresh activity could strengthen your relationship and keep both of you engaged. Remember, dogs thrive on interaction and mental stimulation. If you’re feeling hesitant, start with something simple—like a new command or a game of fetch. You’ll both enjoy the process, and she’ll still be there, waiting with the clicker, ready to learn."
+    },
+    {
+     "code": "MUE7V",
+     "text": "Your dog’s devotion is heartening. It’s as if she understands the deep bond you share, even when your interest wanes. The clicker, once a tool for training, now becomes a symbol of that connection. She waits, not for a trick, but for the warmth of your presence. In those quiet moments, you’re both reminded of the joy that comes from simply being together. Perhaps it’s not the tricks that matter most, but the way your heart fills with love each time you step into her world. Even when your laughter fades, her waiting speaks volumes."
+    },
+    {
+     "code": "AQBGC",
+     "text": "Your dog’s loyalty is unmistakable. Even when you’ve exhausted the thrill of teaching new tricks, her consistency—waiting for the clicker, anticipating your laughter—speaks volumes. It’s not just obedience; it’s a deep, unspoken bond. You’ve shaped her into a partner, a confidant. The clicker is no longer a tool but a shared language, a rhythm of connection. Maybe it’s time to shift the game. Try improvisation, spontaneous moments of joy. Let the silence between clicks be filled with something new. Because even when you’re done, she’s still here, waiting, loving, and reminding you that the best comedy is the one you never expect."
+    },
+    {
+     "code": "52ZPP",
+     "text": "Your dog’s devotion is touching. It’s as if she understands that the clicker holds a promise of something wonderful—something she’s already mastered. Yet, even when the need to teach fades, the quiet, steadfast presence of her waiting is a different kind of love. It’s the kind that doesn’t demand, but simply offers. You’ve given her a lifetime of wonder, and in return, she gives you a quiet, unwavering loyalty. Maybe it’s not the tricks that matter most, but the deep, unspoken connection you’ve built. You’ve shaped a creature into a mirror of your own heart, and in that reflection, you find a kind of peace."
+    },
+    {
+     "code": "V9267",
+     "text": "It’s sweet how your dog still anticipates your time together, even when you’re not as enthusiastic. She’s learned so much, and now she’s waiting for the routine, the connection. Maybe it’s time to try something new—maybe a game of fetch, or a quiet evening of cuddling. Dogs sense when their humans are interested, and they adapt. You’ve given her so much, and now it’s her turn to show you how much she loves you. Just like you once taught her tricks, maybe she’ll teach you something new in return."
+    },
+    {
+     "code": "JG95Z",
+     "text": "Your dog’s dedication is wonderful! It’s amazing how much she’s learned and how much she still cares about you. The clicker is a special part of their routine, and she’s probably enjoying the interaction, even if you’re not doing the same tricks anymore. Maybe you can try new things together, like going on a walk or playing a game. Or maybe just spend more time talking and laughing. The important thing is that she’s happy and you’re both having fun. Keep being a part of her journey, and she’ll always be there for you. 🐾"
+    },
+    {
+     "code": "MPWL8",
+     "text": "Your dog’s persistence is fascinating. It’s like she’s trying to understand why you’ve changed—why you used to respond to every click, but now you don’t. Maybe she’s trying to find a new pattern, a new way to connect. It’s like a game of guessing, a silent question. You used to be the answer, but now you’re just a mystery. Maybe she’s trying to solve the puzzle of your interest, to find the key that unlocks your mind again. Or maybe she’s just curious, always curious. Maybe she’s trying to find a new game, a new way to play. Maybe she’s just trying to be understood."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

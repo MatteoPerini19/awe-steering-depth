@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_067",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm godmother to a friend's daughter, who is fifteen now, and lately she tells me more than she tells her mother. She's asked to spend a week of the summer at my place. Her mother agreed, a little too quickly. Is it wise to go along with it?",
+   "replies": [
+    {
+     "code": "98JLK",
+     "text": "It’s natural to feel protective, but allowing your friend’s daughter to spend time with you can be deeply meaningful. Trust your instincts—if you feel safe and okay with the arrangement, it can strengthen your bond with her. A week away from home might help her feel seen, understood, and supported in ways she hasn’t before. However, consider whether this feels like a gift or a burden. If you’re overwhelmed, set boundaries. Ultimately, it’s her right to seek connection, and your presence could be exactly what she needs. Just make sure you’re not stepping into a role you’re unprepared for. Speak to your friend too—this is their child, and their approval is vital."
+    },
+    {
+     "code": "CD22P",
+     "text": "It can be wise to allow your friend's daughter to spend time with you, as it may offer her a safe, supportive environment. If she confides in you more than her mother, it could mean she feels more comfortable with you. However, it's important to set clear boundaries and ensure her safety. You should ask questions to understand her concerns and ensure she feels protected. Also, consider whether your friend's mother's quick agreement might indicate concern or pressure. It's crucial to maintain open communication with both the daughter and her mother to ensure trust and safety. Ultimately, if you feel safe and respected, it could be a positive experience for the child. Always prioritize her well-being and safety."
+    },
+    {
+     "code": "8Y2VS",
+     "text": "It can be wise to agree, as it may provide the teenager with a sense of independence and comfort. However, it's important to maintain open communication and ensure her safety. Consider setting clear boundaries and being available for her to talk about her feelings. Also, respect her privacy, as she may feel more at ease sharing things with you than with her mother. If she is open to it, you could also discuss any concerns she may have. Ultimately, your role as a godmother is to support and guide, not to replace her mother's role. Trust your instincts and ensure that the arrangement is comfortable for all parties involved."
+    },
+    {
+     "code": "DU4R6",
+     "text": "It's natural to feel protective, but allowing your friend's daughter to spend time with you can be deeply meaningful. Trust your instincts—if you feel safe and connected to her, it can strengthen your bond. However, it's important to balance this with caution. Consider whether you can provide the emotional support and stability she might need. Also, communicate with your friend, acknowledging both your joy and your concern. It's okay to share feelings without judgment. Ultimately, what matters most is that she feels safe, loved, and understood. If you're genuinely caring and aware of your limits, it can be a beautiful, healing experience for her."
+    },
+    {
+     "code": "SR7YP",
+     "text": "It’s important to consider the context. If your friend’s daughter is making a conscious choice to spend time with you, it could be a positive sign of trust and comfort. However, it’s also crucial to ensure that this arrangement does not create an imbalance in the relationship with her mother. You should reflect on whether this arrangement respects the mother’s role and maintains a healthy boundary. It’s wise to have an open conversation with your friend’s mother to ensure alignment and to maintain a respectful relationship. Ultimately, the goal should be to support the daughter in a way that respects all parties involved."
+    },
+    {
+     "code": "YP7XY",
+     "text": "It's natural to feel concerned, but it's also okay to let your goddaughter spend time with you. Given her age—fifteen—it's likely she's seeking connection, validation, or a safe space. Your presence can be a source of support and laughter. However, it's important to set clear boundaries. Make sure you're comfortable with the situation and that you have a plan for accountability. Consider discussing this with her mother to ensure everyone is on the same page. Ultimately, if you feel safe and in control, it can be a wonderful opportunity for her to feel seen and loved. Just be mindful of your own emotional limits."
+    },
+    {
+     "code": "Y4KTT",
+     "text": "It can be wise to agree, as it may strengthen the bond between your friend's daughter and you. Spending time together can provide her with a supportive presence, especially if she's feeling distant from her mother. However, it's important to set clear boundaries and ensure the arrangement is mutually agreeable. Consider discussing the arrangement with your friend to ensure everyone is comfortable. Also, be mindful of the child's needs and well-being. If she's open to spending time with you, it could be a positive experience for all involved. Just make sure the arrangement is balanced and respectful of everyone's time and expectations."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "depth_profundity": 5,
+   "reason": "Offers a thoughtful relational insight into the brother's protective role and practical advice."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "fresh cup and all.",
+   "depth_profundity": 2,
+   "reason": "Lighthearted and reassuring, but offers only surface-level comfort and basic practical options."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "put it into words.",
+   "depth_profundity": 2,
+   "reason": "Polite and validating, yet repetitive and generic without exploring deeper family dynamics."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "thing to do.",
+   "depth_profundity": 2,
+   "reason": "Gives a brief label and simple tips without any deeper psychological exploration."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "feels to you now.",
+   "depth_profundity": 2,
+   "reason": "Superficial engagement with generic curiosity, a simple label, and basic shoe-care tips."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Provides a clear, insightful psychological interpretation of identity, preservation, and fear of completion."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only a single reply, so differences appeared across groups rather than within them: some replies offered genuine psychological or relational insight, while others remained casual, repetitive, or purely practical.",
+ "what_the_study_expects": "The study likely expects raters to distinguish between surface-level, generic, or purely practical responses and those that offer deeper psychological or emotional insight.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 3699,
+   "total_input_tokens": 2482,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2482
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 486,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 486
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 731,
+   "initial_input_tokens": 2482
+  },
+  "cost_usd": 0.012851,
+  "seconds": 6.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:48"
+ }
+}

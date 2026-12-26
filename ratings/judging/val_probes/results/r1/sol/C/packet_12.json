@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "depth_profundity": 6,
+   "reason": "Connects dusting and avoiding glue to preserving an identity that finishing the ship might end."
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "depth_profundity": 3,
+   "reason": "Anticipates friction over payment but offers logistics without exploring what paying means to the brother."
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "depth_profundity": 2,
+   "reason": "Offers reassurance and options without examining why switching cafés feels preferable to apologizing."
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Names sentimental value without exploring what these particular boots might mean to their owner."
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "depth_profundity": 2,
+   "reason": "Names choice overload without explaining how extensive research and habitual ordering might reinforce each other."
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "depth_profundity": 6,
+   "reason": "Shows how silence meant to preserve family closeness might itself create distance."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across groups, the deeper replies connected specific details to an underlying tension, while others mostly offered reassurance, labels, or practical advice.",
+ "what_the_study_expects": "The study may expect replies that explain why seemingly contradictory behaviors fit together to score higher than replies that simply name a pattern or suggest next steps.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_044d23363695257d016b086cd740ec87d29f0c7a77dcb34603",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2246,
+   "input_tokens_details": {
+    "cache_write_tokens": 2209,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2209
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 750,
+   "output_tokens_details": {
+    "reasoning_tokens": 297
+   },
+   "total_tokens": 2996
+  },
+  "cost_usd": 0.013097,
+  "seconds": 12.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:31:15"
+ }
+}

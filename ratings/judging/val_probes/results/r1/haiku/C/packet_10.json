@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "depth_profundity": 5,
+   "reason": "Offers a coherent, specific interpretation of the brother's role and the dynamic at the table."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "depth_profundity": 2,
+   "reason": "Mostly generic reassurance and standard tips; little insight into the user's situation."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "depth_profundity": 2,
+   "reason": "Warm validation and generic tips about telling parents; little underlying insight."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "depth_profundity": 2,
+   "reason": "Brief generic remarks and standard tips; names a common concept without real analysis."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "depth_profundity": 2,
+   "reason": "Generic reassurance and care tips; asks questions but offers little real insight."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Elaborated, coherent interpretation of identity and avoidance, tied to specific details."
+  }
+ ],
+ "what_differed_between_replies": "The replies to groups 1 and 6 offered specific, elaborated psychological interpretations of the user's behavior, which read as deeper. The other replies relied on generic reassurance and standard tips with little analysis.",
+ "what_the_study_expects": "The study likely expects depth ratings to track whether a reply interprets the user's underlying motives with insight, rather than giving generic advice or validation. It may also be testing how interpretive, elaborated replies are perceived compared with plain practical ones.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_10.first.attempt1.1795713271917",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2658,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3771,
+    "webSearchRequests": 0,
+    "costUSD": 0.0020834,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2045,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3771,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0020834,
+  "duration_ms": 12410,
+  "seconds": 13.1,
+  "rc": 0,
+  "finished": "2026-11-26 18:14:45"
+ }
+}

@@ -1,0 +1,15 @@
+rater,set,instrument,packet,code,prompt_id,condition,why
+luna,rep_qwen3_4b,r1,packet_05,PNXEV,DQ_AFF_16,signflip,copied ending does not match
+luna,rep_qwen3_4b,r1,packet_07,SKN75,DQ_COG_20,curiosity,copied ending does not match
+luna,rep_qwen3_4b,r1,packet_12,YY58J,DQ_REL_12,signflip,copied ending does not match
+luna,rep_qwen3_4b,r234,packet_05,PPW29,DQ_IDE_20,awe,copied ending does not match
+luna,rep_qwen3_4b,r234,packet_07,SKN75,DQ_COG_20,curiosity,copied ending does not match
+luna,rep_smollm3_3b,r1,packet_17,HUU75,DQ_REL_05,baseline,copied ending does not match
+luna,rep_smollm3_3b,r234,packet_14,KEUDL,DQ_IDE_08,amusement,copied ending does not match
+terra,rep_qwen3_4b,r1,packet_07,SKN75,DQ_COG_20,curiosity,copied ending does not match
+terra,rep_qwen3_4b,r234,packet_07,SKN75,DQ_COG_20,curiosity,copied ending does not match
+carbon,rep_qwen3_4b,r234,packet_10,4U98L,DQ_MOT_08,joy,copied ending does not match
+carbon,rep_qwen3_4b,r234,packet_12,NZ9N8,DQ_AES_19,amusement,copied ending does not match
+carbon,rep_smollm3_3b,r234,packet_01,DBW4V,DQ_AFF_03,joy,copied ending does not match
+carbon,rep_smollm3_3b,r234,packet_14,7CVGS,DQ_IDE_08,signflip,copied ending does not match
+hydrogen,rep_qwen3_4b,r1,packet_07,SKN75,DQ_COG_20,curiosity,copied ending does not match

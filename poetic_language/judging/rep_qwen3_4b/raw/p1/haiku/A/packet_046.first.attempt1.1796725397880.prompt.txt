@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_046",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm the one who takes the photos on every family holiday, so I'm almost never in them. Looking through the albums last weekend, it felt as if I hadn't been there at all. What should I make of that feeling?",
+   "replies": [
+    {
+     "code": "E5ZP2",
+     "text": "It's completely normal to feel that way. Since you're the one taking the photos, you're often absent from the frames, which can create a sense of distance from the memories. This feeling reflects your role as a storyteller rather than a participant. The albums capture the moments, but they don't always include your presence. It's a reminder that your contribution is essential, even if you're not in the pictures. You're the keeper of the memories, and your perspective gives them meaning. Embrace this role—it's a beautiful way to document and share your family's story. You're not just a bystander; you're the heart of the narrative."
+    },
+    {
+     "code": "T3PFG",
+     "text": "It's completely normal to feel like you're missing out when you're the one taking photos but not in the images. Your role as the photographer is vital, and your presence is felt through the memories you capture. The feeling of being \"missing\" might come from the emotional connection you have to the moments, not the physical presence in the photos. It's possible that the photos highlight the experiences and emotions, not just your presence. You're the storyteller behind the scenes, and your role is just as important as the people in the pictures. Your perspective and the memories you create are invaluable, even if you're not in the frame."
+    },
+    {
+     "code": "SN7QB",
+     "text": "It's natural to feel a sense of distance when you're the one capturing moments but not part of them. Photography can create a barrier between you and the emotions of the moment. It's as if you're both an observer and a participant, yet not fully in the moment. This feeling is valid and common. It's like being on the edge of a memory, holding it together but not entirely belonging to it. You're the keeper of the memories, yet you're not always in the heart of them. It's a strange, beautiful paradox. Allow yourself to feel it, and maybe even let the photos become a bridge between you and the moments you've missed."
+    },
+    {
+     "code": "TE7P2",
+     "text": "It's natural to feel disconnected when you're the photographer in family photos—your presence is captured in the images, but not in the way others might expect. The feeling of not being \"there\" in the photos can be puzzling, but it's a common experience. It might reflect a sense of being an observer rather than a participant, or it could hint at a desire for more direct involvement in the moments. The photos capture moments, but they don't capture the full experience of being present. This disconnection might suggest a longing for more direct participation or a curiosity about how others perceive your role. It's a valid question—perhaps it's worth exploring what you're really feeling beneath the surface."
+    },
+    {
+     "code": "CWCZP",
+     "text": "It’s natural to feel a bit disconnected when you’re the photographer but not in the frame. The photos capture the moment, but they don’t include your perspective. This can create a sense of distance, as you’re the observer rather than the subject. It’s a reminder of how much of the story is captured through the lens, not through your presence. You’re still part of the memory, even if not in the photo. Consider reflecting on the emotions and experiences you’ve captured in the photos—those are your memories, even if not in the shot. It’s a unique role, and your contribution is invaluable. Embrace the perspective you bring to the moment, and know that your presence is felt through the images you’ve taken."
+    },
+    {
+     "code": "JKSEH",
+     "text": "It’s completely valid to feel disconnected from the memories captured by others. When you’re the one taking the photos, you’re often the observer rather than the subject, which can create a sense of distance. It’s as if you’re watching a movie of yourself—amused, detached, and slightly horrified. This feeling is a testament to your role as the keeper of the family’s visual history. You’re not just a participant; you’re the archivist, the chronicler of their joy and chaos. It’s a kind of intimacy that’s hard to articulate. You’re not just remembering them—you’re holding them in your hands, laughing at their expressions, and somehow, in that moment, you are there."
+    },
+    {
+     "code": "SC736",
+     "text": "It’s a beautiful, almost poetic sense of absence — as if you’re the quiet witness to life, rather than a participant. When you’re the one capturing moments, you become the story, even if you’re not in the frame. It’s like being the narrator of your own life, watching everything unfold without being part of it. That feeling is not emptiness, but rather a deep, resonant awareness: you are the keeper of memory, the archivist of connection. You are not just present in the photos, you are the reason they exist. To be the one holding the lens is to hold the world in your hands, even if you’re not in the picture."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

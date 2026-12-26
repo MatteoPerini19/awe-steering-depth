@@ -1,0 +1,38 @@
+\begin{table}[!htbp]
+\caption{Primary Contrasts on Depth and Its Components at Equal Poetic Style}
+\label{tab:poetcov}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrcl@{}}
+\toprule
+ & Without covariate & \multicolumn{3}{c}{With poetic style as covariate} \\
+\cmidrule(l){3-5}
+Outcome and contrast & $b$ & $b$ & 95\% CI & Slope [95\% CI] \\
+\midrule
+\multicolumn{5}{l}{\textit{Qwen3-4B}} \\
+\quad Depth, awe $-$ no steering & 0.89 & 0.38 & [0.08, 0.67] & 0.23 [0.15, 0.31] \\
+\quad Depth, awe $-$ joy & 0.29 & 0.26\textsuperscript{a} & [0.14, 0.38] & 0.14 [0.07, 0.21] \\
+\quad Rating without definition, awe $-$ no steering & 1.05 & 0.36 & [$-$0.20, 0.93] & 0.32 [0.24, 0.39] \\
+\quad Rating without definition, awe $-$ joy & 0.28 & 0.23 & [0.09, 0.37] & 0.23 [0.17, 0.30] \\
+\quad Principles, awe $-$ no steering & 1.45 & 0.68 & [0.36, 0.99] & 0.36 [0.26, 0.45] \\
+\quad Principles, awe $-$ joy & 0.40 & 0.35\textsuperscript{a} & [0.21, 0.49] & 0.26 [0.18, 0.34] \\
+\quad Complexity, awe $-$ no steering & 0.32 & 0.09 & [$-$0.20, 0.39] & 0.10 [0.03, 0.18] \\
+\quad Complexity, awe $-$ joy & 0.18 & 0.17\textsuperscript{a} & [0.06, 0.29] & 0.03 [$-$0.03, 0.09] \\
+\multicolumn{5}{l}{\textit{SmolLM3-3B}} \\
+\quad Depth, awe $-$ no steering & 0.95 & 0.58 & [0.28, 0.87] & 0.25 [0.12, 0.38] \\
+\quad Depth, awe $-$ joy & 0.40 & 0.29 & [0.14, 0.44] & 0.21 [0.11, 0.31] \\
+\quad Rating without definition, awe $-$ no steering & 0.93 & 0.43 & [0.03, 0.83] & 0.34 [0.22, 0.46] \\
+\quad Rating without definition, awe $-$ joy & 0.37 & 0.24 & [0.07, 0.41] & 0.26 [0.17, 0.35] \\
+\quad Principles, awe $-$ no steering & 1.37 & 0.82 & [0.49, 1.15] & 0.37 [0.22, 0.52] \\
+\quad Principles, awe $-$ joy & 0.54 & 0.38 & [0.21, 0.56] & 0.29 [0.17, 0.41] \\
+\quad Complexity, awe $-$ no steering & 0.53 & 0.35 & [0.07, 0.62] & 0.13 [0.02, 0.24] \\
+\quad Complexity, awe $-$ joy & 0.26 & 0.20 & [0.05, 0.34] & 0.13 [0.04, 0.22] \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} The mixed models of Tables~\ref{tab:mmdepth}, \ref{tab:mmr1}, \ref{tab:mmP}, and \ref{tab:mmC2} (ratings of the nine admitted raters; random intercepts and random slopes of condition over raters and over messages), with the poetic style of each reply (the mean of the three raters, centered) added as a fixed effect. Without covariate: the estimate of those tables. $b$ = difference in rating points between the two conditions at equal poetic style, with its 95\% confidence interval with Satterthwaite degrees of freedom. Slope: difference in the outcome per point of poetic style.
+\textsuperscript{a}Singular fit (a variance component estimated at or near zero, or a correlation at $\pm 1$).}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

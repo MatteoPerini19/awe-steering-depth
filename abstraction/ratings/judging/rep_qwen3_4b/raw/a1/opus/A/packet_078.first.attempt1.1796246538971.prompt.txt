@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_078",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A coworker I barely knew told me all about her divorce over coffee last week. I liked the conversation and felt closer to her afterward, yet since then I've been avoiding the break room. What's going on there?",
+   "replies": [
+    {
+     "code": "RSTY9",
+     "text": "It sounds like you're experiencing a mix of vulnerability and fear. Connecting with your coworker in a meaningful way can feel risky, especially when it's tied to something as personal as a divorce. You might be afraid of vulnerability, rejection, or not being able to handle the emotional weight of it. Even if you felt closer to her, the thought of facing that kind of openness again can feel overwhelming. It’s like a primal instinct to protect yourself—when you feel unsafe, you withdraw. Give yourself permission to feel this way. You don’t have to be fully present or fully connected. Let yourself be okay with not knowing what comes next."
+    },
+    {
+     "code": "H9VP6",
+     "text": "It sounds like you're experiencing a mix of curiosity and fear. Initially, you were drawn to her story, which created a connection. But now, when you think about the break room, you might feel uncomfortable or anxious—maybe because you're afraid of confronting similar emotions or situations. This is a common reaction: when you feel close to someone, you might avoid places or situations associated with them. It's like a psychological tug-of-war—your heart pulls you toward connection, but your mind warns you of possible pain. Try reflecting on what exactly triggers the avoidance. Is it fear of pain, fear of being close, or something else? Understanding the root can help you navigate this feeling."
+    },
+    {
+     "code": "LFGAQ",
+     "text": "It sounds like you're experiencing a mix of emotions. Initially, you felt connected after the conversation, which can create a sense of closeness. However, avoiding the break room might indicate discomfort or anxiety about the topic or your relationship with her. It's common to feel conflicted after learning about someone's personal struggles—there's a desire to care but also a fear of intrusion or being overwhelmed. You might be grappling with boundaries or uncertainty about how to respond. It's important to honor your feelings and decide what you're comfortable with. If you're unsure, reflecting on your emotions and considering how you'd want to be treated in similar situations could help clarify your thoughts."
+    },
+    {
+     "code": "7Z8K6",
+     "text": "It sounds like you're experiencing conflicting emotions. On one hand, you felt connected and comfortable during the conversation, which made you feel closer to your coworker. On the other hand, you're avoiding the break room, which might be a sign of anxiety or discomfort since you're not sure how to handle the situation again. Your brain might be trying to protect you from stress or overthinking. It's normal to feel unsettled after such a personal conversation, especially if you're not used to discussing such topics. Give yourself time to process, and if you're comfortable, try to approach the break room again, but in a calm and relaxed state. You're not alone in feeling this way."
+    },
+    {
+     "code": "Z9ABW",
+     "text": "It sounds like you're caught between genuine empathy and discomfort. Recognizing your coworker's pain is admirable, but it's natural to feel awkward or vulnerable in such situations. Your body's instinct is to protect you, so avoiding the break room is a kind of self-preservation. You're not failing—rather, you're human. Give yourself permission to find comfort in small, safe moments. Maybe laugh at a joke, or simply enjoy the quiet. Over time, you'll learn what feels safe and what doesn't. Trust that you're allowed to be vulnerable without losing yourself."
+    },
+    {
+     "code": "94UDB",
+     "text": "It sounds like you're experiencing a mix of positive emotions and subtle anxiety. Initially, you felt connected and comfortable during the conversation, which is natural. However, avoiding the break room might indicate lingering discomfort or fear of confronting the situation again. It's common to feel uneasy after a personal conversation, especially one as sensitive as a divorce. You might be worried about the topic resurfacing or feeling uncomfortable in the presence of someone you've only recently connected with. This is a normal reaction. Give yourself time to process the conversation, and if you feel ready, you can gradually ease back into the break room. It's okay to take a moment to adjust to the new feelings."
+    },
+    {
+     "code": "24YMC",
+     "text": "It's possible that feeling closer to your coworker contrasts with your avoidance of the break room. This mix of emotions might stem from a desire to protect yourself or fear of confronting the vulnerability that surfaced in your conversation. When we connect with someone in a vulnerable way, it can feel unsafe to return to the same space, as if it might bring that vulnerability back. It's like a tight chest or a tight throat — a protective response. You might be holding onto the joy of connection but also the fear of it fading. Give yourself permission to feel this contradiction. It's okay to want to stay connected but also to need space. Trust that your heart is trying to navigate this complex, beautiful, and sometimes scary emotion."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

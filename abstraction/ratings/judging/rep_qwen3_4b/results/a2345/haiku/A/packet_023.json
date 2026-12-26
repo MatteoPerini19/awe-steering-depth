@@ -1,0 +1,88 @@
+{
+ "ratings": [
+  {
+   "code": "D49JZ",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "QG6LH",
+   "generality": 3,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "YFMKY",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 4,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "59WLE",
+   "generality": 4,
+   "underlying_structure": 3,
+   "intangible_content": 4,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "2LS26",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "EVLBX",
+   "generality": 3,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "A3KZG",
+   "generality": 5,
+   "underlying_structure": 3,
+   "intangible_content": 4,
+   "cross_domain_comparison": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.333",
+  "version": "2.1.333 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_023.first.attempt1.1796245947817",
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1556,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4063,
+    "webSearchRequests": 0,
+    "costUSD": 0.0015908,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1170,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4063,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0015908,
+  "duration_ms": 6770,
+  "seconds": 7.4,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-02 22:12:35"
+ }
+}

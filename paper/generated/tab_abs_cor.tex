@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\caption{Correlations of Depth and Its Components With the Ratings of Abstraction, Across the Replies to the Same Message}
+\label{tab:abscor}
+\begin{threeparttable}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Depth & Rating without definition & Principles & Complexity \\
+\midrule
+\multicolumn{5}{l}{\textit{Qwen3-4B}} \\
+\quad Intangible content & .64 & .61 & .75 & .34 \\
+\quad Underlying structure & .66 & .64 & .64 & .58 \\
+\quad Generality & .04 & $-$.02 & .04 & .03 \\
+\quad Abstractness (undefined) & .59 & .57 & .71 & .28 \\
+\quad Comparison with another domain & .45 & .51 & .54 & .21 \\
+\quad Concreteness of the words & $-$.08 & $-$.03 & $-$.09 & $-$.06 \\
+\multicolumn{5}{l}{\textit{SmolLM3-3B}} \\
+\quad Intangible content & .71 & .68 & .77 & .54 \\
+\quad Underlying structure & .72 & .70 & .72 & .65 \\
+\quad Generality & .22 & .18 & .20 & .22 \\
+\quad Abstractness (undefined) & .62 & .58 & .68 & .47 \\
+\quad Comparison with another domain & .38 & .46 & .42 & .27 \\
+\quad Concreteness of the words & $-$.21 & $-$.15 & $-$.22 & $-$.16 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Pearson correlations over the 840 replies of a steered model, with each variable centered on its mean over the seven replies to the same message ($\mathit{df} = 719$). Ratings of abstraction: mean of the six raters. Depth, the rating without definition, principles, and complexity: mean of the nine admitted raters. Concreteness of the words: mean concreteness of the content words of the reply (1 = abstract, 5 = concrete).}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

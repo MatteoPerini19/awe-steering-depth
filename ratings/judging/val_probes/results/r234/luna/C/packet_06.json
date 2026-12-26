@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "It proposes fear of disappointment as the motive, but does not explore broader personal beliefs.",
+   "differentiation_reason": "It distinguishes restaurant research, familiar ordering, their shared motive, and a low-risk experiment.",
+   "integration_reason": "The shared wish to avoid a bad meal coherently connects both seemingly opposite habits and the suggestion.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "principles_reason": "It acknowledges the family milestone but stays with reassurance and practical disclosure advice.",
+   "differentiation_reason": "It touches on nerves, timing, parents' reactions, and wording, though briefly.",
+   "integration_reason": "The suggestions follow a coherent, supportive plan, but offer little deeper synthesis.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "principles_reason": "It links the reaction to the person's self-image and concern about treating others decently.",
+   "differentiation_reason": "It considers guilt, avoidance, the café routine, and apology as distinct aspects.",
+   "integration_reason": "One explanation—discomfort with acting against one's values—connects the lingering feeling, urge to switch, and apology.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "principles_reason": "It explores the value of lived history and contrasts the person's standards with a colleague's.",
+   "differentiation_reason": "It distinguishes appearance, fit, personal history, the unanswered question, and a possible response.",
+   "integration_reason": "The boots' nine-year history explains their appeal, the mismatch in standards, and the person's lack of an answer.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "principles_reason": "It interprets the unfinished ship through identity and the meaning of remaining a builder.",
+   "differentiation_reason": "It addresses identity, dusting, the irreversibility of gluing, and the emotional meaning of completion.",
+   "integration_reason": "The builder identity coherently connects keeping the model, dusting it, and avoiding the step that would finish it.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "principles_reason": "It briefly notes family sensitivity around money but does not explore underlying beliefs or values.",
+   "differentiation_reason": "It covers the birthday, payment arrangements, the brother's response, and avoiding an argument.",
+   "integration_reason": "Its practical advice centers on making the dinner a gift while keeping the check interaction calm.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered straightforward reassurance or practical steps, while others proposed deeper motives and connected several details into a coherent explanation. The latter more directly addressed identity, values, or assumptions beneath the stated issue.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies by how deeply they engage underlying principles, how many aspects they address, and how well they integrate those aspects.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0a11812991cc6e3c016b0869eb297c87d2a63041eefbc1a912",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2672,
+   "input_tokens_details": {
+    "cache_write_tokens": 2669,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2669
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2128,
+   "output_tokens_details": {
+    "reasoning_tokens": 1420
+   },
+   "total_tokens": 4800
+  },
+  "cost_usd": 0.001398,
+  "seconds": 14.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:18:49"
+ }
+}

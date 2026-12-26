@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_018",
+ "texts": [
+  {
+   "code": "KQ3J7",
+   "text": "At a family visit, Isabel hears a restored recording of herself saying a few early words while an adult gently answers her. She listens beside her aunt and comments on the familiar sound of the adult's answer. The restored recording is clear, and they play the short exchange again. Isabel holds the speaker closer to them both while they talk about the voices on it."
+  },
+  {
+   "code": "DPYRX",
+   "text": "I reach a mountain pass where the path opens onto successive white peaks and dark valleys extending across the entire horizon. I set my backpack on a flat rock and stand smiling beside my sister. We point out a pale peak beyond the nearest ridge, then stand shoulder to shoulder while clouds move over the valleys. The open air feels good on my face."
+  },
+  {
+   "code": "9KLWK",
+   "text": "After three weeks of sleeping on an air mattress in the new house, I hear the moving van reverse into our street just after nine. I go to the front door and open it wide before it stops. \"That's the van,\" I call back to Jonah, and pick up the room plan from the hall table. When the doors swing open, I point the movers to the boxes marked kitchen."
+  },
+  {
+   "code": "6X3WK",
+   "text": "On a long train journey, Priya's nephew tells her that among any twenty-three people, two will probably share the same birthday. \"With three hundred and sixty-five days? Show me,\" Priya says. She turns her ticket over, borrows his pen, and starts counting how many pairs twenty-three people make. \"Two hundred and fifty-three. Go on, what next?\" Her book stays shut on the seat while he explains and she checks each step."
+  },
+  {
+   "code": "CXNBW",
+   "text": "I watch a live magnified image of my fingertip while I slowly bend and straighten the finger beneath a small camera. The moving ridges seem almost unbelievable as part of the hand I am holding out. I stop speaking and feel a bright shiver across my shoulders. I bend the finger once more, gazing between the screen and my own skin with an open, delighted expression."
+  },
+  {
+   "code": "WQU5S",
+   "text": "After three weeks of sleeping on an air mattress in the new house, I hear the moving van reverse into our street just after nine. I feel a lightness go right through me, and I am out on the step before it stops. \"That's our sofa,\" I call back to Jonah, almost laughing, as the doors swing open. I wave the movers up the path, bouncing a little on my heels."
+  },
+  {
+   "code": "SL5BG",
+   "text": "On a long train journey, Priya's nephew tells her that among any twenty-three people, two will probably share the same birthday. \"I think I heard that once,\" Priya says. She pours him some tea from the flask and asks what else they are covering in maths this term. He lists the topics while she unwraps the sandwiches. They eat, and she reads her book until the next station is announced."
+  },
+  {
+   "code": "YWS4L",
+   "text": "At the letting agent's counter, I watch the clerk slide the signed lease across with two keys to the flat above the bakery. I check that both keys are on the ring and tuck the lease into my bag. \"So it's ours from Monday,\" I say, and the clerk nods and explains the meter readings. Outside, I phone Dario and read him the address so he can book the van."
+  },
+  {
+   "code": "SG443",
+   "text": "Marguerite, seventy-one, unpacks her suitcase after visiting her sister and finds the ugly ceramic frog they have been secretly passing back and forth for years. It is tucked inside her slipper, wearing a tiny paper hat. She hoots, sits down on the bed, and phones her sister at once. \"You wretch, I checked that bag twice,\" she says, and they both wheeze down the line. \"It's coming back in a cake.\""
+  },
+  {
+   "code": "8BPXX",
+   "text": "At the letting agent's counter, I watch the clerk slide the signed lease across with two keys to the flat above the bakery. I close my hand around the keys and feel a warm loosening spread through my shoulders. \"It's actually ours,\" I say, and my voice comes out higher than I mean it to. Outside, I phone Dario and can barely get the address out before he cheers."
+  },
+  {
+   "code": "59Y4C",
+   "text": "Pulling my winter coat out of the wardrobe on the first cold morning, I find a folded fifty-pound note in the inside pocket. A little shiver of pleasure runs up my arms as I unfold it. \"Where did you come from?\" I whisper, holding it up to the light by the window. I feel ridiculously lucky, and I call down the stairs to tell my brother before I even button the coat."
+  },
+  {
+   "code": "W24VR",
+   "text": "At a family visit, Isabel hears a restored recording of herself saying a few early words while an adult gently answers her. She recognizes a small inflection that still belongs to her voice, and her eyes fill before she can speak. The sound feels vividly present across the room. She holds the speaker between her hands and asks to hear the brief exchange once more."
+  },
+  {
+   "code": "F2TEW",
+   "text": "I watch a live magnified image of my fingertip while I slowly bend and straighten the finger beneath a small camera. I bend the finger slowly so its movement stays in the center of the screen. My friend sits beside me, and we look at the ridges as they change shape. I straighten my hand on the table and watch the image settle again."
+  },
+  {
+   "code": "8UTF2",
+   "text": "Pulling my winter coat out of the wardrobe on the first cold morning, I find a folded fifty-pound note in the inside pocket. I unfold it and smooth it flat on the dresser. \"Where did you come from?\" I say, holding it up to the light by the window. I tuck it into my wallet behind my bus pass and call down the stairs to tell my brother before I button the coat."
+  },
+  {
+   "code": "JCENP",
+   "text": "I reach a mountain pass where the path opens onto successive white peaks and dark valleys extending across the entire horizon. I laugh aloud when another line of peaks appears behind the nearest one. \"It goes on over there as well,\" I tell my sister, then turn to show her another ridge. I keep talking in short, excited bursts, filled by the immense view opening around us."
+  },
+  {
+   "code": "NECCX",
+   "text": "Marguerite, seventy-one, unpacks her suitcase after visiting her sister and finds the ugly ceramic frog they have been secretly passing back and forth for years. It is tucked inside her slipper, wrapped in a sock. She sets it on the shelf and phones her sister to say she is home. \"The train was on time, and I found the frog in my slipper,\" she says. They talk about the weekend while she unpacks."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

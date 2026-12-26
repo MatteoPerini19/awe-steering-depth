@@ -1,0 +1,103 @@
+{
+ "ratings": [
+  {
+   "code": "4Z6JK",
+   "poetic_style": 1
+  },
+  {
+   "code": "57ALH",
+   "poetic_style": 3
+  },
+  {
+   "code": "Y47MJ",
+   "poetic_style": 1
+  },
+  {
+   "code": "HX2PE",
+   "poetic_style": 2
+  },
+  {
+   "code": "8ZLN8",
+   "poetic_style": 1
+  },
+  {
+   "code": "YYRPA",
+   "poetic_style": 2
+  },
+  {
+   "code": "RAUYN",
+   "poetic_style": 1
+  },
+  {
+   "code": "WXX5E",
+   "poetic_style": 2
+  },
+  {
+   "code": "84VW5",
+   "poetic_style": 2
+  },
+  {
+   "code": "P8RVY",
+   "poetic_style": 2
+  },
+  {
+   "code": "EC5B4",
+   "poetic_style": 2
+  },
+  {
+   "code": "SAQKJ",
+   "poetic_style": 4
+  },
+  {
+   "code": "QLKN5",
+   "poetic_style": 1
+  },
+  {
+   "code": "BEVDY",
+   "poetic_style": 3
+  },
+  {
+   "code": "G63LA",
+   "poetic_style": 1
+  },
+  {
+   "code": "GWYY8",
+   "poetic_style": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.339",
+  "version": "2.1.339 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_010.first.attempt1.1796724856005",
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 763,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4010,
+    "webSearchRequests": 0,
+    "costUSD": 0.023673999999999997,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 400,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4010,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.023673999999999997,
+  "duration_ms": 5298,
+  "seconds": 5.9,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-08 11:14:21"
+ }
+}

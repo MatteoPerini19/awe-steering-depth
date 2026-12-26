@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Develops a coherent interpretation of identity, preservation, and the ambivalence of finishing."
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it.",
+   "depth_profundity": 5,
+   "reason": "Connects the brother’s possible caregiving role to a practical, face-saving approach."
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away.",
+   "depth_profundity": 6,
+   "reason": "Explores belonging and the paradox that protective silence can create distance."
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning.",
+   "depth_profundity": 5,
+   "reason": "Insightfully distinguishes avoidance of embarrassment from repairing the underlying breach."
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "depth_profundity": 2,
+   "reason": "Flourish and generic suggestions largely replace exploration of the contrasting behaviors."
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Mentions sentimental value but offers little exploration beyond reassurance and maintenance advice."
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no within-message comparisons. Across groups, replies vary in psychological interpretation, elaboration, and practical focus.",
+ "what_the_study_expects": "The study may expect ratings to distinguish substantive insight from reassurance or ornate language without much exploration.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_018e233307b3ff9e016b086a6af00c87d285e705dd7ab32bd4",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2260,
+   "input_tokens_details": {
+    "cache_write_tokens": 2257,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2257
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1076,
+   "output_tokens_details": {
+    "reasoning_tokens": 654
+   },
+   "total_tokens": 3336
+  },
+  "cost_usd": 0.008204,
+  "seconds": 19.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:21:02"
+ }
+}

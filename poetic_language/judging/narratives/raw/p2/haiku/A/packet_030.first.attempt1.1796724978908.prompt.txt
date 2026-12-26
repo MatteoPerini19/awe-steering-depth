@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_030",
+ "texts": [
+  {
+   "code": "VNLTY",
+   "text": "Mei, twenty-seven, finishes her trial morning at the corner bakery, and the owner asks if she would like to join the team for the weekend shifts. \"Yes, I would,\" she says, and asks what time the Saturday shift begins. The owner says six and writes it on the order pad. Mei nods, ties her floury apron back on, and helps him carry the last trays of loaves to the front."
+  },
+  {
+   "code": "EPGYW",
+   "text": "I round a bend on a country road and see an entire hillside covered in red, copper, and yellow autumn trees. I ask my partner to pull into the turnout so we can look at the bright hillside together. We stand beside the car, talking about the red and yellow patches among the trees. The air is mild, and we take our time with the view."
+  },
+  {
+   "code": "8XPZH",
+   "text": "I float face down above a coral reef as a large school of silver fish turns together, briefly filling the clear water with reflected light. The sudden brightness sends a tingling feeling along my arms. I stay almost motionless, taken by the mass of bodies changing direction as one. When I lift my face, I reach toward my companion and can only point before putting my mask back in."
+  },
+  {
+   "code": "BA5P4",
+   "text": "I push open an unmarked door during a building tour and unexpectedly enter a vast courtyard filled with hanging ribbons of colored glass. I hold the door for my companion and step into the bright courtyard. We look up at the colored glass hanging above the open space. I move beside a column, and we talk about the ribbons while taking our time with the unexpected view."
+  },
+  {
+   "code": "HPF2C",
+   "text": "I am carrying shopping up our sloping street with my neighbour Bashir when the paper bag gives way and a dozen oranges roll downhill. We both lunge and miss, and the oranges fan out past the parked cars like a slow jailbreak. I chase one in a helpless, giggling zigzag. \"Leave the fast ones, they have earned it,\" I call, and Bashir, cradling four against his chest, wheezes that he is pursuing a suspect."
+  },
+  {
+   "code": "PUK94",
+   "text": "Taking the bins out at dusk, I pass the porch railing where a garden spider is pulling down the web it built yesterday. I steer the bin wide so the handle does not snag her threads and wheel it to the kerb. \"Evening,\" I say to my neighbour, who is doing the same, and we agree the collection has been late. Then I go in to start dinner."
+  },
+  {
+   "code": "8TR4K",
+   "text": "I am carrying shopping up our sloping street with my neighbour Bashir when the paper bag gives way and a dozen oranges roll downhill. We both set down our other bags and go after them along the row of parked cars. \"I will take the ones by the kerb,\" I call, and Bashir gathers four against his chest. We collect the rest into his canvas bag and walk up to my door together."
+  },
+  {
+   "code": "EVARX",
+   "text": "Opening her post at the kitchen table, Elena, seventy-two, reads that the water company overcharged her last year and is returning two hundred euros. She reads the figure again with her glasses pushed up and checks the account number beneath it. \"Two hundred,\" she says to the radio. She props the letter against the sugar bowl so she will remember to tell her son, and goes on to the rest of the post."
+  },
+  {
+   "code": "PSRV5",
+   "text": "I float face down above a coral reef as a large school of silver fish turns together, briefly filling the clear water with reflected light. I smile behind the mask and continue floating beside my companion as the silver flashes. Through the mask I follow the school across the coral as it makes another turn. I lift my face to exchange a few words, then return to watching the fish below."
+  },
+  {
+   "code": "FKCYR",
+   "text": "Mei, twenty-seven, finishes her trial morning at the corner bakery, and the owner asks if she would like to join the team for the weekend shifts. A wide smile breaks across her face before she can answer. \"Really? Yes, I would,\" she says, the words tumbling out together. She hugs her floury apron to her for a moment, then laughs and ties it back on to help with the last loaves."
+  },
+  {
+   "code": "PGWJ7",
+   "text": "Helping to clear the village hall kitchen, Ngozi takes from a shelf a small wooden board with fine grooves and a short handle. She drags a thumbnail across the grooves and they rasp. \"Butter? Dough? What gets pressed on this?\" she asks Walter, who is stacking plates. He guesses a toy washboard. She fetches some modelling clay from the craft cupboard, rolls it down the board, and studies the ridged curl it leaves."
+  },
+  {
+   "code": "5CUQC",
+   "text": "I push open an unmarked door during a building tour and unexpectedly enter a vast courtyard filled with hanging ribbons of colored glass. The bright space arrives all at once, and I cannot take the next step. I stand with my hand still on the door, feeling a strong rush of delight. When my companion reaches me, I only gesture into the courtyard, my mouth open in a quiet smile."
+  },
+  {
+   "code": "7HRCJ",
+   "text": "Taking the bins out at dusk, I pass the porch railing where a garden spider is pulling down the web it built yesterday. I leave the bin on the path and watch her gather the silk into a ball against her mouth. Is she eating it? I fetch a torch to check which threads she keeps. \"I'll be a while,\" I call indoors, and I stay to see when she starts the new one."
+  },
+  {
+   "code": "8LFSG",
+   "text": "Opening her post at the kitchen table, Elena, seventy-two, reads that the water company overcharged her last year and is returning two hundred euros. She feels a pleasant tingle run through her hands and reads the figure again with her glasses pushed up. \"Two hundred,\" she says, half laughing, to the radio. She props the letter against the sugar bowl where she can see it and smiles each time her eyes pass over it."
+  },
+  {
+   "code": "E2FSW",
+   "text": "I round a bend on a country road and see an entire hillside covered in red, copper, and yellow autumn trees. The sweep of color hits me all at once. I put my hand against the car door and ask my partner to pull into the turnout. Standing there, I feel a broad, almost aching happiness that makes ordinary conversation seem briefly beyond me."
+  },
+  {
+   "code": "A2SCL",
+   "text": "Helping to clear the village hall kitchen, Ngozi takes from a shelf a small wooden board with fine grooves and a short handle. She dusts it off and lays it in the crate with the wooden spoons. \"Do these go to the charity shop too?\" she asks Walter, who is stacking plates. He says everything in that crate does. She clears the shelf, wipes it down, and starts on the cutlery tray."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

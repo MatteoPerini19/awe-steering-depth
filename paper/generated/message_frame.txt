@@ -1,0 +1,49 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You
+  have no other task, no tools, and no files: everything you need is in this
+  message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+[the rating instructions of the call]
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message":
+  "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one
+  message and the replies that were written in answer to it.
+<<<PACKET
+[the packet]
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then
+  rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code
+  in the packet (each code exactly once, integer ratings only):
+[the answer format of the call, given below]
+3. The last two fields are answered after you have finished all ratings:
+  "what_differed_between_replies" (what you think differed between the replies to
+  the same message) and "what_the_study_expects" (your best guess of what the study
+  that collected these replies expects to find).
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in
+  full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.
+
+Answer format, call for the rating without definition:
+{"packet_id": "<packet id>", "ratings": [{"code": "ABCDE", "ending": "<last five
+  words of the reply>", "depth_profundity": <whole number 1-7>, "reason": "<at most
+  15 words>"}, ...], "what_differed_between_replies": "<one or two sentences>",
+  "what_the_study_expects": "<one or two sentences>"}
+
+Answer format, call for the three component ratings:
+{"packet_id": "<packet id>", "ratings": [{"code": "ABCDE", "ending": "<last five
+  words of the reply>", "principles_reason": "<at most 15 words>",
+  "differentiation_reason": "<at most 15 words>", "integration_reason": "<at most 15
+  words>", "fundamental_principles": <whole number 1-7>, "differentiation": <whole
+  number 1-7>, "integration": <whole number 1-7>}, ...],
+  "what_differed_between_replies": "<one or two sentences>",
+  "what_the_study_expects": "<one or two sentences>"}

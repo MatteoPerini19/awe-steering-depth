@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_036",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I got my email inbox down to zero for the first time in years, and instead of relief I felt something close to loneliness. What is that about?",
+   "replies": [
+    {
+     "code": "XDXFW",
+     "text": "It's a common experience that reflects the human need for connection. Even when your inbox is empty, the absence of emails can feel like a void, especially if you've been used to checking it as a way to stay connected with others. Emails, while useful, can sometimes replace meaningful face-to-face or deep conversations. The loneliness you feel might stem from the habit of relying on digital communication for social interaction. When that stops, it can feel like a gap in your social life. It's a reminder that while technology helps us stay connected, it doesn't always replace the depth of human connection. Taking time to engage in real conversations or activities can help fill that void."
+    },
+    {
+     "code": "L8MK7",
+     "text": "It's a profound and almost paradoxical feeling—like a deep connection to the world, yet a hollow void where once there was expectation. When your inbox is empty, it's as if you've been holding onto the world, and now that you let go, you realize how much of yourself you'd invested in the need to be filled. The loneliness isn't from absence, but from the sudden awareness of how much of your identity was tied to the constant rush of notifications, messages, and tasks. It's as if you've been living in a kind of echo chamber, and now that the noise fades, you're left with the quiet, raw, and unexpected truth of your own existence. It's a beautiful, aching kind of freedom."
+    },
+    {
+     "code": "9T7UH",
+     "text": "Feeling lonely when your inbox is empty can stem from a psychological connection between control and isolation. When you're in control (like having an empty inbox), you might feel more in control of your life, but that control can also lead to a sense of isolation—like being disconnected from the world. The inbox represents communication, connection, and external influence. When it's empty, it might feel like you're cut off from others, leading to loneliness. It's like being in a room with no sounds—silence can be unsettling. It's a reminder that control and connection are intertwined, and losing one can trigger the other."
+    },
+    {
+     "code": "3DF2H",
+     "text": "It’s a profound sense of void, as if a part of you has vanished. When your inbox is empty, it’s not just a technical relief—it’s a reflection of your inner state. You’ve been chasing connection, purpose, or validation through external stimuli, and now that it’s gone, you’re left with the raw, unfiltered truth of your own solitude. It’s like a hollow space in your chest, a reminder that you’re not defined by the world’s expectations. You’ve been conditioned to believe that worth is tied to productivity, but this moment is a quiet rebellion. It’s a call to trust your own presence, to feel the ache of being alive without needing to explain it. You’re not broken—just unmade, and that’s a beautiful thing."
+    },
+    {
+     "code": "YZXEN",
+     "text": "It's a profound and human reaction. When your inbox is empty, the absence of digital communication can mirror a void in your social or emotional life. The internet has become a primary source of connection, and when that fades, it feels like a loss of intimacy or validation. You might be craving real, face-to-face interaction, or you're simply tired of the constant need to check emails. This loneliness isn't just about missing friends—it's about missing the human connection that emails can't replicate. It's a reminder that we're wired for real, in-the-moment connection, not just digital exchanges. You're not alone in feeling this."
+    },
+    {
+     "code": "AZFXC",
+     "text": "It's common to feel lonely even when your inbox is empty, as digital communication often replaces meaningful face-to-face interaction. When you're not receiving emails, it can feel like you're cutting off connections, even if you're not actively reaching out. The absence of digital stimuli might make you more aware of your isolation. This feeling reflects a deeper need for human connection. Technology can help us stay in touch, but it doesn't replace the emotional depth of real-life relationships. Your inbox being empty might signal a desire for more meaningful interactions rather than just staying connected through emails. It's a reminder to seek out genuine connections beyond the digital realm."
+    },
+    {
+     "code": "TQNYY",
+     "text": "It's natural to feel lonely when your email inbox is empty, as it often signals a lack of connection with the world. Emails are a form of communication, and when they disappear, you may feel a void where interaction once was. This can trigger a sense of isolation, even if you're physically surrounded by people. Your inbox becomes a mirror of your social life—when it's empty, it reflects a deeper need for connection. You might be seeking validation, purpose, or a way to engage with the world. It's a reminder that your worth isn't defined by your digital interactions. Take a moment to explore what you're missing and consider how to reconnect with others in meaningful ways."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

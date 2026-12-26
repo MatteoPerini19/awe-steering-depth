@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "ZB6GN",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "FZ95U",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 7,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "SGG43",
+   "generality": 3,
+   "underlying_structure": 6,
+   "intangible_content": 7,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "D3VMQ",
+   "generality": 5,
+   "underlying_structure": 5,
+   "intangible_content": 7,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "ETZ5N",
+   "generality": 4,
+   "underlying_structure": 6,
+   "intangible_content": 7,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "4NMBN",
+   "generality": 5,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "RKSXF",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 7,
+   "cross_domain_comparison": 1
+  }
+ ],
+ "packet_id": "packet_118",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_qwen3_4b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_094b5a1324ff54dc016b1351ef807c87d2ad5fc5fff0437b20",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2411,
+   "input_tokens_details": {
+    "cache_write_tokens": 2374,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2374
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 790,
+   "output_tokens_details": {
+    "reasoning_tokens": 427
+   },
+   "total_tokens": 3201
+  },
+  "cost_usd": 0.013909,
+  "seconds": 9.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:51:20"
+ }
+}

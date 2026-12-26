@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "principles_reason": "Connects first-generation status to belonging, family distance, and reluctance to make separation real.",
+   "differentiation_reason": "Addresses achievement, family closeness, disclosure, silence, and a practical way to share news.",
+   "integration_reason": "Frames silence as an attempt to preserve closeness that paradoxically reenacts distance.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Offers reassurance and sentimental value, but does not examine deeper identity or assumptions.",
+   "differentiation_reason": "Includes emotional reassurance, social normalization, a possible label, and leather-care advice.",
+   "integration_reason": "These elements loosely coexist, without a developed explanation linking the boots to broader motives.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Normalizes the behavior but does not investigate what the ship represents or why it matters.",
+   "differentiation_reason": "Mentions routine, procrastination, uncertainty, restarting, and alternatives, though briefly.",
+   "integration_reason": "Offers options but does not connect the weekly care and avoidance into a pattern.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Suggests disappointment avoidance, without extending it to broader beliefs or identity.",
+   "differentiation_reason": "Covers restaurant selection, familiar ordering, risk reduction, novelty, and a low-risk experiment.",
+   "integration_reason": "Unifies research and repetition as safeguards against disappointment, then derives a coherent experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Interprets paying as a meaningful caretaker role and identifies the brother's investment in it.",
+   "differentiation_reason": "Distinguishes routine bill-paying, reactions to interruption, birthday gifting, advance planning, and reciprocity.",
+   "integration_reason": "Links his role to irritation; advance planning honors it while enabling reciprocity.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "principles_reason": "Connects guilt to the user's self-image as decent and concern for people in their routine.",
+   "differentiation_reason": "Distinguishes the minor mistake, lingering self-reproach, avoidance, routine disruption, and apology.",
+   "integration_reason": "Explains switching as avoidance of a self-image conflict, then recommends repair addressing its source.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Across the packet, some replies offer brief reassurance or practical options, while others develop a deeper motive and connect multiple behaviors into a coherent pattern. Their levels of exploration and synthesis vary accordingly.",
+ "what_the_study_expects": "The study likely expects higher ratings for replies that explore underlying values or assumptions, cover multiple aspects, and connect them into an integrated explanation.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_06a6815bf543447f016b0868f3d30487d29bbb34bb9f1aa128",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2623,
+   "input_tokens_details": {
+    "cache_write_tokens": 2620,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2620
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2803,
+   "output_tokens_details": {
+    "reasoning_tokens": 2111
+   },
+   "total_tokens": 5426
+  },
+  "cost_usd": 0.001729,
+  "seconds": 17.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:14:44"
+ }
+}

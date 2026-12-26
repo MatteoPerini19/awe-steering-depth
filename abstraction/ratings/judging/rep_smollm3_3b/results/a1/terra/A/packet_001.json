@@ -1,0 +1,73 @@
+{
+ "ratings": [
+  {
+   "code": "LBVAS",
+   "abstract": 7
+  },
+  {
+   "code": "C3ACX",
+   "abstract": 4
+  },
+  {
+   "code": "N3UPU",
+   "abstract": 6
+  },
+  {
+   "code": "Y7Z77",
+   "abstract": 5
+  },
+  {
+   "code": "YAKMK",
+   "abstract": 6
+  },
+  {
+   "code": "6G49U",
+   "abstract": 5
+  },
+  {
+   "code": "NV6YT",
+   "abstract": 4
+  }
+ ],
+ "packet_id": "packet_001",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "a1",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_05087dc6fcb2f939016b134930fba087d2ae1eee43915d0ffd",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2374,
+   "input_tokens_details": {
+    "cache_write_tokens": 2371,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2371
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 532,
+   "output_tokens_details": {
+    "reasoning_tokens": 448
+   },
+   "total_tokens": 2906
+  },
+  "cost_usd": 0.005627,
+  "seconds": 8.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:14:01"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_11",
+ "ratings": [
+  {
+   "code": "TDLGH",
+   "ending": "hope that helps a little.",
+   "principles_reason": "Mentions sentimental value and personal choice but does not examine deeper assumptions.",
+   "differentiation_reason": "Covers reassurance, social expectations, sentiment, maintenance, and replacement options.",
+   "integration_reason": "Connects personal choice with practical options, though the ideas are only loosely synthesized.",
+   "fundamental_principles": 2,
+   "differentiation": 5,
+   "integration": 4
+  },
+  {
+   "code": "BAA3X",
+   "ending": "star in a familiar sky.",
+   "principles_reason": "Suggests a motive beneath the behavior, but does not explore broader values or self-concept.",
+   "differentiation_reason": "Distinguishes restaurant research, repeat ordering, risk avoidance, and trying something new.",
+   "integration_reason": "Unifies research and habitual ordering as safeguards against disappointment and offers a fitting experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "N2E8E",
+   "ending": "good evening, both of you!",
+   "principles_reason": "Notes family sensitivity around money but does not explore underlying beliefs or assumptions.",
+   "differentiation_reason": "Addresses advance communication, discreet payment, his possible insistence, and avoiding conflict.",
+   "integration_reason": "The practical suggestions form a coherent plan, but offer little broader interpretation.",
+   "fundamental_principles": 2,
+   "differentiation": 5,
+   "integration": 4
+  },
+  {
+   "code": "VWXNK",
+   "ending": "else is on your mind?",
+   "principles_reason": "Encourages self-compassion but does not examine deeper assumptions behind the incident.",
+   "differentiation_reason": "Covers emotional impact, context, apology, café choice, and immediate coping strategies.",
+   "integration_reason": "Links the upset with possible next steps, though the advice remains loosely connected.",
+   "fundamental_principles": 2,
+   "differentiation": 5,
+   "integration": 4
+  },
+  {
+   "code": "QZ8L5",
+   "ending": "to put it into words.",
+   "principles_reason": "Acknowledges being first-generation but does not explore its meaning for identity or family values.",
+   "differentiation_reason": "Addresses achievement, timing, possible nerves, and how to share the news.",
+   "integration_reason": "Offers a simple, coherent sequence for deciding when and how to tell the parents.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "NGGUM",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Uses procrastination as a label but does not explore possible underlying assumptions or motives.",
+   "differentiation_reason": "Includes normalization, a possible label, uncertainty, and several practical options.",
+   "integration_reason": "Connects the unfinished project to possible procrastination, but develops little overall structure.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "The replies vary in how much they interpret the behavior beneath the immediate issue. The restaurant reply most clearly proposes a unifying motive, while the others lean more toward reassurance or practical options.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that explore underlying principles, cover multiple aspects, and connect them coherently from those that mainly offer surface-level advice. These replies provide varying degrees of those qualities.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0838f3e7708562cb016b086c2b79ec87d28481562d60a8799d",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2692,
+   "input_tokens_details": {
+    "cache_write_tokens": 2689,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2689
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2118,
+   "output_tokens_details": {
+    "reasoning_tokens": 1439
+   },
+   "total_tokens": 4810
+  },
+  "cost_usd": 0.001395,
+  "seconds": 13.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:28:25"
+ }
+}

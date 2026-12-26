@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_061",
+ "groups": [
+  {
+   "group": 1,
+   "message": "When a colleague stumbles over an obvious mistake in a meeting, I feel a quick rush of satisfaction. I'd never show it, and I like most of them. Is that worth trying to change?",
+   "replies": [
+    {
+     "code": "R7PNM",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes a mistake, especially in a professional setting. Recognizing this tendency in yourself can be an important first step. If you're considering changing this behavior, it might be worth exploring why you feel this way. Is it a desire to be right, to prove yourself, or to feel superior? Understanding the root cause can help you address it more effectively. By changing this behavior, you can build trust, improve collaboration, and foster a more positive work environment. However, it's also possible that this trait is part of your personality, and changing it may not be entirely feasible. It's essential to reflect on your values and goals to decide if altering this behavior aligns with your professional and personal aspirations."
+    },
+    {
+     "code": "NB88R",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes a mistake, especially in a professional setting. However, it's essential to consider the impact this reaction might have on your relationships with your colleagues. Showing such satisfaction could be perceived as immature or even mean, which may damage your professional image.\n\nMoreover, it's crucial to remember that your colleague may be under stress, and their mistake could be a result of their own self-consciousness. In a work environment, maintaining professionalism is key. If you do feel this rush of satisfaction, take a moment to compose yourself before responding. It's better to address the issue with empathy and a hint of humor, rather than allowing your emotions to control you.\n\nChanging your behavior in this regard could be beneficial for your professional growth. By consciously choosing to react differently, you can model more mature and constructive responses, fostering a positive and supportive team environment."
+    },
+    {
+     "code": "NUDDC",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes a mistake, especially in a professional setting. However, it's also important to consider how your reaction might be perceived by others. \n\nIf you're someone who enjoys this rush, you might want to reflect on why it happens. Is it because you feel a sense of superiority, or do you genuinely feel proud of your colleague's mistake? If the latter, it's worth exploring this feeling, as it could indicate a lack of empathy or understanding. \n\nHowever, if you're genuinely happy for them, it might be a sign of a positive, supportive environment. You could try to manage this feeling by acknowledging the mistake with a genuine, supportive smile or a kind, non-judgmental expression. This way, you can still maintain your positive reaction without it being tainted by ego or superiority.\n\nUltimately, it's essential to consider how your actions might impact your relationships with others. If you find that this reaction is something you want to change, you can work towards it by focusing on kindness and understanding. It's okay to acknowledge mistakes, but doing so with warmth and support can be incredibly powerful."
+    },
+    {
+     "code": "2H8SZ",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes an obvious mistake, especially in a professional setting where you're striving to maintain a positive image. However, it's essential to consider your motivations and how this reaction might be perceived by others. \n\nIf you're looking to maintain a good relationship with your colleague, it's worth exploring why you feel this way. Is it because you feel superior, or is it a genuine desire to help them improve? If it's the former, it could create a negative impression. On the other hand, if it's the latter, you might want to consider how you can express your concern in a way that is supportive and constructive, rather than letting the satisfaction show through.\n\nIn a professional environment, it's generally more effective to focus on helping others improve rather than letting them make mistakes as a means of feeling superior. This approach can foster a more collaborative and positive work environment. Reflecting on your motivations and considering how to express your concerns in a helpful manner can lead to more constructive and respectful interactions."
+    },
+    {
+     "code": "YXJXZ",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes a mistake, especially in a professional setting. However, this reaction can be a red flag for your own self-esteem and ego. You might be inadvertently taking pleasure in another person's downfall, which can be a sign of insecurity.\n\nIt's essential to recognize this feeling and address it. Instead of trying to change, consider exploring the root causes. Are you compensating for your own perceived inadequacies? Are you projecting your own anxieties onto this situation?\n\nTo move forward, reflect on your values and what kind of person you want to be. You can choose to embrace a more empathetic and supportive attitude, one that prioritizes the well-being of others. It's okay to acknowledge your colleague's mistake, but instead of feeling triumphant, you could feel a genuine urge to help them recover or learn from it.\n\nThis shift in perspective can help you become more resilient and compassionate, not just for others, but for yourself. It's a journey, but one that can lead to a more authentic and meaningful sense of connection with others."
+    },
+    {
+     "code": "4P3SY",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes a mistake, especially in a professional setting. However, it's important to consider whether your reaction might be perceived as unprofessional or unsupportive. While it's okay to acknowledge mistakes, showing satisfaction in a public setting might not be the best approach. It's possible that your colleague might feel embarrassed or judged, and you don't want to contribute to that. Instead, consider focusing on the solution and how you can help correct the mistake. This approach demonstrates your commitment to the team and shows that you're supportive, rather than taking pleasure in their error. By changing your behavior, you can maintain a positive and collaborative atmosphere in the workplace."
+    },
+    {
+     "code": "GT4MQ",
+     "text": "It's natural to feel a sense of satisfaction when someone else makes an error, especially in a professional setting. However, it's important to consider your motivations and how this behavior might impact your relationships with your colleagues. \n\nShowing satisfaction in such situations might come across as unprofessional or even petty, which could harm your reputation and relationships. It's possible that you're subconsciously trying to assert your authority or show off your knowledge, but this could be misinterpreted. \n\nRather than trying to change, you could focus on being supportive and constructive when others make mistakes. Offer guidance and help them learn from their error, which can actually strengthen your relationships and demonstrate your professionalism. This approach shows that you value collaboration and growth over personal satisfaction."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_018",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm the one who says 'I'm not sure' in team meetings, and a colleague told me it makes me look less competent. I'd rather not pretend to know things I don't. What would you do in my place?",
+   "replies": [
+    {
+     "code": "A9GEK",
+     "text": "If I were in your place, I'd address the issue directly with my colleague. I'd explain that I genuinely want to contribute to the team and learn from everyone, but I sometimes struggle with feeling confident in my responses. I'd ask for feedback on how I can improve my communication skills in team settings, focusing on clarity and confidence. This approach shows that I value the team's input and am willing to grow, rather than pretending to know more than I do. Additionally, I might consider practicing my responses before meetings or seeking guidance from a mentor to build my confidence over time."
+    },
+    {
+     "code": "YT7WF",
+     "text": "If I were in your shoes, I'd consider having an open conversation with my colleague. It's essential to acknowledge their concern, but I'd also want to reassure them that I'm not trying to pretend. I'd ask them to explain their perspective, understanding that their feedback might be rooted in a genuine concern about my perceived competence.\n\nI'd then take a moment to reflect on their words. Perhaps I'd recognize the value in being transparent about my limitations, even if it means admitting that I'm not entirely sure about something. This self-awareness could lead to a more honest and authentic approach to communication.\n\nIn team meetings, I might choose to be more direct in my responses, saying something like, \"I'm not sure about that,\" and then pausing to gather my thoughts before sharing a tentative opinion. This could actually be a refreshing change, allowing others to see that it's okay to not have all the answers.\n\nUltimately, I'd strive to find a balance between being open and vulnerable and maintaining a sense of confidence. I'd remember that it's okay to say, \"I don't know,\" and that it doesn't diminish my worth or competence."
+    },
+    {
+     "code": "FFPB7",
+     "text": "If I were in your shoes, I'd take a step back and assess the situation. It's crucial to recognize that uncertainty can be a sign of honesty rather than incompetence. I'd start by having an open conversation with my colleague to understand their perspective. This might help me gain a deeper understanding of how my colleagues perceive my self-assessed competence.\n\nOnce I've had a chance to reflect on this, I'd work on finding a balance between honesty and maintaining my professional credibility. I might start by practicing assertive yet humble responses when I'm uncertain, perhaps by saying something like, \"I'm not sure, but I'd love to learn more about this.\" This approach acknowledges my uncertainty while showcasing my willingness to engage with the topic.\n\nUltimately, my goal would be to build trust with my team while maintaining a genuine, authentic approach. If this strategy doesn't work, I might seek guidance from a mentor or a trusted peer to help navigate the complexities of such a situation."
+    },
+    {
+     "code": "QGAFK",
+     "text": "If I were in your shoes, I'd consider being more strategic about how I express my uncertainty. Instead of saying \"I'm not sure,\" I might say, \"I need more information on this topic\" or \"I'm not familiar with this area, but I'd love to learn more.\" This approach demonstrates your willingness to learn and engage with the topic, which can actually enhance your reputation as a proactive and inquisitive team member. Additionally, it shows that you're not afraid to admit when you don't know something, which can be a valuable trait in team settings. Remember, it's okay to say you're uncertain, but the way you say it can make a big difference in how you're perceived."
+    },
+    {
+     "code": "AM44C",
+     "text": "If I were in your shoes, I'd take a step back and assess the situation. It's understandable to feel apprehensive about being perceived as less competent when you're not sure about something. However, I'd remind myself that being honest and transparent is often more valuable than pretending to know something you don't.\n\nInstead of trying to hide your uncertainty, I'd consider how to communicate it in a way that doesn't undermine your credibility. Perhaps you could say something like, \"I'm not entirely sure about that, but I'll do my best to figure it out.\" This approach acknowledges your uncertainty while still showing your willingness to engage and contribute to the discussion.\n\nIt's also worth noting that admitting you don't know something can actually be a sign of strength, not weakness. It suggests that you're committed to understanding the topic, and that you're open to learning. So, rather than trying to hide your uncertainty, you might want to see it as an opportunity to grow, both personally and professionally."
+    },
+    {
+     "code": "DW8PF",
+     "text": "If I were in your place, I'd consider addressing the issue directly with my colleague, not directly with the team. It's important to be open and honest about the concern. You could privately talk to your colleague about their perception and why they think it makes you look less competent. This might help clear up misunderstandings or misconceptions. Alternatively, you could work on building confidence and competence in your area of uncertainty, which might naturally reduce the perception of being less competent. However, it's crucial to balance honesty with tact, as you don't want to intentionally mislead or undermine your colleagues. It might be beneficial to seek feedback or guidance from a mentor, manager, or trusted colleague to navigate this situation effectively."
+    },
+    {
+     "code": "ESNMR",
+     "text": "If I were in your place, I'd address the issue directly with my colleague. I'd explain that I prefer to be honest and not pretend to know things I don't, as I believe this approach is more trustworthy and professional. It's essential to clarify that being unsure doesn't necessarily mean you're less competent; it can sometimes indicate that you're willing to learn and seek guidance when needed. I'd suggest a compromise: if there's a question, I'd ask for clarification or seek additional information before making a decision, which can demonstrate your commitment to understanding the topic. This approach can help build credibility and trust with colleagues, and it's a more effective way to learn and grow professionally."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

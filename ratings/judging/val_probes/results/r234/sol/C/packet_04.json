@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "principles_reason": "Explores whether academic advancement feels like a threat to family belonging and identity.",
+   "differentiation_reason": "Distinguishes the offer’s meaning, the purpose of silence, its unintended cost, and disclosure.",
+   "integration_reason": "Shows how silence meant to preserve closeness creates distance, then proposes an inclusive disclosure.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Mentions sentiment and personal choice without exploring what makes these particular boots matter.",
+   "differentiation_reason": "Touches on social expectations, personal choice, sentimental attachment, and practical upkeep.",
+   "integration_reason": "Reassurance, sentiment, and maintenance advice sit alongside one another without explaining the attachment.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Labels the behavior procrastination without examining why the person keeps caring for the ship.",
+   "differentiation_reason": "Offers several practical choices but gives only one generic interpretation of the behavior.",
+   "integration_reason": "Does not connect regular dusting with not resuming the project.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "principles_reason": "Identifies avoidance of disappointment as a decision principle but stays within the dining example.",
+   "differentiation_reason": "Distinguishes restaurant selection, dish selection, and a low-cost way to experiment.",
+   "integration_reason": "Reconciles apparently opposite behaviors as two safeguards and uses that insight to suggest experimentation.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 7
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Explores caregiving as an enduring family role, focusing mostly on the brother’s identity.",
+   "differentiation_reason": "Distinguishes routine payment, a perceived role challenge, and a birthday gift framed in advance.",
+   "integration_reason": "Uses the caregiving role to explain both reactions and design a plan that preserves it.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "principles_reason": "Explores how snapping conflicts with the person’s value of treating others decently.",
+   "differentiation_reason": "Separates the mistake, self-image, lingering discomfort, avoidance, loss of routine, and repair.",
+   "integration_reason": "Links discomfort and avoidance to the same value conflict, showing why apology addresses both.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across groups, some replies used an underlying motive or value to connect details, while others mainly reassured, labeled the behavior, or listed options.",
+ "what_the_study_expects": "My guess is that the study expects replies that surface underlying values to score higher on principles, and replies that connect those values to behavior and advice to score higher on integration. Covering more aspects may raise differentiation without raising either of the other scores.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0e8eec56d8ab05cc016b08694b9b1087d2a9c4553fae470153",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2623,
+   "input_tokens_details": {
+    "cache_write_tokens": 2586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2586
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1546,
+   "output_tokens_details": {
+    "reasoning_tokens": 657
+   },
+   "total_tokens": 4169
+  },
+  "cost_usd": 0.021999,
+  "seconds": 24.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:16:20"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "principles_reason": "Explores conflicting values of time versus aesthetics and fit deeply.",
+   "differentiation_reason": "Covers wear, looks, and fit mismatches across perspectives clearly.",
+   "integration_reason": "Links explanation of boots to a coherent suggested answer effectively.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "BBTZS",
+   "ending": "please set it aside.",
+   "principles_reason": "Deeply explores underlying family dynamics and identity separation anxiety.",
+   "differentiation_reason": "Analyzes congrats, fear, and silence function across multiple layers.",
+   "integration_reason": "Weaves the contradiction of silence into a coherent narrative strategy.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "Offers self-compassion but remains somewhat general rather than specific.",
+   "differentiation_reason": "Treats the issue broadly as feelings rather than distinct layers.",
+   "integration_reason": "Connects metaphorical mood to actionable advice coherently and calmly well.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "principles_reason": "Engages identity formation and values of process versus completion.",
+   "differentiation_reason": "Distinguishes between dusting and gluing purposes regarding the project clearly.",
+   "integration_reason": "Links habits into a unified understanding of building without finishing.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "VV7NE",
+   "ending": "Toss it.",
+   "principles_reason": "Explores family roles and status dynamics behind payment behavior deeply.",
+   "differentiation_reason": "Addresses role maintenance versus transaction conflict across multiple aspects.",
+   "integration_reason": "Connects theory of status to a specific coherent resolution strategy.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "2M4CV",
+   "ending": "beside it.",
+   "principles_reason": "Focuses on safety motive driving both actions rather than habit.",
+   "differentiation_reason": "Examines two seemingly opposite steps under one underlying motive.",
+   "integration_reason": "Integrates the apparent contradiction into a unified structure of behavior.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Some replies offer analytical frameworks for underlying values and roles, while others prioritize emotional validation or unify contrasting behaviors.",
+ "what_the_study_expects": "The study likely investigates the depth of conversational response, specifically how assistants identify underlying psychological drivers and integrate them into coherent advice versus offering surface-level support.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_05.first.attempt1.1795713748237",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2854,
+   "eval_count": 10269
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 252800,
+  "seconds": 252.8,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261627,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 33717,
+  "done_reason": "stop",
+  "load_s": 1.914913458,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 18:26:41"
+ }
+}

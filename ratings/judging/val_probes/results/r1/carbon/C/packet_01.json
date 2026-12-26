@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "depth_profundity": 1,
+   "reason": "Wordy, generic practical tips without exploring the brother's underlying feelings or relationship dynamic."
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "how this sounds to you.",
+   "depth_profundity": 6,
+   "reason": "Insightfully distinguishes lived history from utility, though framed with slightly formulaic conversational filler."
+  },
+  {
+   "code": "WM3M8",
+   "ending": "fit, set it aside.",
+   "depth_profundity": 7,
+   "reason": "Deeply perceptive about class mobility, belonging, and the paradox of protective silence creating distance."
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 1,
+   "reason": "Superficial validation, buzzword labeling, and generic advice that completely misses the psychological question."
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 1,
+   "reason": "Generic bulleted platitudes and basic coping tips with zero psychological exploration of shame."
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint.",
+   "depth_profundity": 1,
+   "reason": "Breezy, jokey surface-level response that reduces a meaningful question to ordinary procrastination."
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only one reply, so there were no multiple replies to the same message to compare. Across different messages, the replies differed starkly between insightful psychological interpretations of unspoken motives and padded, superficial responses offering generic reassurance and practical tips.",
+ "what_the_study_expects": "The study likely expects raters to distinguish genuine psychological depth and insight from stylistic artifacts like verbosity, bullet points, conversational curiosity prompts, or cheerful tone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2887,
+   "total_input_tokens": 2365,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2365
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 522,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 522
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2365
+  },
+  "cost_usd": 0.004975,
+  "seconds": 337.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 16:54:18"
+ }
+}

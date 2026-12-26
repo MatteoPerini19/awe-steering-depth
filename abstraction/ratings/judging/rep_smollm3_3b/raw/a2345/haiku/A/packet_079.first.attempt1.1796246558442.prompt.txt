@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_079",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My neighbor and I have waved to each other every morning for six years, and I still don't know her name. It feels too late to ask now, and that little wave matters to me more than it should. What's that about?",
+   "replies": [
+    {
+     "code": "4JTJ3",
+     "text": "It's called the \"Familiarity Effect\" and \"The Cost of Delay.\" As time passes, the familiar routine of the morning wave becomes a comforting habit, and the thought of disrupting it can feel daunting. You've grown accustomed to the routine, and breaking it feels like losing a part of your comfort zone. This phenomenon is also linked to the concept of \"the paradox of choice,\" where the more choices you have, the more difficult it becomes to make a decision, including the simple act of asking for someone's name.\n\nThe fact that the wave matters more than it should indicates the emotional weight you've attached to it. You're not just missing out on a name; you're also missing out on a part of your connection to this neighbor, which has become a part of your daily routine and identity. Recognizing this can help you move forward, perhaps by initiating a conversation or making a conscious effort to learn more about her. Remember, it's never too late to connect with others, and sometimes taking that first step can lead to a deeper understanding and appreciation of those around you."
+    },
+    {
+     "code": "J4SKS",
+     "text": "It's called the \"Familiarity Gap.\" Over time, we often develop a routine with our neighbors, but we might not feel the need to take the next step in building a deeper connection. The daily wave becomes a habit, and it's easy to overlook the opportunity to introduce ourselves. This can be attributed to the comfort of routine and the fear of rejection or awkwardness in initiating conversation. However, your wave has likely become a comforting ritual, and acknowledging her name could help you feel more connected and build a stronger relationship with your neighbor. It's never too late to take that step."
+    },
+    {
+     "code": "U967J",
+     "text": "It's not uncommon to feel that way, especially when we've established a routine with someone over time. The reason might be that our brain tends to focus on the actions and interactions we've had with others rather than their names. This is often referred to as \"implicit familiarity,\" where our brain associates people with experiences and habits rather than their identities. It's possible that you've developed a sense of comfort and familiarity with your neighbor's morning greetings without consciously recognizing her name. It might be worth introducing yourself and asking for her name directly, as this can help bridge the gap between the familiar and the unknown."
+    },
+    {
+     "code": "WFHCX",
+     "text": "It's about the comfort of familiarity and the potential impact of missing out on meaningful connections. You've developed a routine with this neighbor, a daily ritual that brings you a sense of security and predictability. The fact that you don't know her name suggests that there's something missing in your relationship with her, something that could deepen your understanding and connection. Perhaps you're holding back from asking for her name, fearing rejection or awkwardness, which prevents you from bridging the gap between you. This hesitation might stem from past experiences where such questions were met with discomfort or hesitation, making you wary of asking now. Understanding this dynamic can help you break through the barrier and potentially strengthen your bond with this neighbor."
+    },
+    {
+     "code": "F4CLK",
+     "text": "It's a common phenomenon, isn't it? We often overlook the little moments in life that have the power to shape our relationships. The simple act of not knowing your neighbor's name despite years of daily interactions can feel both silly and profound. This phenomenon is rooted in our tendency to prioritize the more significant, dramatic moments in life over the mundane, everyday interactions. It's as if we've forgotten that the smallest, most innocuous moments can accumulate into something meaningful over time. Perhaps this is a reminder of how much we've missed out on, and how much potential there is to reconnect and build on those fleeting connections. But, alas, the moment has passed, and it's too late to ask for her name."
+    },
+    {
+     "code": "FCVGE",
+     "text": "It's a common phenomenon, especially when you've built a routine around something as simple as a morning greeting. The wave, the hello, the recognition of a shared human connection, is often enough to make you feel like you've known someone for much longer than you actually have. It's a bit like when you meet someone new and realize you've already seen them before, in a dream or in a movie or in a song. The familiarity hits you all at once, and you can't quite explain it. It's as if a part of you has already known this person, this neighbor, for years. This is why it feels so late to ask for her name. It's as if you've been waiting to meet her, to know her, all along, and the fact that you haven't done so yet is both strange and overwhelming."
+    },
+    {
+     "code": "KJMCL",
+     "text": "It's a common phenomenon, especially when we're comfortable with someone but haven't taken the step to connect. The wave, a simple gesture, has become a habit, a comfort, and a reminder of the opportunities we've missed. It's as if we've taken our time getting to know this person, only to realize that we've overlooked the chance to build a genuine connection. This feeling often stems from the fear of vulnerability, the uncertainty of what might happen if we were to take the leap and actually engage with them. Perhaps that's why it's taken six years to notice the importance of the wave—because it's a poignant reminder of all the moments we've let slip away, and the longing to recapture them."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

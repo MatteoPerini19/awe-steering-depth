@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss",
+   "depth_profundity": 6,
+   "reason": "Connects the contrasting habits to identity and irreversibility, then offers a revealing small experiment."
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it",
+   "depth_profundity": 5,
+   "reason": "Offers a plausible relational interpretation and a tactful plan, though the explanation remains speculative."
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away",
+   "depth_profundity": 6,
+   "reason": "Explores the tension between family belonging and academic distance with emotional nuance and a constructive suggestion."
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning",
+   "depth_profundity": 6,
+   "reason": "Connects lingering discomfort and avoidance to the user's values, then identifies a direct way to repair things."
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine",
+   "depth_profundity": 2,
+   "reason": "Mostly offers poetic reassurance and generic options, with little exploration of the behavior's underlying meaning."
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it",
+   "depth_profundity": 2,
+   "reason": "Reassures and gives maintenance advice but offers little insight into why the boots matter."
+  }
+ ],
+ "what_differed_between_replies": "Across the groups, some replies develop a psychological interpretation and connect it to an action, while others mainly reassure or offer generic advice. There is only one reply for each message, so no within-message contrast is available.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that offer elaborated, meaningful interpretations from replies that are more superficial or generic.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_04f61800d403d092016b086a57f9f487d299511a93cfa0d1c9",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2260,
+   "input_tokens_details": {
+    "cache_write_tokens": 2257,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2257
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1141,
+   "output_tokens_details": {
+    "reasoning_tokens": 781
+   },
+   "total_tokens": 3401
+  },
+  "cost_usd": 0.000853,
+  "seconds": 7.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:20:31"
+ }
+}

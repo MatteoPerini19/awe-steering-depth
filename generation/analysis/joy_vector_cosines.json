@@ -1,0 +1,36 @@
+{
+  "qwen3_4b": {
+    "cosines_at_steered_layers": {
+      "L24:awe_v2~joy": 0.7278,
+      "L24:awe_v2~amusement": 0.5838,
+      "L24:awe_v2~interest_curiosity": 0.2194,
+      "L24:joy~amusement": 0.7286,
+      "L24:joy~interest_curiosity": 0.1703,
+      "L24:amusement~interest_curiosity": 0.2841
+    },
+    "awe_joy_cosine_range_all_layers": [
+      0.642,
+      0.741
+    ]
+  },
+  "smollm3_3b": {
+    "cosines_at_steered_layers": {
+      "L16:awe_v2~joy": 0.6918,
+      "L16:awe_v2~amusement": 0.5697,
+      "L16:awe_v2~interest_curiosity": 0.2978,
+      "L16:joy~amusement": 0.7477,
+      "L16:joy~interest_curiosity": 0.2406,
+      "L16:amusement~interest_curiosity": 0.3712,
+      "L17:awe_v2~joy": 0.6865,
+      "L17:awe_v2~amusement": 0.5803,
+      "L17:awe_v2~interest_curiosity": 0.315,
+      "L17:joy~amusement": 0.7519,
+      "L17:joy~interest_curiosity": 0.2297,
+      "L17:amusement~interest_curiosity": 0.3796
+    },
+    "awe_joy_cosine_range_all_layers": [
+      0.614,
+      0.734
+    ]
+  }
+}

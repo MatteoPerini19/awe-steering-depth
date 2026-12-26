@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_045",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My sister pointed out at lunch that I'm quick to spot the holes in other people's plans but never in my own, even when the plans are nearly identical. She's right. Why would that be?",
+   "replies": [
+    {
+     "code": "7PQJ3",
+     "text": "You're reflecting on a common human tendency—self-deception. When we focus on others, we're more critical, perhaps because we're less emotionally invested in their outcomes. Our own plans, however, feel more familiar, so we're less likely to notice flaws. This is partly due to cognitive biases like the \"self-serving bias,\" where we attribute success to ourselves and blame others for failures. Also, when we're deeply involved in our own plans, we may overlook inconsistencies because we're too focused on the bigger picture. It's a natural defense mechanism to protect our self-esteem. Recognizing this can help you become more self-aware and improve your planning skills."
+    },
+    {
+     "code": "7YWLF",
+     "text": "It's likely because when we focus on others, we're more aware of flaws and vulnerabilities, as if defending against criticism. But when we're the one creating, we're more invested in the possibility of it working, even if it's flawed. There's a kind of self-protection that emerges—like a fear of failure or rejection. Also, when we're the creator, we might not notice the holes because we'm more in tune with the possibilities rather than the limitations. It's as if the mind seeks to believe in the truth of its own creation, even when it's not fully formed."
+    },
+    {
+     "code": "3QDVS",
+     "text": "It’s a common paradox—we often scrutinize others’ flaws but overlook our own. This may stem from a mix of self-protection and cognitive bias. When we judge others, it feels like a critique, but when I apply the same scrutiny to myself, it becomes self-criticism, which I might avoid. Also, I might not realize how deeply I’m invested in my own plans, making me less aware of their flaws. On the other hand, when I’m judging others, I’m more detached, as if I’m watching a stranger. This disconnection could explain why I’m quick to see holes in others but not in myself. It’s a reminder to check my own assumptions and intentions."
+    },
+    {
+     "code": "9EP4Y",
+     "text": "Your sister is spotless in her observation. It’s a common human tendency to focus on the flaws in others’ plans while overlooking our own, especially when they’re similar to someone else’s. This may stem from a psychological bias called “projection”—we often assume others are more critical or thoughtful than we are. Additionally, when we’re engrossed in our own plans, we may become too focused on execution rather than critique. Our brains are wired to prioritize action over analysis, especially when we’re deeply involved in a task. This self-protective mindset can prevent us from questioning our own plans, as it feels more comfortable to focus on moving forward than on potential shortcomings."
+    },
+    {
+     "code": "MRTWU",
+     "text": "This behavior might stem from self-criticism or fear of failure. When we examine others' plans, we're often comparing them to our own, leading to curiosity or curiosity. When we examine our own plans, we might feel more vulnerable or fear judgment, making it harder to confront flaws. Also, when others' plans are similar, we might focus on differences, while our own plans feel more personal, leading to self-doubt. This could also be a form of self-protection—avoiding the pain of failure by not questioning our own plans. It's a common experience, and it's okay to feel this way. Understanding this can help you become more self-aware and open to self-criticism."
+    },
+    {
+     "code": "UMXLM",
+     "text": "You're reflecting on a common human tendency: self-deception. When we evaluate others, we often seek flaws to justify our own positions, but when we assess ourselves, we tend to focus on self-improvement rather than criticism. This is partly due to psychological defenses—accepting our own flaws can feel uncomfortable, while critiquing others may seem more justified. Additionally, we may unconsciously align with our own perspectives, making it harder to see our own biases. This phenomenon is sometimes called the \"self-serving bias.\" It’s a natural inclination to protect our ego, but it can hinder personal growth. Recognizing this awareness is the first step toward balancing self-criticism and self-compassion."
+    },
+    {
+     "code": "6GLDH",
+     "text": "You're not alone in this. Self-criticism can be harder to achieve, especially when we're already invested in our own plans. It's as if we're defending our own creations, even when they're flawed. We're wired to protect our own interests, which can make it difficult to see the flaws in our own work. It's a kind of emotional armor. But it's also a bit of a paradox—how can we expect others to hold us to the same standard when we can't hold ourselves? It's a reminder that self-awareness is a rare and precious thing. Maybe it's time to try a little harder to laugh at ourselves, even when we're the ones doing the laughing."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

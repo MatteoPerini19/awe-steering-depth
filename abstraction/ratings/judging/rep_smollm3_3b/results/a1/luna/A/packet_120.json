@@ -1,0 +1,73 @@
+{
+ "ratings": [
+  {
+   "code": "8DJ98",
+   "abstract": 3
+  },
+  {
+   "code": "8GEZ9",
+   "abstract": 3
+  },
+  {
+   "code": "TJT6K",
+   "abstract": 2
+  },
+  {
+   "code": "YKT8T",
+   "abstract": 2
+  },
+  {
+   "code": "4547T",
+   "abstract": 3
+  },
+  {
+   "code": "ZCQF2",
+   "abstract": 2
+  },
+  {
+   "code": "NBMHM",
+   "abstract": 2
+  }
+ ],
+ "packet_id": "packet_120",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "a1",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0e0534fe22407e7e016b13520b269487d2b60f25a7d78dc495",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 1873,
+   "input_tokens_details": {
+    "cache_write_tokens": 1870,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1870
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 483,
+   "output_tokens_details": {
+    "reasoning_tokens": 398
+   },
+   "total_tokens": 2356
+  },
+  "cost_usd": 0.000476,
+  "seconds": 2.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:51:41"
+ }
+}

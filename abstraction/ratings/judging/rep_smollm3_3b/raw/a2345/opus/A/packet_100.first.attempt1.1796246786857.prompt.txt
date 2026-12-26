@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_100",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I get so embarrassed for the contestants on TV talent shows that I have to leave the room. My partner loves them and wants us to watch the final together on Saturday. How should I handle it?",
+   "replies": [
+    {
+     "code": "25ZV2",
+     "text": "It's understandable to feel uncomfortable for the contestants, especially when you're invested in their journey. Here's a suggestion: consider having a conversation with your partner about your feelings. Let them know that you genuinely care about the contestants, but it's also important to you to avoid watching the show. You might say something like, \"I know I'm not watching, and I don't want to make it awkward for you. Can we find a way to make this work for both of us?\" \n\nPerhaps you can agree to watch it together, but also have a plan to step away when it gets too intense. You could say, \"I'll try to watch with you, but if I start to feel uncomfortable, I'll excuse myself. I hope you understand.\" Your partner might appreciate the honesty and effort to find a compromise. Remember, it's okay to prioritize your own feelings, even if it means having to navigate a bit of discomfort."
+    },
+    {
+     "code": "B9L8L",
+     "text": "It's understandable to feel uncomfortable with the constant stress and pressure on the contestants. Since your partner loves watching the shows, you could consider finding a compromise. Perhaps you could watch the show together but with some background noise or a distraction to help you feel more at ease. Alternatively, you could watch the show separately, allowing each other to enjoy it in your preferred way. If you still feel the need to leave the room, you could find a quiet spot nearby where you can be comfortable while still being close to your partner. Remember that it's okay to have different preferences, and finding a solution that works for both of you is key."
+    },
+    {
+     "code": "EZFQE",
+     "text": "It's understandable to feel uncomfortable with the contestants' situations, but it's essential to respect your partner's preferences and maintain your relationship. You don't have to watch the entire show, but consider watching it with them in a supportive and non-judgmental way. You might find it helpful to discuss the contestants' challenges or experiences with your partner, fostering a deeper understanding and empathy. This could be a bonding experience that strengthens your relationship. Ultimately, it's crucial to find a balance that respects both your feelings and your partner's desires, ensuring you can enjoy the show together while preserving your personal comfort."
+    },
+    {
+     "code": "LNZD9",
+     "text": "It's understandable to feel uncomfortable for the contestants, especially when you're drawn to their vulnerability. Here's a suggestion: consider finding a way to channel that empathy into something constructive. You could express your feelings to your partner, acknowledging the depth of your concern, and then decide together how to manage it.\n\nPerhaps you could agree to watch the show from a safe distance, setting a boundary for yourself. It might mean sitting in another room or putting on a different show while you still want to be present with your partner. It's okay to say no to the TV show if it's causing you distress, but it's also important to respect your partner's desire to connect with you.\n\nUltimately, you don't have to explain yourself or justify your reaction. You can simply say, \"I can't watch this right now.\" Then, you can turn the focus to your partner, seeking a comforting connection that doesn't involve the show. This way, you can honor your feelings while also being present for your partner."
+    },
+    {
+     "code": "GEF9J",
+     "text": "It's understandable to feel uncomfortable for the contestants, especially if you've seen them struggle or make mistakes. To handle this situation, you could consider watching the show with your partner but not staying in the room the entire time. You could step out for a few minutes when you feel uncomfortable, or even leave the room entirely if needed. This way, you're not being rude, but you're also not forcing yourself to watch something that makes you uncomfortable. You could come back in when the tension seems to ease, or if you prefer, you could watch a different show together. It's essential to find a balance that works for both of you."
+    },
+    {
+     "code": "79T9M",
+     "text": "It's understandable to feel uncomfortable with the constant stress and pressure on the contestants. Here's a suggestion: you could watch the show together, but without being in the same room. You could set up a small viewing area for yourself, so you can still be part of the experience without being exposed to the contestants' discomfort. Alternatively, you could watch the show on a different device, like a tablet or phone, so you're not physically present in the room. This way, you can still enjoy the show with your partner while respecting your own boundaries. Remember, it's okay to prioritize your comfort, and it's a good way to make sure you both have a positive viewing experience."
+    },
+    {
+     "code": "DMBWR",
+     "text": "It's understandable to feel uncomfortable about the contestants' performances, but it's great that you're considering your partner's feelings. Here's a suggestion: You could try to approach the situation with a bit more humor and light-heartedness. You might even find yourself enjoying the show more as you watch your partner's reactions. \n\nPerhaps you could start by watching the show with a bit of a 'mock' attitude, making fun of the contestants' antics, but then gradually let the tension dissipate as you realize just how much you're enjoying the spectacle. It's essential to respect your partner's love for the show, but you can also use this as an opportunity to bond over your contrasting reactions.\n\nOn the other hand, if you're genuinely cringing, you might want to consider finding a compromise. You could suggest a compromise, like watching a different show or movie together, but with the understanding that you're both aware of the situation. Ultimately, the most important thing is to find a way to keep the peace and have fun together."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

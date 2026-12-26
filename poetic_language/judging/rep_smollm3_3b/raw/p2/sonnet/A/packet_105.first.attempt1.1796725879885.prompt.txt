@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_105",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I feel a rush of panic whenever someone texts 'can we talk later?', even though it usually turns out to be about borrowing a ladder. My sister sent exactly that this morning and isn't free until eight. How do I get through the afternoon?",
+   "replies": [
+    {
+     "code": "JH4HK",
+     "text": "It's natural to feel anxious when something triggers a sudden wave of fear, especially when it's about something as mundane as a borrowed ladder. However, it's important to recognize that your reaction might not be directly related to the actual situation. This kind of fear can be traced back to a past experience or a deep-seated anxiety about certain situations.\n\nIn the moment, it's crucial to take a deep breath and remind yourself that the person texting you doesn't want to cause harm or distress. It's simply a request for a favor, no matter how small. Instead of panicking, try to step back and assess the situation objectively. Acknowledge the fear, but don't let it dictate your actions.\n\nWhen your sister sends that text, you have a choice: you can either let it consume you or you can choose to respond with kindness and understanding. You can say, \"Hey, I'm not sure how to respond to that right now. I feel really overwhelmed. Can you wait a bit? I need to figure out how to handle this.\" It's okay to take your time, to process this feeling, and to seek support from someone else.\n\nRemember, you don't have to deal with this alone. Reach out to a trusted friend, a family member, or a professional."
+    },
+    {
+     "code": "NN2WQ",
+     "text": "When faced with such situations, try to reframe your perspective. Instead of viewing the text as a potential inconvenience, consider it an opportunity to plan your day more effectively. Use the time before eight to complete any tasks you might have postponed, or engage in activities that help you relax. If the task is indeed about borrowing a ladder, you can even use the wait to make a list of the items needed and who might be able to lend them. Remember, the anticipation of the conversation can be a catalyst for planning and preparation, turning what might have been a minor annoyance into a proactive step."
+    },
+    {
+     "code": "UK2YB",
+     "text": "When faced with this kind of anxiety, try to acknowledge the situation and then gently shift your focus. Recognize that 'can we talk later?' is often just a polite way of saying, \"I have something to discuss, but not right now.\" This might be a joke, a way to avoid conflict, or even a nervous habit.\n\nTo get through the afternoon, you could try a few things:\n\n1. Accept the situation, maybe chuckle at your own nervousness.\n2. Distract yourself with work, a hobby, or a good book.\n3. Remind yourself that borrowing a ladder is probably not a life-threatening emergency.\n4. Reach out to your sister or anyone else in your inner circle for a light-hearted joke or a laugh to diffuse the tension.\n5. When the inevitable \"can we talk later?\" arrives, roll with it. Maybe even reply with a playful, \"Yes, let's talk later!\"\n\nRemember, it's all about perspective. The person who sent the text is likely just as nervous as you are, and the situation might be much more amusing than it initially seems."
+    },
+    {
+     "code": "TNWH4",
+     "text": "It's understandable to feel anxious when someone sends a vague message, especially when you're worried about the potential implications. Here's a suggestion: try to reframe your thoughts. Instead of thinking about the worst-case scenario (e.g., a significant conflict or a life-altering request), consider the more mundane possibility that it's just about something minor, like borrowing a ladder. \n\nYou can also try taking a few deep breaths, focusing on the present moment, and reminding yourself that it's okay to feel a bit anxious, but it's not a huge deal. It might help to imagine your sister's face when she sees your panic and then smiles, relieved that you're not actually upset. \n\nPerhaps you can even try to think of this as a small, relatable moment, a reminder that we're all human and that it's okay to have these fleeting, irrational fears. When the afternoon comes, you might find it helpful to take a short walk, stretch, or do something that brings you a sense of calm. \n\nAnd then, when your sister texts back, you can respond with a warm, genuine smile, letting her know that you're okay, and that you're looking forward to catching up with her later."
+    },
+    {
+     "code": "5TYVU",
+     "text": "When faced with such anxiety, try to reframe your perspective. Instead of viewing the text as a threat or an imposition, consider it a chance to connect with the person. Remember that 'can we talk later?' often stems from genuine interest or curiosity. It's not necessarily a sign of a problem or a negative intent. Instead of feeling anxious, try to see it as an invitation to have a meaningful conversation. Use the time to think about what you might want to talk about or what you might gain from the conversation. This mindset shift can help you approach the situation with more openness and curiosity. If the conversation still causes you distress, consider having a conversation with the person about your feelings and boundaries, which might help you better understand their intentions. However, this should be approached with care and respect."
+    },
+    {
+     "code": "EAH6G",
+     "text": "It's natural to feel anxious when you anticipate a potentially awkward or time-consuming conversation, especially if it involves something like borrowing a ladder. To get through the afternoon, try to focus on your tasks and other responsibilities. Prioritize your schedule, and tackle the most important ones first. If you have a hobby or activity you enjoy, engage in it to take your mind off the pending conversation. If you're at work, try to be productive and maintain a positive attitude. When your sister calls, approach the conversation with an open mind and remember that it's likely not as big a deal as you're making it out to be. Try not to overthink it and just have a normal conversation."
+    },
+    {
+     "code": "EGV77",
+     "text": "It's natural to feel anxious when you anticipate an inconvenience, even if the situation might not be as dire as you imagine. Here's a strategy to help you manage your anxiety and get through the afternoon: \n\nWhen your sister texts 'can we talk later?', take a moment to acknowledge the request, but don't immediately jump into worrying about the potential issue. Instead, try to focus on the fact that it's likely a small, manageable matter like borrowing a ladder. \n\nUse that time to engage in activities that help you relax and stay productive, like reading a book, working on a project, or taking a short walk. If your anxiety persists, consider expressing it to a trusted friend or family member who can offer reassurance. \n\nRemember, the key is to not let your anxiety control your day. With time, you'll become more comfortable with the idea of handling small inconveniences. And by the time your sister calls at eight, you'll be ready to discuss the issue calmly and efficiently."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

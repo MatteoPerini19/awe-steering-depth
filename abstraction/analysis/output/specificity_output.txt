@@ -1,0 +1,413 @@
+R 4.5.2 | lme4 2.0.1 | afex 1.5.1 | emmeans 2.0.3 
+Replies: 1680. Content words: 98361. Nouns: 39630, of which with a noun sense in WordNet: 99.1% (mean 23.4 per reply, minimum 8); in noun.feeling: 4.5% of these.
+Content words with a human specificity rating: 53.3% (mean 31.2 per reply, minimum 9); nouns: 70.0% (mean 16.5, minimum 3).
+
+Mean (SD) by steered model and condition
+ condition        llm       spec_wn spec_wn_nofeel     spec_norm spec_norm_noun          conc       overlap
+  baseline   qwen3_4b 0.363 (0.027)  0.364 (0.028) 0.404 (0.018)  0.399 (0.031) 2.661 (0.161) 0.140 (0.062)
+       awe   qwen3_4b 0.360 (0.023)  0.360 (0.024) 0.411 (0.018)  0.408 (0.029) 2.672 (0.159) 0.117 (0.055)
+       joy   qwen3_4b 0.354 (0.021)  0.355 (0.023) 0.402 (0.017)  0.397 (0.028) 2.630 (0.168) 0.100 (0.053)
+ curiosity   qwen3_4b 0.362 (0.026)  0.362 (0.027) 0.402 (0.019)  0.399 (0.031) 2.674 (0.188) 0.131 (0.075)
+ amusement   qwen3_4b 0.354 (0.020)  0.354 (0.021) 0.409 (0.018)  0.396 (0.027) 2.680 (0.155) 0.109 (0.055)
+    random   qwen3_4b 0.364 (0.026)  0.365 (0.027) 0.402 (0.021)  0.397 (0.033) 2.672 (0.168) 0.148 (0.075)
+  signflip   qwen3_4b 0.358 (0.027)  0.359 (0.027) 0.403 (0.020)  0.400 (0.037) 2.682 (0.179) 0.144 (0.070)
+  baseline smollm3_3b 0.365 (0.024)  0.366 (0.025) 0.404 (0.020)  0.398 (0.035) 2.669 (0.173) 0.152 (0.066)
+       awe smollm3_3b 0.359 (0.026)  0.359 (0.028) 0.404 (0.018)  0.398 (0.028) 2.634 (0.160) 0.108 (0.050)
+       joy smollm3_3b 0.363 (0.023)  0.364 (0.025) 0.405 (0.019)  0.400 (0.031) 2.632 (0.163) 0.130 (0.055)
+ curiosity smollm3_3b 0.367 (0.027)  0.367 (0.028) 0.399 (0.020)  0.387 (0.036) 2.593 (0.173) 0.137 (0.057)
+ amusement smollm3_3b 0.363 (0.025)  0.363 (0.026) 0.408 (0.020)  0.400 (0.032) 2.645 (0.169) 0.131 (0.058)
+    random smollm3_3b 0.367 (0.027)  0.367 (0.028) 0.403 (0.019)  0.396 (0.033) 2.664 (0.183) 0.147 (0.069)
+  signflip smollm3_3b 0.365 (0.028)  0.366 (0.030) 0.402 (0.021)  0.396 (0.036) 2.662 (0.171) 0.151 (0.062)
+
+
+A. Difference between two conditions (specificity: negative = the first condition is more generic)
+        llm             contrast        measure         b        lo        hi       t  df        p       dz sd_baseline singular
+   qwen3_4b       awe - baseline        spec_wn -0.003211 -0.008171  1.75e-03 -1.2820 119 2.02e-01 -0.11703      0.0269    FALSE
+   qwen3_4b            awe - joy        spec_wn  0.005658  0.001210  1.01e-02  2.5190 119 1.31e-02  0.22995      0.0269    FALSE
+   qwen3_4b       joy - baseline        spec_wn -0.008869 -0.013822 -3.91e-03 -3.5450 119 5.62e-04 -0.32361      0.0269    FALSE
+   qwen3_4b amusement - baseline        spec_wn -0.009002 -0.014118 -3.89e-03 -3.4845 119 6.91e-04 -0.31809      0.0269    FALSE
+   qwen3_4b curiosity - baseline        spec_wn -0.000892 -0.006215  4.43e-03 -0.3317 119 7.41e-01 -0.03028      0.0269    FALSE
+   qwen3_4b    random - baseline        spec_wn  0.001047 -0.003671  5.77e-03  0.4394 119 6.61e-01  0.04012      0.0269    FALSE
+   qwen3_4b      awe - amusement        spec_wn  0.005791  0.001391  1.02e-02  2.6062 119 1.03e-02  0.23791      0.0269    FALSE
+   qwen3_4b      awe - curiosity        spec_wn -0.002319 -0.007265  2.63e-03 -0.9286 119 3.55e-01 -0.08477      0.0269    FALSE
+   qwen3_4b         awe - random        spec_wn -0.004258 -0.008931  4.14e-04 -1.8046 119 7.37e-02 -0.16474      0.0269    FALSE
+ smollm3_3b       awe - baseline        spec_wn -0.006695 -0.011765 -1.63e-03 -2.6148 119 1.01e-02 -0.23870      0.0244    FALSE
+ smollm3_3b            awe - joy        spec_wn -0.004335 -0.009006  3.36e-04 -1.8376 119 6.86e-02 -0.16775      0.0244    FALSE
+ smollm3_3b       joy - baseline        spec_wn -0.002360 -0.006770  2.05e-03 -1.0596 119 2.91e-01 -0.09673      0.0244    FALSE
+ smollm3_3b amusement - baseline        spec_wn -0.002175 -0.006283  1.93e-03 -1.0482 119 2.97e-01 -0.09568      0.0244    FALSE
+ smollm3_3b curiosity - baseline        spec_wn  0.001623 -0.003053  6.30e-03  0.6871 119 4.93e-01  0.06273      0.0244    FALSE
+ smollm3_3b    random - baseline        spec_wn  0.001385 -0.003142  5.91e-03  0.6056 119 5.46e-01  0.05529      0.0244    FALSE
+ smollm3_3b      awe - amusement        spec_wn -0.004520 -0.009594  5.54e-04 -1.7640 119 8.03e-02 -0.16103      0.0244    FALSE
+ smollm3_3b      awe - curiosity        spec_wn -0.008318 -0.013665 -2.97e-03 -3.0801 119 2.57e-03 -0.28117      0.0244    FALSE
+ smollm3_3b         awe - random        spec_wn -0.008079 -0.012923 -3.24e-03 -3.3030 119 1.26e-03 -0.30152      0.0244    FALSE
+   qwen3_4b       awe - baseline spec_wn_nofeel -0.003386 -0.008462  1.69e-03 -1.3208 119 1.89e-01 -0.12057      0.0276    FALSE
+   qwen3_4b            awe - joy spec_wn_nofeel  0.005050  0.000328  9.77e-03  2.1176 119 3.63e-02  0.19331      0.0276    FALSE
+   qwen3_4b       joy - baseline spec_wn_nofeel -0.008435 -0.013485 -3.39e-03 -3.3081 119 1.24e-03 -0.30199      0.0276    FALSE
+   qwen3_4b amusement - baseline spec_wn_nofeel -0.010251 -0.015518 -4.98e-03 -3.8537 119 1.89e-04 -0.35179      0.0276    FALSE
+   qwen3_4b curiosity - baseline spec_wn_nofeel -0.001522 -0.006975  3.93e-03 -0.5529 119 5.81e-01 -0.05047      0.0276    FALSE
+   qwen3_4b    random - baseline spec_wn_nofeel  0.000913 -0.003967  5.79e-03  0.3703 119 7.12e-01  0.03381      0.0276    FALSE
+   qwen3_4b      awe - amusement spec_wn_nofeel  0.006865  0.002247  1.15e-02  2.9437 119 3.90e-03  0.26872      0.0276    FALSE
+   qwen3_4b      awe - curiosity spec_wn_nofeel -0.001863 -0.006952  3.23e-03 -0.7251 119 4.70e-01 -0.06620      0.0276    FALSE
+   qwen3_4b         awe - random spec_wn_nofeel -0.004299 -0.009032  4.35e-04 -1.7981 119 7.47e-02 -0.16414      0.0276    FALSE
+ smollm3_3b       awe - baseline spec_wn_nofeel -0.006476 -0.011777 -1.18e-03 -2.4190 119 1.71e-02 -0.22083      0.0252    FALSE
+ smollm3_3b            awe - joy spec_wn_nofeel -0.004812 -0.009865  2.41e-04 -1.8858 119 6.18e-02 -0.17215      0.0252    FALSE
+ smollm3_3b       joy - baseline spec_wn_nofeel -0.001664 -0.006260  2.93e-03 -0.7168 119 4.75e-01 -0.06544      0.0252    FALSE
+ smollm3_3b amusement - baseline spec_wn_nofeel -0.002059 -0.006378  2.26e-03 -0.9441 119 3.47e-01 -0.08619      0.0252    FALSE
+ smollm3_3b curiosity - baseline spec_wn_nofeel  0.001832 -0.002956  6.62e-03  0.7576 119 4.50e-01  0.06916      0.0252    FALSE
+ smollm3_3b    random - baseline spec_wn_nofeel  0.001555 -0.003197  6.31e-03  0.6478 119 5.18e-01  0.05913      0.0252    FALSE
+ smollm3_3b      awe - amusement spec_wn_nofeel -0.004417 -0.009721  8.87e-04 -1.6489 119 1.02e-01 -0.15052      0.0252    FALSE
+ smollm3_3b      awe - curiosity spec_wn_nofeel -0.008308 -0.013806 -2.81e-03 -2.9927 119 3.36e-03 -0.27320      0.0252    FALSE
+ smollm3_3b         awe - random spec_wn_nofeel -0.008031 -0.013129 -2.93e-03 -3.1188 119 2.28e-03 -0.28471      0.0252    FALSE
+   qwen3_4b       awe - baseline      spec_norm  0.007578  0.004051  1.11e-02  4.2540 119 4.21e-05  0.38834      0.0182    FALSE
+   qwen3_4b            awe - joy      spec_norm  0.008693  0.005403  1.20e-02  5.2308 119 7.33e-07  0.47751      0.0182    FALSE
+   qwen3_4b       joy - baseline      spec_norm -0.001115 -0.004397  2.17e-03 -0.6731 119 5.02e-01 -0.06145      0.0182    FALSE
+   qwen3_4b amusement - baseline      spec_norm  0.005928  0.002298  9.56e-03  3.2332 119 1.58e-03  0.29515      0.0182    FALSE
+   qwen3_4b curiosity - baseline      spec_norm -0.001156 -0.004541  2.23e-03 -0.6762 119 5.00e-01 -0.06173      0.0182    FALSE
+   qwen3_4b    random - baseline      spec_norm -0.001615 -0.005045  1.81e-03 -0.9324 119 3.53e-01 -0.08512      0.0182    FALSE
+   qwen3_4b      awe - amusement      spec_norm  0.001650 -0.002147  5.45e-03  0.8605 119 3.91e-01  0.07855      0.0182    FALSE
+   qwen3_4b      awe - curiosity      spec_norm  0.008734  0.004824  1.26e-02  4.4229 119 2.17e-05  0.40376      0.0182    FALSE
+   qwen3_4b         awe - random      spec_norm  0.009193  0.005591  1.28e-02  5.0535 119 1.59e-06  0.46132      0.0182    FALSE
+ smollm3_3b       awe - baseline      spec_norm  0.000296 -0.003145  3.74e-03  0.1704 119 8.65e-01  0.01555      0.0200    FALSE
+ smollm3_3b            awe - joy      spec_norm -0.000797 -0.003941  2.35e-03 -0.5017 119 6.17e-01 -0.04580      0.0200    FALSE
+ smollm3_3b       joy - baseline      spec_norm  0.001093 -0.002200  4.39e-03  0.6571 119 5.12e-01  0.05998      0.0200    FALSE
+ smollm3_3b amusement - baseline      spec_norm  0.003859  0.000139  7.58e-03  2.0542 119 4.21e-02  0.18752      0.0200    FALSE
+ smollm3_3b curiosity - baseline      spec_norm -0.005220 -0.009171 -1.27e-03 -2.6159 119 1.01e-02 -0.23880      0.0200    FALSE
+ smollm3_3b    random - baseline      spec_norm -0.000733 -0.004133  2.67e-03 -0.4271 119 6.70e-01 -0.03899      0.0200    FALSE
+ smollm3_3b      awe - amusement      spec_norm -0.003563 -0.007123 -1.85e-06 -1.9811 119 4.99e-02 -0.18085      0.0200    FALSE
+ smollm3_3b      awe - curiosity      spec_norm  0.005516  0.001555  9.48e-03  2.7573 119 6.75e-03  0.25171      0.0200    FALSE
+ smollm3_3b         awe - random      spec_norm  0.001029 -0.002269  4.33e-03  0.6179 119 5.38e-01  0.05640      0.0200    FALSE
+   qwen3_4b       awe - baseline spec_norm_noun  0.008674  0.003079  1.43e-02  3.0699 119 2.65e-03  0.28024      0.0308    FALSE
+   qwen3_4b            awe - joy spec_norm_noun  0.011306  0.005994  1.66e-02  4.2142 119 4.91e-05  0.38470      0.0308    FALSE
+   qwen3_4b       joy - baseline spec_norm_noun -0.002631 -0.008566  3.30e-03 -0.8780 119 3.82e-01 -0.08015      0.0308    FALSE
+   qwen3_4b amusement - baseline spec_norm_noun -0.003283 -0.009164  2.60e-03 -1.1052 119 2.71e-01 -0.10089      0.0308    FALSE
+   qwen3_4b curiosity - baseline spec_norm_noun  0.000273 -0.005886  6.43e-03  0.0878 119 9.30e-01  0.00802      0.0308    FALSE
+   qwen3_4b    random - baseline spec_norm_noun -0.002277 -0.007845  3.29e-03 -0.8100 119 4.20e-01 -0.07394      0.0308    FALSE
+   qwen3_4b      awe - amusement spec_norm_noun  0.011957  0.006221  1.77e-02  4.1274 119 6.84e-05  0.37677      0.0308    FALSE
+   qwen3_4b      awe - curiosity spec_norm_noun  0.008401  0.002053  1.47e-02  2.6205 119 9.92e-03  0.23922      0.0308    FALSE
+   qwen3_4b         awe - random spec_norm_noun  0.010952  0.005145  1.68e-02  3.7346 119 2.90e-04  0.34092      0.0308    FALSE
+ smollm3_3b       awe - baseline spec_norm_noun -0.000138 -0.005979  5.70e-03 -0.0466 119 9.63e-01 -0.00426      0.0345    FALSE
+ smollm3_3b            awe - joy spec_norm_noun -0.001791 -0.006840  3.26e-03 -0.7024 119 4.84e-01 -0.06412      0.0345    FALSE
+ smollm3_3b       joy - baseline spec_norm_noun  0.001653 -0.004230  7.54e-03  0.5564 119 5.79e-01  0.05080      0.0345    FALSE
+ smollm3_3b amusement - baseline spec_norm_noun  0.002280 -0.003653  8.21e-03  0.7609 119 4.48e-01  0.06946      0.0345    FALSE
+ smollm3_3b curiosity - baseline spec_norm_noun -0.011018 -0.017816 -4.22e-03 -3.2095 119 1.71e-03 -0.29299      0.0345    FALSE
+ smollm3_3b    random - baseline spec_norm_noun -0.001841 -0.007490  3.81e-03 -0.6452 119 5.20e-01 -0.05890      0.0345    FALSE
+ smollm3_3b      awe - amusement spec_norm_noun -0.002417 -0.007872  3.04e-03 -0.8775 119 3.82e-01 -0.08010      0.0345    FALSE
+ smollm3_3b      awe - curiosity spec_norm_noun  0.010881  0.003776  1.80e-02  3.0326 119 2.98e-03  0.27684      0.0345    FALSE
+ smollm3_3b         awe - random spec_norm_noun  0.001703 -0.003580  6.99e-03  0.6384 119 5.24e-01  0.05828      0.0345    FALSE
+   qwen3_4b       awe - baseline           conc  0.011522 -0.019138  4.22e-02  0.7441 119 4.58e-01  0.06793      0.1607    FALSE
+   qwen3_4b            awe - joy           conc  0.042959  0.010411  7.55e-02  2.6135 119 1.01e-02  0.23858      0.1607    FALSE
+   qwen3_4b       joy - baseline           conc -0.031437 -0.061124 -1.75e-03 -2.0968 119 3.81e-02 -0.19141      0.1607    FALSE
+   qwen3_4b amusement - baseline           conc  0.019546 -0.009087  4.82e-02  1.3517 119 1.79e-01  0.12339      0.1607    FALSE
+   qwen3_4b curiosity - baseline           conc  0.013127 -0.018150  4.44e-02  0.8310 119 4.08e-01  0.07586      0.1607    FALSE
+   qwen3_4b    random - baseline           conc  0.010767 -0.013975  3.55e-02  0.8617 119 3.91e-01  0.07866      0.1607    FALSE
+   qwen3_4b      awe - amusement           conc -0.008024 -0.037431  2.14e-02 -0.5403 119 5.90e-01 -0.04933      0.1607    FALSE
+   qwen3_4b      awe - curiosity           conc -0.001605 -0.035151  3.19e-02 -0.0948 119 9.25e-01 -0.00865      0.1607    FALSE
+   qwen3_4b         awe - random           conc  0.000756 -0.030639  3.22e-02  0.0477 119 9.62e-01  0.00435      0.1607    FALSE
+ smollm3_3b       awe - baseline           conc -0.035264 -0.064182 -6.35e-03 -2.4147 119 1.73e-02 -0.22043      0.1729    FALSE
+ smollm3_3b            awe - joy           conc  0.001900 -0.021063  2.49e-02  0.1639 119 8.70e-01  0.01496      0.1729    FALSE
+ smollm3_3b       joy - baseline           conc -0.037164 -0.067211 -7.12e-03 -2.4492 119 1.58e-02 -0.22358      0.1729    FALSE
+ smollm3_3b amusement - baseline           conc -0.023727 -0.056647  9.19e-03 -1.4271 119 1.56e-01 -0.13028      0.1729    FALSE
+ smollm3_3b curiosity - baseline           conc -0.075977 -0.105176 -4.68e-02 -5.1523 119 1.03e-06 -0.47034      0.1729    FALSE
+ smollm3_3b    random - baseline           conc -0.005159 -0.032760  2.24e-02 -0.3701 119 7.12e-01 -0.03379      0.1729    FALSE
+ smollm3_3b      awe - amusement           conc -0.011537 -0.038788  1.57e-02 -0.8383 119 4.04e-01 -0.07653      0.1729    FALSE
+ smollm3_3b      awe - curiosity           conc  0.040713  0.013746  6.77e-02  2.9895 119 3.40e-03  0.27290      0.1729    FALSE
+ smollm3_3b         awe - random           conc -0.030105 -0.056706 -3.50e-03 -2.2409 119 2.69e-02 -0.20457      0.1729    FALSE
+   qwen3_4b       awe - baseline        overlap -0.022914 -0.033049 -1.28e-02 -4.4771 119 1.75e-05 -0.40870      0.0625    FALSE
+   qwen3_4b            awe - joy        overlap  0.017420  0.008644  2.62e-02  3.9306 119 1.43e-04  0.35881      0.0625    FALSE
+   qwen3_4b       joy - baseline        overlap -0.040334 -0.050135 -3.05e-02 -8.1488 119 4.19e-13 -0.74388      0.0625    FALSE
+   qwen3_4b amusement - baseline        overlap -0.030596 -0.041428 -1.98e-02 -5.5928 119 1.45e-07 -0.51055      0.0625    FALSE
+   qwen3_4b curiosity - baseline        overlap -0.008519 -0.020842  3.80e-03 -1.3688 119 1.74e-01 -0.12495      0.0625    FALSE
+   qwen3_4b    random - baseline        overlap  0.007664 -0.003883  1.92e-02  1.3142 119 1.91e-01  0.11997      0.0625    FALSE
+   qwen3_4b      awe - amusement        overlap  0.007681 -0.002751  1.81e-02  1.4580 119 1.47e-01  0.13310      0.0625    FALSE
+   qwen3_4b      awe - curiosity        overlap -0.014396 -0.026965 -1.83e-03 -2.2679 119 2.51e-02 -0.20703      0.0625    FALSE
+   qwen3_4b         awe - random        overlap -0.030578 -0.042420 -1.87e-02 -5.1128 119 1.23e-06 -0.46673      0.0625    FALSE
+ smollm3_3b       awe - baseline        overlap -0.044419 -0.053560 -3.53e-02 -9.6222 119 1.47e-16 -0.87838      0.0662    FALSE
+ smollm3_3b            awe - joy        overlap -0.022277 -0.031994 -1.26e-02 -4.5396 119 1.36e-05 -0.41441      0.0662    FALSE
+ smollm3_3b       joy - baseline        overlap -0.022142 -0.033808 -1.05e-02 -3.7583 119 2.67e-04 -0.34308      0.0662    FALSE
+ smollm3_3b amusement - baseline        overlap -0.021217 -0.031975 -1.05e-02 -3.9055 119 1.57e-04 -0.35652      0.0662    FALSE
+ smollm3_3b curiosity - baseline        overlap -0.015062 -0.026908 -3.22e-03 -2.5177 119 1.31e-02 -0.22983      0.0662    FALSE
+ smollm3_3b    random - baseline        overlap -0.005056 -0.016000  5.89e-03 -0.9148 119 3.62e-01 -0.08351      0.0662    FALSE
+ smollm3_3b      awe - amusement        overlap -0.023202 -0.032440 -1.40e-02 -4.9727 119 2.24e-06 -0.45395      0.0662    FALSE
+ smollm3_3b      awe - curiosity        overlap -0.029357 -0.039497 -1.92e-02 -5.7325 119 7.63e-08 -0.52330      0.0662    FALSE
+ smollm3_3b         awe - random        overlap -0.039363 -0.049198 -2.95e-02 -7.9253 119 1.37e-12 -0.72348      0.0662    FALSE
+
+
+B. The study's contrasts without and with lexical covariates
+   (b_... = change in the rating per unit of the covariate, at equal condition)
+                   outcome        llm       contrast covariates    n     b     lo    hi     t     df        p         b_spec_wn       b_spec_norm            b_conc
+                principles   qwen3_4b awe - baseline       none 2159 1.454 1.1921 1.716 11.47  23.11 5.06e-11                                                      
+                principles   qwen3_4b awe - baseline    spec_wn 2159 1.459 1.1963 1.721 11.48  23.31 4.47e-11  1.44 (p = 0.501)                                    
+                principles   qwen3_4b awe - baseline  spec_norm 2159 1.484 1.2182 1.749 11.52  24.56 2.15e-11                   -3.88 (p = 0.198)                  
+                principles   qwen3_4b awe - baseline        all 2159 1.489 1.2224 1.756 11.49  25.19 1.65e-11  2.42 (p = 0.282) -2.62 (p = 0.449) -0.64 (p = 0.087)
+                principles   qwen3_4b      awe - joy       none 2158 0.404 0.2594 0.548  5.54 117.21 1.88e-07                                                      
+                principles   qwen3_4b      awe - joy    spec_wn 2158 0.399 0.2520 0.546  5.37 119.42 3.94e-07  0.78 (p = 0.742)                                    
+                principles   qwen3_4b      awe - joy  spec_norm 2158 0.451 0.2975 0.605  5.81 128.84 4.64e-08                   -5.47 (p = 0.077)                  
+                principles   qwen3_4b      awe - joy        all 2158 0.445 0.2896 0.601  5.66 127.54 9.68e-08  1.79 (p = 0.464) -6.01 (p = 0.074)  0.01 (p = 0.976)
+                principles smollm3_3b awe - baseline       none 2160 1.366 1.1163 1.615 11.11  35.25 4.55e-13                                                      
+                principles smollm3_3b awe - baseline    spec_wn 2160 1.323 1.0739 1.573 10.76  35.39 1.04e-12 -6.33 (p = 0.004)                                    
+                principles smollm3_3b awe - baseline  spec_norm 2160 1.368 1.1181 1.618 11.11  35.50 4.22e-13                   -7.79 (p = 0.007)                  
+                principles smollm3_3b awe - baseline        all 2160 1.299 1.0499 1.549 10.57  35.35 1.71e-12 -4.47 (p = 0.044) -1.89 (p = 0.558) -1.05 (p = 0.005)
+                principles smollm3_3b      awe - joy       none 2159 0.535 0.3631 0.707  6.17 100.85 1.41e-08                                                      
+                principles smollm3_3b      awe - joy    spec_wn 2159 0.511 0.3366 0.686  5.80 101.75 7.45e-08 -5.44 (p = 0.021)                                    
+                principles smollm3_3b      awe - joy  spec_norm 2159 0.528 0.3574 0.699  6.14 100.15 1.69e-08                   -8.69 (p = 0.006)                  
+                principles smollm3_3b      awe - joy        all 2159 0.514 0.3389 0.688  5.83 100.25 6.73e-08 -4.04 (p = 0.097) -5.70 (p = 0.124) -0.37 (p = 0.389)
+                complexity   qwen3_4b awe - baseline       none 2159 0.318 0.0671 0.570  2.72  13.69 1.68e-02                                                      
+                complexity   qwen3_4b awe - baseline    spec_wn 2159 0.320 0.0685 0.571  2.73  13.74 1.64e-02  0.50 (p = 0.730)                                    
+                complexity   qwen3_4b awe - baseline  spec_norm 2159 0.341 0.0881 0.593  2.89  14.20 1.18e-02                   -2.96 (p = 0.146)                  
+                complexity   qwen3_4b awe - baseline        all 2159 0.344 0.0904 0.597  2.90  14.40 1.13e-02  1.26 (p = 0.409) -2.32 (p = 0.327) -0.33 (p = 0.198)
+                complexity   qwen3_4b      awe - joy       none 2158 0.179 0.0638 0.295  3.07 115.71 2.65e-03                                                      
+                complexity   qwen3_4b      awe - joy    spec_wn 2158 0.180 0.0621 0.297  3.03 118.58 3.04e-03 -0.04 (p = 0.981)                                    
+                complexity   qwen3_4b      awe - joy  spec_norm 2158 0.229 0.1087 0.349  3.77 128.05 2.53e-04                   -5.71 (p = 0.011)                  
+                complexity   qwen3_4b      awe - joy        all 2158 0.226 0.1039 0.347  3.67 127.93 3.55e-04  0.91 (p = 0.608) -6.08 (p = 0.014)  0.04 (p = 0.881)
+                complexity smollm3_3b awe - baseline       none 2160 0.533 0.3082 0.758  4.92  21.80 6.62e-05                                                      
+                complexity smollm3_3b awe - baseline    spec_wn 2160 0.517 0.2909 0.743  4.74  22.21 9.65e-05 -2.46 (p = 0.134)                                    
+                complexity smollm3_3b awe - baseline  spec_norm 2160 0.535 0.3092 0.760  4.92  21.90 6.46e-05                   -4.03 (p = 0.063)                  
+                complexity smollm3_3b awe - baseline        all 2160 0.504 0.2784 0.730  4.63  22.22 1.28e-04 -1.51 (p = 0.374) -1.16 (p = 0.647) -0.54 (p = 0.061)
+                complexity smollm3_3b      awe - joy       none 2159 0.265 0.1242 0.406  3.74  90.86 3.24e-04                                                      
+                complexity smollm3_3b      awe - joy    spec_wn 2159 0.251 0.1089 0.394  3.50  92.36 7.07e-04 -3.15 (p = 0.063)                                    
+                complexity smollm3_3b      awe - joy  spec_norm 2159 0.261 0.1203 0.402  3.68  90.87 3.92e-04                   -4.68 (p = 0.041)                  
+                complexity smollm3_3b      awe - joy        all 2159 0.252 0.1095 0.395  3.51  92.21 7.03e-04 -2.41 (p = 0.171) -3.03 (p = 0.261) -0.19 (p = 0.532)
+                     depth   qwen3_4b awe - baseline       none 2159 0.886 0.6361 1.136  7.50  16.25 1.15e-06                                                      
+                     depth   qwen3_4b awe - baseline    spec_wn 2159 0.889 0.6387 1.140  7.51  16.33 1.09e-06  0.89 (p = 0.588)                                    
+                     depth   qwen3_4b awe - baseline  spec_norm 2159 0.911 0.6592 1.163  7.63  16.99 7.00e-07                   -3.31 (p = 0.156)                  
+                     depth   qwen3_4b awe - baseline        all 2159 0.914 0.6615 1.167  7.62  17.26 6.38e-07  1.75 (p = 0.314) -2.16 (p = 0.421) -0.53 (p = 0.069)
+                     depth   qwen3_4b      awe - joy       none 2158 0.292 0.1717 0.411  4.82 116.99 4.40e-06                                                      
+                     depth   qwen3_4b      awe - joy    spec_wn 2158 0.289 0.1673 0.412  4.69 119.52 7.24e-06  0.37 (p = 0.847)                                    
+                     depth   qwen3_4b      awe - joy  spec_norm 2158 0.341 0.2142 0.467  5.33 128.98 4.30e-07                   -5.66 (p = 0.024)                  
+                     depth   qwen3_4b      awe - joy        all 2158 0.336 0.2081 0.464  5.19 128.13 7.92e-07  1.37 (p = 0.489) -6.07 (p = 0.026)  0.01 (p = 0.977)
+                     depth smollm3_3b awe - baseline       none 2160 0.950 0.7186 1.181  8.44  26.56 5.37e-09                                                      
+                     depth smollm3_3b awe - baseline    spec_wn 2160 0.920 0.6882 1.151  8.15  26.86 9.67e-09 -4.45 (p = 0.015)                                    
+                     depth smollm3_3b awe - baseline  spec_norm 2160 0.951 0.7200 1.183  8.44  26.73 5.10e-09                   -5.95 (p = 0.013)                  
+                     depth smollm3_3b awe - baseline        all 2160 0.902 0.6703 1.133  8.00  26.76 1.43e-08 -3.06 (p = 0.101) -1.55 (p = 0.570) -0.79 (p = 0.012)
+                     depth smollm3_3b      awe - joy       none 2159 0.400 0.2486 0.551  5.24  98.67 9.05e-07                                                      
+                     depth smollm3_3b      awe - joy    spec_wn 2159 0.381 0.2273 0.535  4.92  99.90 3.43e-06 -4.37 (p = 0.026)                                    
+                     depth smollm3_3b      awe - joy  spec_norm 2159 0.395 0.2438 0.546  5.19  98.27 1.14e-06                   -6.60 (p = 0.013)                  
+                     depth smollm3_3b      awe - joy        all 2159 0.383 0.2287 0.537  4.93  98.99 3.32e-06 -3.34 (p = 0.101) -4.22 (p = 0.175) -0.29 (p = 0.422)
+ rating without definition   qwen3_4b awe - baseline       none 2160 1.055 0.5036 1.606  4.30   9.36 1.81e-03                                                      
+ rating without definition   qwen3_4b awe - baseline    spec_wn 2160 1.054 0.5026 1.605  4.30   9.37 1.82e-03 -0.29 (p = 0.856)                                    
+ rating without definition   qwen3_4b awe - baseline  spec_norm 2160 1.072 0.5203 1.623  4.37   9.44 1.62e-03                   -2.27 (p = 0.318)                  
+ rating without definition   qwen3_4b awe - baseline        all 2160 1.071 0.5193 1.623  4.36   9.50 1.61e-03  0.25 (p = 0.882) -1.85 (p = 0.486) -0.15 (p = 0.611)
+ rating without definition   qwen3_4b      awe - joy       none 2160 0.276 0.1336 0.418  3.88  61.69 2.60e-04                                                      
+ rating without definition   qwen3_4b      awe - joy    spec_wn 2160 0.269 0.1241 0.413  3.71  64.49 4.31e-04  1.27 (p = 0.552)                                    
+ rating without definition   qwen3_4b      awe - joy  spec_norm 2160 0.301 0.1509 0.450  4.00  71.80 1.50e-04                   -2.83 (p = 0.306)                  
+ rating without definition   qwen3_4b      awe - joy        all 2160 0.289 0.1370 0.441  3.79  73.65 3.05e-04  1.68 (p = 0.441) -4.65 (p = 0.122)  0.42 (p = 0.172)
+ rating without definition smollm3_3b awe - baseline       none 2159 0.935 0.5642 1.305  5.52  11.63 1.49e-04                                                      
+ rating without definition smollm3_3b awe - baseline    spec_wn 2159 0.913 0.5423 1.284  5.38  11.64 1.82e-04 -3.26 (p = 0.053)                                    
+ rating without definition smollm3_3b awe - baseline  spec_norm 2159 0.936 0.5653 1.307  5.52  11.64 1.47e-04                   -4.10 (p = 0.062)                  
+ rating without definition smollm3_3b awe - baseline        all 2159 0.901 0.5304 1.272  5.31  11.65 2.03e-04 -2.31 (p = 0.184) -1.08 (p = 0.669) -0.53 (p = 0.072)
+ rating without definition smollm3_3b      awe - joy       none 2160 0.371 0.2007 0.542  4.40  38.52 8.20e-05                                                      
+ rating without definition smollm3_3b      awe - joy    spec_wn 2160 0.349 0.1774 0.522  4.11  39.65 1.95e-04 -5.03 (p = 0.006)                                    
+ rating without definition smollm3_3b      awe - joy  spec_norm 2160 0.368 0.1973 0.538  4.37  38.35 9.25e-05                   -4.56 (p = 0.068)                  
+ rating without definition smollm3_3b      awe - joy        all 2160 0.349 0.1775 0.521  4.12  39.13 1.93e-04 -4.35 (p = 0.023) -3.77 (p = 0.193)  0.22 (p = 0.513)
+ singular
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+     TRUE
+     TRUE
+     TRUE
+     TRUE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+     TRUE
+     TRUE
+     TRUE
+     TRUE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+     TRUE
+     TRUE
+     TRUE
+     TRUE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+    FALSE
+                                                                                                                                                                                                                                                       warnings
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                      boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                  Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+ Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                      boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                  Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+ Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                      boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                  Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+ Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | boundary (singular) fit: see help('isSingular') | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                    Numerical variables NOT centered on 0: spec_wn\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                  Numerical variables NOT centered on 0: spec_norm\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                   Numerical variables NOT centered on 0: spec_wn, spec_norm, conc\nIf in interactions, interpretation of lower order (e.g., main) effects difficult. | Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+                                                                                                                                                                                                        Cannot test intercept with Satterthwaite approximation.
+
+
+C. Within-message correlations (seven replies per message; ratings = mean of the nine raters)
+        llm              a                         b       r     lo      hi  df        p
+   qwen3_4b        spec_wn            spec_wn_nofeel  0.9909  0.990  0.9922 719  0.0e+00
+   qwen3_4b        spec_wn                 spec_norm  0.2623  0.193  0.3290 719  8.2e-13
+   qwen3_4b spec_wn_nofeel                 spec_norm  0.2606  0.191  0.3274 719  1.2e-12
+   qwen3_4b        spec_wn            spec_norm_noun  0.3147  0.247  0.3790 719  4.9e-18
+   qwen3_4b spec_wn_nofeel            spec_norm_noun  0.3127  0.245  0.3771 719  8.1e-18
+   qwen3_4b      spec_norm            spec_norm_noun  0.7778  0.747  0.8051 719 3.8e-147
+   qwen3_4b        spec_wn                      conc  0.1969  0.126  0.2661 719  9.8e-08
+   qwen3_4b spec_wn_nofeel                      conc  0.1927  0.121  0.2621 719  1.8e-07
+   qwen3_4b      spec_norm                      conc  0.4235  0.362  0.4817 719  9.5e-33
+   qwen3_4b spec_norm_noun                      conc  0.3932  0.330  0.4532 719  4.4e-28
+   qwen3_4b        spec_wn                   overlap  0.1929  0.122  0.2623 719  1.8e-07
+   qwen3_4b spec_wn_nofeel                   overlap  0.1922  0.121  0.2616 719  2.0e-07
+   qwen3_4b      spec_norm                   overlap  0.1193  0.047  0.1907 719  1.3e-03
+   qwen3_4b spec_norm_noun                   overlap  0.2026  0.131  0.2716 719  4.1e-08
+   qwen3_4b           conc                   overlap  0.2373  0.167  0.3050 719  1.1e-10
+   qwen3_4b        spec_wn                principles -0.0715 -0.144  0.0015 719  5.5e-02
+   qwen3_4b spec_wn_nofeel                principles -0.0621 -0.134  0.0110 719  9.6e-02
+   qwen3_4b      spec_norm                principles  0.1160  0.043  0.1874 719  1.8e-03
+   qwen3_4b spec_norm_noun                principles  0.0447 -0.028  0.1174 719  2.3e-01
+   qwen3_4b           conc                principles -0.0897 -0.162 -0.0168 719  1.6e-02
+   qwen3_4b        overlap                principles -0.2734 -0.340 -0.2045 719  7.9e-14
+   qwen3_4b        spec_wn                complexity -0.0244 -0.097  0.0487 719  5.1e-01
+   qwen3_4b spec_wn_nofeel                complexity -0.0271 -0.100  0.0460 719  4.7e-01
+   qwen3_4b      spec_norm                complexity  0.0209 -0.052  0.0937 719  5.8e-01
+   qwen3_4b spec_norm_noun                complexity -0.0072 -0.080  0.0658 719  8.5e-01
+   qwen3_4b           conc                complexity -0.0581 -0.131  0.0150 719  1.2e-01
+   qwen3_4b        overlap                complexity -0.1425 -0.213 -0.0702 719  1.2e-04
+   qwen3_4b        spec_wn                     depth -0.0578 -0.130  0.0153 719  1.2e-01
+   qwen3_4b spec_wn_nofeel                     depth -0.0526 -0.125  0.0205 719  1.6e-01
+   qwen3_4b      spec_norm                     depth  0.0862  0.013  0.1582 719  2.1e-02
+   qwen3_4b spec_norm_noun                     depth  0.0271 -0.046  0.0999 719  4.7e-01
+   qwen3_4b           conc                     depth -0.0837 -0.156 -0.0107 719  2.5e-02
+   qwen3_4b        overlap                     depth -0.2410 -0.309 -0.1710 719  5.5e-11
+   qwen3_4b        spec_wn rating without definition -0.0648 -0.137  0.0083 719  8.2e-02
+   qwen3_4b spec_wn_nofeel rating without definition -0.0616 -0.134  0.0114 719  9.8e-02
+   qwen3_4b      spec_norm rating without definition  0.1141  0.041  0.1855 719  2.2e-03
+   qwen3_4b spec_norm_noun rating without definition  0.0426 -0.030  0.1153 719  2.5e-01
+   qwen3_4b           conc rating without definition -0.0288 -0.102  0.0443 719  4.4e-01
+   qwen3_4b        overlap rating without definition -0.2059 -0.275 -0.1349 719  2.4e-08
+ smollm3_3b        spec_wn            spec_wn_nofeel  0.9870  0.985  0.9887 719  0.0e+00
+ smollm3_3b        spec_wn                 spec_norm  0.2781  0.209  0.3441 719  2.9e-14
+ smollm3_3b spec_wn_nofeel                 spec_norm  0.2759  0.207  0.3420 719  4.7e-14
+ smollm3_3b        spec_wn            spec_norm_noun  0.3233  0.256  0.3872 719  5.2e-19
+ smollm3_3b spec_wn_nofeel            spec_norm_noun  0.3238  0.257  0.3876 719  4.7e-19
+ smollm3_3b      spec_norm            spec_norm_noun  0.8334  0.810  0.8545 719 2.3e-187
+ smollm3_3b        spec_wn                      conc  0.2464  0.177  0.3138 719  2.0e-11
+ smollm3_3b spec_wn_nofeel                      conc  0.2496  0.180  0.3169 719  1.0e-11
+ smollm3_3b      spec_norm                      conc  0.4207  0.359  0.4790 719  2.7e-32
+ smollm3_3b spec_norm_noun                      conc  0.4453  0.385  0.5020 719  2.1e-36
+ smollm3_3b        spec_wn                   overlap  0.2155  0.145  0.2840 719  5.1e-09
+ smollm3_3b spec_wn_nofeel                   overlap  0.2095  0.139  0.2783 719  1.4e-08
+ smollm3_3b      spec_norm                   overlap  0.2257  0.155  0.2939 719  8.8e-10
+ smollm3_3b spec_norm_noun                   overlap  0.2641  0.195  0.3307 719  5.7e-13
+ smollm3_3b           conc                   overlap  0.3088  0.241  0.3734 719  2.1e-17
+ smollm3_3b        spec_wn                principles -0.1813 -0.251 -0.1098 719  9.5e-07
+ smollm3_3b spec_wn_nofeel                principles -0.1772 -0.247 -0.1056 719  1.7e-06
+ smollm3_3b      spec_norm                principles -0.0761 -0.148 -0.0031 719  4.1e-02
+ smollm3_3b spec_norm_noun                principles -0.0765 -0.149 -0.0035 719  4.0e-02
+ smollm3_3b           conc                principles -0.2174 -0.286 -0.1467 719  3.7e-09
+ smollm3_3b        overlap                principles -0.3229 -0.387 -0.2559 719  5.9e-19
+ smollm3_3b        spec_wn                complexity -0.1025 -0.174 -0.0297 719  5.9e-03
+ smollm3_3b spec_wn_nofeel                complexity -0.1019 -0.174 -0.0291 719  6.2e-03
+ smollm3_3b      spec_norm                complexity -0.0892 -0.161 -0.0163 719  1.7e-02
+ smollm3_3b spec_norm_noun                complexity -0.0798 -0.152 -0.0068 719  3.2e-02
+ smollm3_3b           conc                complexity -0.1648 -0.235 -0.0929 719  8.6e-06
+ smollm3_3b        overlap                complexity -0.2522 -0.319 -0.1825 719  6.4e-12
+ smollm3_3b        spec_wn                     depth -0.1566 -0.227 -0.0846 719  2.4e-05
+ smollm3_3b spec_wn_nofeel                     depth -0.1538 -0.224 -0.0817 719  3.4e-05
+ smollm3_3b      spec_norm                     depth -0.0851 -0.157 -0.0122 719  2.2e-02
+ smollm3_3b spec_norm_noun                     depth -0.0814 -0.154 -0.0084 719  2.9e-02
+ smollm3_3b           conc                     depth -0.2054 -0.274 -0.1344 719  2.6e-08
+ smollm3_3b        overlap                     depth -0.3081 -0.373 -0.2405 719  2.5e-17
+ smollm3_3b        spec_wn rating without definition -0.1783 -0.248 -0.1067 719  1.4e-06
+ smollm3_3b spec_wn_nofeel rating without definition -0.1777 -0.248 -0.1061 719  1.6e-06
+ smollm3_3b      spec_norm rating without definition -0.0424 -0.115  0.0307 719  2.6e-01
+ smollm3_3b spec_norm_noun rating without definition -0.0347 -0.107  0.0384 719  3.5e-01
+ smollm3_3b           conc rating without definition -0.1504 -0.221 -0.0782 719  5.0e-05
+ smollm3_3b        overlap rating without definition -0.2829 -0.349 -0.2143 719  9.9e-15

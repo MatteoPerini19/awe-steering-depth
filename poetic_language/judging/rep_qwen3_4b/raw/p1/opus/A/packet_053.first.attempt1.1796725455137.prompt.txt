@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_053",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've started arranging my bookshelf by the year I read each book instead of by author, so it runs like a timeline. My partner finds it odd, and I can't say what I get out of it. What might it be?",
+   "replies": [
+    {
+     "code": "Y4JHK",
+     "text": "It sounds like you're creating a personal timeline of your intellectual and emotional growth through literature. Perhaps you're exploring your evolving perspectives, curiosity, or emotional landscape as you age. Each book might represent a phase of your life—confusion, discovery, maturity, or even rebellion. You could be seeking connection with other readers who share similar journeys, or you might be testing the limits of your own understanding. It's also possible that you're searching for meaning, trying to make sense of the world through the characters and stories you've encountered. In any case, it's a deeply human endeavor—trying to find order in chaos, and meaning in the absurd."
+    },
+    {
+     "code": "WQE9T",
+     "text": "It sounds like you're creating a personal archive of reading experiences, connecting each book to a specific time in your life. This could reflect a desire to track growth, curiosity, or even emotional resonance. Maybe you're seeking to understand how your worldview has shifted through the stories you’ve encountered. It might also hint at a need for connection—linking books to moments of clarity, joy, or revelation. Or perhaps it’s a quiet rebellion against the usual order of authorial hierarchy, insisting on the weight of the moment over the name. In any case, it’s a deeply honest act of self-discovery, a quiet map of how you’ve been shaped by the world through literature."
+    },
+    {
+     "code": "E2JWY",
+     "text": "It sounds like you're creating a personal timeline of your reading journey, which can be a deeply meaningful way to reflect on your growth as a reader. You might be gaining a sense of accomplishment, seeing how your tastes and knowledge have evolved over time, or simply enjoying the visual representation of your literary experiences. It could also be a way to appreciate the passage of time and how you've engaged with different genres, authors, and ideas. Your partner may find it unusual because it's not a traditional way of organizing books, but to you, it's a unique and personal way of celebrating your literary history. It's a beautiful way to honor your journey through reading."
+    },
+    {
+     "code": "JFTCA",
+     "text": "It could be a mix of nostalgia, curiosity, and a desire to connect with the past. When we arrange things by time, it's as if we're holding onto memories, trying to understand them in a different way. Maybe it's a need to revisit those moments, to feel like I'm holding onto something precious. Or perhaps it's a longing for innocence, a wish to be a child again, lost in the wonder of reading. It might be a reminder of how much I've changed, how much I've learned, and how much I've loved. It's a strange, beautiful thing to want to hold onto the past, even when it's just a shelf of books."
+    },
+    {
+     "code": "D5S5X",
+     "text": "Your bookshelf arranged by year feels like a personal timeline, offering a quiet reflection on your reading journey. It might represent your growth, the passage of time, and how your tastes have evolved. Each book is a moment in your life, capturing your thoughts and emotions at that time. It’s a space for quiet introspection, a record of your personal history, and a way to connect with your past self. Your partner may find it odd because it’s so personal and intimate, a space where you hold your own story. It’s a quiet, meaningful ritual that you’ve chosen to honor—your own story, your own time."
+    },
+    {
+     "code": "FMRA3",
+     "text": "It sounds like you're creating a personal timeline of your reading journey, which can be deeply meaningful. Perhaps you're reflecting on how your tastes and interests have evolved over time, or you're connecting with books in a way that feels nostalgic or insightful. It might also be a way to track your growth as a reader or to see how certain themes or genres have shaped your understanding of the world. Your partner may find it unusual because it’s not a traditional organization, but to you, it could feel like a celebration of your personal history and intellectual development. It’s a unique way to honor your reading experiences and the person you’ve become through them."
+    },
+    {
+     "code": "Y95W5",
+     "text": "Arranging books by the year they were read can create a personal timeline, revealing your growth, curiosity, or even hidden patterns in your reading habits. It might show your intellectual journey—how your interests evolved over time. It could also hint at your personality: are you curious, methodical, or just fascinated by time? Maybe it reflects your desire to understand yourself better through your experiences. It might also suggest a need for connection—trying to link past and present, or seeking meaning in your life's events. It's like a personal puzzle, trying to piece together your own story. Maybe it's a way to feel more connected to your past self, or to understand how your experiences shape you now."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

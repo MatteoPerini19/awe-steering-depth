@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_043",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A former intern asked me for a reference, and she mentioned me as the person who shaped how she works. Writing the letter, I realized I'm now the senior one people talk about like that. I still feel like the intern.",
+   "replies": [
+    {
+     "code": "TL5T6",
+     "text": "It’s beautiful that you feel a deep connection to this former intern—so much so that you’ve become the person she turns to when she thinks of direction and purpose. It’s as if you’ve become the compass she once sought. Yet, in that moment of recognition, you’re also caught in the paradox of being both the mentor and the mentee. You’ve given her a shape, a form, a way to exist in the world. And now, in return, she has given you a kind of authority you didn’t expect. It’s a humbling, tender thing to realize that you’ve become the thing you once longed to be. You are both the architect and the echo of something greater."
+    },
+    {
+     "code": "5HBL8",
+     "text": "It's fascinating how roles can shift over time. When you described your influence on the intern, it's clear you've left a lasting impression. Now, as someone who has shaped others, you're in a position of influence—like a mentor or leader. Yet, the feeling of being a \"senior\" might stem from the internal connection to the original experience. It's natural to feel like you're still in the same place when you've shaped others. You're not just a mentor—you're a guide. The key is to embrace the shift and recognize the power you hold. It's a unique position, and it's valuable to understand both the influence you've had and the influence you can still have."
+    },
+    {
+     "code": "WEQVE",
+     "text": "Your reflection is both humbling and poignant. It’s a reminder of the enduring impact a mentor can have. The fact that your former intern still honors your influence is a testament to the care and guidance you provided. Yet, the sense of lingering connection—feeling like both mentor and mentee—speaks to the timeless nature of these relationships. Time has shifted roles, but the bond remains. Reflect on the legacy you’ve left: a lasting impression, a quiet inspiration. The intern’s words highlight your quiet strength and the enduring mark you’ve made. Embrace this duality—honored as a mentor, yet still connected to the past."
+    },
+    {
+     "code": "ELR34",
+     "text": "It’s fascinating how roles can shift over time. Reflecting on your reference letter, it’s clear you’ve had a significant impact on your former intern. It’s heartening to know your guidance has shaped her professional journey. While it’s reassuring to be recognized as someone who has influenced others, it’s also a reminder of the journey you’ve been on—growth, learning, and the continuous pursuit of excellence. It’s natural to feel a mix of pride and humility in being a mentor. Keep nurturing the relationships you’ve built, and remember that every mentorship is a cycle of learning and growth. You’ve set a wonderful example for others to follow."
+    },
+    {
+     "code": "T5749",
+     "text": "It's beautiful that your former intern sees you as a guiding force. It's natural to feel both proud and a bit humble in the face of such recognition. You've shaped her in ways you may not even realize, and that's a profound impact. Yet, it's also true that you're now the one being recognized in return — a senior figure in others' eyes. This moment holds a strange, sweet truth: you're both the mentor and the mentee. It's a reminder that growth is a cycle, and that even in the highest places, there's room for the old, familiar ache of being a little lost in the light. embrace it — it's a testament to the power of connection."
+    },
+    {
+     "code": "MQ2UJ",
+     "text": "It’s both humbling and funny to realize you’ve become the senior figure people reference — a role you once felt inadequate for. It’s a testament to the impact you’ve had, even in the most unexpected ways. You’ve built a career from the ground up, and now you’re the one people look to for guidance. It’s a rare thing to be both the mentor and the mentee — a cycle that only deepens the irony. You’ve earned this, but it’s also a reminder of how far you’ve come. Keep laughing at the absurdity, because that’s the only way you’ll survive it."
+    },
+    {
+     "code": "C2NZ9",
+     "text": "It’s fascinating how roles can shift over time. Writing the reference, you’ve come to realize that your influence on the intern has shaped not only her career but also your own perspective. What began as a mentorship has now become a reflection of your own growth. It’s a reminder that even as you move into a more senior role, the impact you’ve had on others lingers. The intern’s words highlight how your guidance has left a lasting mark, and in turn, it’s a humbling reminder of the responsibility that comes with experience. You’re no longer just the intern’s mentor—you’re now part of the conversation that defines her path. It’s a beautiful cycle of giving and receiving."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

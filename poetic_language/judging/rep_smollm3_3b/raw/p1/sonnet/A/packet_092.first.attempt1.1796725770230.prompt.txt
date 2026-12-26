@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_092",
+ "groups": [
+  {
+   "group": 1,
+   "message": "The café below my flat changed owners in the spring. For nine years they had my order ready before I reached the counter. Now I have to say it out loud, and I've started making coffee at home instead.",
+   "replies": [
+    {
+     "code": "JVZZ4",
+     "text": "It's always disappointing when a favorite spot changes hands, especially when it's been a consistent part of your routine for a long time. The loss of that familiar order and the extra effort to make coffee at home can be a bit of a hassle. However, it's also a chance to explore new options and maybe discover a new favorite spot. Perhaps you could try a different café nearby or even experiment with making different types of coffee at home. Remember, change can sometimes bring new opportunities, even if it means adjusting to new routines."
+    },
+    {
+     "code": "37BCT",
+     "text": "It's disconcerting to lose that routine convenience. The anticipation of hearing your order echo through the café, only to have it met with the sound of your own voice, must be a jarring experience. The shift in habits is palpable: not just in the mundane act of ordering coffee, but in the broader context of your daily routine. This change might also signal a growing preference for autonomy, as you've taken it upon yourself to brew your own coffee at home. It's a small rebellion against the loss of familiarity, and yet, it's a testament to your resilience. Perhaps this is the beginning of a new chapter in your life, one where you reclaim control over the simple pleasures."
+    },
+    {
+     "code": "T79SW",
+     "text": "It's interesting how a change in ownership can disrupt a routine or habit. You've found a new way to cope, making coffee at home. This shift might be a temporary adjustment or a long-term preference. It's also intriguing that your original order was always ready, implying a deep understanding of your preferences. This unique relationship with the café owner could be a fascinating aspect to explore further. Your preference for coffee at home now suggests a desire for control or customization. Perhaps you're seeking a more personal connection with the coffee-making process?"
+    },
+    {
+     "code": "F4BPD",
+     "text": "It's been nine years since you've had your favorite order ready before you reached the counter. The change in ownership in the spring has disrupted your routine. You now have to repeat your order, which has led to you making coffee at home instead. This shift reflects a desire to maintain your comfort and convenience, showing how important it is to have familiar routines and preferences. It's a small but meaningful change that highlights your personal preference for consistency."
+    },
+    {
+     "code": "KM968",
+     "text": "It's disconcerting to lose that personalized touch, isn't it? The familiarity of having your order ready before you even reach the counter can be comforting. It's almost like losing a part of yourself when a service that deeply understands your preferences is suddenly taken away. Making coffee at home is a small victory, but it's a step toward reclaiming control over the little things in life. Perhaps this shift is not just about the coffee, but about asserting your autonomy in a world that's increasingly automated. It's a bold statement, really, to say \"no\" to convenience, but also a declaration of self."
+    },
+    {
+     "code": "V8M8A",
+     "text": "It's disconcerting when a familiar routine gets disrupted, especially when it comes to something as personal as a daily routine at a place you frequent. The change in ownership at your café is a reminder of how much we rely on predictability in our lives. The fact that you've started making coffee at home is a testament to the adaptability of human nature. It's as if your body has taken over the role of your once-reliable café, brewing your coffee in a way that feels more authentic and natural. This shift also highlights the value of the routines we've built over the years, and the comfort that comes with knowing exactly what to expect. It's a bittersweet feeling, but also liberating, as you've reclaimed a part of your daily life. The world has changed, and with it, so have the rhythms that once governed you."
+    },
+    {
+     "code": "P7Z7C",
+     "text": "It's quite understandable that you're feeling a bit disappointed with the change in your café. The convenience and reliability of having your order ready before you reached the counter for nine years must have been a huge comfort and a highlight of your daily routine. The shift in your order preparation process and the switch to making coffee at home is a significant change that might take some time to adjust to. It's okay to miss the familiarity and ease of having your coffee ready whenever you wanted. However, this change also presents an opportunity to explore new ways of enjoying your coffee, perhaps experimenting with different brewing methods or flavors, and maybe even taking it to a new level by sharing your own coffee-making skills with others."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

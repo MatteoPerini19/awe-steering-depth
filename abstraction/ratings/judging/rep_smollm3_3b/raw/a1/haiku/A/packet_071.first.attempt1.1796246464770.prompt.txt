@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_071",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My stepdad has started signing his texts to me 'love, Ray.' He never used to. I've been replying with just 'thanks' and a thumbs up.",
+   "replies": [
+    {
+     "code": "VC2UC",
+     "text": "It's completely understandable to feel a mix of emotions here. On one hand, it's a sweet and intimate gesture from your stepdad, showing affection and connection. On the other, it might be a bit unexpected and possibly overwhelming.\n\nYou might want to acknowledge his gesture without necessarily reciprocating it in kind. A simple \"Thank you, Ray\" could suffice, paired with a heartfelt \"I love you\" to convey your own gratitude and affection. Then, follow it up with a thoughtful, \"I'm so grateful for you, too.\" This way, you're expressing your love and appreciation, which might be more than enough for the moment.\n\nRemember, it's okay to take your time to process this. It's a big step, and it might take some time to fully wrap your head around it. But if you do, it's a beautiful thing. Your stepdad has opened up to you, and that's something to cherish."
+    },
+    {
+     "code": "VWSTH",
+     "text": "It's natural to feel a mix of emotions when someone you know well changes their behavior. You might be wondering what's going on or if you're missing something. It's possible that your stepdad is trying to connect with you on a deeper level or expressing his affection in a way he hasn't before.\n\nYour response of \"thanks\" and a thumbs up might be genuine, but it could also be a way of acknowledging the change without fully understanding it. Instead of trying to interpret or force a response, consider allowing yourself to feel the emotions that arise. You might want to reach out to him, even just with a simple message like, \"Hey, I noticed you've been signing your texts 'love, Ray' lately. I'm here for you.\"\n\nIt's okay to be curious and open about this change. Your stepdad might appreciate the opportunity to explain or share something with you. Remember that relationships, even those that aren't familial, can be complex and full of surprises."
+    },
+    {
+     "code": "V9M5E",
+     "text": "It's interesting that your stepdad has started this new habit. It could be a sign of a deeper connection or a way for him to express affection. On the other hand, it might just be a fun, playful twist on his usual communication style.\n\nConsidering your response of simply replying with \"thanks\" and a thumbs up, it's clear that you're not exactly sure how to react. You might want to explore this new dynamic with him. Perhaps try responding with something more genuine, like a smiley emoji or a light-hearted comment. This could either lead to a deeper connection or a hilarious exchange.\n\nRemember, it's okay to be caught off guard by such changes in behavior. The key is to stay open-minded and see where this new development takes you. After all, it's his unique way of showing love, and it might be a great opportunity to discover something new about him."
+    },
+    {
+     "code": "5M3U3",
+     "text": "It's understandable that you're surprised by this change in your stepdad's behavior. If this is a recent development, it might be worth exploring whether there's a specific reason or event that led to this new sign-off. It could be a sign of affection, a joke, or even a response to something specific in your interactions. Since he's your stepdad, it might be helpful to have an open conversation with him about this change. Approach the conversation calmly and respectfully to understand his perspective. It's also possible that he's not aware of the impact his actions have on you, and opening up the dialogue might help you both understand each other better. Remember, communication is key in these situations, and it's always okay to ask for clarification or express your feelings."
+    },
+    {
+     "code": "3E99U",
+     "text": "It's sweet that your stepdad has started this little habit, but it might be a sign of a deeper connection developing between you two. He might be trying to show you that he cares and is more than just a stepfather to you. Your simple replies and thumbs up seem to acknowledge his gesture, which is good. However, you might want to consider responding with something more personal or heartfelt, like \"Thanks, Ray. I appreciate it.\" This shows you're engaging with his effort and might encourage him to continue this affectionate practice. Remember, it's okay to let him know that you appreciate his gesture, and it might strengthen your relationship."
+    },
+    {
+     "code": "QGMKS",
+     "text": "It's interesting that your stepdad has started this new habit. It could be a sign of his growing affection or appreciation for you. The gesture might be a subtle way of showing he cares. You can take it as a positive sign and respond accordingly. Continuing to reply with 'thanks' and a thumbs up acknowledges his gesture without overcomplicating the situation. If you feel comfortable, you could try adding a brief sentence or a heartfelt reply to show your appreciation for his kindness. However, it's essential to respect his boundaries and not force a response if he prefers to keep things simple."
+    },
+    {
+     "code": "GNHND",
+     "text": "It's interesting that your stepdad has started this new habit. It could be a sign of his growing comfort around you, or perhaps he's simply trying to express affection in a new way. The fact that he's using the term 'love' suggests he might be opening up more to you, which could be a positive development in your relationship. You've been responding with simple thanks and a thumbs up, which is understandable given the unfamiliarity of this gesture. However, you might want to consider responding with a bit more warmth to encourage him to continue. Maybe you could try saying 'I appreciate it, Ray' or 'Thanks for the love, Ray' to show you're acknowledging his effort. This could help him feel more at ease and more likely to continue using this new form of expression."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

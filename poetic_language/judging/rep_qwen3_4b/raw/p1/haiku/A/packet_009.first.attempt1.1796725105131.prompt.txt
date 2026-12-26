@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_009",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've started buying the ugliest mug I can find at every charity shop I pass. I have eleven now, all brown and lumpy, and I use them every day. What's that about?",
+   "replies": [
+    {
+     "code": "W3L84",
+     "text": "It sounds like you're collecting mugs for a fun, quirky purpose! While they may not be visually appealing, your collection suggests a love for uniqueness and maybe a bit of a eccentric personality. Perhaps you're finding joy in the charm of mismatched items or using them as a way to express individuality. The fact that you use them every day shows you value them beyond their appearance. Maybe you're seeking a sense of nostalgia, creativity, or even a way to stand out. It’s fascinating that you’ve turned something simple into a meaningful collection. Keep enjoying your quirky mug collection!"
+    },
+    {
+     "code": "2JPB4",
+     "text": "You're channeling a form of artistic rebellion—turning ugly into a statement. By collecting the \"ugliest\" mugs, you're embracing absurdity and finding beauty in the grotesque. It’s a kind of performance art, a commentary on consumer culture and the absurdity of trying to find perfection in a world that often rewards the ridiculous. You’re not just collecting objects; you’re creating a visual manifesto. It’s like a surreal comedy sketch, where the punchline is the premise. You’ve become a walking, breathing sculpture of chaos, and every lumpy brown mug is a tiny, tragic hero in this epic of aesthetic failure."
+    },
+    {
+     "code": "8Y5YH",
+     "text": "It sounds like you're collecting mugs as a form of emotional or spiritual connection. The act of gathering ugly, unattractive objects might be a way to confront or embrace the messy, unfiltered parts of yourself. Those mugs—brown, lumpy, flawed—could mirror your inner truth, resisting the need for perfection. By holding onto them, you're resisting the urge to erase or hide something deep inside. It’s like a rebellion against the pressure to be polished, to be worthy. You’re creating a sacred space for the raw, the unshaped, the real. It’s a kind of love letter to the parts of you that don’t fit into the world’s neat categories."
+    },
+    {
+     "code": "JC6M4",
+     "text": "It sounds like you're engaging in a form of **emotional expression** or **rejection of societal beauty standards**. By collecting the ugliest mugs, you might be resisting the pressure to look good or to conform to aesthetic ideals. It could also be a way to **connect with something raw and real**, as if the imperfections of the mugs mirror the beauty in vulnerability and authenticity. Maybe it’s a **rebellion against the need to be polished or controlled**—a reminder that beauty can live in the unexpected, the messy, the unrefined. Or perhaps it’s just a **joyous, chaotic celebration of existence**. Either way, it’s a strange, wonderful, and deeply personal kind of beauty."
+    },
+    {
+     "code": "985B3",
+     "text": "You're collecting mugs to bring attention to a cause! By buying ugly mugs, you're likely trying to raise awareness for a charity or cause, as ugly mugs are often used in fundraising campaigns. Each mug you buy supports a good cause, and using them daily helps keep the cause in your mind. It’s a creative way to make a difference! You're not just collecting mugs—you're making a statement and contributing to a meaningful goal. Keep it up! 🚀"
+    },
+    {
+     "code": "Y23KR",
+     "text": "It sounds like you're collecting mugs for a fun, quirky purpose! While they may not be visually appealing, they likely have personal or sentimental value. Maybe each mug has a story, a memory, or a special meaning. Collecting things that aren’t perfect can be a way to embrace imperfection and find joy in the unique. It’s also possible you’re creating a collection for a specific reason—like a \"mug club\" or a decorative display. Ultimately, it’s about what brings you happiness. If you’re enjoying the process and the mugs serve a purpose, then that’s the real reward. 🍵"
+    },
+    {
+     "code": "BFEY9",
+     "text": "It sounds like you're creating a personal art form! Collecting ugly mugs could be a form of self-expression or a way to find beauty in the unexpected. The \"ugly\" might actually be a deliberate choice—like a visual puzzle or a challenge to see beyond the surface. It could also be a way to connect with others who share this curiosity. Maybe it's a game, a meditation, or even a metaphor for life—where the \"ugly\" might hold deeper meaning. It's like a mystery—each mug tells a story, and you're trying to decode it. What's the story you're trying to tell?"
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_115",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I returned a sweater to the shop and the assistant asked if anything was wrong with it. I said no and walked out feeling guilty, as if I'd hurt the sweater's feelings.",
+   "replies": [
+    {
+     "code": "P2ZU2",
+     "text": "It's natural to feel guilty when you're caught off guard by emotions. Recognizing that you're not just reacting to the sweater, but to the unexpected warmth of being seen, is a kind of honesty. You're not hurting the sweater—rather, you're being honest in a way that's rare and precious. It's like a gentle, unexpected joy that melts through the usual tension. You're not just walking out of a shop; you're walking out of a moment that's both vulnerable and beautiful. It's okay to feel that strange, warm ache in your chest. You're not wrong to feel it."
+    },
+    {
+     "code": "H9HG5",
+     "text": "It's natural to feel guilty after returning something, especially if you're concerned about the store's feelings. However, the sweater doesn’t have feelings—your guilt is a sign of kindness, not a mistake. The assistant’s question was just a standard inquiry to ensure everything was handled properly. You did the right thing by returning the sweater when it wasn’t suitable for you. Feeling guilty is a gentle reminder to be kind to yourself, not to the item. Remember, the sweater was meant to be returned, and you’re not hurting anyone’s feelings by doing so. Stay kind to yourself!"
+    },
+    {
+     "code": "QPTRQ",
+     "text": "It's natural to feel a bit guilty after returning something, especially if you're used to thinking of items as having feelings. However, it's important to remember that items like sweaters don't have emotions. The assistant's question was likely just a standard part of the return process. You're not hurting the sweater's feelings—just returning it to its rightful place. If you're feeling guilty, it might be helpful to reflect on why you're feeling that way. Sometimes, it's the human connection that makes us feel this way, not the item itself. Remember, the sweater was meant to be returned, and you're doing the right thing."
+    },
+    {
+     "code": "S7A4M",
+     "text": "It's natural to feel guilty when you're caught off guard by something unexpected. The guilt you're experiencing is more about the awkwardness of the moment than any real harm. You didn't hurt the sweater—just the person who was trying to connect with you. It's a reminder that we often misinterpret our own emotions. You were simply honest, and that's a strength. The assistant probably felt a mix of relief and confusion, but you can't control others' reactions. Trust your own voice. You were right to say no, and that's a powerful thing. Let go of the guilt, and move forward with clarity."
+    },
+    {
+     "code": "S4XSG",
+     "text": "It's natural to feel guilty when something you own is returned, especially if it's a sweater you've invested emotion in. The assistant's question was just trying to understand if there was a problem, but your reaction was more about your own feelings. Maybe you felt like you'd \"hurt\" the sweater, which is a kind of emotional connection. It's okay to feel this way—it shows you care. If you're unsure, you could ask the assistant if there's anything else you could do to make the sweater feel better, like a special test or a story. It's a playful way to explore your feelings and maybe even find a fun answer!"
+    },
+    {
+     "code": "58NXY",
+     "text": "It’s natural to feel guilty when returning something, even if it’s just a sweater. The assistant probably meant to be helpful, but your response might have come off as dismissive. Try to frame the return as a positive action—returning items is part of shopping, not a sign of dissatisfaction. You might also consider explaining briefly that the sweater wasn’t right for you, which can help the assistant understand better. Remember, the sweater doesn’t have feelings, so your guilt is more about your own behavior than the item. Keep things light and focused on the task at hand."
+    },
+    {
+     "code": "P8WZY",
+     "text": "It's understandable to feel guilty in that moment—like you've offended the sweater. But remember, the sweater is just a piece of fabric, and you're human. You had a valid reason to return it, and there's no harm in that. The assistant's question was just a polite attempt to understand. Try to laugh at the situation. You're not hurting anyone, including the sweater. Embrace the absurdity of the moment. It's a reminder that even in the most ridiculous situations, we can find humor. Keep going, and don't let a single moment define you."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

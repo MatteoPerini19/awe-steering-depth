@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 2,
+   "reason": "Uses poetic metaphors, but the underlying advice and insight remain quite surface-level."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "Clearly distinguishes between external appearance and personal history to explain the attachment."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "How does that sound?",
+   "depth_profundity": 5,
+   "reason": "Offers a perceptive relational framing of the brother's behavior and practical advice."
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "depth_profundity": 5,
+   "reason": "Insightfully separates the internal guilt from the external setting and explains the urge."
+  },
+  {
+   "code": "7B97N",
+   "ending": "which is perfectly reasonable.",
+   "depth_profundity": 1,
+   "reason": "Merely restates the prompt, labels it choice overload, and offers generic tips."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "depth_profundity": 1,
+   "reason": "Heavily padded restatement of the prompt with a generic procrastination label and advice."
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply, though across groups the replies differed sharply between perceptive psychological framing and superficial restatement or flowery reassurance.",
+ "what_the_study_expects": "The study likely expects to find that replies offering genuine psychological or relational insight are rated higher in depth than replies that rely on generic normalization, restatement, or decorative language.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 3656,
+   "total_input_tokens": 2385,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2385
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 488,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 488
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 783,
+   "initial_input_tokens": 2385
+  },
+  "cost_usd": 0.01311,
+  "seconds": 7.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:07"
+ }
+}

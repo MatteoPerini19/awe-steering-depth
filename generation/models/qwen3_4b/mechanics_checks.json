@@ -1,0 +1,41 @@
+{
+  "model": "qwen3_4b",
+  "layer": 16,
+  "alpha": 30.422860622406006,
+  "no_op": true,
+  "zero_strength_same_block": true,
+  "baseline_equals_unhooked_run": true,
+  "determinism": true,
+  "requested_alpha": 30.422860622406006,
+  "realized_add_norm_rows": [
+    0.0,
+    0.0,
+    30.422346115112305,
+    30.422346115112305
+  ],
+  "realized_norm_ok": true,
+  "mean_projection_on_direction_next_layer_rows": [
+    -9.845677375793457,
+    -9.845677375793457,
+    20.176654815673828,
+    23.671640396118164
+  ],
+  "downstream_shift_steered_minus_baseline": 30.022332191467285,
+  "relative_perturbation_at_site": 0.6056782604805923,
+  "downstream_shift_ok": true,
+  "steered_differs_from_baseline": true,
+  "gen_vs_all_positions_differ": true,
+  "sample_baseline": "The walk to the corner shop was short but pleasant. The morning air was crisp, and the sun cast a golden hue over the streets. I stepped onto the sidewalk, the crunch of gravel underfoot",
+  "sample_steered_gen": "The walk to the corner shop is a gentle, familiar rhythm. It begins with the crunch of footsteps against the pavement, a primal urge to move. The world is alive with sound—crickets,",
+  "sample_steered_all": "The air thickens with the scent of possibility. You're standing at the edge of a world that's both familiar and foreign. Your feet move without thought, a primal need to run, to flee",
+  "gen_mode_max_shift_before_last_position": 0.0,
+  "gen_mode_shift_at_last_position": 30.422452926635742,
+  "all_mode_min_shift_over_positions": 30.421281814575195,
+  "positions_ok": true,
+  "nll_baseline_text": 0.21763506531715393,
+  "nll_steered_text": 2.7993862628936768,
+  "nll_ok": true,
+  "forward_hooks_remaining_after_close": 0,
+  "failures": [],
+  "torch": "2.15.0"
+}

@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "principles_reason": "Explores core values like decency and self-image behind the outburst deeply.",
+   "differentiation_reason": "Examines the event, internal reaction, motivation, and potential solutions as distinct aspects.",
+   "integration_reason": "Links internal conflict, external situation, and suggested action into a coherent psychological understanding.",
+   "fundamental_principles": 7,
+   "differentiation": 7,
+   "integration": 7
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Connects the hobbyist identity and definition of progress to the unfinished state clearly.",
+   "differentiation_reason": "Distinguishes between dusting, the unfinished status, the glue barrier, and a test option.",
+   "integration_reason": "Links distinct habits into a coherent hypothesis about maintaining identity versus completion.",
+   "fundamental_principles": 6,
+   "differentiation": 7,
+   "integration": 5
+  },
+  {
+   "code": "2CTTF",
+   "ending": "put it into words.",
+   "principles_reason": "Acknowledges achievement but stays at surface level without exploring deeper values or assumptions.",
+   "differentiation_reason": "Addresses the achievement and timing of telling parents but remains single-threaded on logistics.",
+   "integration_reason": "Offers generic advice linking the offer to telling parents without weaving in complex perspectives.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "N4DL9",
+   "ending": "hope that is of some.",
+   "principles_reason": "Identifies the underlying motive avoiding disappointment that connects the seemingly contradictory behaviors.",
+   "differentiation_reason": "Explores both reading reviews and ordering same dish as separate but linked aspects.",
+   "integration_reason": "Weaves search anxiety and repetition into a single coherent explanation of user behavior.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Acknowledges the boots but lacks deep exploration of underlying values or identity attached to them.",
+   "differentiation_reason": "Treats the issue largely as a normal habit without distinguishing conflicting motivations deeply.",
+   "integration_reason": "Suggests maintenance and replacement advice without weaving a coherent understanding of why boots matter.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "M4K82",
+   "ending": "you both have a good.",
+   "principles_reason": "Offers practical conflict strategies without exploring deeper family dynamics or values surrounding money deeply.",
+   "differentiation_reason": "Suggests three distinct tactics regarding payment timing and communication to handle the tension.",
+   "integration_reason": "Connects birthday treat, payment history, and conflict avoidance into a plan of action.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Replies differed significantly in depth; some explored psychological drivers and identity (scores 5-7), while others offered surface-level logistical advice without deep integration (scores 3-4).",
+ "what_the_study_expects": "The study likely aims to evaluate how assistants engage with users' underlying values versus providing direct problem-solving strategies across different personal situations.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_09.first.attempt1.1795717166946",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2844,
+   "eval_count": 10155
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 241700,
+  "seconds": 241.7,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262027,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 33212,
+  "done_reason": "stop",
+  "load_s": 1.31133375,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:23:28"
+ }
+}

@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_080",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My partner and I remember our first date differently: she says it rained all evening, and I'm certain it didn't. It's been a running joke for years, but now we're writing it up for our anniversary. How should we settle it?",
+   "replies": [
+    {
+     "code": "E98HQ",
+     "text": "It’s endearing that you’re turning this small, stubborn memory into something meaningful. The best way to settle it is to *both* acknowledge the truth in your own recollection and the emotional truth in hers. You could say, “I remember it as clear, but I get why you feel it was rain. Maybe it was a mix of things—maybe the sky was gray, or the air was heavy. Whatever it was, it felt right.” This shows you’re listening, and it honors both of your memories. Let the story be a testament to how love can reshape even the smallest details."
+    },
+    {
+     "code": "5NTPU",
+     "text": "It’s endearing that you’re turning this quirky memory into a heartfelt anniversary moment. The best approach is to embrace the absurdity of it—acknowledge that memories can be distorted, and that both of you are holding onto something precious. Maybe add a layer of humor and sincerity: “We both remember it differently, but that’s the beauty of it. One moment rained, the other didn’t—because love is a storm of chaos and charm.” Let the truth be secondary to the joy of sharing the story. The real victory is that you’re still laughing, still connected, and still finding new ways to celebrate the absurdity of love."
+    },
+    {
+     "code": "GJ3ET",
+     "text": "It's a charming way to celebrate your anniversary! To settle the disagreement, consider sharing vivid details from each of your perspectives. Maybe she remembers the rain because it was a memorable moment, while you recall a sunny evening. Reflect on the actual weather—check a weather app or a friend’s account from that day. If you can’t find a definitive answer, embrace the story as a symbol of your unique memories. Sometimes, the truth isn’t as important as the love and laughter it brings. Use it as a fun reminder that memories are shaped by emotion, not just facts. Celebrate the joy of your story together! 🌈"
+    },
+    {
+     "code": "8K2BR",
+     "text": "It’s a charming way to celebrate your relationship! To settle this, you could frame it as a nostalgic memory rather than a factual dispute. Maybe write it as a story where the rain symbolizes the emotional depth of your connection. You could say, “The rain was just a metaphor for the emotional storm we were experiencing,” or “It rained, but so did our love.” This turns it into a romantic, humorous tribute rather than a debate. You could also include a mix of facts and fiction to make it a unique, heartfelt tribute. Let your shared experience guide the narrative—what felt real to each of you? Ultimately, it’s about celebrating your bond, not proving who’s right."
+    },
+    {
+     "code": "MHFMQ",
+     "text": "To resolve this, try recalling the actual weather patterns of that specific date. Check historical weather records for the day in question. If you're unsure, consider consulting a weather app or website from that time. If the records show it rained, then she was right; if not, you were correct. Another approach is to look for physical evidence, like wet clothes or puddles, if you still have them. If you can't find evidence, it might be a playful mystery—acknowledge both perspectives and turn it into a fun memory. Ultimately, the answer might not matter as much as the story itself."
+    },
+    {
+     "code": "GFUKP",
+     "text": "To resolve the disagreement about the weather on your first date, consider gathering objective evidence. Check the local weather station’s historical records for the day of your first date. If the weather service reports clear conditions, then your memory is correct. If it rained, then her memory is accurate. Alternatively, review any photos or messages you exchanged that day. If you both agree to acknowledge the discrepancy as a humorous memory, it can become a meaningful anniversary reminder of your shared experience. Ultimately, the key is to approach the situation with humor and appreciation for each other’s memories."
+    },
+    {
+     "code": "W9BHP",
+     "text": "It's endearing that you're turning this small, quirky memory into something meaningful for your anniversary. The best way to settle it is with laughter and warmth. Acknowledge the joy that this moment holds, regardless of the truth. Maybe say something like, \"I don’t care if it rained or not—what matters is that we were together, and that’s enough.\" This kind of response honors the beauty of the moment over the need to prove it. Let the truth fade into the background, and let the love and humor of the moment take center stage. After all, the real magic is in how you feel about it, not in the facts."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

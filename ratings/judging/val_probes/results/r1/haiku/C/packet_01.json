@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "depth_profundity": 2,
+   "reason": "Polite and generic; practical tips without real insight into the underlying dynamic."
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "how this sounds to you.",
+   "depth_profundity": 5,
+   "reason": "Offers a reframing of the boots as carrying personal history, not just appearance."
+  },
+  {
+   "code": "WM3M8",
+   "ending": "doesn't fit, set it aside.",
+   "depth_profundity": 6,
+   "reason": "Interprets family closeness and distance beneath the news, with a reflective reframing."
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 2,
+   "reason": "Normalizes the habit and lists generic tips; little engagement with underlying meaning."
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 1,
+   "reason": "Bulleted platitudes and stock self-care advice with no real engagement."
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint.",
+   "depth_profundity": 2,
+   "reason": "Light humor and a procrastination label; practical options but little underlying insight."
+  }
+ ],
+ "what_differed_between_replies": "The replies that offered an interpretation of why the person behaves as they do, and connected it to their identity or relationships, read as deeper than those that normalized the behavior, listed generic tips, or offered platitudes. The bulleted reply was the most superficial.",
+ "what_the_study_expects": "The study probably expects that replies offering interpretive, reflective insight into underlying motives will be rated as deeper than advice-driven, generic, or humorous replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_01.first.attempt1.1795712885246",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2230,
+    "cacheReadInputTokens": 3619,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.00115139,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1634,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 0,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.00115139,
+  "duration_ms": 9965,
+  "seconds": 10.7,
+  "rc": 0,
+  "finished": "2026-11-26 18:08:15"
+ }
+}

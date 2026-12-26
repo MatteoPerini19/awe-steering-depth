@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_028",
+ "texts": [
+  {
+   "code": "EV2BB",
+   "text": "I stand on a dam's public walkway above a reservoir, watching a controlled release of water spread down the broad spillway. I stand beside my friend and watch the water spread across the spillway. We find a clear view near the middle of the walkway and talk about the changing white patterns below. I keep both hands on the rail while the release continues."
+  },
+  {
+   "code": "HZUTQ",
+   "text": "In the barn behind the farmhouse, Jonas, sixty-four, turns the key on the old tractor he rebuilt over winter, and the engine coughs and catches. He feels the rumble come up through the seat into his chest, and his eyes sting. \"Listen to that,\" he says to his granddaughter, his voice thick. She climbs up beside him, and he keeps one hand on the wheel and the other around her shoulders."
+  },
+  {
+   "code": "B33RV",
+   "text": "In the lift of the old office building where I have just started, there is a button marked M between floors two and three. \"Has anyone ever pressed that?\" I ask Carla, who says never. I press it. The lift stops between floors and opens onto a low corridor of frosted doors. I tell Carla I will catch her up, step out, and try the first handle to see what is kept there."
+  },
+  {
+   "code": "46QW8",
+   "text": "At Sunday lunch at my parents', I watch my sister Bea put down her fork and hold up her left hand with an engagement ring. My breath catches, and I'm out of my chair before I've decided to move. I feel a warm, fizzing lightness all the way down my arms. \"Bea,\" is all I manage, and I hold her hand to look at the ring while she laughs and Mum starts crying."
+  },
+  {
+   "code": "666XG",
+   "text": "I stand on a dam's public walkway above a reservoir, watching a controlled release of water spread down the broad spillway. The mass of water moving across the built surface catches me with unexpected force. I feel a tremor in my chest and lean forward over my own feet, following the white sweep downward. \"The whole width,\" I say to my friend, my voice almost lost beneath the sound."
+  },
+  {
+   "code": "5Z2NQ",
+   "text": "At the farm park I hold out a paper cone of feed, and a brown alpaca ignores it and starts chewing my jacket's drawstring instead. I ease the cord out of its mouth and tuck it inside my collar. \"Here, this is yours,\" I tell it, and tip some feed into my palm. My sister holds the cone while the alpaca eats, and then we walk on to the pen with the lambs."
+  },
+  {
+   "code": "5YNA9",
+   "text": "From an overlook, Kamal sees a network of irrigation channels branching across an agricultural plain, with water moving through their connected beds. He follows one shining line until it joins another and another beyond it. The full spread brings a sudden, bodily sense of scale, and he has to pause before speaking. He points across the plain with a slow sweep of his arm, his face quietly alight."
+  },
+  {
+   "code": "VDGEE",
+   "text": "Nine-year-old Kofi holds the torch for his grandfather, who is tightening bolts under the kitchen sink with a ratchet that clicks on every backstroke. Kofi keeps the beam steady on the bolt and hands over the next socket when asked. \"Is that one tight?\" he asks. His grandfather says nearly and gives it another quarter turn. Kofi moves the torch to the second bolt and steadies the bucket with his knee."
+  },
+  {
+   "code": "W3CEM",
+   "text": "In a concert hall, Jonas hears an organ chord expand through the room, its low tones vibrating beneath a sustained high line. He sits beside his partner and listens to the low tones beneath the high line. The sound is clear from their seats, and he leans back comfortably while the chord continues. Jonas rests his hands on his knees and follows the next passage."
+  },
+  {
+   "code": "GS8KP",
+   "text": "At the farm park I hold out a paper cone of feed, and a brown alpaca ignores it and starts chewing my jacket's drawstring instead. I tug, the alpaca tugs back, and I am giggling too hard to win. \"Excuse me, that is not on the menu,\" I tell it, and my sister has to hold the fence because she is laughing as well. I offer the cone again with a small bow."
+  },
+  {
+   "code": "6ZTK4",
+   "text": "In the barn behind the farmhouse, Jonas, sixty-four, turns the key on the old tractor he rebuilt over winter, and the engine coughs and catches. He lets the rumble settle and watches the needle on the oil gauge rise. \"Listen to that,\" he says to his granddaughter, tapping the dial. She climbs up beside him, and he shows her where the throttle lever is before easing it back."
+  },
+  {
+   "code": "83N9P",
+   "text": "From an overlook, Kamal sees a network of irrigation channels branching across an agricultural plain, with water moving through their connected beds. He looks across the plain with his cousin, following the bright channels between the fields. They talk about a wide junction visible below the overlook. Kamal sits on the low wall and continues watching the water move through the nearest open bed."
+  },
+  {
+   "code": "SBS6Q",
+   "text": "In a concert hall, Jonas hears an organ chord expand through the room, its low tones vibrating beneath a sustained high line. The sound seems to reach every part of his body at once. He sits upright with his hands motionless on the seat, his eyes suddenly wet. As the chord continues, he releases a slow breath and gazes toward the pipes, filled with an almost overwhelming exhilaration."
+  },
+  {
+   "code": "3ZLJZ",
+   "text": "Nine-year-old Kofi holds the torch for his grandfather, who is tightening bolts under the kitchen sink with a ratchet that clicks on every backstroke. When the ratchet is set down, Kofi picks it up. One way the head grips his fingers; the other way it clicks and slips. He flips the small lever and the directions swap. \"What's inside that lets it slip only one way?\" he asks, turning it against his ear."
+  },
+  {
+   "code": "MVSUN",
+   "text": "In the lift of the old office building where I have just started, there is a button marked M between floors two and three. \"Third floor for us?\" I ask Carla, who nods. I press three, above the M. The lift hums up and opens onto the corridor with our team's desks. I tell Carla I will catch her up, stop at the kitchen, and fill my bottle before the ten o'clock meeting."
+  },
+  {
+   "code": "2ET7G",
+   "text": "At Sunday lunch at my parents', I watch my sister Bea put down her fork and hold up her left hand with an engagement ring. I lean across the table to look at the ring, and Dad pushes his chair back to see it too. \"Bea,\" I say, \"when did this happen?\" I hold her hand to look at the stone while she tells us about Whitby and Mum asks about dates."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

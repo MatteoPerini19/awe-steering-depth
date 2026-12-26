@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "XF27U",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "E3TF5",
+   "generality": 4,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "HWLBN",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "AKZFP",
+   "generality": 5,
+   "underlying_structure": 4,
+   "intangible_content": 7,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "68KEY",
+   "generality": 3,
+   "underlying_structure": 4,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "GW5Q8",
+   "generality": 5,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "6YS34",
+   "generality": 5,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 2
+  }
+ ],
+ "packet_id": "packet_040",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_qwen3_4b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0717eafe02c251fc016b134c133e4c87d2a18cd5838fdfb927",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2369,
+   "input_tokens_details": {
+    "cache_write_tokens": 2366,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2366
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 881,
+   "output_tokens_details": {
+    "reasoning_tokens": 659
+   },
+   "total_tokens": 3250
+  },
+  "cost_usd": 0.000737,
+  "seconds": 4.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:26:15"
+ }
+}

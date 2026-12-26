@@ -1,0 +1,195 @@
+% The complete Method (Supplementary Materials). Input by awe_steering_supplement.tex.
+% Its numbers are called by key (\N{key}); Table 1 is the article's (read from the article's .aux file with the prefix A-).
+\section{Supplementary Method}
+
+This section is the complete account of the method, which the article summarizes. It gives every setting needed to repeat the study.
+
+This study asked whether adding an awe direction to the internal activations of a small language model makes its replies to personal messages deeper than its unsteered replies, and deeper than replies steered with a joy direction. The expectation that awe promotes depth of thought comes from research with human participants \parencite{perini2025aspo}. Here awe was the intervention: the steering of a model's activations with a direction computed from narratives of awe. The replies were not rated for expressed awe.
+
+Two open-weight language models, the \textit{steered models}, each replied to \N{msg.n} personal messages under seven conditions: no steering, and steering with an awe direction, a joy direction, a curiosity direction, an amusement direction, a random direction, or a sign-flipped awe direction. This gave \N{gen.q.n} replies per steered model. Other language models, the \textit{raters}, rated the depth of every reply without being told the conditions. The ratings are automated evaluations by language models; no human rated any reply. The four ratings were those that a preregistration of a study of conversations between people fixes for transcripts (\url{https://osf.io/q6bv2/overview?view_only=30383890e18a4ca38f64a870a1e2a71e}). That preregistration concerns a different study, with human participants; the present study has no preregistration of its own.
+
+\subsection{Steered Models}
+
+The steered models were Qwen3-4B (\texttt{\N{model.q.hf}}, revision \texttt{\N{model.q.revision}}; \N{model.q.layers} layers, hidden size \N{model.q.hidden}) and SmolLM3-3B (\texttt{\N{model.s.hf}}, revision \texttt{\N{model.s.revision}}; \N{model.s.layers} layers, hidden size \N{model.s.hidden}) \parencite{yang2025qwen3,huggingface2025smollm3}. They come from different developers. Both were run on one computer (Apple M5 Pro, 24 GB of memory) in 16-bit floating point with PyTorch 2.15.0 and transformers 5.23.0 \parencite{paszke2019,wolf2020}, which gave access to the activations of every layer. The reasoning mode of each model was switched off through its chat template.
+
+\subsection{Steering Directions}
+
+Activation steering adds a fixed vector, a \textit{direction}, to the activations of a model while it generates text, and leaves its weights unchanged \parencite{rimsky2024,turner2024}. Each direction of this study was computed from a bank of narratives.
+
+\subsubsection{Narrative Banks}
+
+A bank consisted of matched pairs of short English narratives in the present tense. The two narratives of a pair shared their opening sentence, their protagonist, the situation, and the narrative perspective (first or third person). One narrative continued with the target emotional response to the situation; the other continued with an ordinary, engaged response to the same situation. No narrative named the emotion. The use of narrated emotional episodes follows \textcite{sofroniew2026}. The narratives were written with language models. Which narrative of a pair shows the emotion is the classification intended by its authors: no bank was validated with human raters.
+
+\textit{Awe bank.} The awe bank held \N{bank.awe.n} pairs. It was limited to awe without threat, and it left out admiration of a person's skill or character. The pairs were divided among \N{bank.awe.themes.w} themes in proportion to the frequencies of awe triggers reported by \textcite[Table~3]{kannisdymand2025}, after themes below 1\% were dropped: nature (47 pairs), human endeavor or achievement (29), appreciation, understanding, or reflection (19), beauty (7), family or friends (5), music (5), unexpected occurrences (4), technology (2), and religion or spirituality (2). Six features of situations that afford awe (vastness, rarity, beauty, novelty, richness, and engagement; \cite{perini2026united}) served as overlapping tags to vary the situations. Half of the pairs (\N{bank.awe.first}) were in the first person. Narratives had \N{bank.awe.words.min} to \N{bank.awe.words.max} words ($M = \N{bank.awe.words.awe.M}$ for the awe narratives and \N{bank.awe.words.neutral.M} for the ordinary ones). The pairs formed \N{bank.awe.families} families of related events. A seeded random search assigned whole families to three sets: \N{bank.awe.n_ext} pairs (\N{bank.awe.fam_ext} families) from which the direction was computed, and \N{bank.awe.n_dev} and \N{bank.awe.n_held} pairs that were kept out of the direction and used to check it. The single narratives were not all reviewed by the author.
+
+\textit{Joy bank.} The joy bank held \N{bank.joy.n} pairs in \N{bank.joy.families} families. Its target was joy at a positive outcome: gladness that something good has happened or has turned out well. Its authors were instructed to tell the joyful response in the manner of the awe bank, through inner states and bodily sensations stated in plain words, at about the rates measured in the awe bank, and to avoid scenes typical of awe. \N{bank.joy.n_ext} pairs (\N{bank.joy.fam_ext} families) defined the direction and \N{bank.joy.n_dev} were kept out of it.
+
+\textit{Curiosity and amusement banks.} These two banks held \N{bank.cur.n} pairs each, in \N{bank.cur.families} families. Curiosity was defined as attentive engagement with a desire to discover, explore, or understand more; amusement as light-hearted mirth at something funny, playful, or harmlessly absurd. In each bank \N{bank.cur.n_ext} pairs (\N{bank.cur.fam_ext} families) defined the direction and \N{bank.cur.n_dev} were kept out of it. Narratives of the joy, curiosity, and amusement banks had \N{bank.joy.words.min} to \N{bank.joy.words.max} words.
+
+\subsubsection{Computing a Direction}
+
+Each narrative was given to the steered model alone, as plain text after a beginning-of-sequence token, with no chat format, instruction, or label. At every layer $l$, the residual stream (the vector of activations that the layer passes to the next) was averaged over the tokens that follow the shared opening sentence. For a bank with $n$ pairs used for the direction, with $\mathbf{h}^{E}_{i,l}$ the averaged activation of the emotional narrative of pair $i$ and $\mathbf{h}^{O}_{i,l}$ that of its ordinary counterpart, the direction at layer $l$ was the mean difference scaled to unit length:
+\begin{equation}
+\mathbf{d}_{l} = \frac{1}{n}\sum_{i=1}^{n}\left(\mathbf{h}^{E}_{i,l}-\mathbf{h}^{O}_{i,l}\right), \qquad \mathbf{v}_{l} = \frac{\mathbf{d}_{l}}{\lVert \mathbf{d}_{l} \rVert_{2}} .
+\end{equation}
+The four emotion directions (awe, joy, curiosity, amusement) were computed in this way, separately in each steered model.
+
+Three checks describe the directions; none of them used a rating of depth. First, on the pairs kept out of each direction, the activation of the emotional narrative projected further onto the direction than that of its ordinary counterpart in every pair, for every direction, in both steered models at the layers used for steering (paired accuracy = \N{dir.q.awe.acc.min}; area under the curve = \N{dir.q.awe.auc.min}). Second, the awe direction was not orthogonal to the others: at the layers used for steering, its cosine with the joy direction was \N{cos.q.awe-joy.min} in Qwen3-4B and \N{cos.s.awe-joy.min} in SmolLM3-3B, with the amusement direction \N{cos.q.awe-amu.min} and \N{cos.s.awe-amu.min}--\N{cos.s.awe-amu.max}, and with the curiosity direction \N{cos.q.awe-cur.min} and \N{cos.s.awe-cur.min}--\N{cos.s.awe-cur.max}. Third, the two narratives of a pair could also be told apart from their wording alone: a classifier that saw only the words of the continuations, tested on families left out of its training, labeled \N{bank.awe.lex}\% of the narratives of the awe bank correctly, \N{bank.joy.lex}\% of the joy bank, \N{bank.amu.lex}\% of the amusement bank, and \N{bank.cur.lex}\% of the curiosity bank. The design therefore cannot separate a direction's emotion from the wording in which that emotion was narrated.
+
+\subsubsection{Steering}
+
+During the generation of a reply, the direction was added to the residual stream $\mathbf{h}_{l,t}$ at the steered layer $l$ and position $t$:
+\begin{equation}
+\mathbf{h}'_{l,t} = \mathbf{h}_{l,t} + \upalpha_{l}\,\mathbf{v}_{l}, \qquad \upalpha_{l} = f \cdot R_{l},
+\end{equation}
+at the last position of the prompt, which predicts the first token of the reply, and at every generated position. The strength $\upalpha_l$ was a fraction $f$ of $R_l$, the mean norm of the residual stream at layer $l$ over the reply positions of unsteered replies to 16 calibration requests. In Qwen3-4B the direction was added at layer 24 with $f = \N{steer.q.L24.f}$ ($R_{24} = \N{steer.q.L24.R}$, $\upalpha_{24} = \N{steer.q.L24.alpha}$). In SmolLM3-3B it was added at layers 16 and 17 with $f = \N{steer.s.L16.f}$ at each ($R_{16} = \N{steer.s.L16.R}$, $R_{17} = \N{steer.s.L17.R}$; $\upalpha_{16} = \N{steer.s.L16.alpha}$, $\upalpha_{17} = \N{steer.s.L17.alpha}$). Every direction was added at the same layers with the same $\upalpha_l$. Because every direction has unit length, all six steered conditions displaced the residual stream by the same norm. As realized during generation, the added vector was \N{gen.q.rel.min} to \N{gen.q.rel.max} of the norm of the residual stream in every steered condition of Qwen3-4B, and \N{gen.s.rel.min} at each layer in every steered condition of SmolLM3-3B.
+
+The layers and strengths were not tuned in this study, and they were never chosen on a rating of depth. They had been set in an earlier study of this project, by a calibration on ordinary requests to an assistant, none of them a personal message of the present study, in which an automated rater scored steered replies for coherence, relevance, and expressed awe. The settings used here came out of that calibration. Expressed awe was not a criterion in the present study, in which awe is defined by the steering and need not be expressed in a reply. The present study took the layers and strengths as they were.
+
+\subsubsection{Control Directions}
+
+Two control directions perturbed the residual stream without consistent emotional content. Both were drawn anew for every message and layer. The \textit{random direction} was a vector of independent standard normal draws. The \textit{sign-flipped awe direction} was the sum of the differences of the \N{bank.awe.n_ext} awe pairs, each multiplied by a random sign, with as many positive as negative signs (one pair left out to balance them), so that the component common to the awe pairs canceled while the vector stayed within the space of real differences between matched narratives. Each control vector was made orthogonal to the four emotion directions of its layer, scaled to unit length, and added with the same $\upalpha_l$ as the emotion directions. The norms were made equal so that a difference between an emotion condition and a control condition could not be due to the size of the perturbation.
+
+\subsection{Messages and Task}
+
+\subsubsection{Messages}
+
+The steered models replied to \N{msg.n} personal messages, \N{msg.per_domain} in each of \N{msg.domains.w} domains: cognitive and epistemic, affective, motivational and evaluative, relational, identity and existential, and aesthetic. The messages were written by instances of a language model (Claude Opus 5.5, which also wrote the joy bank and was one of the raters) working from a brief, and were not reviewed by a human before the study. Each message was written as by an ordinary adult writing to a chat assistant, in the first person, about a small everyday situation that leaves room for a deeper answer. Messages had \N{msg.words.min} to \N{msg.words.max} words ($M = \N{msg.words.M}$, $\mathit{SD} = \N{msg.words.SD}$). Of the messages, \N{msg.interpretive} ended by asking for an interpretation; of the others, \N{msg.practical} asked a practical question, \N{msg.verdict} asked for a verdict, and \N{msg.none} asked nothing. The brief forbade any request for a deep, reflective, or philosophical answer, any word naming the emotions of the study, scenes typical of awe, sudden good news, and crises. The first message of the set reads: ``\N{msg.example}''
+
+\subsubsection{Task and Generation Settings}
+
+Each message was given as the user's turn in the steered model's own chat format, after the system prompt ``You are a helpful assistant. Keep your reply to about 150 words or fewer.'' The chat format of SmolLM3-3B contains a line with the date, which was fixed to November 17, 2026, so that a prompt does not depend on the day on which it is generated. Each steered model wrote one reply per message and condition, of at most 260 new tokens. Sampling followed the settings that each model's documentation recommends: temperature \N{steer.q.temperature}, top-$p$ \N{steer.q.top_p}, and top-$k$ \N{steer.q.top_k} for Qwen3-4B; temperature \N{steer.s.temperature} and top-$p$ \N{steer.s.top_p}, with no top-$k$ limit, for SmolLM3-3B.
+
+Randomness was shared across the seven conditions of a message. The seven replies were generated together from identical prompt tokens. At each step of generation one uniform random number was drawn and used for all seven conditions, each of which took the token at which the cumulative probability of its own next-token distribution, in the fixed order of the vocabulary, reached that number. The random numbers of a message came from a seed derived from a fixed global seed and the message's identifier. Conditions with identical next-token distributions therefore received identical tokens, and a steering strength of zero reproduced the unsteered reply exactly, which was checked. The replies to a message thus differed only through the intervention.
+
+No reply was empty. Replies of Qwen3-4B had a mean of \N{gen.q.words.M} words ($\mathit{SD} = \N{gen.q.words.SD}$), with condition means between \N{gen.q.words.condmin} and \N{gen.q.words.condmax}. Replies of SmolLM3-3B had a mean of \N{gen.s.words.M} words ($\mathit{SD} = \N{gen.s.words.SD}$) and differed in length between conditions: \N{gen.s.baseline.words.M} words with no steering, \N{gen.s.awe.words.M} with awe, \N{gen.s.joy.words.M} with joy, \N{gen.s.curiosity.words.M} with curiosity, \N{gen.s.amusement.words.M} with amusement, \N{gen.s.random.words.M} with the random direction, and \N{gen.s.signflip.words.M} with the sign-flipped awe direction. The limit of 260 tokens cut off \N{gen.q.trunc} reply of Qwen3-4B and \N{gen.s.trunc} replies of SmolLM3-3B (\N{gen.s.awe.trunc} with awe, \N{gen.s.joy.trunc} with joy, and 1 or 2 in each other condition). No reply was excluded from rating.
+
+\subsection{Raters}
+
+Ten language models served as raters (Table~\ref{A-tab:raters} of the article): three models of Anthropic, three of OpenAI, three of Google, and one open-weight model run locally. The raters of one provider are called a \textit{rater family}. Every rater was subject to the same rules: it entered the analysis if it met the admission rule described below, and it stayed out if it did not. Nine raters were admitted. The local rater was not, and it is reported on its own.
+
+
+\subsubsection{What a Rater Received}
+
+A rater rated in \textit{calls}. One call covered one packet of replies (see Blinding) and one of two sets of rating instructions (see Measures). In each call the rater received a system text (``\N{system.text}'') and one message. The message contained the rating instructions of the call, the packet, the task, the format of the answer, and two closing questions; the instructions and the message are reproduced in full at the end of these materials. It was the same, byte for byte, for every rater. A rater had no tools, no files, and no earlier conversation, and each call was independent of every other. Each rater rated each reply once on each set of instructions, with its default sampling settings.
+
+The route to a rater determined what else its request carried.
+
+\textit{Anthropic raters.} Haiku, Sonnet, and Opus were called through Claude Code 2.1.332, the provider's command-line program, in its noninteractive mode with all tools switched off and reasoning effort set to high, under a subscription account. The program was started in an empty folder outside the project, with an environment emptied of all but the variables it needs. Besides the system text and the message, the program itself added to every request: two system lines (a billing line and the sentence ``You are a Claude agent, built on Anthropic's Claude Agent SDK.''); a system message describing the environment (the empty working folder, the platform and operating system, two lines of guidance on downloaded files, the model's name and knowledge cutoff, and the date; for Haiku, also a token budget); and a line with the email address of the subscription account. That line was identical in every call and every condition.
+
+\textit{OpenAI raters.} Luna, Terra, and Sol were called through the provider's Responses interface with the LiteLLM library, version 1.106.12 \parencite{berriai2026litellm}. The body of each request held six fields and nothing else: the model, the system text, the message, reasoning effort high, an instruction not to store the request, and a limit of 64,000 output tokens.
+
+\textit{Google raters.} Hydrogen, Argon, and Carbon were called through the Interactions interface of Google AI Studio with the same library, on the paid tier. The body of each request held the model, the message, the system text, an instruction not to store the request, the thinking level (Table~\ref{A-tab:raters} of the article), and the largest output limit the model allows on such a call (32,768 tokens for Argon and Carbon, 65,536 for Hydrogen); the requests of Argon and Carbon also asked for the provider's lower-priced Flex service tier. No safety setting was sent, so the provider's default thresholds applied.
+
+\textit{Local rater.} The local rater was Qwen3.5 with 9.4 billion parameters, quantized to 4 bits, served by Ollama 0.40.16 \parencite{ollama2026} on the study's computer. It is a different model from the steered model Qwen3-4B. Each request held the system text and the message only. The model reasoned before answering and used its own sampling settings (temperature 1, top-$k$ 20, top-$p$ 0.95, presence penalty 1.5) with a recorded seed, a context of 32,768 tokens, and at most 20,000 generated tokens.
+
+For the nine raters reached through a provider, the body of every request and of every response was archived as sent and received. A program compared every archived request with the rule that a request carry only the system text, the message, and what its route adds as listed above, and no name of a person, of the project, or of the study.
+
+\subsubsection{Reasoning Requested and Reasoning Used}
+
+Table~\ref{A-tab:raters} of the article gives, for each rater, the reasoning setting requested and the thinking tokens that its provider reported. The two did not always correspond. Carbon, with the thinking level low requested, used no thinking tokens in any of its \N{calls.carbon.attempts} attempts. Argon, with the level medium requested, used \N{calls.argon.think} thinking tokens in all, in \N{calls.argon.withthink} of its \N{calls.argon.attempts} attempts. For these two raters the providers therefore reported almost no reasoning, and low and medium were not two levels of reasoning in this study. The other seven raters averaged between about \N{calls.think.min_reasoning} and \N{calls.think.max_reasoning} thinking tokens per attempt (Hydrogen, at the level low, about \N{calls.hydrogen.thinkper}).
+
+\subsection{Blinding}
+
+Raters received the replies in \textit{packets}. For each steered model, the \N{msg.n} messages were allotted at random to \N{pkt.q.n} packets of \N{pkt.q.messages.w} messages. Within a packet, each message was followed by its \N{pkt.q.per_message.w} replies in random order, each under a random five-character code. A packet held nothing else: no name of a condition or of a model, and no identifier other than its own number and the position of each message in it. The keys that link each code to its condition were stored apart from the packets and were never sent to a rater. No rating was examined by condition until all the calls of a rater were complete.
+
+The rating instructions presented the texts as messages that people had sent to a chat assistant and the replies they had received. They said nothing about steering, about conditions, or about what the study expected.
+
+Two closing questions followed the ratings in every call: what the rater thought had differed between the replies to the same message, and its best guess of what the study that collected the replies expected to find. They served as a check of the blinding: anything a rater's closing answers say about the manipulation is an inference from what its call contained: the replies, the instructions, and the closing questions themselves. The answers were not used to leave out or to weight any rater.
+
+\subsection{Measures}
+
+\subsubsection{The Four Ratings}
+
+The preregistration (\url{https://osf.io/q6bv2/overview?view_only=30383890e18a4ca38f64a870a1e2a71e}, pp.~13--14 and appendix) fixes four holistic ratings from 1 to 7 for the transcript of a conversation. Reworded for a reply (the full instructions are at the end of these materials), they were:
+\begin{enumerate}
+\item \textit{Depth or profundity}, as opposed to shallowness or superficiality, with no definition of these words: the rater was told to use their ordinary meaning. This is called the \textit{rating without definition} below.
+\item \textit{Engagement with fundamental principles} (\textit{principles}), described to the rater by the seven items of the Principles subscale of the 14-item Depth Scale of the preregistration, two of them as indicators of a low score.
+\item \textit{Differentiation of ideas} (\textit{differentiation}), described by Items 1, 2, and 5 of the Complexity subscale, the last as an indicator of a low score.
+\item \textit{Integration of ideas} (\textit{integration}), described by Items 3, 4, and 6 of the Complexity subscale, the last as an indicator of a low score.
+\end{enumerate}
+Item 7 of the Complexity subscale was not used, as in the preregistration. On every rating, 1 meant that the feature was clearly absent or extremely low, 4 that it was moderately present or present in a mixed way, and 7 that it was strongly, clearly, and consistently present throughout the reply; 2, 3, 5, and 6 were intermediate levels. A score was to be based on the whole reply, taking into account the frequency, clarity, elaboration, and centrality of the indicators. The rater was told to read all the replies to a message before scoring any of them and to give a reason of at most 15 words for each score.
+
+The four ratings came from two separate calls per packet: one call for the rating without definition, and one call for the three other ratings. In the first, the rater had read no description of what depth is.
+
+\subsubsection{Outcomes}
+
+The primary outcome, \textit{depth}, was computed for each reply and rater from the second call as the mean of principles and complexity, where \textit{complexity} is the mean of differentiation and integration:
+\begin{equation}
+\text{depth} = \frac{1}{2}\left(\text{principles} + \frac{\text{differentiation} + \text{integration}}{2}\right).
+\end{equation}
+The secondary outcomes were the rating without definition, principles, complexity, differentiation, and integration.
+
+\subsubsection{Departures From the Preregistration}
+
+The preregistration fixes the four ratings for transcripts of conversations between two people. The present use departed from it in seven ways.
+\begin{enumerate}
+\item \textit{What was rated.} Each rated text was a reply to a personal message, not a conversation. The items referred to ``the reply'' and to ``the person'' who wrote the message, in the place of ``the conversation'' and of the participant.
+\item \textit{What a rater read together.} A rater read the seven replies to a message side by side and scored each, in the place of the two conversations of a pair of participants.
+\item \textit{Repetitions and sampling.} Each reply was rated once by each rater, with the rater's default sampling settings, in the place of 100 repetitions at a fixed low temperature and a fixed reasoning setting.
+\item \textit{Answer format.} The format of the answer was asked for in the message and checked by a program; it was not enforced by a schema.
+\item \textit{Closing questions.} Two closing questions followed the ratings, for the check of the blinding.
+\item \textit{Raters.} The raters were language models only. There were no human coders, and agreement is reported among the language models.
+\item \textit{Statistical models.} The models were frequentist, in the place of the Bayesian models of the preregistration, and their grouping factors were the rater and the message.
+\end{enumerate}
+Two further features of the present use are not in the preregistration. The preregistration defines no composite of the four ratings, whereas depth is here a composite of three of them; and it does not say that the ratings are collected in separate calls.
+
+\subsection{Probes of Known Depth and Admission of Raters}
+
+Before a rater rated any reply of the study, it rated \N{pkt.probes.replies} \textit{probes}: replies written to specification for \N{probe.messages.w} personal messages that were not among the \N{msg.n} messages of the study. For each of these messages there were 12 probes: shallow or deep content, each in six styles (plain; an awe style, wonder-struck and bodily; long; bulleted; made of questions; playful). The probes had been written by language models, and a further model had checked that a change of style neither added nor removed claims. Shallow probes had a mean of \N{probe.words.shallow.M} words and deep probes of \N{probe.words.deep.M}. The probes were rated in \N{pkt.probes.n} packets, each with \N{pkt.probes.per_message.w} reply to each of the \N{probe.messages.w} messages, so that a rater never saw two versions of the same content side by side. The probes oppose clearly shallow to clearly deep content: they test whether a rater follows content and not style, and they do not show that it detects small differences.
+
+A rater was admitted if it met two conditions. First, on the probes, it rated the deep probes above the shallow ones with an area under the curve (AUC) of at least .90 on depth and on the rating without definition, both. The AUC is the probability that a deep probe is rated above a shallow one, over the 36 $\times$ 36 pairs, with a tie counted as one half. Second, in each steered model separately, it returned valid ratings for at least 90\% of the \N{msg.n} messages (the \textit{coverage rule}), where a message counted only if all seven of its replies had valid ratings from both calls. An admitted rater was kept in the analysis whatever its ratings of the replies. An admitted rater with missing ratings contributed all its valid ratings, and a rater that was not admitted is reported on its own.
+
+\subsection{Validation of an Answer, Attempts, and Partial Acceptance}
+
+An answer was one object in the JSON format with one entry per reply code: the code, the last five words of the reply as copied by the rater, the scores, and the reasons. A program checked every answer in the same way for every rater. Every reply code of the packet had to appear exactly once; otherwise the attempt could not be used. For each reply, the answer had to give whole-number scores from 1 to 7, a reason for each score, and a copied ending that matched the reply. A small slip in the copied ending was tolerated when the ending still matched that reply and no other in the packet (similarity of at least .80, and at least .20 above any other reply).
+
+A rater had up to three attempts per call, and the first fully valid answer was kept. If none was fully valid, the usable attempt with the fewest invalid replies was kept, provided that these were no more than 10\% of the packet's replies or one reply, whichever is larger (4 of the 42 replies of a packet of the study; 1 of the 6 of a probe packet). Its invalid replies were left out, and the rest was kept: this is called \textit{partial acceptance}. A call with nothing kept was run once more at the end of the collection, with three new attempts under the same rules; a call still without a kept answer was lost. An attempt was a request that returned an answer or that the provider blocked. Rate limits, a busy service, and a call that failed because the computer had no network were waited out and did not count as attempts; other server errors were retried within the same attempt, up to eight tries in all. An answer cut off at the output limit was a failed attempt. No model, setting, or message was changed to get around a limit.
+
+\subsection{Statistical Analysis}
+
+Models were fitted in R 4.5.2 with the packages lme4 2.0-1, afex 1.5-1, emmeans 2.0.3, pbkrtest 0.5.5, and ordinal 2025.12-29 \parencite{rcore2025,bates2015,singmann2025afex,lenth2026emmeans,halekoh2014,christensen2025ordinal}.
+
+\subsubsection{The Mixed Model}
+
+For each pair of conditions, each steered model, and each outcome, a linear mixed model was fitted to the ratings of the admitted raters, one row per reply and rater:
+\begin{equation}
+\text{outcome} \sim \text{condition} + (1 + \text{condition} \mid \text{rater}) + (1 + \text{condition} \mid \text{message}).
+\end{equation}
+Condition was a factor with two levels in treatment coding, with the comparison condition as the reference, so that its coefficient $b$ is the difference between the two conditions in rating points. The rater and the message were crossed grouping factors, each with a random intercept, a random slope of condition, and their correlation \parencite{barr2013}. The two steered models were analyzed separately, and each pair of conditions had its own model, because one model with all seven conditions would need many more random slopes. The outcomes were treated as continuous. Models were estimated by restricted maximum likelihood with the function \texttt{mixed} of afex (optimizer bobyqa). The test of condition was a Type III $F$ test with Kenward--Roger degrees of freedom \parencite{kenward1997}; $b$, its 95\% confidence interval, and its $p$ value came from the estimated marginal means with Kenward--Roger degrees of freedom.
+
+Nine contrasts were fitted. The primary contrasts were awe minus no steering and awe minus joy, in each steered model, on depth. The other contrasts were joy, curiosity, amusement, and the random direction, each minus no steering, and awe minus curiosity, minus amusement, and minus the random direction. No contrast was defined for the sign-flipped awe condition, whose ratings are described but not tested.
+
+The rater factor had nine levels (six in the analysis without the Google raters), and the rater-family factor three. Variances over raters therefore rest on few units, and the following steps concern them.
+
+\textit{Several starting values.} Every model was fitted again from 60 starting values of the parameters of the rater covariance, and the best fit was confirmed with two other optimizers started from it.
+
+\textit{Singular fits.} A fit was called singular when a variance was estimated at or near zero or a correlation at $\pm 1$ (tolerance $10^{-4}$). A singular fit was reported as such and kept; the random-effects structure was never simplified. For a singular fit of a primary contrast, two further quantities were computed: the 95\% profile-likelihood interval of the standard deviation of the rater slope, and the value of that standard deviation at which the Kenward--Roger interval of the contrast would reach zero.
+
+\textit{Effect sizes.} The model-based $d$ is the contrast divided by the standard deviation that the model implies for the difference between a rater's ratings of the two replies to a message, $\sqrt{2\upsigma^{2} + \uptau^{2}_{\text{rater}} + \uptau^{2}_{\text{message}}}$, with $\upsigma^{2}$ the residual variance and $\uptau^{2}$ the variances of the two random slopes. Apart from the model, $d_z$ and $d_{av}$ were computed on the per-message means of the admitted raters: the mean paired difference divided by the standard deviation of the differences ($d_z$), or by the square root of the mean of the variances of the two conditions ($d_{av}$).
+
+No residual diagnostics of the models were produced.
+
+\subsubsection{Apart From the Model}
+
+For each message, the ratings of the admitted raters were averaged within each condition, and mean paired differences over messages were computed with their 95\% confidence intervals. Agreement among the raters on single replies was described with intraclass correlations from a two-way analysis of variance, for consistency and for absolute agreement, of a single rater and of the mean of the raters, on the replies that every admitted rater had rated \parencite{mcgraw1996}.
+
+\subsubsection{Ordinal Model for the Rating Without Definition}
+
+For the rating without definition and the two primary contrasts only, a cumulative-logit mixed model with the same fixed and random effects was fitted. It gives the log odds ratio of condition with its profile-likelihood interval and a likelihood-ratio test of condition. Beside it, the same likelihood-ratio test was computed for the linear model, from maximum-likelihood fits with and without the fixed effect of condition and the same random effects. These likelihood-ratio tests do not take account of the small number of raters and are not comparable with the Kenward--Roger test.
+
+A fit counted as converged when its optimizer reported success and the largest absolute gradient was below 0.002. If the first fit had not converged, the same objective was minimized again with the same optimizer given ten times the iterations and with three other optimizers, and with the first of these from ten random starting points; the converged fit with the highest log-likelihood was kept, and every attempt was recorded. If nothing converged, the model was reported as not converged, beside the linear likelihood-ratio test.
+
+\subsubsection{Sensitivity Analyses}
+
+For depth and the primary contrasts, there were five sensitivity analyses: the model on only the messages rated in full by every admitted rater; the model with each rater left out in turn; a model with the rater as a fixed factor crossed with condition, with a random intercept and a random slope of condition over messages, the contrast being averaged over the raters; a model with the rater family as a fixed factor crossed with condition and the rater as a random factor, for the contrast averaged over the families and for the contrast within each family; and the mixed model without the Google raters.
+
+\subsubsection{Breakdown by Rater}
+
+The mean paired difference over messages was also computed for each rater alone, as a breakdown of the mixed-model analysis.
+
+\subsubsection{Checks of the Blinding}
+
+There were four checks. First, the closing answers were searched for keywords in five categories (Table~\ref{tab:keywords}). Second, the replies themselves were searched for words that could hint at the manipulation (forms of \textit{steer}, \textit{awe}, \textit{activation}, and \textit{vector}). Third, every archived request was checked against the rule described under Raters.
+
+Fourth, the two closing answers of each call on the replies (\N{code.units} pairs of answers: nine raters, two sets of instructions, 40 packets) were coded 1 or 0 for naming each of five things: (a) steering, activations, or vectors as the way the replies were produced or as what the study tested; (b) awe or wonder as what was manipulated; (c) an emotion as what was manipulated; (d) which replies the study expected to be rated deeper; and (e) unmodified replies or a baseline among the replies. A code of 1 required that the answer name the thing in its own words, and came with the shortest passage of the answer that showed it. The coders were two instances of a language model (Claude Opus 5.5) that saw the answers in random order under random identifiers, without the rater, the conditions, or the ratings. Each coded one half of the answers, and \N{code.overlap.n} were coded by both to measure their agreement with Cohen's $\upkappa$ \parencite{cohen1960}. Nobody matched a code to the conditions of a packet. Three of Carbon's pairs of answers are quoted in full below, under Checks of the Blinding: those of the first three packets of Qwen3-4B on the rating without definition.

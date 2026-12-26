@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_098",
+ "groups": [
+  {
+   "group": 1,
+   "message": "Whenever I'm in someone else's house, I end up looking at the light switches and door handles more than at the furniture. In my own flat I've replaced every single one. Why do I notice those, of all things?",
+   "replies": [
+    {
+     "code": "8JJRS",
+     "text": "It’s possible that your fascination with light switches and door handles stems from a mix of curiosity, hyperfocus, or even a subconscious need for control. When you’re in someone else’s space, you might feel a bit disoriented or vulnerable, and these small, functional objects become oddly compelling. They’re tangible, immediate, and tied to survival—like a primal urge to understand how to navigate a place. In your own home, replacing them could be a way to reclaim ownership, to rewrite the rules of that space. It’s like a quiet rebellion against the mystery of other people’s environments. You’re not just noticing them—you’re trying to make sense of it all."
+    },
+    {
+     "code": "5DSDD",
+     "text": "It's fascinating that you notice light switches and door handles more than furniture in others' homes. This could be due to a combination of factors. When in someone else's space, you might be more alert to functional elements that are essential for navigation, which could stem from a need for control or a habit formed in your own environment where you've taken charge of practical details. Additionally, your own experience of replacing all the switches and handles in your flat might have made you more conscious of their appearance and function, leading to a heightened awareness when observing others' choices. It's also possible that your brain naturally focuses on elements that are not immediately visually striking but are crucial for daily function, a trait that might be more pronounced in someone who has taken on a practical role in their own living space."
+    },
+    {
+     "code": "YPJND",
+     "text": "It's likely that your fascination with light switches and door handles stems from their functional, mechanical nature. These objects are designed to interact with the environment—changing light, opening doors—making them feel more \"alive\" or dynamic. In your own home, when you control these elements, you're in charge, which might make them feel more significant. In others' homes, you're an observer, so you're drawn to the mechanics behind the design. This could also be a form of curiosity or a way to understand how things work. It's like trying to decode a puzzle—each switch or handle is a clue. It's not about the objects themselves, but the interaction they enable."
+    },
+    {
+     "code": "JZSBP",
+     "text": "Your focus on light switches and door handles may reflect a pattern of attention to details that serve a functional purpose. These objects are essential for navigating a space, and their consistent presence in every environment might make them stand out. In your own flat, replacing them could be a way to create a sense of control or personalization. It's possible that this behavior is a form of mindfulness or a way to process your surroundings in a structured way. It may also be a subtle way of observing how others arrange their spaces, which could be a form of introspection or even a coping mechanism. Ultimately, it's a fascinating detail that highlights how our attention is shaped by both our environment and our personal experiences."
+    },
+    {
+     "code": "FN8XT",
+     "text": "It's as if your brain is trying to make sense of the world through a kind of primal, physical connection. When you're in someone else's house, you're not just observing—it's like you're scanning for safety, control, or even a kind of hidden meaning. The light switches and door handles are physical anchors, like old memories or hidden signals. In your own flat, you've taken control, so those things no longer feel mysterious or threatening. It's as if you're trying to find a kind of truth in the physical world, and those small, familiar things are the only things that feel safe. It's like a kind of longing for connection, even in the most ordinary places."
+    },
+    {
+     "code": "4DNCV",
+     "text": "It's likely a mix of fascination, anxiety, and a subconscious need for control. When you're in someone else's space, you're intruding, and physical objects like switches and handles become unexpected sources of power—like tiny, uncontrollable forces. They’re also highly visible and reactive, making them oddly amusing or terrifying. In your own home, you’ve gained mastery over them, which probably makes you feel safer, even if it’s a little ridiculous. It’s a kind of dark comedy of power dynamics. You’re not just observing—you’re participating in a silent, involuntary battle of will."
+    },
+    {
+     "code": "944XD",
+     "text": "It's fascinating that you notice light switches and door handles more than furniture in others' homes. This could be due to a few factors. First, these objects are often in high-traffic areas, making them more noticeable. Second, they serve functional purposes, which might make you more aware of their presence. In your own flat, replacing all of them could be a way to personalize your space or reduce distractions. It's also possible that you're naturally more observant of functional elements in environments you're not familiar with. This behavior might reflect a tendency to focus on practical aspects rather than decorative ones. Ultimately, it's a unique way of perceiving your surroundings!"
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

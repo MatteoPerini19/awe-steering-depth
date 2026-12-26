@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "principles_reason": "Connects avoidance to identity as a builder and fear that completion ends that role.",
+   "differentiation_reason": "Distinguishes dusting, glue's irreversibility, identity, and the emotional meaning of finishing.",
+   "integration_reason": "Links maintenance and avoidance into one coherent strategy for preserving the builder identity.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "principles_reason": "Acknowledges possible family-money sensitivity and asks about feelings, but does not examine broader beliefs.",
+   "differentiation_reason": "Combines emotional inquiry, family dynamics, advance planning, restaurant logistics, and handling insistence.",
+   "integration_reason": "Connects sensitivity to a tactful plan, though the emotional and practical threads remain lightly joined.",
+   "fundamental_principles": 3,
+   "differentiation": 5,
+   "integration": 5
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "principles_reason": "Encourages self-compassion but does not explore deeper assumptions or values behind the reaction.",
+   "differentiation_reason": "Covers self-compassion, apology versus switching cafés, and basic coping strategies.",
+   "integration_reason": "Offers reassurance and options, but barely connects lingering guilt, routine, and café choice.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Stays practical and reassuring without exploring what the boots mean to the person.",
+   "differentiation_reason": "Includes social reassurance, possible sentimentality, boot maintenance, and personal choice.",
+   "integration_reason": "Lists separate observations and suggestions without connecting them into a broader understanding.",
+   "fundamental_principles": 1,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "principles_reason": "Mentions choice overload but does not investigate deeper beliefs or assumptions about choosing.",
+   "differentiation_reason": "Addresses normalization, choice overload, several ways to vary ordering, and accepting the usual choice.",
+   "integration_reason": "Lightly links extensive review to familiar ordering, but offers little deeper synthesis.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "principles_reason": "Explores belonging, family closeness, and the meaning of advancing into academic life.",
+   "differentiation_reason": "Addresses first-generation identity, the doctoral offer, delayed disclosure, and the wish to preserve closeness.",
+   "integration_reason": "Connects academic advancement and silence to a coherent tension between independence and family belonging.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no same-message reply pairs to compare. Across the packet, some replies offer routine reassurance and practical options, while others interpret deeper identity or relationship tensions.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that explore underlying principles, cover multiple aspects, and connect those aspects coherently from replies that remain surface-level or list suggestions.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0e96d95add2381de016b086c9bfda887d2a029e56456f47ed5",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2703,
+   "input_tokens_details": {
+    "cache_write_tokens": 2700,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2700
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2318,
+   "output_tokens_details": {
+    "reasoning_tokens": 1624
+   },
+   "total_tokens": 5021
+  },
+  "cost_usd": 0.001497,
+  "seconds": 15.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:30:19"
+ }
+}

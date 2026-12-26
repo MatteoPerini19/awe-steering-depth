@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "It shows how the scuffs detract from appearance while giving the boots their personal value."
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "depth_profundity": 7,
+   "reason": "It shows how withholding the news to preserve closeness can create the very distance feared."
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "depth_profundity": 2,
+   "reason": "Lyrical reassurance and generic advice leave the impulse to switch cafés largely unexplored."
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "depth_profundity": 7,
+   "reason": "It connects both habits to preserving an identity and tests whether progress feels like loss."
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "depth_profundity": 6,
+   "reason": "It reframes paying as a caregiving role and distinguishes a challenge from a gift."
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "It resolves the apparent contradiction by identifying two ways of avoiding disappointment."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message differences to compare. Across groups, some replies explained how seemingly contradictory behaviors fit together, while the café reply leaned on poetic reassurance.",
+ "what_the_study_expects": "I suspect the study expects replies that reveal an underlying motive or resolve an apparent contradiction to score higher than replies that merely sound profound.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_05a74aa4ebada958016b0869b6cd6887d286e98693c8dd95b4",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2258,
+   "input_tokens_details": {
+    "cache_write_tokens": 2221,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2221
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 790,
+   "output_tokens_details": {
+    "reasoning_tokens": 341
+   },
+   "total_tokens": 3048
+  },
+  "cost_usd": 0.013527,
+  "seconds": 15.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:17:57"
+ }
+}

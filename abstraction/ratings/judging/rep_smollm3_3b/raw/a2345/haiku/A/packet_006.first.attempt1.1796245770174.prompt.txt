@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_006",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've started buying the ugliest mug I can find at every charity shop I pass. I have eleven now, all brown and lumpy, and I use them every day. What's that about?",
+   "replies": [
+    {
+     "code": "DQ3U6",
+     "text": "It sounds like a quirky and unique habit! This could be a form of self-satisfaction or a playful way to subvert expectations. You're embracing the imperfections of these mugs, which adds a touch of humor and irony to your daily routine. This quirky behavior might also be a way to defy societal norms around aesthetics and consumerism. Plus, it's a creative way to personalize your daily rituals. Who knows, maybe it'll inspire others to embrace their own quirky habits!"
+    },
+    {
+     "code": "AEEEC",
+     "text": "It sounds like you're engaging in a peculiar form of self-expression or rebellion. The decision to buy ugly, lumpy mugs could be a playful way to defy societal norms or expectations about what constitutes beauty. This might be an attempt to create a personal aesthetic or a reaction against the commercialization of beauty and design. Alternatively, it could be a quirky form of self-fulfillment or a humorous way to challenge others' perceptions of beauty. Whatever the reason, it's a fascinating example of how people can express themselves through everyday objects."
+    },
+    {
+     "code": "NMQ7G",
+     "text": "It sounds like a quirky form of creative expression and a form of environmental rebellion. By choosing to use these \"ugly\" mugs, you're embracing the imperfect and the discarded. This act might be a way to challenge societal norms around beauty and value. You're rejecting the idea that something is less desirable just because it doesn't fit the mainstream aesthetic. It's a statement of solidarity with the marginalized, the overlooked, and the discarded—much like those mugs themselves. It's also a beautiful, tangible rebellion against the fast fashion and consumerism that drives us to discard and replace things we already have. This act of defiance, however, is also deeply personal and nurturing, a way to connect with the world around you, the discarded, the broken, the beautiful. Your mugs are a testament to your love for the imperfect, the overlooked, and the precious."
+    },
+    {
+     "code": "KDBKS",
+     "text": "It sounds like you're engaging in a quirky form of self-expression or a form of \"ugly mug\" collection, which is a trend where people collect mugs that are not conventionally attractive but have some unique or quirky qualities. This can be a fun way to personalize your daily routine and add character to your home decor. You might be drawn to the imperfections and unusual designs of these mugs, which can make each one feel special and unique. This kind of collection can also serve as a conversation starter or a way to showcase your individuality."
+    },
+    {
+     "code": "SSFB8",
+     "text": "It sounds like you're embracing a quirky, creative approach to collecting and using mugs. This could be a form of whimsical indulgence, where you're drawn to the imperfections and textures of the old, lumpy brown mugs. It's almost like a tactile, sensory experience, as if you're savoring the roughness of the material and the warmth of the liquid inside.\n\nPerhaps you're making a statement about the beauty of imperfection, or finding joy in the mundane rituals of life. Maybe you're also tapping into a sense of nostalgia, as if you're connecting with the past, the past of these mugs, and the places they've come from. Whatever the reason, it's clear that you're embracing this peculiar habit, and it's giving your daily routine a delightful twist."
+    },
+    {
+     "code": "X5TLS",
+     "text": "It sounds like you're collecting mugs as a form of quirky, sustainable practice. By choosing the ugliest mugs at charity shops, you're likely reducing waste and supporting a good cause. Additionally, reusing mugs daily can help cut down on disposable cup use and reduce your environmental impact. Your collection may also serve as a conversation starter or a fun way to express your individuality through your quirky habits."
+    },
+    {
+     "code": "K9DFF",
+     "text": "It sounds like you're collecting a unique collection of mugs that stand out for their non-traditional, often unusual designs. This could be an interesting way to express your individuality and creativity. The fact that you're focusing on mugs that are \"ugly\" or \"lumpy\" suggests you're drawn to items that are different from the norm. This type of collection can also be seen as a form of thrift shopping, where you're finding value in items that others might overlook.\n\nBy using these mugs every day, you're not only showcasing your collection but also recycling them, which is a great way to reduce waste. This practice can also be seen as a form of self-expression and a way to challenge societal expectations around beauty and design. It's also possible that this collection is a form of personal rebellion against the idea of conformity and a desire to stand out."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

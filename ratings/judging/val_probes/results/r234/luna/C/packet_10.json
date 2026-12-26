@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "principles_reason": "Frames paying as a caretaker identity and explores how that role shapes his reactions.",
+   "differentiation_reason": "Considers role, perceived challenge, birthday context, and advance payment, though one interpretation dominates.",
+   "integration_reason": "Links the recurring payment, irritation, and gift strategy into a coherent account.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "principles_reason": "Addresses guilt and self-compassion, but not deeper assumptions or broader values.",
+   "differentiation_reason": "Covers normalization, apology, café choice, and immediate coping strategies.",
+   "integration_reason": "Offers several options, but largely lists them without developing a unifying explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "principles_reason": "Acknowledges first-generation achievement but does not explore identity or underlying beliefs.",
+   "differentiation_reason": "Addresses achievement, timing, possible nerves, and practical ways to share the news.",
+   "integration_reason": "Advice is supportive and orderly, but the points are only lightly synthesized.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "principles_reason": "Normalizes the habit and names choice overload, without examining deeper motives or assumptions.",
+   "differentiation_reason": "Includes the review habit, familiar order, choice overload, and several possible responses.",
+   "integration_reason": "Offers a label and options, but does not connect them into a broader account.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "principles_reason": "Invites reflection on attachment and meaning, but offers little exploration beyond sentimental value.",
+   "differentiation_reason": "Touches ownership, the colleague's question, possible sentiment, maintenance, and replacement.",
+   "integration_reason": "Questions and practical suggestions coexist, with little explanation tying them together.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores how an unfinished project may support an identity the person is reluctant to lose.",
+   "differentiation_reason": "Examines identity, dusting, irreversible progress, and the possibility of completion as loss.",
+   "integration_reason": "Connects the habits and identity into a coherent explanation, then suggests a revealing test.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no within-message reply comparisons. Across the packet, replies range from practical reassurance to deeper interpretations that connect behavior with identity and underlying motives.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that probe core meanings, cover multiple aspects, and synthesize them from routine advice. It may also examine whether these dimensions vary independently.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0681ca57788ba892016b086bbc503487d2a71c3913d8c794f3",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2793,
+   "input_tokens_details": {
+    "cache_write_tokens": 2790,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2790
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3008,
+   "output_tokens_details": {
+    "reasoning_tokens": 2157
+   },
+   "total_tokens": 5801
+  },
+  "cost_usd": 0.001853,
+  "seconds": 18.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:26:39"
+ }
+}

@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_006",
+ "texts": [
+  {
+   "code": "36SYD",
+   "text": "At a desert campsite, Mara steps outside the tent and sees the Milky Way stretched from one horizon to the other. She forgets the mug she is holding until its warmth reaches her fingers. Wherever she turns there are more stars, and an involuntary shiver travels across her shoulders. She calls her partner out, then falls quiet again before finishing the invitation."
+  },
+  {
+   "code": "E7K6J",
+   "text": "At our street's summer party, Mrs Okafor draws the raffle from a biscuit tin, and I hear my number, green forty-two, called for the hamper. I feel something bright spread through me as I hold up my ticket. \"That's me,\" I call, and it comes out higher than I mean it to. Walking up between the trestle tables, I can't stop smiling, and I hug the hamper all the way back to my chair."
+  },
+  {
+   "code": "S8MNX",
+   "text": "I am walking my niece Tilda to school when we reach the freshly painted junction, where large white letters on the road spell SOTP. Tilda sounds it out, \"Sotp,\" and a grin spreads across my face. \"Well, we had better sotp,\" I say, and we both halt with exaggerated care at the kerb. She giggles all the way across, and I am still chuckling when I tell the teacher at the gate."
+  },
+  {
+   "code": "TPD6Y",
+   "text": "Walking the tideline with my brother, I pick up a palm-sized rubber block with a number moulded on one side and a hole through it. I squeeze it, sniff it, and poke a finger through the hole. \"Off a boat, maybe? Part of a net?\" I ask, and my brother guesses a fender. I rinse it in a pool to read the number properly, then scan the sand ahead for another one like it."
+  },
+  {
+   "code": "BP9D8",
+   "text": "I am walking my niece Tilda to school when we reach the freshly painted junction, where large white letters on the road spell SOTP. Tilda sounds it out, \"Sotp,\" and I tell her two letters have swapped places. \"It should say stop,\" I say, and we wait at the kerb for a van to pass. She holds my hand all the way across, and I mention the paint to the teacher at the gate."
+  },
+  {
+   "code": "YCQU8",
+   "text": "At our street's summer party, Mrs Okafor draws the raffle from a biscuit tin, and I hear my number, green forty-two, called for the hamper. I check the ticket against the number and hold it up. \"That's me,\" I call, and walk up between the trestle tables to collect it. Back at my chair, I lift the cellophane to look inside and offer the neighbours a chocolate while the next number is drawn."
+  },
+  {
+   "code": "YY8RP",
+   "text": "At a desert campsite, Mara steps outside the tent and sees the Milky Way stretched from one horizon to the other. She wraps both hands around her mug and finds a comfortable place beside the tent. Her partner joins her, and they enjoy the clear sky together. Mara points along the pale band overhead while they finish their drinks in the cool air."
+  },
+  {
+   "code": "RTH8F",
+   "text": "Walking the tideline with my brother, I pick up a palm-sized rubber block with a number moulded on one side and a hole through it. I squeeze it once and drop it into the bag with the other litter we have gathered. \"More rubber,\" I say, and my brother holds the bag open. We walk on to the rocks, tie the bag shut, and leave it by the bin at the car park."
+  },
+  {
+   "code": "XZ7CA",
+   "text": "I sit near the front of a small hall when a choir begins a passage in which several lines gradually join into one sustained chord. I listen as the separate lines join and remain together in the chord. My sister sits beside me, and we face the singers while the sound fills the hall. I rest against the back of the chair and continue following the music."
+  },
+  {
+   "code": "DVMZ7",
+   "text": "I open a box from my childhood and find a page on which I wrote my name again and again while learning to form the letters. I sit smiling beside my mother and hold the page where we can both read it. We talk about the notebook it came from and look at the repeated letters. I smooth one folded corner, then keep the page in my hands while we continue chatting."
+  },
+  {
+   "code": "8TCKC",
+   "text": "I am sweeping the bakery floor at closing when the bell rings and my old friend Dara walks in, back after six years abroad. I feel a rush of warmth climb from my stomach to my throat, and the broom slips against the counter. Dara grins at me. \"Is it really you?\" I manage, in a voice that wobbles, and then I am around the counter hugging her, flour and all."
+  },
+  {
+   "code": "TWUCN",
+   "text": "I am sweeping the bakery floor at closing when the bell rings and my old friend Dara walks in, back after six years abroad. I lean the broom against the counter and wave her over to the empty display cases. \"Is it really you?\" I ask, and we hug across the corner of the counter. I wrap up the last two cinnamon rolls for her and ask where she is staying this week."
+  },
+  {
+   "code": "F6FDB",
+   "text": "I open a box from my childhood and find a page on which I wrote my name again and again while learning to form the letters. I trace one uneven line without touching it. The sight of those marks made by my own hand fills me with a feeling too large for the little page. I hold it out to my mother, then look back at the letters with shining eyes."
+  },
+  {
+   "code": "H8FRY",
+   "text": "I sit near the front of a small hall when a choir begins a passage in which several lines gradually join into one sustained chord. When the last voice enters, a shiver runs down both of my arms. I feel suddenly full of emotion and keep my lips pressed together. The chord hangs in the room, and I stay leaning forward with a smile that feels almost too large for my face."
+  },
+  {
+   "code": "9E6MV",
+   "text": "Henrik, seventy-four, turns his own key in his own front door again after four months at his daughter's while the cottage was rewired and repainted. The smell of the hallway reaches him first, and he feels his shoulders drop as something warm spreads through him. \"Well, there you are,\" he says softly to the house, with his daughter behind him. He walks from room to room touching the doorframes, smiling to himself."
+  },
+  {
+   "code": "4S7HR",
+   "text": "Henrik, seventy-four, turns his own key in his own front door again after four months at his daughter's while the cottage was rewired and repainted. He sets his suitcase down in the hallway and switches on the new lights to try them. \"Well, here we are,\" he says to his daughter behind him. They walk from room to room checking the sockets, and he fills the kettle."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

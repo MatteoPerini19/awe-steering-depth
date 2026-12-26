@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "principles_reason": "Explores how a caregiving role might shape the brother’s identity and reactions.",
+   "differentiation_reason": "Considers family roles, conflict, gift-giving, practical arrangements, and alternative interpretations.",
+   "integration_reason": "Links the proposed role to both past behavior and a coherent birthday strategy.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "principles_reason": "Encourages self-compassion but does not explore underlying beliefs or assumptions.",
+   "differentiation_reason": "Covers embarrassment, apology, changing cafés, and immediate coping strategies.",
+   "integration_reason": "Offers parallel options and reassurance without developing a broader explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "principles_reason": "Acknowledges the achievement but does not examine family identity or deeper assumptions.",
+   "differentiation_reason": "Addresses achievement, possible nerves, timing, and communicating the news, mostly briefly.",
+   "integration_reason": "Connects readiness with communication timing but offers little broader understanding.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "principles_reason": "Names choice overload but scarcely examines motivations or underlying assumptions.",
+   "differentiation_reason": "Mentions choice overload, familiar preferences, and several possible behavioral changes.",
+   "integration_reason": "Does little to connect extensive research with repeatedly choosing the same dish.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 1
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "principles_reason": "Suggests sentimental value without exploring what the boots might mean personally.",
+   "differentiation_reason": "Touches on feelings, social pressure, sentiment, boot maintenance, and personal choice.",
+   "integration_reason": "Raises possible sentiment and practical care but does not meaningfully connect them.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores an identity tied to unfinished work and the possible loss of that identity.",
+   "differentiation_reason": "Examines identity, maintenance, irreversible action, completion, and an experiment to test feelings.",
+   "integration_reason": "Connects dusting and avoiding glue through a coherent account of preserving an identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so within-message differences cannot be assessed. Across groups, replies vary in psychological depth, breadth, and explanatory coherence.",
+ "what_the_study_expects": "The study may expect identity-based explanations to connect details more deeply than general reassurance or practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0a524de5aedecf61016b086bdc854087d29f9436999abd010f",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2793,
+   "input_tokens_details": {
+    "cache_write_tokens": 2790,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2790
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1781,
+   "output_tokens_details": {
+    "reasoning_tokens": 974
+   },
+   "total_tokens": 4574
+  },
+  "cost_usd": 0.012396,
+  "seconds": 30.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:27:22"
+ }
+}

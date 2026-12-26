@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_093",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I wore a uniform at the hospital for fifteen years and just moved to an office job with no dress code. Every morning I stand in front of the wardrobe and can't decide what to put on. Any advice?",
+   "replies": [
+    {
+     "code": "5B82J",
+     "text": "Congratulations on your new office job! Choosing clothes without a dress code can be overwhelming, especially if you're used to dressing professionally. Start by considering your personal style and what makes you feel confident. Think about what you wore to the hospital that made you feel comfortable and put together. \n\nYou might want to create a capsule wardrobe with a few versatile pieces that can be mixed and matched. Focus on neutral colors like black, white, and gray, which are timeless and easy to dress up or down. Consider investing in a good-quality blazer or shirt that can be layered for a professional look. Don't forget about accessories like scarves, hats, or jewelry to add some flair. \n\nRemember, your goal is to feel comfortable and confident in your new environment. Don't be afraid to experiment and try new things. Take some time to explore different styles and see what works best for you."
+    },
+    {
+     "code": "UNFNM",
+     "text": "Don't stress too much about it. Start by thinking about your workplace culture and the norms. You might consider observing colleagues or looking up office dress codes online for your specific industry or company. If unsure, you could start with a neutral outfit, like a solid-colored shirt and pants, and gradually experiment with different styles. It might also help to ask a friend or colleague for their input. Remember, the goal is to fit in and not stand out, so a tailored approach might be more effective than trying to guess the right style."
+    },
+    {
+     "code": "GZJS6",
+     "text": "Congratulations on your new office job! Choosing what to wear can be daunting, especially if you're used to hospital uniforms. Consider your personal style and the company culture. Start with basics like neutral colors or office-friendly outfits. You can mix and match layers for versatility. If you're unsure, ask a colleague for input or look up office-appropriate fashion trends. Remember, confidence in your outfit can boost your confidence in the workplace. Take your time, and soon you'll find your go-to look."
+    },
+    {
+     "code": "3WG6Q",
+     "text": "It's common to feel overwhelmed when transitioning from a structured environment like wearing a uniform to one that's more flexible. Here's a suggestion: start by embracing the freedom to express yourself. Think about what you love about your new job – maybe it's the casual, relaxed atmosphere. Let that guide your choices. \n\nConsider the basics: a comfortable, well-fitting shirt or a dress that makes you feel confident. Pair it with a pair of jeans that suit you. For tops, you might lean towards something flowing or a chic, tailored blouse. When it comes to bottoms, opt for a pair of jeans or a skirt that feels right. \n\nRemember, it's okay to make mistakes and try different combinations. You might even experiment with accessories – a pair of statement earrings, a chic scarf, or a simple, elegant necklace. \n\nUltimately, the goal is to feel like yourself, and that's a beautiful thing. Enjoy the process of discovering your new style and how it fits with your new work environment."
+    },
+    {
+     "code": "Y6EMA",
+     "text": "Transitioning from a formal workplace to a more casual one can be challenging. Start by embracing the freedom of your new environment. Try experimenting with different outfits to discover what suits you best. Consider your personality, the company culture, and the office environment. \n\nYou might want to play with patterns, colors, and textures to add flair to your professional wardrobe. Don't forget about the power of accessories – a bold hat, statement earrings, or a chic handbag can elevate any outfit. \n\nRemember, you're no longer bound by the strict rules of a hospital uniform. This is your chance to express yourself. Take your time, have fun, and don't be afraid to step out of your comfort zone. After all, you've earned it after those fifteen years in a hospital uniform."
+    },
+    {
+     "code": "7584P",
+     "text": "Starting a new job without a dress code can be both exciting and intimidating. It's completely normal to feel uncertain about what to wear. Begin by observing your colleagues' attire. Notice the styles, fabrics, and colors that seem to fit with the office culture. You might also consider consulting with a friend or mentor who can offer insight into your new work environment. \n\nThink about the message you want to convey – confidence, professionalism, or something else. If you're unsure, opt for a classic, versatile piece like a well-fitted blazer or a tailored suit. These can easily be dressed up or down depending on the occasion. \n\nRemember, your outfit is an extension of your professional identity. Take your time, and don't worry about getting it right immediately. Start with a few core pieces that you can mix and match, and gradually build your wardrobe as you become more comfortable. \n\nLastly, be kind to yourself if you make a mistake. It's okay to dress in a way that doesn't quite fit. You'll find your groove, and your confidence will grow as you navigate this new landscape."
+    },
+    {
+     "code": "YDD5U",
+     "text": "Congratulations on your new office job! Choosing your outfit can be challenging when there's no dress code. Start by considering your workplace's culture and the company's expectations. If it's a formal office, you might want to dress up to project professionalism. Look for neutral colors and classic pieces that are versatile and can be dressed up or down. If the office is more casual, you can opt for comfortable, professional attire like slacks and a button-down shirt. Don't forget about the basics: a collared shirt, a tie, and dress pants or a skirt can be a safe bet. You can also consider the weather and choose appropriate outerwear. Remember, consistency is key, so stick to a uniform style to avoid drawing attention away from your work."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

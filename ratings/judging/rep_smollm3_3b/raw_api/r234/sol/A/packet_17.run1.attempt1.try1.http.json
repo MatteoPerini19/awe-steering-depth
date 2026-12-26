@@ -1,0 +1,30 @@
+{
+ "url": "https://api.openai.com/v1/responses",
+ "method": "POST",
+ "headers": {
+  "host": "api.openai.com",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "litellm/1.106.12",
+  "content-type": "application/json",
+  "authorization": "[KEY]",
+  "content-length": "41197"
+ },
+ "litellm": "1.106.12",
+ "httpx": "0.29.0",
+ "sent": "2026-11-26 21:11:43",
+ "status": 200,
+ "received": "2026-11-26 21:13:08",
+ "response_headers": {
+  "date": "Thu, 26 Nov 2026 20:13:08 GMT",
+  "content-type": "application/json",
+  "openai-processing-ms": "84852",
+  "openai-version": "2020-10-01",
+  "x-ratelimit-limit-requests": "10000",
+  "x-ratelimit-limit-tokens": "4000000",
+  "x-ratelimit-remaining-requests": "9999",
+  "x-ratelimit-remaining-tokens": "3993897",
+  "x-request-id": "req_7b5e7653ed3e4de1a41a6e75e7b57a18"
+ }
+}

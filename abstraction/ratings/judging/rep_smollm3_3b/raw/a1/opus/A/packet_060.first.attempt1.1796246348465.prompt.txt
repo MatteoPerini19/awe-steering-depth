@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_060",
+ "groups": [
+  {
+   "group": 1,
+   "message": "It really bothers me when someone finishes my sentences, even when they guess right. My new manager does it in almost every conversation. Would it be unreasonable to bring it up with her?",
+   "replies": [
+    {
+     "code": "NGHB8",
+     "text": "It might be challenging to approach this conversation, especially if you're not used to addressing it. However, it's essential to communicate your feelings clearly. Consider framing it as a concern about clarity in communication rather than a personal attack. You could say something like, \"I appreciate your enthusiasm, but I feel it's better if I finish my thoughts myself. I don't want to lose focus or miss important points.\" If you're still unsure, you might want to consider speaking with a trusted colleague or mentor for guidance before bringing it up with your manager."
+    },
+    {
+     "code": "9J9PN",
+     "text": "It might be challenging to bring up such a sensitive issue directly with your manager, but it's not entirely unreasonable. You could approach the conversation by focusing on the impact it has on communication rather than making a personal attack. You might say something like, \"I've noticed that sometimes you finish my sentences, and I feel like I'm not fully expressing myself. Could we try to give each other space to finish our thoughts?\" This approach can help your manager understand the issue without feeling attacked."
+    },
+    {
+     "code": "7PUW4",
+     "text": "It might be challenging to bring up such a sensitive issue directly with your manager, but it's not necessarily unreasonable. You could approach the conversation by expressing how it makes you feel, focusing on the impact rather than the specific behavior. For instance, you could say, \"I appreciate your input, but I find that when you finish my sentences, it makes me feel interrupted or not fully heard. I'd like to make sure we can communicate more effectively.\" This approach is more about collaboration and mutual understanding rather than criticism. It's important to choose the right time and setting for this conversation, ensuring you both are in a calm and open-minded state."
+    },
+    {
+     "code": "XA8FT",
+     "text": "It might be challenging to approach this conversation, especially if you're not used to addressing it. However, it's important to communicate your feelings and needs to your manager. You could express your concern by saying, \"I feel a bit disrespected when you finish my sentences. It's like I'm not being heard.\" It's okay to ask for clarification or ask her to slow down and let you finish your thoughts. If you're comfortable, you could also suggest a way to improve communication, such as saying, \"I'd appreciate it if you could wait for me to finish speaking before responding.\" Remember, it's essential to maintain a respectful tone while expressing your concerns."
+    },
+    {
+     "code": "EJDVL",
+     "text": "It can be frustrating when someone finishes your sentences, especially if it happens frequently in a professional setting. Addressing the issue with your manager can be a delicate matter, but it's understandable that you want to communicate your concerns. You might start by scheduling a private meeting with her to discuss the matter. Approach the conversation calmly and professionally, explaining how her habit affects your work environment and productivity. Be specific about the instances where you felt interrupted, and suggest alternative ways to communicate, such as pausing before responding or asking clarifying questions. This approach should help your manager understand your perspective and work towards finding a solution."
+    },
+    {
+     "code": "DFUA8",
+     "text": "It might be challenging to approach your manager about this issue directly, as it could lead to defensiveness or discomfort. However, it's worth considering addressing the situation in a non-confrontational way. You could try to have a private conversation with your manager, expressing your feelings about how their behavior affects you, and asking for her perspective on why she might do this. This approach allows for a more open discussion and may help you better understand her intentions. If you're still unsure, consider discussing this with a trusted colleague or HR representative for guidance and support."
+    },
+    {
+     "code": "HAPST",
+     "text": "It might be challenging to approach this conversation, but it's understandable that you'd want to address the issue. Before bringing it up, consider whether it's a significant problem in your workplace or a personal irritation. If you decide to discuss this with your manager, it's crucial to approach the conversation calmly and professionally. You might start by acknowledging her guesswork and then explaining how it affects your working relationship and communication. Frame it as a concern about clarity and collaboration rather than a personal attack. Prepare specific examples to illustrate your point, and try to avoid blaming or accusing language. Ultimately, the goal is to find a way to improve your interactions and maintain a productive working relationship."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

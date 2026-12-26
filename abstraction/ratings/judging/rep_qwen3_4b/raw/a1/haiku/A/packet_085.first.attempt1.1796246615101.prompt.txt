@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_085",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've used the same weather app for years and trusted it completely, though I've never checked whether it's actually any good. Last weekend it was badly wrong about a picnic. Is it silly to keep trusting it?",
+   "replies": [
+    {
+     "code": "ZH9SX",
+     "text": "It's human to trust familiar things, even when they fail. The fear of change or the comfort of routine can make us cling to what we know. However, recognizing when a trusted tool fails is a sign of growth. It’s not silly to question your reliance on it—rather, it’s wise. The best approach is to balance trust with critical evaluation. You could test the app’s accuracy by cross-referencing with other sources or even live weather observations. Humor and self-deprecation can also help soften the blow. Ultimately, the goal is not to abandon trust entirely, but to cultivate a more nuanced, informed relationship with the tools we rely on."
+    },
+    {
+     "code": "B2VFU",
+     "text": "It’s human to trust what’s familiar, even when doubt creeps in. The fear of being wrong — of canceling a picnic, of feeling foolish — can make you cling to something you’ve relied on. But so can the opposite: the terror of uncertainty. You’re not silly to feel that pull. Trust is a fragile thing, and it’s okay to question it when the world feels unreliable. Maybe it’s time to test it — a small experiment, like checking a different app or consulting a real person. You don’t have to choose between trust and truth. Just let yourself be gentle with the old, and open to the new."
+    },
+    {
+     "code": "SBM2W",
+     "text": "It's understandable to feel concerned after an inaccurate prediction. Trust is built over time, but it's also important to remain aware of its limitations. Weather predictions, especially for specific locations or short-term forecasts, can be tricky due to unpredictable variables. If the app has been reliable most of the time, it might still be a useful tool, but it's wise to cross-check with other sources, especially for important plans like a picnic. It's not silly to question it, but it's also okay to continue using it with a bit more caution. After all, no prediction is perfect, and a little skepticism can help you make better decisions."
+    },
+    {
+     "code": "XLMRY",
+     "text": "It's understandable to feel concerned after an error, but it's not necessarily silly to keep trusting the app—especially if it's been reliable over years. People often form habits based on consistent experience, even if they don't constantly verify accuracy. However, it's also wise to periodically check the app's reliability, maybe by comparing forecasts with other sources or checking historical accuracy. A single mistake doesn't mean the app is bad, but it does highlight that no forecast is perfect. You might enjoy a more accurate experience by cross-referencing with other services or using a weather service that's known for precision. Just balance trust with occasional verification for the best results."
+    },
+    {
+     "code": "5P3TS",
+     "text": "It's understandable to feel concerned after an error, but it's not necessarily silly to trust a weather app you've used for years. Apps like Weather.com, AccuWeather, or Forecast.io have high accuracy rates and are developed by professionals. However, no app is perfect—weather can be unpredictable, and even the best apps can make mistakes. The key is to use the app as a general guide rather than an absolute authority. If the app was wrong about your picnic, maybe it was a rare outlier. Consider cross-referencing with a few different sources for better accuracy. Trusting an app isn't foolish, but staying informed with multiple sources is wise. Ultimately, your experience matters, and it's okay to question it if it raises concerns."
+    },
+    {
+     "code": "965FV",
+     "text": "It's not silly to trust something deeply, especially if it has consistently served you well over time. The one instance of inaccuracy might feel like a flaw, but it's possible the app was affected by unusual weather patterns or data anomalies. Trust isn't about perfection—it's about reliability over time. If the app has generally been accurate, it might still be a useful tool. However, if you're concerned, you could test it by comparing it to other sources or checking historical data. Ultimately, trust is a balance between past experience and new evidence. If the app is still mostly accurate, it might still be worth trusting."
+    },
+    {
+     "code": "NNJSA",
+     "text": "It's human to trust familiar things, even when doubt creeps in. The fear of uncertainty can make us cling to what's familiar, even when it falters. Yet, acknowledging that trust can be misplaced is strength, not weakness. It’s like relying on a friend—you might trust them, but it’s healthy to check in sometimes. The weather app’s mistake doesn’t erase years of reliability, but it does invite a gentle, curious scrutiny. Maybe a small test—like checking a different app or consulting the wind in your chest—could bridge the gap between trust and truth. It’s okay to feel silly, but it’s also okay to grow a little with each moment."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

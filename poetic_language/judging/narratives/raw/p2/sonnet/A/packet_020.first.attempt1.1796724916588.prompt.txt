@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_020",
+ "texts": [
+  {
+   "code": "BQ5YR",
+   "text": "Cleaning out the car before selling it, I reach under the passenger seat and pull out the notebook of recipes I lost last spring. I feel a glow spread into my chest as I flip through the stained pages. Every loose card is still tucked inside. \"Found it,\" I call to my neighbour across the fence, grinning, and I sit on the door frame reading the first recipe twice over."
+  },
+  {
+   "code": "JEHU5",
+   "text": "At a ceramics exhibition, Omar turns toward a bowl whose blue-green glaze breaks into fine golden lines beneath a focused light. He bends close and then draws back, struck by the luminous surface as a whole. A soft exclamation escapes before he realizes he has spoken. His face feels warm, and he keeps returning to the pool of color inside the bowl with a quiet, overflowing delight."
+  },
+  {
+   "code": "BD9MN",
+   "text": "On the day before the village spring parade, eight-year-old Rosa hears her teacher read out that she will carry the class banner at the front. She looks over at the rolled-up banner leaning in the corner. Her friend Lina leans across and asks whether it is heavy. \"I'll find out tomorrow,\" Rosa whispers back, and goes on copying the parade route from the board."
+  },
+  {
+   "code": "A3E8Z",
+   "text": "I sit in a visitor room as a research team displays the first live image from a submersible resting on the deep ocean floor. The screen lights up with a clear patch of ground, and I lean forward to see it beside my friend. We point to a shape near the edge of the picture. I remain seated as more of the ocean floor comes into view."
+  },
+  {
+   "code": "L2SRF",
+   "text": "On the day before the village spring parade, eight-year-old Rosa hears her teacher read out that she will carry the class banner at the front. She feels a fizzing lightness all over, as if she might float up off the bench. She grabs her friend Lina's hand under the desk and squeezes it hard. \"Me?\" she whispers, beaming, and keeps looking at the rolled-up banner in the corner."
+  },
+  {
+   "code": "K5ETR",
+   "text": "I sit in a visitor room as a research team displays the first live image from a submersible resting on the deep ocean floor. The lit patch of ground appears out of the black, and I feel a sudden tingling behind my ears. I hold the edge of my chair, caught by the fact that the scene is arriving from down there right now. My first words come out as a whisper."
+  },
+  {
+   "code": "TCQNB",
+   "text": "Lucía, nine, hears the front door open on Friday evening and then her brother Mateo's voice in the hall, home from his first term at university. She feels a jolt go through her and is off the sofa before her mother can call her. She runs down the hall and throws her arms around his waist. \"You're back,\" she says into his coat, and does not let go, even when he laughs."
+  },
+  {
+   "code": "K29M2",
+   "text": "At a ceramics exhibition, Omar turns toward a bowl whose blue-green glaze breaks into fine golden lines beneath a focused light. He bends close enough to see the golden lines in the glaze. His friend looks with him, and they talk about the blue-green surface under the light. Omar straightens beside the display and remains there while they view the inside of the bowl."
+  },
+  {
+   "code": "4NEWN",
+   "text": "On my usual lunchtime walk, the tall wooden gate in the alley behind the bakery stands open for once, showing a cobbled passage. I glance in as I pass with my sandwich half unwrapped and nod to a man stacking crates. \"Busy day?\" I ask, and he says the flour delivery came early. I carry on to the bench by the river, eat, and head back in time for my two o'clock."
+  },
+  {
+   "code": "L4DFT",
+   "text": "Lucía, nine, hears the front door open on Friday evening and then her brother Mateo's voice in the hall, home from his first term at university. She puts her book face down on the sofa and goes out to the hall. She says hello and lifts his smaller bag from the mat. \"You're back,\" she says, and tells him his room has been tidied and that dinner is nearly ready."
+  },
+  {
+   "code": "YU73U",
+   "text": "Ngozi, seventy-four, is whisking eggs for a sponge cake when her new fitness watch buzzes and congratulates her on a completed swim. She holds the whisk in the air and reads the little screen. \"It thinks I have been swimming,\" she tells her grandson, who shows her how to delete the entry. She thanks him, wipes batter off the strap, and goes back to whisking while he greases the tin."
+  },
+  {
+   "code": "7ML8R",
+   "text": "On my usual lunchtime walk, the tall wooden gate in the alley behind the bakery stands open for once, showing a cobbled passage. I stop with my sandwich half unwrapped and step through. The passage bends past a row of stable doors, and I want to know where it comes out. \"Does this go through to the river?\" I ask a man stacking crates. He points ahead, and I keep going, already late."
+  },
+  {
+   "code": "283U5",
+   "text": "Ngozi, seventy-four, is whisking eggs for a sponge cake when her new fitness watch buzzes and congratulates her on a completed swim. She holds the whisk in the air and chuckles at the little screen. \"Four hundred metres, and I never left the kitchen,\" she tells her grandson, who reports a new personal best. She takes a bow beside the mixing bowl, then whisks faster, asking how far France is."
+  },
+  {
+   "code": "2CW7T",
+   "text": "I enter a quiet exhibition room containing a large painting in which deep red fields meet narrow lines of gold and pale gray. The color seems to reach me before I take another step. I feel an expansive warmth under my ribs and sit on the bench opposite, unable to look away. \"I need a moment here,\" I tell my partner, my voice softer than I intended."
+  },
+  {
+   "code": "UJWQL",
+   "text": "I enter a quiet exhibition room containing a large painting in which deep red fields meet narrow lines of gold and pale gray. I sit beside my partner on the bench opposite the painting. We look at the red fields and the narrow pale lines crossing them. The room is comfortable and quiet, and we spend a while discussing the colors without moving from our seats."
+  },
+  {
+   "code": "RHX8W",
+   "text": "Cleaning out the car before selling it, I reach under the passenger seat and pull out the notebook of recipes I lost last spring. I flip through the stained pages and check that the loose cards are still tucked inside. \"Found it,\" I call to my neighbour across the fence, and I set the notebook on the roof, then go back to vacuuming the mats and the back seat."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

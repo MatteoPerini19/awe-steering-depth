@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_093",
+ "groups": [
+  {
+   "group": 1,
+   "message": "The café below my flat changed owners in the spring. For nine years they had my order ready before I reached the counter. Now I have to say it out loud, and I've started making coffee at home instead.",
+   "replies": [
+    {
+     "code": "4UFZT",
+     "text": "The change in the café beneath your flat feels like a loss. For years, your order was ready the moment you arrived, creating a sense of comfort and predictability. Now, you have to speak it aloud, a shift that feels both unexpected and disarming. It’s as if a part of you has vanished, leaving a hollow space where trust and familiarity once lived. The world seems to have turned quiet, and you’re caught in the middle of it. Perhaps it’s not just the café that has changed, but you too—adapting, adjusting, learning new ways to fill the void. Yet, in this quiet adjustment, there’s also a strange beauty, a kind of resilience that surfaces in the simplest of moments."
+    },
+    {
+     "code": "979RR",
+     "text": "Your loss, really. The café had become a familiar, comforting routine—predictable, reliable. Saying it out loud feels like a rupture, a breakdown of the carefully crafted comedy of error. It’s like trying to laugh through a punchline you’ve forgotten. You’ve become a creature of habit, a well-oiled machine of caffeine and chaos. Now, you’re a solo performer, battling the absurdity of a world that no longer serves you. You’ve lost something precious: the right to be heard, to be seen, to be fully present. You’re just a punchline in a joke you no longer understand."
+    },
+    {
+     "code": "FPKSF",
+     "text": "The change in café ownership has disrupted your routine, making you rely more on home-cooked coffee. This shift reflects a deeper need for consistency and control in your daily life. The café's previous reliability created a sense of comfort and predictability, which is now missing. While the new owner may have good intentions, the change in service style has affected your experience. It's natural to adapt by finding new ways to maintain your preferred routine. Consider how you can balance the convenience of the café with the comfort of home. Perhaps you can find a middle ground that satisfies both your needs."
+    },
+    {
+     "code": "4UD59",
+     "text": "Your café has become a familiar part of your routine, and losing it feels like a void. Nine years of anticipation—of that warm, ready coffee before you even reached the counter—has been replaced by a quiet, unspoken effort. Saying the order out loud is a strange, almost foreign act. It’s as if the place has rewritten itself, and you’re left with a hollow space where once there was certainty. Making coffee at home is a strange, solitary ritual, a reclamation of control. Yet, in some ways, it’s also a relief. You’re no longer bound by the weight of expectation. Just a cup, a moment, and a quiet, unspoken truth: change is inevitable."
+    },
+    {
+     "code": "F7YGL",
+     "text": "The change in the café’s ownership has disrupted your familiar routine. Once, the café predicted your order before you spoke, creating a sense of anticipation and comfort. Now, you must articulate your choice, leading to frustration and a loss of that intuitive connection. This shift has prompted you to seek solutions outside the café, like making coffee at home. The absence of that once-intuitive interaction highlights the emotional attachment to the café’s unique pattern. It’s not just about coffee—it’s about the predictability, the comfort, and the personal connection that once defined your experience. The change reveals a deeper need for consistency and familiarity in daily life."
+    },
+    {
+     "code": "DAWH4",
+     "text": "The café below your flat has changed owners, and that’s changed your routine. Once, their baristas knew your order by heart, ready before you even reached the counter. Now, you have to say it out loud, a small but noticeable shift. This change has led you to start making coffee at home, a quiet rebellion against the loss of that familiar, seamless experience. The once-automated ritual is now a task, a step you must take each morning. The change, though subtle, has rippled outward, altering your daily habits and the comfort of your routine. The café, once a part of your morning, is now a memory."
+    },
+    {
+     "code": "XZUDW",
+     "text": "The café below your flat changed owners in the spring, and it's been nine years since they had your order ready before you reached the counter. Now you have to say it out loud, and you've started making coffee at home instead. It's a small change, but it feels like a big loss. The comfort of knowing someone would always be there for you, without having to ask. Maybe it's the familiarity, the routine, that's missing. Or maybe it's the sense of being known. Either way, it's a reminder that things can change, and sometimes the people you trust the most aren't always there when you need them."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

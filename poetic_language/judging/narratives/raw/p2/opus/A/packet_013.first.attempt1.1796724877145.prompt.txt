@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_013",
+ "texts": [
+  {
+   "code": "RV2U7",
+   "text": "Pulling up the old carpet in the hallway of the house I have just bought, I uncover a square trapdoor with an iron ring. I drop the carpet knife and hook two fingers through the ring. It lifts stiffly, and my torch shows brick steps going down. \"The fitter can wait,\" I tell my brother, and I count nine steps aloud as I climb down to see how far the space runs."
+  },
+  {
+   "code": "96AR6",
+   "text": "I am proofreading the neighbourhood newsletter with my co-editor Hollis when I reach a line announcing that the choir will sin on Friday. I slide the page across to Hollis without a word and watch his face. His mouth twitches, and that sets me off. \"Tickets will go fast,\" I manage. He suggests adding that refreshments and repentance follow in the hall, and I laugh until I have to put my pen down."
+  },
+  {
+   "code": "KGEZJ",
+   "text": "I am proofreading the neighbourhood newsletter with my co-editor Hollis when I reach a line announcing that the choir will sin on Friday. I circle the word and slide the page across to Hollis. \"Missing a g in the choir notice,\" I say, and he marks it on his copy too. He asks whether the start time is still seven, so I check the email from the choir secretary and confirm it."
+  },
+  {
+   "code": "DTP8D",
+   "text": "At the station in Krakow, Tomasz, nine, watches his father step down from the late carriage, home after four months of work in Norway. Tomasz's heart starts to race, and he runs down the platform ahead of his mother. His father drops his bag just in time to catch him. \"You came on this train,\" Tomasz says breathlessly into his collar, and he holds on when his father tries to set him down."
+  },
+  {
+   "code": "MTWR6",
+   "text": "Over coffee in my kitchen, my daughter Leah slides a box toward me, and inside I find a scan photo with a due date in June. Tears come straight away, and I press my hand flat over my mouth. I feel warmth spread through my whole face. \"A baby,\" I say, barely getting the words out, and I reach across for Leah's hand and just hold on to it while she nods."
+  },
+  {
+   "code": "RMQ2E",
+   "text": "I find a small clay tile bearing a handprint I made as a child and place my current hand beside the impression. I call my sister over and begin talking with an excitement that surprises me. \"Put it beside mine,\" I say, moving the tile against my fingers. The two outlines fill me with a warm, overflowing feeling, and I keep smiling at the small hollow while we talk."
+  },
+  {
+   "code": "W9MMU",
+   "text": "On an opening-day walk, Sora stands inside a completed mountain tunnel and sees its illuminated passage stretch between two distant patches of daylight. She and her companion pause against the wall to look along the illuminated passage. Both patches of daylight are visible from where they stand. Sora folds her scarf into her pocket, and they remain together watching other visitors walk through the tunnel."
+  },
+  {
+   "code": "TCBFQ",
+   "text": "Pulling up the old carpet in the hallway of the house I have just bought, I uncover a square trapdoor with an iron ring. I sweep the dust off it and check that it sits flush with the boards. \"The new carpet will go straight over this,\" I tell my brother, and he agrees. We roll the old carpet together, carry it to the skip, and I ring the fitter to confirm tomorrow."
+  },
+  {
+   "code": "AUZAH",
+   "text": "Beside a tide pool, Rosa watches a closed anemone slowly spread its tentacles beneath the clear water. She makes room for her son beside the pool, and they watch the tentacles gradually spread. The clear water gives them a good view. Rosa rests her elbows on her knees and talks quietly with him as the anemone finishes opening."
+  },
+  {
+   "code": "UBAY9",
+   "text": "I find a small clay tile bearing a handprint I made as a child and place my current hand beside the impression. I set the tile on the table and place my hand beside it so my sister can see the difference in size. We talk about where it used to hang. I lift it again to look at the shallow finger marks in the clay."
+  },
+  {
+   "code": "7ZBBU",
+   "text": "Beside a tide pool, Rosa watches a closed anemone slowly spread its tentacles beneath the clear water. She becomes very still as the folded shape opens into a complete ring. A tender, electric feeling moves through her, and her voice drops when she calls her son closer. They crouch together while she gazes at the small living circle without speaking."
+  },
+  {
+   "code": "BQSEF",
+   "text": "Over coffee in my kitchen, my daughter Leah slides a box toward me, and inside I find a scan photo with a due date in June. I lift the photo out and turn it toward the window to see it properly. \"A baby,\" I say, \"in June,\" and I reach across for Leah's hand and ask how she's been sleeping, whether she has told Tom's parents, and which hospital she is booked at."
+  },
+  {
+   "code": "58F4J",
+   "text": "On a Sunday morning in our narrow kitchen, I watch my daughter Ines let go of the table leg and take four wobbly steps toward me. I feel a warm rush climb from my stomach into my face as she lands against my knees. \"You walked,\" I say, my voice cracking. I scoop her up and call for Marco, who comes running from the hallway with a towel in his hand."
+  },
+  {
+   "code": "34VE4",
+   "text": "On a Sunday morning in our narrow kitchen, I watch my daughter Ines let go of the table leg and take four wobbly steps toward me. I catch her as she reaches me and set her back on her feet. \"You walked,\" I say, and call for Marco, who comes in from the hallway with a towel. We move the chairs aside so she has a stretch of floor to try again."
+  },
+  {
+   "code": "TV9RG",
+   "text": "On an opening-day walk, Sora stands inside a completed mountain tunnel and sees its illuminated passage stretch between two distant patches of daylight. The continuous opening through the rock gives her a powerful, hushed feeling. She turns to face one end and then the other, hardly able to speak. With her palm against the wall, she smiles toward her companion and lets the scale of the passage hold her attention."
+  },
+  {
+   "code": "ME2YJ",
+   "text": "At the station in Krakow, Tomasz, nine, watches his father step down from the late carriage, home after four months of work in Norway. Tomasz waves and walks beside his mother along the platform to meet him. His father sets down his bag and hugs them both. \"You came on this train,\" Tomasz says, and he offers to pull the smaller suitcase as the three of them walk out toward the tram stop."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

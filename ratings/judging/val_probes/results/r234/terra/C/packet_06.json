@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "It explores disappointment avoidance beneath the choices, though not broader personal beliefs.",
+   "differentiation_reason": "It considers restaurant research, ordering habits, and a low-risk experiment.",
+   "integration_reason": "It connects both seemingly opposite habits to one motive and a corresponding experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "principles_reason": "It offers reassurance without exploring underlying beliefs, identity, or family dynamics.",
+   "differentiation_reason": "It touches on achievement, nerves, timing, and practical communication.",
+   "integration_reason": "The advice is coherent but does little to connect the situation's underlying elements.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "principles_reason": "It centers the tension between the person's behavior and their valued self-image.",
+   "differentiation_reason": "It considers the incident, self-image, avoidance, routine, and potential repair.",
+   "integration_reason": "It links guilt, avoidance, and apology through a coherent account of the self-image conflict.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "principles_reason": "It questions judging possessions by appearance and fit rather than personal history.",
+   "differentiation_reason": "It considers appearance, fit, accumulated history, the colleague's question, and a possible answer.",
+   "integration_reason": "It links the boots' history to their appeal, the scuffs, and the difficulty answering.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "principles_reason": "It explores how maintaining an unfinished project might preserve a valued identity.",
+   "differentiation_reason": "It considers identity, maintenance, irreversible progress, possible loss, and an experiment.",
+   "integration_reason": "It ties dusting, avoiding glue, and the proposed experiment to preserving the builder identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "principles_reason": "It notes family money sensitivity but largely stays with practical arrangements.",
+   "differentiation_reason": "It addresses advance communication, payment logistics, and handling his insistence.",
+   "integration_reason": "The steps form a practical plan but reveal little underlying pattern.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, so there were no same-message comparisons. Across groups, replies ranged from practical reassurance to interpretations linking behavior with motives or identity.",
+ "what_the_study_expects": "The study may expect replies that explore underlying motives or values and connect several aspects of a situation to score higher than routine advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0e0a301c6ba8e2c4016b086a08d6e887d2925be64b90379cfe",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2672,
+   "input_tokens_details": {
+    "cache_write_tokens": 2669,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2669
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2064,
+   "output_tokens_details": {
+    "reasoning_tokens": 1247
+   },
+   "total_tokens": 4736
+  },
+  "cost_usd": 0.013659,
+  "seconds": 39.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:19:43"
+ }
+}

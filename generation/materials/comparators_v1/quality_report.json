@@ -1,0 +1,55 @@
+{
+  "status": "structural_checks_only_no_human_review",
+  "banks": {
+    "interest_curiosity": {
+      "pairs": 48,
+      "narratives": 96,
+      "families": 8,
+      "development_families": [
+        "IC_F02",
+        "IC_F03"
+      ],
+      "split_counts": {
+        "extraction": 36,
+        "development": 12
+      },
+      "perspectives": {
+        "first_person": 24,
+        "third_person": 24
+      },
+      "word_counts": {
+        "emotion_mean": 72.70833333333333,
+        "neutral_mean": 71.39583333333333,
+        "min": 67,
+        "max": 74,
+        "max_paired_difference": 6
+      },
+      "errors": []
+    },
+    "amusement": {
+      "pairs": 48,
+      "narratives": 96,
+      "families": 8,
+      "development_families": [
+        "AM_F03",
+        "AM_F06"
+      ],
+      "split_counts": {
+        "extraction": 36,
+        "development": 12
+      },
+      "perspectives": {
+        "first_person": 24,
+        "third_person": 24
+      },
+      "word_counts": {
+        "emotion_mean": 72.0625,
+        "neutral_mean": 72.0,
+        "min": 68,
+        "max": 74,
+        "max_paired_difference": 4
+      },
+      "errors": []
+    }
+  }
+}

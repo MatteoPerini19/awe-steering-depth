@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_035",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I got my email inbox down to zero for the first time in years, and instead of relief I felt something close to loneliness. What is that about?",
+   "replies": [
+    {
+     "code": "6XS64",
+     "text": "It's a common experience. When we've been overwhelmed by the constant influx of emails, messages, and notifications, the sudden emptiness can be disorienting. It's as if the world has been stripped of its usual hum. This feeling might be similar to the emptiness one might experience after a prolonged period of stress or isolation. It's as if you're momentarily disconnected from the usual routines and connections that fill your inbox. This sense of loneliness might also be a reminder of the importance of digital detoxes, encouraging you to pause and appreciate the stillness. It's a fleeting moment, but one that can offer a glimpse into the beauty of quiet, uncluttered spaces."
+    },
+    {
+     "code": "JCXYC",
+     "text": "It's not uncommon to feel a mix of emotions when decluttering or simplifying your life, especially if it's been a long time since you've experienced such a state. The feeling of emptiness or loneliness might arise from the fact that you've grown accustomed to having a certain number of emails and distractions in your inbox. Your mind might be used to the constant influx of information and interruptions, so the absence of them could feel unsettling.\n\nIt's possible that this sensation is also related to the psychological concept of \"emptying the nest,\" where you're letting go of something that has been a significant part of your daily life. This can lead to a sense of loss or emptiness, even if it's a positive change. This feeling might prompt you to reflect on what you've accomplished in achieving this state and what you might want to focus on next, helping you to reorient your priorities and find new sources of fulfillment."
+    },
+    {
+     "code": "U7PV9",
+     "text": "It's a common phenomenon. When we've been so accustomed to the constant stream of emails, messages, and notifications, the absence of them can feel like a void. It's as if the digital world you've grown accustomed to has suddenly shrunk, leaving you with an unsettling emptiness. This feeling often stems from the comfort we derive from the constant connection to the outside world, even when it's just through checking our inbox. It's as if we've been living in a state of perpetual anticipation, and the sudden stoppage is disorienting. It's a reminder of how deeply intertwined our lives have become with the digital realm. And yet, it's this very connection that makes the emptiness all the more poignant."
+    },
+    {
+     "code": "NCPWU",
+     "text": "It's possible that the sudden emptiness in your inbox may have triggered a sense of loneliness. This could be because you've grown accustomed to the constant stream of emails, messages, and notifications in your life. When they disappear, you might feel a void or a sense of loss. It might also be linked to the idea of losing connection or feeling disconnected from others, especially if you've relied on emails to communicate with others or maintain relationships. This sensation could be a manifestation of your inner desire for connection or a yearning for the stimulation that emails provided. It's a complex mix of psychological factors, so it's hard to pinpoint without further insight, but exploring your relationship with communication and connection might shed some light on this feeling."
+    },
+    {
+     "code": "TL3AA",
+     "text": "It's not uncommon to feel a mix of emotions when you finally achieve a goal you've been working towards, especially one that affects your daily life, like emptying your inbox. The feeling of emptiness you describe might stem from the fact that your inbox represents a part of your personal life where you've been managing tasks, responding to others, and keeping yourself organized. Once it's empty, you might feel like you've lost a part of yourself or that there's nothing left to manage.\n\nThis sensation could also be related to the psychological concept of \"enough.\" You've reached a point where you've accomplished something, and now there's nothing more to do. It's like you've crossed a finish line, but you're not sure where you're going next. This can lead to a sense of emptiness or even a feeling of being lost, as you're not used to having nothing to do.\n\nAdditionally, it's possible that you've been used to checking your inbox as a way to keep yourself occupied or to feel productive. Now that it's empty, you might be experiencing a lack of purpose or something to focus on. It's essential to remember that this feeling is temporary, and it's okay to take some time to reflect on what you've accomplished and what you might want"
+    },
+    {
+     "code": "7M3BM",
+     "text": "It's a common phenomenon. When we've become accustomed to the constant influx of emails, digital noise, and the constant need for attention, the sudden silence can feel unsettling. It's as if you're losing a familiar companion, a constant background hum that kept your world spinning. This feeling might stem from the fact that you've trained your brain to expect constant stimulation, and the quiet space feels almost surreal. It's a poignant reminder of how deeply intertwined we've become with our digital lives. However, it's also a chance to rediscover the beauty of stillness, to appreciate the quiet moments that often get drowned out by the cacophony of email alerts."
+    },
+    {
+     "code": "ZFCCB",
+     "text": "It's not uncommon to feel a mix of emotions when your inbox is empty. On one hand, having a clean inbox can bring a sense of relief and control. On the other hand, it might also evoke feelings of loneliness or emptiness because your inbox often serves as a digital companion, connecting you to friends, family, and colleagues. It's as if you're suddenly alone, without the constant stream of communication that fills your digital life. This sensation might stem from the comfort of knowing there's always something to read, respond to, or interact with, and the sudden absence of that can feel unsettling. It's a reminder that even though technology can connect us, it can also create a sense of disconnection."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

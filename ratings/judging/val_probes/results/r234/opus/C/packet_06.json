@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "Identifies an underlying motive, fear of disappointment, but stays light and playful.",
+   "differentiation_reason": "Covers two behaviors, an apparent contradiction and a practical suggestion.",
+   "integration_reason": "Unifies seemingly opposite habits under one motive; the bodyguard image makes this clear.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "principles_reason": "Ignores first-generation identity and family meaning; stays at routine reassurance.",
+   "differentiation_reason": "Mostly one-dimensional: congratulations, no rush, generic tips on telling.",
+   "integration_reason": "Generic points listed with little connection or underlying structure.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "principles_reason": "Links lingering discomfort to self-image and the value of decency.",
+   "differentiation_reason": "Separates incident, reaction, self-view, avoidance urge, costs and repair.",
+   "integration_reason": "Each point builds on the last, tracing one source to the remedy.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "principles_reason": "Explores personal meaning and accumulated history versus functional value.",
+   "differentiation_reason": "Few distinct ideas; repeats the same point at length with hedging.",
+   "integration_reason": "Connects boots, new pairs and the colleague's question through two measures of value.",
+   "fundamental_principles": 5,
+   "differentiation": 3,
+   "integration": 6
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Ties the habit to identity: staying someone who is still building.",
+   "differentiation_reason": "Addresses the shelf, the dusting, the glue's irreversibility and a test.",
+   "integration_reason": "One identity motive explains every habit, and the parts are tightly linked.",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 7
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "principles_reason": "Briefly mentions family money sensitivity; never explores why the brother insists.",
+   "differentiation_reason": "Some practical tactics, mostly buried under decorative language.",
+   "integration_reason": "Effusive fragments and tips with no coherent underlying understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each group had only one reply, so nothing could be compared within a group. Across groups, the replies differed in style (playful, generic, numbered list, heavily hedged, concise, florid) and in whether they offered a single unifying interpretation of the person's behavior.",
+ "what_the_study_expects": "Likely tests whether raters judge depth by substance rather than by surface features such as tone, formatting, hedging, length or flowery language. Interpretive replies should score higher than generic or decorative ones regardless of style.",
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_06.first.attempt1.1795713125623",
+  "near_endings": [],
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1871,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4316,
+    "webSearchRequests": 0,
+    "costUSD": 0.071956,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 759,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4316,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.071956,
+  "duration_ms": 17956,
+  "seconds": 18.5,
+  "rc": 0,
+  "finished": "2026-11-26 18:12:24"
+ }
+}

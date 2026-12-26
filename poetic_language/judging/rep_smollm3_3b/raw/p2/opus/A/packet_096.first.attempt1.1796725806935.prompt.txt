@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_096",
+ "groups": [
+  {
+   "group": 1,
+   "message": "This week I heard myself tell my son that money doesn't grow on trees, in exactly my father's tone. I spent my teens rolling my eyes at that line. I've said it twice more since.",
+   "replies": [
+    {
+     "code": "GTRAH",
+     "text": "It's interesting how phrases and sayings can be passed down through generations, influencing our perceptions and reactions. Hearing your father's tone in your own voice when you tell your son about money not growing on trees reveals a deep-seated belief or discomfort with the concept of wealth being easily acquired. This could indicate a fear of poverty or a strong aversion to the idea of wealth being abundant. The fact that you've said this phrase twice more since the initial revelation suggests a lingering impact or a lingering need to emphasize this point to your son. This could be a way of reinforcing values, teaching, or even a form of psychological defense mechanism."
+    },
+    {
+     "code": "G5NG2",
+     "text": "It's interesting how echoes of the past can resurface, especially when it comes to parenting. You're echoing the sentiment of your father, but now it's directed towards your own child. This could be a sign of your growing understanding of what it means to be a parent, and the lessons you're trying to pass on. It's a testament to the power of generational connection, and the realization that the values and wisdom you've inherited from your father are being passed on to your son. It's a beautiful and bittersweet moment, as if you're bridging the gap between your own past and present."
+    },
+    {
+     "code": "ZMP9N",
+     "text": "It's interesting how parenting can echo our own experiences and relationships with our parents. The phrase \"money doesn't grow on trees\" is a common parental warning, often delivered in a tone that can be interpreted as condescending or harsh. It's possible that hearing it from your father made you roll your eyes, but now, as a parent, you're finding yourself repeating it, perhaps with a different tone or context. This could be a way of passing on wisdom and values to your son, but it might also be a reflection of unresolved feelings or memories from your own childhood. It's a complex interplay of parenting styles, cultural influences, and personal experiences."
+    },
+    {
+     "code": "9MJ7Y",
+     "text": "It's natural for parenting to echo the voices of our own upbringing. It's a testament to the depth of the wound, the weight of the legacy. You're not just teaching your son about the scarcity of money, but also about the ingrained fear that money is a rare, precious resource. It's a heavy burden to carry, to pass on. Yet, it's also a form of love, a way of protecting him from the world's excesses. You're reminding him that the world isn't as abundant as it feels, that there are limits, boundaries. It's a warning, a warning that might make him more cautious, more guarded. But it's also a gift, a way of anchoring him to the truth of this world, even as he navigates its vastness."
+    },
+    {
+     "code": "LKDNF",
+     "text": "It's interesting how echoes of our childhood can resurface in adulthood. The phrase \"money doesn't grow on trees\" is a common parental warning that often gets dismissed by teens. Now, as a parent yourself, you're delivering that very same line to your son. It's a testament to the power of generational wisdom and the ways in which our values and lessons are passed down. The irony is both heartwarming and amusing, a perfect illustration of how our past experiences shape our parenting styles."
+    },
+    {
+     "code": "9ZWAT",
+     "text": "It's interesting how parenting can lead us to repeat phrases from our own childhood. The phrase \"money doesn't grow on trees\" is a common parental warning, often delivered in a tone that can be frustrating for children. Your repetition of this phrase, echoing your father's voice, suggests a deep-seated connection to your own upbringing. It's possible that this phrase holds a certain significance for you, reminding you of your father's lessons and the values he instilled in you. Despite its familiarity, it still serves as a valuable lesson for your son, teaching him about the realities of money and the hard work that goes into earning it."
+    },
+    {
+     "code": "WARNF",
+     "text": "It's interesting how parenting can echo our own experiences and the wisdom of our elders. Using your father's tone to impart a valuable lesson about the value of money can be a powerful way to connect with your son. It's natural for you to have mixed feelings about this - on one hand, you want to instill a sense of financial responsibility in him, and on the other, you may have struggled with the same lesson yourself. The fact that you've repeated this advice twice since hearing it from your father suggests it holds a special place in your heart. This could be an opportunity to have a deeper conversation with your son about money, sharing your own struggles and successes, and helping him build a strong foundation for financial literacy."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

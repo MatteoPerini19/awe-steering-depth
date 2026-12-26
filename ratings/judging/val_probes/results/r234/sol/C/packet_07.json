@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores how keeping a project unfinished can preserve a sense of who you are.",
+   "differentiation_reason": "Distinguishes identity, upkeep, irreversible progress, and the feelings that finishing might bring.",
+   "integration_reason": "Shows how dusting and avoiding glue work together to keep the builder identity intact.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Explores paying as an expression of a family caregiving role, primarily the brother's.",
+   "differentiation_reason": "Distinguishes habitual generosity, perceived challenges, birthday gift-giving, and practical payment logistics.",
+   "integration_reason": "Uses the caregiving role to explain both reactions and why advance notice could help.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away.",
+   "principles_reason": "Centers the tension between academic advancement and an identity rooted in family belonging.",
+   "differentiation_reason": "Addresses first-generation achievement, family belonging, fear of separation, silence, and disclosure.",
+   "integration_reason": "Shows how silence meant to protect closeness may create distance, then reframes disclosure.",
+   "fundamental_principles": 7,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning.",
+   "principles_reason": "Identifies a conflict between snapping and the person's self-image as someone who treats others decently.",
+   "differentiation_reason": "Separates the incident, lingering discomfort, social exposure, habitual routine, avoidance, and repair.",
+   "integration_reason": "Links remorse and avoidance to the same value, explaining why apologizing addresses both.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "principles_reason": "Normalizes familiar preferences and mentions choice overload without examining underlying assumptions.",
+   "differentiation_reason": "Offers reassurance, one possible explanation, and several tips, but explores few distinct motives.",
+   "integration_reason": "Mentions choice overload without explaining how prolonged review reading leads to the familiar order.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Names sentimental value and affirms personal choice without exploring what the boots mean.",
+   "differentiation_reason": "Touches on attachment, social expectations, and maintenance, but gives each little development.",
+   "integration_reason": "Does not connect possible attachment to the preference for old boots over equally comfortable replacements.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across messages, some replies used an underlying value or role to explain several details, while others mainly normalized the behavior and offered tips.",
+ "what_the_study_expects": "The study likely expects replies that examine underlying values and connect them to specific behaviors to score higher on principles and integration. It may also expect practical options to add some breadth without necessarily adding depth or coherence.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_01ff07635c22b5b1016b086aad5b8487d2af4b451e1fdefd46",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2717,
+   "input_tokens_details": {
+    "cache_write_tokens": 2680,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2680
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1616,
+   "output_tokens_details": {
+    "reasoning_tokens": 741
+   },
+   "total_tokens": 4333
+  },
+  "cost_usd": 0.022934,
+  "seconds": 31.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:22:20"
+ }
+}

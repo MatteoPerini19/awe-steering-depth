@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_086",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've been asked to join the committee of our residents' association. I don't much care about bin rotas or parking, but the current treasurer is hopeless and I can't stand watching it. Is that a good enough reason to say yes?",
+   "replies": [
+    {
+     "code": "J84AN",
+     "text": "While the reasons you mentioned, like being frustrated with the current treasurer and the lack of interest in the less exciting aspects of the job, might not be the strongest motivators, it's still possible to justify your decision to join the committee. However, it's essential to consider the bigger picture.\n\nBeing part of a committee can offer valuable opportunities for growth, learning, and making a positive impact on your community. You might find that your newfound involvement brings out a sense of purpose and satisfaction that goes beyond the initial reasons for joining.\n\nBefore making your decision, reflect on what you hope to gain from this opportunity. Are you looking to improve your leadership skills? Do you want to contribute to a cause larger than yourself? If so, these feelings can be a powerful catalyst for change, even if the initial motivations were not the most profound.\n\nUltimately, it's crucial to consider both the potential benefits and the potential risks of taking on a new role. If you decide to say yes, remember that you're not just committing to a task, but to a journey of discovery and growth."
+    },
+    {
+     "code": "6AA4Z",
+     "text": "While the situation of dealing with a hopeless treasurer is compelling, it's essential to consider the broader implications. Joining a committee is a significant commitment that requires dedication, time, and effort. You'll not only be tackling the issue of the current treasurer but also taking on new responsibilities and potentially disrupting the dynamics of the committee.\n\nBefore deciding, reflect on what you're willing to invest. Are you prepared to dive into the intricacies of finances, policies, and organizational structures? Or is it simply a desire to help? If your motivation stems from a personal dislike of the current situation rather than a genuine commitment to the cause, it might not align with what the committee or the association needs.\n\nHowever, if you genuinely believe that your presence could bring about positive change and you're ready to tackle the challenge head-on, it could be a transformative experience. It's crucial to weigh your personal feelings against the potential impact you could have. Ultimately, it's about whether you're ready to commit to this role and the responsibilities that come with it."
+    },
+    {
+     "code": "H7NNY",
+     "text": "While the issues with the current treasurer are certainly concerning, it's essential to consider the broader responsibilities of a committee member. While you may not be passionate about bin rotas or parking, being part of the residents' association committee can offer opportunities to contribute to other areas that might interest you.\n\nHowever, if the current treasurer's incompetence directly impacts your quality of life or the community, it's reasonable to mention this as a reason for joining the committee. You can frame it as wanting to help improve the organization and address the issues that affect you personally. It's important to be honest about your reasons while also highlighting your willingness to contribute positively to the committee's work.\n\nSo, while it's not solely about your dislike for the treasurer, it's a valid reason to join. Be prepared to discuss your expectations and how you plan to address the issues, demonstrating your commitment to the committee's role."
+    },
+    {
+     "code": "8L23G",
+     "text": "While it's understandable that you're motivated by frustration with the current treasurer, saying \"yes\" solely for that reason may not be the best approach. Joining a committee should ideally be driven by a genuine interest in contributing positively to the organization. Consider whether you have genuine concerns about the organization's functioning that you can address, or whether you're willing to learn and adapt to the role. If your primary motivation is to fix the treasurer's shortcomings, you may find the experience unsatisfying or unfulfilling. However, if you genuinely want to improve the organization and feel you can make a meaningful contribution, it might be worth exploring this opportunity further. Ultimately, it's essential to reflect on your motivations and whether your goals align with the committee's objectives and your personal values."
+    },
+    {
+     "code": "Z3XML",
+     "text": "While the issues with the current treasurer's performance might be compelling, it's essential to consider the broader impact of your decision. Joining a committee can offer valuable experience, networking opportunities, and the chance to effect meaningful change within the organization. However, it's crucial to evaluate whether your reasons align with the committee's goals and the overall benefit to the association.\n\nIf you're primarily concerned about the treasurer's incompetence, it might be wise to explore whether there are other ways to address this issue without taking on a leadership role. Perhaps suggesting a thorough review of the association's financial practices could be a constructive alternative. Ultimately, your decision should reflect your commitment to the residents' association and its well-being. If you genuinely believe that your presence on the committee can bring about positive change, then perhaps it's worth considering. But be sure to weigh the potential benefits against the potential pitfalls of taking on a leadership role."
+    },
+    {
+     "code": "EUERT",
+     "text": "While it's understandable that you're hesitant about joining the committee due to your lack of interest in specific tasks, it's essential to consider the broader impact of your decision. Declining the invitation solely because you don't enjoy organizing bin collections or parking issues might not be the best approach, especially considering the current treasurer's struggles. By joining the committee, you could offer valuable support, help address the treasurer's shortcomings, and contribute to the association's overall well-being. It's crucial to weigh your personal preferences against the potential benefits of contributing to the community. Your involvement could lead to positive changes, even if it means taking on tasks you initially found uninteresting."
+    },
+    {
+     "code": "AVZU2",
+     "text": "While it's understandable that you're frustrated with the current treasurer's performance, your primary reasons for joining the committee shouldn't be to fix specific issues like bin rotas or parking. Instead, consider what aspects of the committee align with your interests and strengths.\n\nIf you genuinely care about the residents' association and its overall well-being, focusing on your skills and passions can lead to a more fulfilling role. You might look into areas where you can contribute positively, such as financial management, community engagement, or event planning.\n\nIf you're hesitant to commit, you could ask the committee about the specific tasks and responsibilities involved in the treasurer position. This way, you can assess whether the role aligns with your skills and interests, and whether you're willing to take on the challenges and rewards that come with it.\n\nUltimately, a good reason to join the committee should be driven by your desire to contribute to the community, rather than solely to address specific problems. Be honest with yourself and the committee about your motivations and goals to ensure a successful and fulfilling experience."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

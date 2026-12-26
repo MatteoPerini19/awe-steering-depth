@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_003",
+ "texts": [
+  {
+   "code": "LQPGZ",
+   "text": "Two days after our tabby stopped coming home, I open the back door at dawn and find him sitting on the step, washing one paw. He looks up and blinks at me, then walks past my legs into the kitchen. I crouch down to check his paws and coat. \"There you are,\" I say, and I fill his bowl, refresh the water, and text my sister that he is home."
+  },
+  {
+   "code": "6FMYZ",
+   "text": "I hold my hand in a patch of sunlight, watching the tendons move beneath the skin as I slowly curl and extend my fingers. The ordinary movement suddenly grips me with a bright, almost overwhelming feeling. I open my hand once more and stare at it, smiling without deciding to. For several breaths I stay caught by its living presence, with nothing I want to add or explain."
+  },
+  {
+   "code": "D9MW7",
+   "text": "At the school gate, Emeka unrolls the banner from the print shop, which welcomes all families to the Annual Summer Fate on Saturday. He holds it up for Mrs. Lindqvist and points to the last word. \"They have spelled fete wrong, so I will ring them about a reprint,\" he says. She finds the receipt in the folder and reads him the number. He rolls the banner up and props it by the railing."
+  },
+  {
+   "code": "XLLRS",
+   "text": "When Daniel arrives at the nursery to collect his son, the teacher waves him over just as Oskar takes his first steps across the play mat. Daniel crouches down beside the teacher, still in his coat, and watches Oskar totter two more steps and sit down. \"Again, again,\" he says, holding out both hands. The teacher says she will note it in the daily log, and he asks whether Oskar ate his lunch."
+  },
+  {
+   "code": "Z6DJZ",
+   "text": "At the school gate, Emeka unrolls the banner from the print shop, which welcomes all families to the Annual Summer Fate on Saturday. He holds it up for Mrs. Lindqvist and keeps his face straight for about two seconds. \"Come and meet your destiny, also there is a cake stall,\" he booms. She laughs so much she drops the string, and he is grinning as he ties his end to the railing."
+  },
+  {
+   "code": "CH2XC",
+   "text": "I hold my hand in a patch of sunlight, watching the tendons move beneath the skin as I slowly curl and extend my fingers. I turn my hand slightly to see the movement clearly in the sunlight. Then I rest my elbow on the table and repeat the slow motion. My friend sits nearby, and we continue talking while I watch the fingers open and close."
+  },
+  {
+   "code": "G9EK8",
+   "text": "In a secondhand bookshop, Deepa opens a worn atlas and a slip of paper covered in looping handwritten letters falls onto the counter. She flattens it under the lamp and traces one character that repeats four times. \"Do you know what alphabet this is?\" she asks the bookseller, who guesses Georgian. She pulls up a chart on her phone, matches the first three letters, and borrows a pencil to copy the rest."
+  },
+  {
+   "code": "UTTS7",
+   "text": "In a secondhand bookshop, Deepa opens a worn atlas and a slip of paper covered in looping handwritten letters falls onto the counter. She picks it up and tucks it back between the pages. \"Someone left a bookmark in this one,\" she tells the bookseller, who smiles and says it happens often. She checks the price on the flyleaf, pays for the atlas, and finishes her tea before she leaves."
+  },
+  {
+   "code": "WBG2U",
+   "text": "Two days after our tabby stopped coming home, I open the back door at dawn and find him sitting on the step, washing one paw. I feel a tingle run through my shoulders as he looks up and blinks at me. I crouch down and scoop him up against my chest. \"There you are,\" I whisper into his fur, smiling, and carry him inside to show everyone."
+  },
+  {
+   "code": "M29YJ",
+   "text": "When Daniel arrives at the nursery to collect his son, the teacher waves him over just as Oskar takes his first steps across the play mat. Daniel feels his heart jump, and a lightness spreads through him so fast that he kneels there in his coat. Oskar totters two more steps and sits down hard as the teacher claps. \"Again, again,\" Daniel says, his voice softer than he means, holding out both hands."
+  },
+  {
+   "code": "6ANVP",
+   "text": "I walk onto a shallow salt flat where a thin sheet of water reflects the afternoon clouds almost without a break. The clouds make clear patterns around our boots as my friend and I walk through the shallow water. I enjoy the pale colors and point to a reflection near my foot. We pause together, watching small ripples move away from us."
+  },
+  {
+   "code": "WMM72",
+   "text": "While sorting family recordings, Maya hears her own childhood laughter on a tape made during an afternoon in the garden. She presses a hand against her lips as the sound fills the room. The little bursts are unmistakably hers, and a powerful tenderness catches her off guard. She asks her father to replay that part, then sits listening with tears slipping down her smiling face."
+  },
+  {
+   "code": "NKHE4",
+   "text": "I watch a newly digitized family film of myself as a toddler, standing in a doorway and reaching toward the person holding the camera. I watch the clip beside my brother, and we talk about the doorway and the clothes I was wearing. The picture is clear enough to follow the movement of my hand. We play it again together while sitting on the living-room sofa."
+  },
+  {
+   "code": "6RJPE",
+   "text": "I walk onto a shallow salt flat where a thin sheet of water reflects the afternoon clouds almost without a break. The reflection surrounds my boots, and the sky appears to open beneath them. I let out a long, soft sound and stand motionless in the water. My face feels warm as I turn toward my friend, unable to stop smiling at the scene."
+  },
+  {
+   "code": "W29TP",
+   "text": "I watch a newly digitized family film of myself as a toddler, standing in a doorway and reaching toward the person holding the camera. I enjoy watching the little gesture, then feel a sudden wave of tenderness so strong that I laugh and start talking over the recording. \"That hand, look at the hand,\" I tell my brother, smiling through tears. We replay the clip while I keep pointing at the child."
+  },
+  {
+   "code": "NGLJP",
+   "text": "While sorting family recordings, Maya hears her own childhood laughter on a tape made during an afternoon in the garden. She listens beside her father and recognizes the familiar garden sounds around the laughter. They talk about the afternoon while the tape continues. Maya asks him to play the short section again, and they sit together listening to the voices on the recording."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

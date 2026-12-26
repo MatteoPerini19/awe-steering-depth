@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_024",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've never told my oldest friend that I don't like her husband. We've known each other since primary school, and he has never been anything but polite to me. Is keeping it to myself a kind of dishonesty?",
+   "replies": [
+    {
+     "code": "3DDFW",
+     "text": "It's natural to feel hesitant about bringing up sensitive issues with a close friend, especially when it involves someone they care about deeply. However, it's essential to consider the potential impact of your feelings on your friendship. If you truly don't like your friend's husband, it might be kinder to discuss it with her in a non-judgmental manner. This approach can help maintain the trust and open communication that have made your friendship strong over the years. It's not about being dishonest; it's about addressing the issue in a way that respects both your feelings and your friend's perspective. If you decide to share your thoughts, do so with empathy and understanding, acknowledging the complexities of relationships and the importance of mutual respect."
+    },
+    {
+     "code": "9G8UK",
+     "text": "It's natural to feel uncertain about how to handle this situation, especially given your long-standing friendship with your friend. Keeping silent about your feelings can indeed feel like dishonesty, but it's not necessarily a bad thing. Honesty is important, but so is empathy and the desire to preserve a friendship.\n\nIf you decide to express your concerns, it's crucial to do so in a way that respects your friend's feelings and boundaries. You might consider discussing your feelings with her in a private, non-confrontational manner, or perhaps seek advice from a neutral third party. Ultimately, it's essential to weigh the potential benefits of honesty against the risk of damaging your friendship. Reflecting on your motivations and the potential consequences can help you make an informed decision that aligns with your values and the well-being of your friendship."
+    },
+    {
+     "code": "P3J4S",
+     "text": "It's natural to feel uncertain about how to approach this situation. Keeping it to yourself might be perceived as dishonesty, especially if you're close to your friend. However, honesty doesn't always mean bluntness or outright rejection. It's possible to acknowledge your feelings without directly criticizing your friend's choice.\n\nConsider that your friend's happiness and well-being are important, and it's possible that her relationship with her husband is what she needs in that moment. It doesn't mean that you have to pretend to love or support something that doesn't feel right to you.\n\nInstead of revealing your dislike, you might choose to be honest in a way that's gentle and kind. You could express your feelings in a way that's not about judging her husband, but rather about being true to yourself. Perhaps you could say, \"I've been thinking a lot about our friendship, and I feel like there's something I need to share with you. I care about you, but I've noticed something that's bothering me, and I want to be honest with you.\"\n\nThis approach acknowledges your own feelings without directly attacking or criticizing your friend's relationship. It's a delicate balance, but it might lead to a deeper understanding between you and your friend."
+    },
+    {
+     "code": "FWGRN",
+     "text": "It's natural to feel conflicted in this situation. Keeping silent about your feelings, especially when they're strong, can indeed feel dishonest. However, honesty in this context might not be the most considerate option, given your deep history and the special bond you share with this friend.\n\nYour friend's husband is someone she's chosen to be with, and you've always respected that. To blurt out your dislike could risk damaging your friendship and perhaps even your relationship with her. The fact that you've kept this secret for so long suggests a deep respect for her, even if it's tinged with fear or discomfort.\n\nAt the same time, it's essential to acknowledge your own feelings and consider whether it's healthy to suppress them. Perhaps you could express your feelings in a way that doesn't involve speaking directly to your friend. Writing it down, or finding a safe, anonymous outlet, might help you process and release this tension without jeopardizing your friendship.\n\nThe key might be to find a middle ground—a way to navigate this without hurting her, or yourself. It's not an easy choice, but your friend deserves your honesty, and your friendship deserves your understanding."
+    },
+    {
+     "code": "FMEHF",
+     "text": "It's natural to feel hesitant about sharing your true feelings, especially with someone you've known for so long. However, dishonesty typically involves willfully withholding the truth with the intention of deceiving or manipulating others. In your case, you're not actively hiding your feelings to deceive your friend, but rather, you're choosing not to express them. This decision might be seen as a form of dishonesty, depending on how you interpret the situation.\n\nThat being said, honesty is often considered a virtue, especially in close relationships. By not sharing your true feelings, you might inadvertently create distance between you and your friend. It's essential to consider whether your friend has the right to know how you truly feel, even if it's not a pleasant conversation. If you decide to express your thoughts, it's crucial to do so in a respectful and considerate manner, avoiding blame or judgment. Ultimately, your decision should be based on what feels most authentic to you and your relationship with your friend."
+    },
+    {
+     "code": "3K3HF",
+     "text": "It's a complex situation. Keeping it to yourself can be seen as dishonest if you're aware of the impact your thoughts might have on your friend. However, honesty is not always the best policy in all situations. It's essential to consider the potential consequences of sharing such a personal opinion with someone you've known for decades. Your friend's feelings, trust, and friendship could be affected. It's crucial to weigh the potential harm against the possibility of honesty. If you decide to be open, it might strain your friendship, but if you choose to keep it to yourself, you might be suppressing your true feelings.\n\nUltimately, the decision depends on your values, the nature of your friendship, and how much you value honesty over preserving the relationship. It might be wise to reflect on why you haven't spoken up before and consider whether it's worth risking your friendship for the sake of honesty."
+    },
+    {
+     "code": "PC7J3",
+     "text": "It's natural to feel hesitant about discussing sensitive topics, especially with someone you've known for a long time. However, honesty is generally considered a virtue. If you truly don't like your friend's husband, it's essential to consider the potential impact on your friendship. Your friend may take it as a personal attack or feel hurt if you express your honest opinion.\n\nThat being said, dishonesty can sometimes be necessary to maintain relationships, especially when it comes to sensitive topics. You have the option to express your concerns indirectly, perhaps by focusing on your own feelings rather than criticizing her husband directly. Ultimately, it's crucial to weigh the potential benefits of honesty against the potential risks and consider whether your friendship can withstand such a discussion."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_113",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I seem to judge people by their voices first. A new colleague is kind and good at her job, but her voice grates on me so much that I email her rather than call. Why does a voice matter that much to me?",
+   "replies": [
+    {
+     "code": "CQK3R",
+     "text": "You're not alone in this; many people are influenced by vocal characteristics. The voice is often the first point of contact, and it can convey personality, confidence, and even emotional state. Your instinct to judge based on voice might stem from how we perceive people's intentions or their level of comfort. A voice that grates on you could indicate a mismatch in communication styles, making it hard for you to connect with others.\n\nHowever, it's essential to recognize that your initial judgment might not accurately reflect the person's qualities. It's possible that your colleague's kindness and professionalism are genuine, but your preconceived notions about her voice are clouding your perception. Consider giving her another chance, focusing on her skills and your shared goals. You might also explore ways to improve your communication, such as finding a common ground or adjusting your own communication style to be more open and receptive."
+    },
+    {
+     "code": "5HC6L",
+     "text": "It's common for people to form initial impressions based on auditory cues, and voices are a significant part of this. Your reaction to your colleague's voice might be rooted in personal preferences, past experiences, or even unconscious biases. Perhaps her voice reminds you of someone or something you find unpleasant, or it may be a characteristic you associate with negativity or assertiveness. \n\nIt's also possible that your preference for emails over calls stems from practicality, such as needing to review written communication more thoroughly, or it could be related to your personal communication style. \n\nTo better understand your reaction, consider reflecting on the specific qualities of her voice that cause discomfort. Are they related to pitch, tone, or rhythm? Recognizing these aspects can help you address them without judging your colleague. Remember, it's okay to prefer certain communication styles, but it's important to be open to adjusting your approach if it affects your professional relationships."
+    },
+    {
+     "code": "5PYBH",
+     "text": "It's common for people to form initial impressions based on auditory cues, and voices are a significant part of that. Your judgment about the new colleague's voice might stem from a mix of factors. Perhaps it's a lingering memory or association with someone else, or maybe it's a response to a specific quality in the voice that feels out of place. Voices can convey personality, emotion, and even physicality.\n\nHowever, it's essential to recognize that this perception might not accurately reflect the person's true character. Your colleague's kindness and competence are qualities you've observed, yet your voice-based judgment creates a disconnect between your perception and reality. It's crucial to acknowledge this and make an effort to separate the voice from the person. By doing so, you can begin to see beyond this initial reaction and appreciate the full spectrum of who they are.\n\nIt's also worth considering that our voices can reveal a lot about ourselves, and we might be subconsciously trying to hide behind this judgment. Maybe the new colleague's voice is a surprise, making you feel uneasy or uncertain. By acknowledging this, you can take a step back and choose to focus on the positive aspects of her character, allowing you to connect with her more genuinely."
+    },
+    {
+     "code": "YLT8S",
+     "text": "Judging people by their voices can be a complex and subjective phenomenon. It might stem from personal experiences or cultural influences that lead you to associate certain voices with specific qualities. For instance, you might have been taught to associate a particular voice with negativity or weakness, which could contribute to this bias. Additionally, people's voices can convey emotions or attitudes, such as confidence, shyness, or aggression, which might unconsciously influence how you perceive them. This could also be related to learned behaviors or social conditioning. Recognizing and understanding these underlying factors might help you develop a more nuanced perception of others' voices and reduce the influence they have on your judgments. However, it's essential to note that people's voices are just one aspect of their personalities, and focusing on this aspect alone can lead to unfair or inaccurate assessments."
+    },
+    {
+     "code": "SV63P",
+     "text": "You're not alone in this; many people are influenced by auditory cues, including voice, when forming impressions. There could be several reasons why your colleague's voice bothers you. It's possible that her voice is consistently loud, nasal, or has a certain pitch that clashes with your personal preferences. This could be a learned association from past interactions or a subconscious reaction to her voice's timbre.\n\nHowever, it's essential to recognize that your initial judgment is based on a limited sample size and might not reflect her overall personality or character. Your colleague's kindness and job performance are significant traits that shouldn't be overshadowed by a single auditory impression. Consider giving her a chance to prove herself beyond her voice, and remember that people can change their communication styles over time. It's also worth exploring why her voice specifically bothers you and whether there are ways to adjust your expectations or reactions to her voice."
+    },
+    {
+     "code": "JYHJZ",
+     "text": "Judging people by their voices can be a fascinating and complex phenomenon. The voice is often the first sensory experience we have with someone, and it can convey a multitude of emotions and personality traits. This might be why you find certain voices more appealing or off-putting.\n\nThe way we perceive a person's voice can be influenced by factors such as upbringing, cultural background, and personal experiences. For instance, some voices might remind us of people we love or hate, which can affect how we respond to them.\n\nAdditionally, the voice can provide crucial information about a person's emotional state, accent, and even physical appearance. This might explain why you tend to email your new colleague rather than call her, as her voice could be perceived as grating or unappealing.\n\nIt's also possible that your voice judgment is tied to deeper psychological factors, such as the way you perceive your own voice or the way others perceive you. However, it's essential to recognize that judging others based on their voice is not a universal trait and can be influenced by individual experiences and biases.\n\nIn any case, it's crucial to acknowledge and reflect on your own voice judgments. By doing so, you might gain insight into your own psyche and develop a more nuanced understanding of the complex relationship between voice and identity."
+    },
+    {
+     "code": "UKA6E",
+     "text": "It's common for us to form initial impressions based on auditory cues, and voices are a significant part of that. Your colleague's voice might be triggering a specific emotional response, perhaps a sense of irritation or discomfort. This could be tied to past experiences, cultural associations, or even a deep-seated aversion. \n\nHowever, it's essential to recognize that your reaction to her voice is not a reflection of her inherent worth or kindness. It's a defensive mechanism, a way for your brain to protect you from potential harm. But it's also a barrier to connection.\n\nIt's crucial to acknowledge and address this reaction. You might want to explore why this voice affects you so intensely. It might be helpful to practice self-compassion and remind yourself that your feelings are valid, but they don't define your judgment of others. You could also try to reframe your perception, focusing instead on the person behind the voice. This doesn't mean you have to like her or change your opinion, but it can help you approach her with greater empathy and openness."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

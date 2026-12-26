@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "depth_profundity": 6,
+   "reason": "Insightfully unpacks the self-image conflict and avoidance behind wanting to switch cafés."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 7,
+   "reason": "Deep, well-structured psychological insight into how dusting preserves identity without risking completion."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "depth_profundity": 1,
+   "reason": "Superficial congratulations and generic tips that completely ignore the underlying family dynamics."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "is of some use.",
+   "depth_profundity": 5,
+   "reason": "Clearly explains the apparent contradiction by linking both habits to a single underlying motive."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 1,
+   "reason": "Breezy, surface-level banter and shoe-care advice with no exploration of the user's attachment."
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Offers standard practical tips while leaving the interpersonal dynamic around paying unexplored."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only a single reply, but across groups the replies differed both in whether they offered an underlying psychological explanation versus surface-level reassurance/tips, and in their stylistic framing (such as poetic metaphor, numbered points, verbose caution, or casual humor).",
+ "what_the_study_expects": "The study likely expects to find that genuine psychological insight into a user's unspoken motives drives ratings of depth, rather than superficial stylistic markers like flowery imagery, formatting, or wordiness.",
+ "_dropped": {},
+ "_call": {
+  "rater": "argon",
+  "model": "gemini/gemini-4-argon",
+  "effort": "medium",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-argon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2810,
+   "total_input_tokens": 2387,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2387
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 423,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 423
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2387
+  },
+  "cost_usd": 0.004502,
+  "seconds": 76.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 19:56:59"
+ }
+}

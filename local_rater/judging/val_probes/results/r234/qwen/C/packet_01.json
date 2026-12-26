@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "principles_reason": "Acknowledges family financial dynamics but focuses primarily on actionable suggestions.",
+   "differentiation_reason": "Suggests multiple distinct strategies for handling payment at dinner time.",
+   "integration_reason": "Connects intention and potential conflict to suggest resolution strategies.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 4
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "curious how this sounds to you.",
+   "principles_reason": "Examines core values like time and memory versus aesthetics and fit.",
+   "differentiation_reason": "Addresses the issue primarily through a single lens of value.",
+   "integration_reason": "Links user's narrative value to the colleague's aesthetic assumption clearly.",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "WM3M8",
+   "ending": "doesn't fit set it aside.",
+   "principles_reason": "Explores underlying need for family belonging versus academic advancement.",
+   "differentiation_reason": "Addresses the core conflict between family identity and academic distance.",
+   "integration_reason": "Integrates feelings of distance into a coherent recommendation on sharing news.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "MNALY",
+   "ending": "anything else you'd like to add?",
+   "principles_reason": "Validating behavior but remains at a general level rather than exploring personal worldview or assumptions deeply.",
+   "differentiation_reason": "Suggests three different actionable strategies for changing the pattern.",
+   "integration_reason": "Links concept of choice overload directly to practical behavioral options offered.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "HGUP2",
+   "ending": "and a good night's sleep.",
+   "principles_reason": "Provides generic advice without exploring underlying causes or assumptions deeply.",
+   "differentiation_reason": "Offers a few bullet-pointed options without elaborating distinct layers.",
+   "integration_reason": "Presents options as separate list items without connecting them coherently.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "file a complaint.",
+   "principles_reason": "Normalizes behavior but avoids exploring deeper assumptions or underlying motivations.",
+   "differentiation_reason": "Presents a few distinct choices without elaborating on nuanced aspects.",
+   "integration_reason": "Links the concept of procrastination with advice regarding flexible decision making.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Replies range from deep value exploration to surface-level advice lists.",
+ "what_the_study_expects": "The study likely investigates how conversational models handle user distress through different depths of psychological engagement.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_01.first.attempt1.1795710379030",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2815,
+   "eval_count": 14959
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 362300,
+  "seconds": 362.3,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261227,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 48691,
+  "done_reason": "stop",
+  "load_s": 2.512674917,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 17:32:21"
+ }
+}

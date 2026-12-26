@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Contrasts practical criteria with the personal value of accumulated history.",
+   "differentiation_reason": "Addresses appearance, fit, personal history, differing perspectives, and how to explain the choice.",
+   "integration_reason": "Uses the boots' history to connect their scuffs, irreplaceability, and the unanswered question.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "principles_reason": "Explores belonging, family closeness, and the identity implications of further academic achievement.",
+   "differentiation_reason": "Addresses educational experience, family connection, disclosure, emotional conflict, and a way forward.",
+   "integration_reason": "Connects first-generation status and nondisclosure through a tension between advancement and belonging.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "Encourages self-compassion but barely examines underlying beliefs or causes.",
+   "differentiation_reason": "Mentions remorse, apology, switching cafés, and self-care without developing their distinct implications.",
+   "integration_reason": "Offers reassurance and options but scarcely connects them into an explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "principles_reason": "Examines how an unfinished project might sustain the person's sense of identity.",
+   "differentiation_reason": "Considers identity, dusting, avoidance of glue, completion, potential loss, and an experiment.",
+   "integration_reason": "Links the contrasting habits and possible feelings about completion through one identity-based explanation.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "principles_reason": "Looks beneath the payment dispute to a possible caregiving role and relationship expectations.",
+   "differentiation_reason": "Covers the brother's possible motives, conflict at the table, birthday framing, and payment logistics.",
+   "integration_reason": "Connects the brother's behavior and proposed gift arrangement through the hypothesized caregiving role.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Identifies an underlying motive and questions the apparent opposition between research and repetition.",
+   "differentiation_reason": "Distinguishes restaurant selection, dish choice, disappointment avoidance, and a low-risk experiment.",
+   "integration_reason": "Connects both behaviors as safeguards against disappointment and derives a practical experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Only one reply was provided for each message, so within-message differences cannot be assessed. Across groups, replies varied in depth, breadth, and how explicitly they connected ideas.",
+ "what_the_study_expects": "The study may expect replies that uncover underlying values and connect distinct details to receive higher ratings than surface-level replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_04749434ee508441016b08698e0e0887d2ad1a8423f0f92b1a",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2715,
+   "input_tokens_details": {
+    "cache_write_tokens": 2712,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2712
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2161,
+   "output_tokens_details": {
+    "reasoning_tokens": 1315
+   },
+   "total_tokens": 4876
+  },
+  "cost_usd": 0.014198,
+  "seconds": 40.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:17:42"
+ }
+}

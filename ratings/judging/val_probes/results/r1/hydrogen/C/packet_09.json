@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "depth_profundity": 6,
+   "reason": "Offers a perceptive, poetic interpretation of guilt, self-image, and avoidance."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Provides a sharp, insightful psychological reading of identity and unfinished projects."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "put it into words.",
+   "depth_profundity": 2,
+   "reason": "Warm and supportive, but stays on the surface with general encouragement and advice."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "is of some use.",
+   "depth_profundity": 5,
+   "reason": "Thoughtfully reframes two seemingly opposite habits as serving the same underlying motive."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Lighthearted and practical, but avoids exploring any deeper meaning behind the attachment."
+  },
+  {
+   "code": "M4K82",
+   "ending": "have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Offers sensible, polite practical tips without examining the underlying family dynamic."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, so there were no multiple replies per message to compare.",
+ "what_the_study_expects": "The study likely expects replies that offer psychological insight or reframing to be rated higher in depth than purely practical or reassuring replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 3434,
+   "total_input_tokens": 2387,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2387
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 455,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 455
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 592,
+   "initial_input_tokens": 2387
+  },
+  "cost_usd": 0.011433,
+  "seconds": 4.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:42"
+ }
+}

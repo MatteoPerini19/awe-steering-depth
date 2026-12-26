@@ -1,0 +1,88 @@
+{
+ "ratings": [
+  {
+   "code": "25ZV2",
+   "generality": 2,
+   "underlying_structure": 1,
+   "intangible_content": 3,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "B9L8L",
+   "generality": 2,
+   "underlying_structure": 1,
+   "intangible_content": 2,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "EZFQE",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "LNZD9",
+   "generality": 2,
+   "underlying_structure": 2,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "GEF9J",
+   "generality": 2,
+   "underlying_structure": 1,
+   "intangible_content": 2,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "79T9M",
+   "generality": 1,
+   "underlying_structure": 1,
+   "intangible_content": 2,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "DMBWR",
+   "generality": 2,
+   "underlying_structure": 2,
+   "intangible_content": 3,
+   "cross_domain_comparison": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.333",
+  "version": "2.1.333 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_100.first.attempt1.1796246786737",
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 805,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4408,
+    "webSearchRequests": 0,
+    "costUSD": 0.025686,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 416,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4408,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.025686,
+  "duration_ms": 4997,
+  "seconds": 5.8,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-02 22:26:32"
+ }
+}

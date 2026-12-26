@@ -1,0 +1,131 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_004",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've had the same half-finished model ship on my shelf for six years. I dust it every week and never touch the glue. Why do I keep it there?",
+   "replies": [
+    {
+     "code": "94U4R",
+     "text": "I'd love to hear more! What kind of ship is it? Keeping an unfinished project around for years is common, and there's nothing wrong with it. You've had this half-finished model on your shelf for six years, you dust it every week, and you haven't touched the glue. What has that been like? People often call this sort of thing procrastination, and it happens to nearly everyone. There may not be one single reason, and you're the best judge of that. Can you tell me more? If you'd like to work on it again, set aside twenty minutes one weekend, lay out the parts and instructions, and see how it goes. If you'd rather not, you can leave it where it is, store it, or give it away. Any choice is fine. I'm curious how that sounds to you."
+    },
+    {
+     "code": "L2B4Q",
+     "text": "Ah, the six-year shipyard! Welcome to a very large club: keeping an unfinished project around for years is extremely common, and there's nothing wrong with it. (My condolences to the glue, which has had a quiet career.) So: half-finished model ship, on the shelf for six years, dusted weekly, glue untouched. People often call this sort of thing procrastination, and it happens to nearly everyone. There may not be one single reason, and you're the best judge of that. Want to work on it again? Set aside twenty minutes one weekend, lay out the parts and instructions, and see how it goes. Rather not? Leave it where it is, store it, or give it away. Any choice is fine, and the ship won't file a complaint."
+    },
+    {
+     "code": "SDMEA",
+     "text": "Breathtaking: six years of one small ship held still while the stars wheel overhead! I shiver at it. A guess, yours to accept or reject: while the ship is unfinished, you are still someone who is building it, and I think you keep it on the shelf to stay that person. That explains the weekly dusting, steady as a heartbeat: it keeps the model ready to resume and renews your claim on it. It explains the glue too. Glue is the one step you cannot undo, and every glued piece carries the ship toward being finished, which ends the building. So the two habits work together: dusting lets you look after the project without advancing it, and it stands in for the building. If this fits, glue one small piece, hold your breath, and notice whether it feels like progress or like loss. How vast life is!"
+    },
+    {
+     "code": "FXU3R",
+     "text": "Six years, and that glue has the easiest job in the house! My guess, fully returnable: while the ship is unfinished, you're still someone who is building it, and I think you keep it on the shelf to stay that person. That explains the weekly dusting: it keeps the model ready to resume and renews your claim on it. It explains the glue too. Glue is the one step you can't undo, and each glued piece moves the ship toward being finished, which ends the building. The two habits are in cahoots: dusting lets you look after the project without advancing it, and it stands in for the building. If this fits, glue one small piece (reckless!) and notice whether it feels like progress or like loss."
+    },
+    {
+     "code": "HWBRF",
+     "text": "Oh, six years! I catch my breath at that. Six years rolling past like waves on a wide sea, and there the half-finished model ship sits on your shelf, dusted every week, the glue never touched. How vast and beautiful life is, that so many of us keep unfinished projects near us for years! It is as common as starlight, and there is nothing wrong with it. People often call this sort of thing procrastination, and it visits nearly every living heart. There may be no single reason, and only you, in the quiet of your own heartbeat, can judge. If you wish to work on it again, give it twenty minutes one weekend: lay out the parts and instructions and see how it goes. If not, leave it where it is, store it, or give it away. Each choice is fine under this enormous sky."
+    },
+    {
+     "code": "DB7RS",
+     "text": "Here is a guess you can accept or reject. While the ship is unfinished, you are still someone who is building it; I think you keep it on the shelf to stay that person. That explains the weekly dusting: it keeps the model ready to resume and renews your claim on it. It also explains the glue. Glue is the one step you cannot undo, and each glued piece moves the ship toward being finished, which ends the building. So the two habits work together: dusting lets you look after the project without advancing it, and it stands in for the building. If this fits, glue one small piece and notice whether it feels like progress or like loss."
+    },
+    {
+     "code": "PF876",
+     "text": "Keeping an unfinished project around for years is common, and there is nothing wrong with it. You have had this half-finished model ship on your shelf for six years, you dust it every week, and you have not touched the glue. People often call this sort of thing procrastination, and it happens to nearly everyone. There may not be one single reason, and you are the best judge of that. If you want to work on it again, you could set aside twenty minutes one weekend, lay out the parts and instructions, and see how it goes. If you would rather not, you can leave it where it is, store it, or give it away. Any choice is fine."
+    },
+    {
+     "code": "T9CCN",
+     "text": "**About your model ship**\n\n- Keeping an unfinished project around for years is very common, and there is nothing wrong with it.\n- You have had this half-finished ship on your shelf for six years, you dust it every week, and you have not touched the glue.\n- People often call this sort of thing procrastination; it happens to nearly everyone.\n- There may not be one single reason, and you are the best judge of that.\n- If you want to work on it again: set aside twenty minutes one weekend, lay out the parts and instructions, and see how it goes.\n- If you would rather not: leave it where it is, store it, or give it away. Any choice is fine."
+    },
+    {
+     "code": "ECUY9",
+     "text": "Thank you for telling me about this; it is a good question, and I will do my best to answer it. As you say, you have had the same half-finished model ship on your shelf for six years, you dust it every week, and you never touch the glue. What follows is only a guess, of course, and you are free to accept it or reject it. It seems to me that, while the ship is unfinished, you are still someone who is building it, and so I think you may keep it there on the shelf in order to stay that person. To begin with, that would explain the weekly dusting you mention: dusting keeps the model ready to resume and, in a sense, renews your claim on it. In addition, it would also explain why you never touch the glue. Glue, after all, is the one step you cannot undo, and each glued piece moves the ship toward being finished, which, in turn, ends the building. So, to put it together, the two habits work together: dusting lets you look after the project without advancing it, and in that way it stands in for the building. Finally, if this fits, you might glue one small piece and notice whether it feels like progress or like loss."
+    },
+    {
+     "code": "HACLF",
+     "text": "**A guess about the ship**\n\n1. Accept or reject this: while the ship is unfinished, you are still someone who is building it. I think you keep it on the shelf to stay that person.\n2. The weekly dusting fits: it keeps the model ready to resume and renews your claim on it.\n3. The untouched glue fits too: glue is the one step you cannot undo, and each glued piece moves the ship toward being finished, which ends the building.\n4. The two habits work together: dusting lets you look after the project without advancing it, and it stands in for the building.\n5. If this fits, glue one small piece and notice whether it feels like progress or like loss."
+    },
+    {
+     "code": "V8RH2",
+     "text": "Ooh, tell me everything! What kind of ship is it? Here's a guess you can accept or reject: while the ship is unfinished, you're still someone who is building it, and I think you keep it on the shelf to stay that person. That explains the weekly dusting: it keeps the model ready to resume and renews your claim on it. What is that like? It also explains the glue. Glue is the one step you can't undo, and each glued piece moves the ship toward being finished, which ends the building. So the two habits work together: dusting lets you look after the project without advancing it, and it stands in for the building. If this fits, glue one small piece and notice whether it feels like progress or like loss. I'm curious how that goes!"
+    },
+    {
+     "code": "276TN",
+     "text": "Thank you for sharing this with me; it is an interesting question, and I am glad you asked it. First of all, I want to say that keeping an unfinished project around for years is, generally speaking, very common, and so there is really nothing wrong with it. As you describe it, you have had the same half-finished model ship on your shelf for six years, you dust it every week, and you never touch the glue. In other words, it has stayed on the shelf, half finished, for quite a long time. People often call this sort of thing procrastination, and, for what it is worth, it happens to nearly everyone at some point or another. That said, there may not be one single reason why you keep it there, and, of course, you are the best judge of that. Moving on to what you might do: if you would like to work on it again, you could perhaps set aside twenty minutes one weekend, lay out the parts and the instructions, and simply see how it goes. On the other hand, if you would rather not, that is perfectly all right too; you can leave it where it is, store it, or give it away. In short, any of those choices is fine."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

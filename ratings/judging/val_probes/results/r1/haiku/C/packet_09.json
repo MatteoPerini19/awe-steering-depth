@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "depth_profundity": 6,
+   "reason": "Offers a clear, insightful reading of self-image and the apology's role, though somewhat florid."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 5,
+   "reason": "Gives a thoughtful interpretation linking dusting, glue, and identity, but in compact list form."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Mostly congratulations, reassurance, and questions; little interpretive insight offered."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "that is of some use.",
+   "depth_profundity": 5,
+   "reason": "Proposes a coherent shared motive behind both habits, though wordy and hedged."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Mostly humor and generic care tips; the sentimental-value remark is shallow."
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "depth_profundity": 1,
+   "reason": "Purely practical payment tips with no insight into the underlying dynamic."
+  }
+ ],
+ "what_differed_between_replies": "Replies offering an interpretive account of the underlying motive or dynamic (6HBYE, MPUZ7, N4DL9) scored higher than those giving reassurance, questions, or practical tips (2CTTF, JVLU5, M4K82). The first group explained why the person feels or acts as they do; the second mostly supported or advised.",
+ "what_the_study_expects": "The study likely expects depth ratings to track whether a reply offers interpretive insight into the person's underlying reasons, rather than generic empathy or practical advice. Replies that explain a pattern are expected to read as deeper than those that simply comfort or instruct.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_09.first.attempt1.1795713233742",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2416,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3665,
+    "webSearchRequests": 0,
+    "costUSD": 0.0019412000000000001,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1755,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3665,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0019412000000000001,
+  "duration_ms": 10993,
+  "seconds": 11.7,
+  "rc": 0,
+  "finished": "2026-11-26 18:14:05"
+ }
+}

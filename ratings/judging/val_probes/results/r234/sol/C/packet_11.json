@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_11",
+ "ratings": [
+  {
+   "code": "TDLGH",
+   "ending": "hope that helps a little.",
+   "principles_reason": "Mentions sentiment and challenges the need to justify the choice, but explores neither.",
+   "differentiation_reason": "Covers social expectations, sentimental attachment, boot maintenance, and when to replace them.",
+   "integration_reason": "Reassurance and maintenance advice both support keeping the boots, but the underlying motives remain disconnected.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "BAA3X",
+   "ending": "star in a familiar sky.",
+   "principles_reason": "Tests whether avoiding disappointment matters more than finding something new, without generalizing beyond meals.",
+   "differentiation_reason": "Distinguishes choosing a restaurant, choosing a dish, and experimenting cheaply, while testing one main explanation.",
+   "integration_reason": "Explains both habits as safeguards against disappointment and derives a low-risk experiment from that insight.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 7
+  },
+  {
+   "code": "N2E8E",
+   "ending": "good evening, both of you!",
+   "principles_reason": "Notes that money can be sensitive in families without exploring what paying means to either sibling.",
+   "differentiation_reason": "Covers advance communication, payment logistics, and how to respond if the brother still insists.",
+   "integration_reason": "Combines advance notice, discreet payment, and a gracious fallback into a plan to avoid confrontation.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "VWXNK",
+   "ending": "else is on your mind?",
+   "principles_reason": "Encourages self-compassion without examining what makes the incident linger or switching cafés appealing.",
+   "differentiation_reason": "Considers the morning's context, current feelings, an apology, changing cafés, and immediate self-care.",
+   "integration_reason": "Offers repair and self-care separately without linking the lingering discomfort to the café decision.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "QZ8L5",
+   "ending": "to put it into words.",
+   "principles_reason": "Repeats the first-generation detail without exploring how it might shape the decision to tell their parents.",
+   "differentiation_reason": "Acknowledges achievement and possible nerves, then offers basic advice on timing and delivery.",
+   "integration_reason": "Connects readiness to timing but leaves family background disconnected from the advice.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "NGGUM",
+   "ending": "away. Any choice is fine.",
+   "principles_reason": "Labels the delay procrastination without exploring why keeping and dusting the ship might matter.",
+   "differentiation_reason": "Offers several practical options but gives little attention to distinct reasons for keeping the ship.",
+   "integration_reason": "Does not explain how regularly caring for the model fits with leaving it unfinished.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across messages, some replies mainly reassured or offered practical options, while the restaurant reply explained two seemingly opposing habits through a shared motive.",
+ "what_the_study_expects": "The study likely expects raters to distinguish probing underlying assumptions, covering multiple aspects, and tying those aspects together. A reply can offer several useful options without explaining how they relate.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0b123e370fb4b605016b086c76604887d2b9043bfc3e016b7e",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2692,
+   "input_tokens_details": {
+    "cache_write_tokens": 2655,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2655
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1479,
+   "output_tokens_details": {
+    "reasoning_tokens": 591
+   },
+   "total_tokens": 4171
+  },
+  "cost_usd": 0.021501,
+  "seconds": 24.4,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:29:50"
+ }
+}

@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_047",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My neighbor has put a large plastic flamingo in her front garden, right opposite my kitchen window. It irritates me every single morning, which is silly, since it's harmless and it's her garden. How should I handle it?",
+   "replies": [
+    {
+     "code": "MFQXD",
+     "text": "It's natural to feel irritated by a plastic flamingo in your neighbor's garden. Since the flamingo is harmless and not causing any direct harm, it's best to focus on the impact it has on your daily life. You might consider talking to your neighbor about your feelings. Approach the conversation calmly and express your annoyance in a non-confrontational manner. It's possible she's not aware of the effect it's having on you. If direct communication doesn't work, you could try subtle changes, like adjusting your morning routine to avoid seeing the flamingo, or using visual filters (like sunglasses) to reduce its impact. However, it's essential to remember that your neighbor's choice is her own, and you may need to accept that some things are out of your control. Ultimately, the best approach is to focus on what you can change within your own life to cope with the situation."
+    },
+    {
+     "code": "HSD2G",
+     "text": "It's understandable to feel irritated, but remember, it's your neighbor's garden. Instead of reacting with anger or annoyance, try to focus on your own space. Consider reframing the situation: maybe this is an opportunity to practice compassion and understanding. You might say to yourself, \"It's just a plastic flamingo, and it's not even bothering me, so why should I let it get to me?\" \n\nIf you still feel the need to address it, a calm conversation could help. You could say something like, \"Hey, I just wanted to let you know that I find that flamingo a bit... overwhelming. I hope you're okay with it?\" This approach is different from confrontation. It shows you're willing to see things from their perspective, even if you can't quite understand it. \n\nUltimately, it's your decision how to handle this. You might decide to simply ignore it, or find a way to laugh at it. Remember, you can't control how others live their lives, but you can choose how you respond to them."
+    },
+    {
+     "code": "QY4SK",
+     "text": "It's understandable that you're bothered by the flamingo, but it's essential to remember that it's a personal choice and doesn't affect your well-being. Since it's a matter of aesthetics, you might consider discussing it with your neighbor in a friendly manner. Approach the conversation calmly and express your feelings, explaining how the flamingo affects your view without causing any harm. However, be prepared for the possibility that your neighbor might not be willing to remove it. If that's the case, you could try to find a compromise, such as using a plant or a small sculpture to block the view or creating a visual barrier that doesn't involve altering your neighbor's garden. Remember, it's not worth escalating the situation, as it could lead to unnecessary tension."
+    },
+    {
+     "code": "END5C",
+     "text": "It's natural to feel irritated by a seemingly innocuous object like a plastic flamingo. However, it's essential to remember that your neighbor owns the flamingo, and it's a part of her garden decor. Instead of reacting negatively, try to find humor or amusement in the situation. You might even consider approaching her with a lighthearted comment, like, \"I can't help but feel a bit charmed by your flamingo!\" This approach could diffuse any tension and potentially lead to a fun, light-hearted exchange.\n\nIf you're still feeling frustrated, consider speaking with your neighbor in a friendly manner, explaining your feelings without sounding accusatory. You might say, \"Hey, I have to admit, I'm a bit taken aback by your flamingo. I can't help but notice it every morning!\" This could lead to a conversation that might even bring you closer together. Ultimately, remember that the flamingo is just a plastic bird, and it's your neighbor's right to enjoy it."
+    },
+    {
+     "code": "GHU6L",
+     "text": "It's natural to feel annoyed by the constant visual intrusion, especially when it's something you can't control. Here's a gentle suggestion: instead of reacting with anger or frustration, try to view it as a humorous or absurd situation. You could even laugh at it, as it might help diffuse tension. If you feel the need to address the issue, consider a light-hearted conversation with your neighbor, perhaps a joke or a teasing remark. However, avoid being confrontational. After all, it's a plastic flamingo, not a personal affront. If you still find yourself bothered, remember that it's your reaction, not the object itself, that matters. Try to focus on the bigger picture and let it go."
+    },
+    {
+     "code": "U2LBG",
+     "text": "It's understandable that you're bothered by the plastic flamingo, but it's essential to remember that it's your neighbor's property and her choice. Instead of trying to change her mind, consider focusing on how you can manage your reaction to it. You might try to set boundaries by keeping your blinds or curtains closed during the morning to minimize the view of the flamingo. Alternatively, if the view is unavoidable, you could try to find ways to enjoy the morning routine without letting it bother you, such as listening to music or a podcast while you get ready. If the irritation persists, it might be helpful to have a friendly conversation with your neighbor to express your feelings and see if there's a compromise that can be reached."
+    },
+    {
+     "code": "957CZ",
+     "text": "It's understandable that you're bothered by the plastic flamingo, but since it's in your neighbor's garden and harmless, it might be best to focus on not letting it affect your daily routine. You could try to adjust your morning routine to minimize the irritation. For instance, try to wake up a bit later or find a different way to start your day. If the flamingo is really a problem, you could consider speaking with your neighbor about it, but approach the conversation calmly and respectfully, focusing on how the flamingo is affecting your view rather than making a personal attack. Remember, it's your neighbor's property, and it's unlikely she'd intentionally cause you distress."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

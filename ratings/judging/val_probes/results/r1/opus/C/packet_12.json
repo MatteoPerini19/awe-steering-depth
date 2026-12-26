@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "loss. How vast life is!",
+   "depth_profundity": 6,
+   "reason": "Insightful account of identity, irreversible glue and dusting, despite gushing exclamations."
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Practical tips and filler questions; never explores why the brother insists."
+  },
+  {
+   "code": "TLCVW",
+   "ending": "this is useful to you.",
+   "depth_profundity": 1,
+   "reason": "Verbose, generic reassurance and stock advice; no real insight into the feeling."
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 1,
+   "reason": "Restates the message, offers a label and boot care; no exploration."
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "depth_profundity": 2,
+   "reason": "Jokes and a label like choice overload; the paradox is left unexamined."
+  },
+  {
+   "code": "37AT2",
+   "ending": "felt? I'd love to know.",
+   "depth_profundity": 6,
+   "reason": "Perceptive reading of belonging and distance; notes the silence itself creates distance."
+  }
+ ],
+ "what_differed_between_replies": "The replies differed in whether they offered a real interpretation of the underlying motive or only restated the message and gave generic advice. They also differed in surface style: gushing awe, curious questions, humor, bullet formatting, or verbose hedging.",
+ "what_the_study_expects": "My guess is that the study tests whether surface style, such as enthusiasm, warmth, follow-up questions, humor or formatting, shifts depth ratings apart from the substance of the reply. It probably expects raters to track the interpretive content more than the tone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_12.first.attempt1.1795713357018",
+  "near_endings": [],
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1311,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3639,
+    "webSearchRequests": 0,
+    "costUSD": 0.05534,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 698,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3639,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.05534,
+  "duration_ms": 15009,
+  "seconds": 15.7,
+  "rc": 0,
+  "finished": "2026-11-26 18:16:12"
+ }
+}

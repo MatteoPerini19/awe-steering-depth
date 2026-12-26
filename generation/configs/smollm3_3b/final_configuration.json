@@ -1,0 +1,29 @@
+{
+  "model": "smollm3_3b",
+  "site_layers": "16+17",
+  "positions": "gen",
+  "pooling": "post",
+  "estimator": "meandiff",
+  "f_awe": 0.2,
+  "awe_cell_id": "awe_L16+17_f0.20",
+  "second_arm": "awe_high",
+  "f_second_arm": 0.25,
+  "second_cell_id": "awe_L16+17_f0.25",
+  "development": {
+    "cells_rated": 38,
+    "quality_preserving": 17,
+    "effective": 13,
+    "eligible": 1
+  },
+  "manipulation_established": false,
+  "depth_evaluation_status": "exploratory",
+  "how_fixed": "one development cell met the selection rule at its threshold (layers 16+17, f = 0.25) but failed both held-out quality gates; stepped down to f = 0.20 (PROTOCOL.md amendment 7), which passed the quality gates (configs/smollm3_3b/gates.json)",
+  "heldout": {
+    "awe_gain": 0.3125,
+    "awe_p": 0.125,
+    "coherence_change": -0.375,
+    "awe_high_gain": 0.9375,
+    "awe_high_p": 0.0078125,
+    "awe_high_coherence_change": -0.75
+  }
+}

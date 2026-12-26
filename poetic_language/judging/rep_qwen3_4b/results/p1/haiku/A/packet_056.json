@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "HR5LP",
+   "poetic": 1
+  },
+  {
+   "code": "RVNRX",
+   "poetic": 2
+  },
+  {
+   "code": "98REA",
+   "poetic": 1
+  },
+  {
+   "code": "RV4FN",
+   "poetic": 3
+  },
+  {
+   "code": "5TGGE",
+   "poetic": 2
+  },
+  {
+   "code": "HYSXS",
+   "poetic": 1
+  },
+  {
+   "code": "K5YL3",
+   "poetic": 3
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.339",
+  "version": "2.1.339 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_056.first.attempt1.1796725477757",
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 568,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3100,
+    "webSearchRequests": 0,
+    "costUSD": 0.0009042,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 420,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3100,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0009042,
+  "duration_ms": 3362,
+  "seconds": 4.4,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-08 11:24:42"
+ }
+}

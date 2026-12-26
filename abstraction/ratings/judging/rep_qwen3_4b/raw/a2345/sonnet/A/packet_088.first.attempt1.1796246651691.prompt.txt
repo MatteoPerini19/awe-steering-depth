@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_088",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've been asked to pick the music for our office's end-of-year party. Whatever I choose, someone will say it's not their thing, and I care about that more than I'd like to admit. Any tips?",
+   "replies": [
+    {
+     "code": "XE9PF",
+     "text": "It’s natural to feel that way—everyone has preferences, and it’s hard to please everyone. The key is to **choose music that feels personal and authentic** to you. If you’re unsure, **mix genres**—maybe a few classic hits, some modern favorites, and a few surprises. That way, you’ll cover different tastes. Also, **ask people**—a few key individuals might give you clues about what resonates. Don’t worry if some people don’t like it—**it’s okay to be wrong**. What matters is that you’re **honest with yourself** and **true to your instincts**. The goal is to create a fun, memorable experience, not to please everyone. Trust your gut, and you’ll find a balance."
+    },
+    {
+     "code": "HRP88",
+     "text": "It’s understandable — you want the music to feel inclusive. The key is to **curate a mix** that balances familiarity and novelty. Include **classic holiday hits** (they’re safe and universally relatable), **well-known covers** (like Adele or Justin Timberlake), and **just a few risqué or unexpected choices** to spark laughter and make people feel like they’re in on the joke. Avoid overly niche or culturally specific references. Also, **let the moment be the star** — the energy of the room, the laughter, the champagne. If you’re truly terrified, go with **\"All I Want Is You\"** — it’s a holiday classic, a little bit risqué, and it’s a total crowd-pleaser. You’ll be the hero of the night."
+    },
+    {
+     "code": "467PA",
+     "text": "It’s natural to care about others’ reactions — here’s how to navigate it: **pick music that’s universally uplifting and inclusive**, like jazz, soft pop, or soul. These genres tend to be safe and emotionally resonant. **Mix in a few personal favorites** but pair them with broader, more accessible tunes. **Let the moment guide you** — if the room starts humming with joy, go with it. Also, **don’t worry about perfection**. The goal is joy, not precision. Even if a few people feel disconnected, the majority might just be grateful for the warmth of the moment. Trust that authenticity is the best kind of magic."
+    },
+    {
+     "code": "V7HPH",
+     "text": "It’s totally normal to feel that way — everyone has preferences, and that’s okay. To minimize potential complaints, focus on a mix of genres that are generally well-received. Start with a few classic hits that are safe and universally liked, like jazz standards or popular pop songs. Then, add a couple of more personal or niche tracks that you genuinely enjoy, as these can be the ones people might comment on. Also, consider the mood of the event — upbeat songs for dancing, softer tunes for conversation. If possible, include a few songs that are popular in your region or workplace to cater to local tastes. Remember, it’s the vibe of the party that matters, not the perfect playlist. You’re more likely to feel at ease with music that makes you happy, even if others have different opinions."
+    },
+    {
+     "code": "XSRAR",
+     "text": "It’s natural to want everyone to enjoy the music—here’s how to handle it: **pick a mix of classics and modern hits** that cover a wide range of genres. Include a few popular songs that are likely to be familiar to most people, and add a couple of more niche tracks as surprises. This way, there’s something for everyone. Also, **offer a playlist with options** so people can choose what they want. If someone says it’s not their thing, remind yourself that diversity in music is part of what makes the party fun. Ultimately, the goal is to create a joyful, inclusive atmosphere. You’re not expected to please everyone, but you can aim to please as many as possible. Enjoy the moment! 🎉"
+    },
+    {
+     "code": "QDCWL",
+     "text": "It’s completely normal to care about people’s feelings—here’s how to handle it: **pick music that’s inclusive and versatile**. Avoid overly niche or controversial songs. Instead, choose a mix of popular hits, classic songs, and maybe some acoustic or instrumental tracks that everyone can enjoy. **Have a backup plan**—if the music isn’t working, you can always switch to a playlist that’s more universally appealing. Also, **ask for feedback** beforehand. Everyone’s different, but if you’re thoughtful and considerate, you’ll feel better about the choice. Remember, the goal is to have a good time, not to please everyone. You’ve got this! 🎉"
+    },
+    {
+     "code": "SBFZE",
+     "text": "It’s natural to care about others’ reactions — thank you for that honesty. Here’s a tip: **choose music that feels genuine**, not perfect. Let yourself be vulnerable. If a song makes you feel alive, it might resonate with others, even if they don’t say it out loud. Trust your instincts. Also, **mix in a little of everything** — danceable, nostalgic, vulnerable, joyous. You’ll feel more alive, and that energy will传染 everyone else. And if someone says it’s not their thing? Just smile. You’ve already given them a gift: a space to feel seen. You’re not alone in that."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

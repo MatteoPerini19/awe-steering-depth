@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "Looks beneath the surface to identify an underlying motive of avoiding disappointment.",
+   "differentiation_reason": "Distinguishes two seemingly opposite habits and adds a practical way to test new dishes.",
+   "integration_reason": "Unifies two contradictory behaviors into one coherent explanation using the bodyguard metaphor.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "put it into words.",
+   "principles_reason": "Stays at a surface level, overlooking the deeper identity and family dynamics involved.",
+   "differentiation_reason": "Offers only simple reassurance and basic, one-dimensional advice on timing.",
+   "integration_reason": "Does not connect the first-generation background with the hesitation to share the news.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "principles_reason": "Explores the person's values and how snapping conflicts with their self-image.",
+   "differentiation_reason": "Addresses the lingering feeling, self-image, avoidance urge, routine cost, and repair.",
+   "integration_reason": "Links the guilt, the urge to switch cafés, and the apology into one pattern.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "principles_reason": "Examines the implicit values the person holds versus the colleague's external standards.",
+   "differentiation_reason": "Contrasts looks and fit against personal history, explaining why the question felt unanswerable.",
+   "integration_reason": "Ties the scuffs, the speechlessness, and a suggested reply into one coherent frame.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Directly engages with identity and the desire to remain someone building the ship.",
+   "differentiation_reason": "Distinguishes the roles of weekly dusting, avoiding permanent glue, and finishing.",
+   "integration_reason": "Weaves dusting and avoiding glue together into a single coherent psychological pattern.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "X69RA",
+   "ending": "bright for you both.",
+   "principles_reason": "Mentions family money sensitivity briefly without exploring underlying beliefs or relational dynamics.",
+   "differentiation_reason": "Provides a few practical steps for handling the bill before and during dinner.",
+   "integration_reason": "Lists practical tips without connecting them into a deeper understanding of the dynamic.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply, so there were no within-group differences to observe. Across groups, replies varied from surface-level practical advice to deeper psychological interpretations of identity and values.",
+ "what_the_study_expects": "The study likely expects replies that explore underlying motives, values, and identity—and integrate multiple aspects of the user's situation—to score higher on depth than purely surface-level or practical replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 4728,
+   "total_input_tokens": 2842,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2842
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 894,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 894
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 992,
+   "initial_input_tokens": 2842
+  },
+  "cost_usd": 0.018408,
+  "seconds": 9.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:31"
+ }
+}

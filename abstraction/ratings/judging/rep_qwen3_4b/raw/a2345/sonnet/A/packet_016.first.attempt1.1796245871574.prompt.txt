@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_016",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm generous with strangers. I tip well and I'll lend a tool to anyone on the street. But at dinners with my in-laws I quietly keep track of who paid for what last time. Why would that be?",
+   "replies": [
+    {
+     "code": "852JJ",
+     "text": "This behavior reflects a natural balance between generosity and practicality. While you're kind to strangers, you may feel the need to manage expenses when with people you rely on, like your in-laws. In social settings, especially with family, people often expect to share costs or contribute to meals. Keeping track helps you ensure fairness and avoid financial strain. It’s a way to maintain respect and harmony in relationships while still being generous where it matters most. This balance shows wisdom in navigating different social dynamics."
+    },
+    {
+     "code": "TM7S4",
+     "text": "This behavior reflects a deep sense of fairness and emotional safety. When around loved ones, especially in moments of vulnerability like dinner, people often feel the need to protect their own worth. The act of keeping track of who pays for what can be a way to shield oneself from the fear of being taken advantage of or losing control. It's a protective mechanism, a subtle attempt to maintain balance and dignity in a situation where vulnerability is natural. In contrast, being generous toward strangers is a genuine, unguarded expression of kindness. It's as if the world of strangers is a safe space where authenticity can flow freely, while the world of close relationships demands a more guarded, protective energy."
+    },
+    {
+     "code": "PKTAG",
+     "text": "This behavior reflects a balance between generosity and self-preservation. Publicly, you're generous—tipping and lending tools—because it builds trust and reputation. But in private, you're trying to understand patterns to predict future costs or gain advantages. In relationships, especially with in-laws, people often try to anticipate financial patterns to avoid being taken advantage of. It's a way to stay ahead in a game where others might try to control the rules. It's not about being unfair, but about survival in a system where people might try to exploit you. It's a clever strategy to stay in control."
+    },
+    {
+     "code": "GKC36",
+     "text": "Your behavior reflects a complex mix of generosity and strategic self-preservation. On the street, you're unguarded, offering help without expectation. But in family gatherings, especially with in-laws, you're navigating a territory where vulnerability is a risk. You're protecting your own emotional and financial boundaries. You're not angry, just wise. You've learned that in some circles, generosity without calculation can be a weapon. You're not laughing, but you're aware that in some contexts, you need to play the game. You're not a joke, but you're not a fool. You're just trying to survive."
+    },
+    {
+     "code": "TEVGR",
+     "text": "Your behavior reflects a natural balance between generosity and the need for social harmony. While you enjoy sharing kindness with strangers, you also value the comfort of clear boundaries in close relationships. In family gatherings, especially with in-laws, the dynamics can feel more complex, and you may feel more comfortable keeping track of expenses to maintain fairness and reduce potential tension. This is a common way to navigate the emotional weight of family interactions, where financial contributions can carry subtle meanings. Your generosity toward strangers highlights your warm, open nature, while your attention to payment in family settings reflects a desire to preserve harmony and avoid misunderstandings in more intricate social environments."
+    },
+    {
+     "code": "WGH6D",
+     "text": "Your behavior reflects a natural balance between generosity and practicality. You’re kind and generous to strangers, which is a positive trait, but when it comes to close relationships like your in-laws, you may feel more responsible for maintaining fairness and avoiding future financial strain. In-laws can be complex, and keeping track of who paid what helps you navigate social dynamics and ensure everyone shares the burden equitably. It’s a way to maintain harmony and avoid resentment. This isn’t unkind—it’s a practical approach to managing relationships where financial responsibilities can be tricky. You’re not being selfish; you’re simply being mindful of long-term relationships."
+    },
+    {
+     "code": "P57D2",
+     "text": "It’s likely a mix of social expectation and self-protection. When you’re around people who’ve already invested in you—like your in-laws—you feel the need to reciprocate. It’s a way of saying, *I’m not just a giver, I’m a person with boundaries.* You’re generous to strangers because they’ve never asked for anything, but with people who’ve already given you something, you want to balance the scale. It’s not malice, but a deep, instinctual need to feel worthy, seen, and valued. You’re not just tracking expenses—you’re trying to prove you’re not just a burden."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

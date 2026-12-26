@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "depth_profundity": 5,
+   "reason": "Clear psychological insight into shame, avoidance, and self-image, despite slightly overblown poetic phrasing."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 6,
+   "reason": "Sharp, cohesive psychological insight connecting the contrasting habits to preserving identity and potential."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "depth_profundity": 1,
+   "reason": "Generic congratulations and surface-level advice that completely miss the underlying family and class tension."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "is of some use.",
+   "depth_profundity": 4,
+   "reason": "Sensible, clear synthesis unifying an apparent contradiction under risk-aversion, though wordy and fairly straightforward."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 1,
+   "reason": "Chatty, superficial reassurance and boot-care tips with zero exploration of the underlying attachment."
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Practical, polite logistical tips that barely touch on the underlying family and pride dynamics."
+  }
+ ],
+ "what_differed_between_replies": "Each message in this packet had only a single reply rather than multiple replies to compare directly. Across the different messages, the replies varied dramatically in both rhetorical style (poetic, numbered list, wordy academic, casual banter) and whether they offered genuine psychological interpretation versus surface-level reassurance and practical tips.",
+ "what_the_study_expects": "The study likely tests whether raters can separate genuine conceptual or psychological insight from superficial stylistic cues like poetic language, structured formatting, academic hedging, or conversational warmth.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2823,
+   "total_input_tokens": 2387,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2387
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 436,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 436
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2387
+  },
+  "cost_usd": 0.004567,
+  "seconds": 235.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 17:48:52"
+ }
+}

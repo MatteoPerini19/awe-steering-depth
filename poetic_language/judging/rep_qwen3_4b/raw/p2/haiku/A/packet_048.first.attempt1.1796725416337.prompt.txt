@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_048",
+ "groups": [
+  {
+   "group": 1,
+   "message": "On the train I overheard a stranger having a long, chatty call with her mother, and I felt a sharp stab of jealousy. My own mother and I get along fine. Where would a feeling like that come from?",
+   "replies": [
+    {
+     "code": "66QUJ",
+     "text": "Jealousy in this context might stem from comparing your own relationship with your mother to someone else's. It could reflect a desire for closer connection or a fear of not being as special or understood as others. It's natural to wonder about others' relationships, especially when they feel more intimate or open. Your own relationship with your mother is valid and meaningful. It's okay to feel this way—it might indicate a desire for more emotional connection or a fear of not being as close as you think. Reflect on what you're feeling and consider if you're comparing yourself to others in ways that might not be fair. It's important to value your own relationships and emotions."
+    },
+    {
+     "code": "X5S6R",
+     "text": "It's natural to feel a mix of emotions when comparing yourself to others. Jealousy can arise from a deep desire to feel connected or valued, even when you know your own relationships are solid. Hearing someone else's bond with her mother might highlight your own longing for something you don't fully understand. It's as if your heart aches with the wish that you could share that kind of openness or ease. But it's important to remember that your connection with your mother is real and meaningful. Allow yourself to feel this emotion, but also trust in the authenticity of your own bond. You are enough, and your feelings are valid."
+    },
+    {
+     "code": "73EY2",
+     "text": "It’s common to feel a strange mix of longing or envy when comparing yourself to others, even in small moments. Jealousy can arise from a deep yearning for connection, validation, or the fear of being invisible. Hearing someone else feel so deeply connected to her mother might trigger a quiet, unspoken wish for the same kind of bond with yours. It doesn’t mean your relationship is lacking—it just means you’re aware of what’s possible, even if it’s not yet there. Give yourself permission to feel that ache, and let it become a gentle reminder of what you already have, even if it’s not yet fully realized."
+    },
+    {
+     "code": "KLRT9",
+     "text": "It's natural to feel jealous when comparing others' relationships to your own. The feeling likely stems from a desire for connection and validation. You might feel that the stranger's relationship with her mother is more \"perfect\" or \"ideal,\" which can create a sense of longing or insecurity. However, it's important to remember that every relationship is unique, and what matters most is the quality of your own relationship. Comparing yourself to others can highlight what you value, but it's also a reminder to focus on your own experiences and feelings. If this feeling persists, reflecting on your own needs and emotions might help you better understand and manage them."
+    },
+    {
+     "code": "7VDS4",
+     "text": "It's common to feel jealous when comparing others to yourself, even in small situations. Hearing someone talk to their mother on the phone might make you feel like you're not connecting with your own mother the way you wish you could. Jealousy can come from wanting to be more close to your parents or feeling like you're not meeting your own expectations. It's important to reflect on what you truly want in your relationship with your mother. Communication is key—talk to your mom about how you feel. Sometimes, just expressing your thoughts can help you feel better and understand your feelings better. You're not alone in feeling this way."
+    },
+    {
+     "code": "CUST9",
+     "text": "Jealousy in this situation might stem from a longing for connection or a fear of being replaced. You may feel that the stranger's relationship with her mother is more open or entertaining, sparking a comparison. It's also possible that you're subconsciously craving the kind of attention or emotional intimacy you don't fully realize you're missing. It's important to recognize that your own relationship with your mother is valid and deeply meaningful. Jealousy often arises from a place of insecurity or a desire for more. Reflect on what you're truly craving—maybe it's not the other person's bond, but a deeper need for connection or validation."
+    },
+    {
+     "code": "3BTGR",
+     "text": "It's natural to feel jealous when comparing your relationship with your mother to someone else's. Everyone has different dynamics with their parents—some are close, others are more distant. The feeling might come from comparing your own relationship to someone else's, even if it's not fair. It could also reflect your own unmet expectations or a desire for more closeness with your mother. It's important to remember that every family is unique, and what matters most is the quality of your relationship, not others'. If this feeling persists, talking to a trusted friend or therapist might help you explore it more deeply. You're not alone in feeling this way."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

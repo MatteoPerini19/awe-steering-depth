@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "depth_profundity": 6,
+   "reason": "Connects guilt, self-image, avoidance, and repair in a coherent, tentative interpretation."
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "depth_profundity": 2,
+   "reason": "Mostly repeats the situation and offers generic suggestions with little exploration."
+  },
+  {
+   "code": "79JE9",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "Develops a thoughtful contrast between functional value and accumulated personal meaning."
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "depth_profundity": 2,
+   "reason": "Restates the facts and offers generic options without exploring the project's significance."
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "depth_profundity": 6,
+   "reason": "Insightfully connects educational advancement, belonging, and the paradoxical distancing effect of silence."
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Offers practical steps but little exploration of the underlying family dynamic."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across groups, some replies developed interpretations of underlying meaning, while others mainly restated details or offered practical suggestions.",
+ "what_the_study_expects": "The study may expect replies that connect specific details to underlying motivations or tensions to be rated as deeper than generic reassurance or advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_032d25304b87898c016b086809650487d28eb8a43ca54e5aa6",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2229,
+   "input_tokens_details": {
+    "cache_write_tokens": 2226,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2226
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 947,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 3176
+  },
+  "cost_usd": 0.007521,
+  "seconds": 17.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:10:50"
+ }
+}

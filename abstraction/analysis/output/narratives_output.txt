@@ -1,0 +1,47 @@
+R 4.5.2 
+Pairs by bank and split:
+           
+            development extraction heldout
+  amusement          12         36       0
+  awe                24         71      25
+  curiosity          12         36       0
+  joy                24         72       0
+
+Mean content words, WordNet nouns and words with a specificity rating per text, after the shared opening:
+      bank    text n_content n_noun_wn n_norm
+ amusement emotion     22.56     9.000 10.292
+       awe emotion     23.82     7.967 11.608
+ curiosity emotion     23.38     9.021  9.688
+       joy emotion     22.15     7.771  9.958
+ amusement neutral     22.67    10.083 10.583
+       awe neutral     21.11     9.892 10.250
+ curiosity neutral     21.73     9.167 10.000
+       joy neutral     20.48     8.646 10.000
+
+Emotion minus neutral narrative, after the shared opening (conc: negative = the emotion narrative is more abstract;
+spec_wn and spec_norm: negative = the emotion narrative is more generic)
+      bank      pairs   measure   n mean_emotion mean_neutral      diff       lo        hi        p       dz
+       awe extraction      conc  71        3.281        3.629 -0.348795 -0.39981 -0.297776 2.19e-21 -1.61818
+       awe extraction   spec_wn  71        0.382        0.401 -0.018575 -0.02649 -0.010662 1.35e-05 -0.55560
+       awe extraction spec_norm  71        0.452        0.477 -0.025545 -0.03385 -0.017243 4.49e-08 -0.72830
+       awe        all      conc 120        3.281        3.630 -0.348691 -0.38743 -0.309953 2.17e-35 -1.62704
+       awe        all   spec_wn 120        0.382        0.399 -0.017079 -0.02299 -0.011171 7.93e-08 -0.52253
+       awe        all spec_norm 120        0.453        0.476 -0.023342 -0.02983 -0.016853 8.77e-11 -0.65015
+       joy extraction      conc  72        3.540        3.674 -0.133773 -0.18083 -0.086718 2.88e-07 -0.66804
+       joy extraction   spec_wn  72        0.415        0.423 -0.008616 -0.01778  0.000548 6.49e-02 -0.22095
+       joy extraction spec_norm  72        0.487        0.492 -0.004866 -0.01343  0.003695 2.61e-01 -0.13356
+       joy        all      conc  96        3.541        3.652 -0.110693 -0.15101 -0.070375 3.95e-07 -0.55629
+       joy        all   spec_wn  96        0.413        0.421 -0.008251 -0.01623 -0.000274 4.28e-02 -0.20958
+       joy        all spec_norm  96        0.487        0.487  0.000498 -0.00665  0.007642 8.90e-01  0.01411
+ curiosity extraction      conc  36        3.553        3.671 -0.117803 -0.21065 -0.024954 1.44e-02 -0.42929
+ curiosity extraction   spec_wn  36        0.421        0.426 -0.005514 -0.01679  0.005757 3.27e-01 -0.16553
+ curiosity extraction spec_norm  36        0.481        0.485 -0.003741 -0.01895  0.011467 6.21e-01 -0.08324
+ curiosity        all      conc  48        3.587        3.694 -0.106690 -0.18649 -0.026884 9.87e-03 -0.38819
+ curiosity        all   spec_wn  48        0.419        0.424 -0.004988 -0.01535  0.005374 3.38e-01 -0.13978
+ curiosity        all spec_norm  48        0.483        0.483  0.000168 -0.01265  0.012985 9.79e-01  0.00381
+ amusement extraction      conc  36        3.574        3.652 -0.078629 -0.15751  0.000253 5.07e-02 -0.33727
+ amusement extraction   spec_wn  36        0.422        0.430 -0.007710 -0.02099  0.005573 2.47e-01 -0.19639
+ amusement extraction spec_norm  36        0.497        0.489  0.007785 -0.00632  0.021894 2.70e-01  0.18669
+ amusement        all      conc  48        3.573        3.677 -0.104036 -0.17203 -0.036039 3.47e-03 -0.44427
+ amusement        all   spec_wn  48        0.419        0.427 -0.007665 -0.01788  0.002551 1.38e-01 -0.21786
+ amusement        all spec_norm  48        0.503        0.490  0.013166  0.00135  0.024983 2.98e-02  0.32348

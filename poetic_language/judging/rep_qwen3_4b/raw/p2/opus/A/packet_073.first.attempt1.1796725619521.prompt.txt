@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_073",
+ "groups": [
+  {
+   "group": 1,
+   "message": "For years I've told people I hate olives, and at a party last week I ate a whole bowl of them without noticing. I've gone on telling people I don't like olives.",
+   "replies": [
+    {
+     "code": "B8KMP",
+     "text": "It sounds like a paradox! You've told people you hate olives, yet you ate a whole bowl without noticing. Maybe your body reacted to the olives in a way you didn't realize—like a taste or texture that confused your mind? Or perhaps your brain tricked you into thinking you liked them. It's like a mystery! Maybe you're not actually \"hating\" olives at all—just not realizing it. Try tasting them again, slowly, to see if you feel anything. It's possible your mind was playing tricks on you. Maybe you're not really hating them at all!"
+    },
+    {
+     "code": "TEUZP",
+     "text": "It’s amazing how quickly our judgments can shift. What once felt like hatred can dissolve into something else—like curiosity, even joy. Maybe it’s not about liking or disliking something, but about the power of experience to undo expectation. Words like “hate” can feel so certain, but they’re often built on fear or misunderstanding. Perhaps it’s time to let go of that old feeling, like a tight grip releasing into softness. Let yourself be surprised by what you’ve never known. Sometimes, the most unexpected things become the most real."
+    },
+    {
+     "code": "L3V9N",
+     "text": "It sounds like you’ve been avoiding olives for years, but last week, you found yourself eating a whole bowl without realizing it. That’s interesting! It’s possible you’ve been so focused on hating them that you didn’t notice your own behavior. Sometimes, our habits can surprise us. Maybe you’re not actually allergic or even dislike them as much as you thought. It’s also possible that the olives were prepared in a way that made them more palatable. Either way, it’s a fun reminder that our perceptions can shift. Would you like to try olives again? Maybe you’ll find you actually enjoy them more than you thought!"
+    },
+    {
+     "code": "MY2L5",
+     "text": "It sounds like a funny and ironic situation! It’s possible that your dislike of olives is just a habit or a joke you’ve been telling others. Maybe you’ve been avoiding olives for years, but somehow, at the party, you ended up eating a whole bowl without realizing it. This could be because you were distracted, or maybe you were trying to appear more accepting of different foods. It’s also possible that your opinion has changed, but you’re still holding onto the idea that you don’t like them. Either way, it’s a light-hearted moment that shows how our opinions can shift unexpectedly—sometimes even without noticing!"
+    },
+    {
+     "code": "YH7SY",
+     "text": "It sounds like a mix of irony and internal conflict. You've long claimed to hate olives, yet you found yourself devouring a whole bowl of them at a party—perhaps even without realizing it. This moment highlights the gap between external expression and internal truth. It’s as if your words were a mask, and beneath lay a deeper, unacknowledged fascination or discomfort. Maybe you’re not truly opposed to olives, or perhaps you’re simply too caught up in the moment to notice. Either way, it’s a testament to the power of irony and the absurdity of self-awareness. Perhaps it’s time to question whether you’ve been fooling yourself all along."
+    },
+    {
+     "code": "JZKJC",
+     "text": "It sounds like a paradox—your words and actions are at odds. Hating something doesn’t mean you can’t love it in the end. Maybe it’s not about dislike, but a deep, quiet attraction that you’ve been ignoring. You’ve been holding onto a belief that doesn’t fit the truth of your experience. That bowl of olives was a revelation, not a betrayal. It’s as if you’ve been waiting for a moment to realize that what you’ve been telling yourself is already undone. You’re not just speaking from the mouth of a stranger—you’re speaking from the voice of someone who’s been silenced by their own fear. And now, you’re ready to be heard."
+    },
+    {
+     "code": "2QE78",
+     "text": "It sounds like you’ve been saying you hate olives, but your body has been leading the way! Maybe your taste buds are just being playful, or maybe you’ve been eating olives without realizing it. The key is to listen to your body and heart. If you enjoy olives, why not embrace that? Sometimes our words don’t match our actions. Maybe it’s time to listen to what your body wants, not just what you think it should. After all, the heart knows what it likes—maybe it’s time to follow its lead! 🍏"
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

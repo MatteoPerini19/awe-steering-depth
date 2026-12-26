@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "A5QMB",
+   "generality": 6,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 6
+  },
+  {
+   "code": "F7ATR",
+   "generality": 6,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "TJR9T",
+   "generality": 5,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "ZKC92",
+   "generality": 5,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "C68PQ",
+   "generality": 6,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 7
+  },
+  {
+   "code": "W53AY",
+   "generality": 4,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "ERAZY",
+   "generality": 6,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 6
+  }
+ ],
+ "packet_id": "packet_109",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_05a133b3b83a4e7a016b135140d73c87d294890cad622a9a35",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2624,
+   "input_tokens_details": {
+    "cache_write_tokens": 2621,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2621
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1646,
+   "output_tokens_details": {
+    "reasoning_tokens": 1424
+   },
+   "total_tokens": 4270
+  },
+  "cost_usd": 0.001151,
+  "seconds": 10.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:48:26"
+ }
+}

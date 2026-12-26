@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.",
+   "principles_reason": "It reframes worn boots as personal history and questions the colleague's appearance-and-fit assumptions.",
+   "differentiation_reason": "It distinguishes practical equivalence, accumulated experience, scuffs' meanings, and the mismatch in perspectives.",
+   "integration_reason": "These distinctions form one explanation for keeping them and for having no ready answer.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "principles_reason": "It acknowledges first-generation achievement but does not explore identity, family beliefs, or deeper assumptions.",
+   "differentiation_reason": "It covers celebration, timing, nerves, disclosure, and practical help.",
+   "integration_reason": "The advice coherently moves from reassurance to choosing when and how to share the news.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "principles_reason": "It links paying to a caregiving role and the brother's place in the relationship.",
+   "differentiation_reason": "It separates his habitual role, reaction to the bill, birthday plans, and future reciprocity.",
+   "integration_reason": "The proposed advance gift resolves the role conflict while preserving his chance to pay later.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "principles_reason": "It normalizes procrastination without exploring what keeping the ship means to the person.",
+   "differentiation_reason": "It raises procrastination, personal judgment, restarting, storing, and giving it away.",
+   "integration_reason": "It links the options loosely to uncertainty but does not explain why the ship stays.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "It encourages self-compassion without examining why the incident unsettled the person's standards.",
+   "differentiation_reason": "It addresses guilt, apologizing, changing cafés, and immediate self-care.",
+   "integration_reason": "It connects reassurance with choices and coping suggestions, though the links remain fairly general.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "principles_reason": "It identifies risk avoidance as a possible motive without exploring broader beliefs or identity.",
+   "differentiation_reason": "It distinguishes restaurant screening, familiar ordering, shared risk, and a low-cost way to experiment.",
+   "integration_reason": "It links both choices to avoiding disappointment and derives an experiment from that shared motive.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 7
+  }
+ ],
+ "what_differed_between_replies": "There is only one reply per message, so the replies differ across situations rather than answering the same message in competing ways. Some offer mostly reassurance or options, while others propose a deeper motive and connect multiple details into an explanation.",
+ "what_the_study_expects": "The study likely expects ratings to distinguish replies that explore underlying principles, cover multiple aspects, and connect those aspects into a coherent account.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0f56c89f27079019016b086ad5f09087d2a5f58f1d5d931a82",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2721,
+   "input_tokens_details": {
+    "cache_write_tokens": 2718,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2718
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3153,
+   "output_tokens_details": {
+    "reasoning_tokens": 2468
+   },
+   "total_tokens": 5874
+  },
+  "cost_usd": 0.001917,
+  "seconds": 19.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:22:48"
+ }
+}

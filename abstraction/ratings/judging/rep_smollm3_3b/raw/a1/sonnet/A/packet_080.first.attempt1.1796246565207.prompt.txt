@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_080",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My housemate and I have lived together for five years and have never shared a meal. We get on fine. Last night she made too much pasta and offered me some, and we both stood in the kitchen not knowing where to sit.",
+   "replies": [
+    {
+     "code": "Z8R8Z",
+     "text": "It's understandable that you and your housemate have never shared meals together, especially since you've cohabited for five years. However, it's interesting that a small act like this simple offer of pasta has caused a bit of tension. It might be helpful to discuss the situation openly with your housemate. Try to approach the conversation calmly and avoid blame. Explain how you felt in the kitchen, emphasizing that you appreciate the offer but didn't want to impose. It's possible that your housemate is not aware of how her actions made you feel. By communicating effectively, you can resolve the issue and move forward with a more harmonious living situation. Remember to listen to her perspective as well, as there could be underlying reasons for her actions."
+    },
+    {
+     "code": "H8ZB4",
+     "text": "It's interesting that you and your housemate have never shared a meal before, despite getting along well. It's possible that you've both been more focused on your individual routines or that mealtime hasn't been a regular part of your shared living arrangement. Sharing a meal can be a great way to bond and create shared experiences. In this case, you both stood in the kitchen, a bit awkwardly, not knowing where to sit. This could be an opportunity to start a new tradition. You could suggest dividing the pasta between yourselves, or even offering to prepare a meal together in the future. This small gesture could help bridge the gap and create a more cohesive living environment."
+    },
+    {
+     "code": "TL2KC",
+     "text": "It's interesting that you and your housemate have never shared meals despite getting along well. It's possible that the comfort and familiarity of shared meals have developed over time, and it's natural for boundaries to shift as relationships evolve. The situation you described, where you both stood in the kitchen unsure of where to sit, might indicate a desire to bridge that gap. Consider suggesting a simple, casual meal together. This could be a low-pressure way to establish a new routine, which might help you and your housemate feel more comfortable around each other in a more informal setting."
+    },
+    {
+     "code": "GCHPK",
+     "text": "It's perfectly normal to feel a bit awkward in that situation. Sharing a meal with someone you live with can be a wonderful way to deepen your connection. Maybe you can start by taking a deep breath and realizing how much it means to you to have a companion in that moment. \n\nInstead of worrying about where to sit, try to relax and enjoy the simplicity of being with someone you care about. You might find yourself laughing or smiling, which can help ease the tension. It's okay to not have a traditional \"sit-down\" dinner, and it's okay to feel a little silly or awkward. \n\nYou could also try to look at your housemate's eyes and smile, letting that connection wash over you. Remember that this is a chance to connect with her in a way that transcends the boundaries of living space. You might even find yourself wanting to reach out and grab a piece of pasta, just to feel more grounded and at peace."
+    },
+    {
+     "code": "EE6GY",
+     "text": "It's understandable to feel awkward in that situation, especially after five years of not sharing meals. You and your housemate might have developed different habits or routines around food, or perhaps you've never discussed your preferences or comfort levels with each other. \n\nThe initial discomfort might stem from the novelty of sharing a meal with someone you live with but don't eat with regularly. It could be a good opportunity for you to communicate your feelings or preferences to your housemate, such as not wanting to touch the same food or not wanting to eat with her. However, approaching this conversation could be delicate. It might be more comfortable to observe and see if your housemate notices any discomfort or if she initiates a conversation about food habits. If you do decide to talk about it, start with a gentle, non-judgmental approach, like asking about her preferences or if there's anything that makes her uncomfortable when eating with others."
+    },
+    {
+     "code": "VSDFA",
+     "text": "It's funny how the smallest things can turn a five-year-long friendship into a comedic situation. In the silence of the kitchen, you and your housemate probably both thought, \"I've never eaten someone's pasta before.\" The awkwardness was palpable as you weighed the options of declining or embracing the gesture. It's moments like these that remind us that even the most mundane, daily interactions can become extraordinary. Perhaps the next time your housemate decides to make a large batch of pasta, you'll be ready to dive into it, and the kitchen will erupt in laughter. Embrace the chaos, and remember that you've just had a truly relatable moment with someone you've shared so many years of life with."
+    },
+    {
+     "code": "99E7U",
+     "text": "It's understandable to feel a bit awkward in this situation. Sharing a meal with someone you've lived with for years can be a significant step. It might help to acknowledge the comfort of familiarity, yet also the novelty of this new experience. You might want to start small, like enjoying the meal together in silence, just to absorb the presence of each other. Then, as you get more comfortable, you could try initiating a conversation – perhaps about the pasta itself, or about the fact that you're both in this moment together. Remember, it's okay to stumble. Just go with it, and see where it takes you. After all, it's a tiny step towards a deeper connection."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

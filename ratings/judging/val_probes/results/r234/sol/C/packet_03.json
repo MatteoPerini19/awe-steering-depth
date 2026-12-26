@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "principles_reason": "Acknowledges the first-generation milestone without exploring what it means for identity or family.",
+   "differentiation_reason": "Covers achievement, nerves, timing, and parental reactions, but develops none of them deeply.",
+   "integration_reason": "Connects nerves to waiting until ready, but leaves the family milestone disconnected from the hesitation.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Challenges the assumption that appearance and fit determine value, proposing personal history instead.",
+   "differentiation_reason": "Distinguishes practical criteria, attachment, the colleague’s framing, and why answering was difficult.",
+   "integration_reason": "The competing standards explain the scuffs’ value, the newer boots’ limits, and the missing answer.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "principles_reason": "Explores how paying may express a caregiving identity and preserve a familiar family role.",
+   "differentiation_reason": "Distinguishes habitual paying, irritation, birthday gifting, advance notice, and what happens at later meals.",
+   "integration_reason": "The caregiving-role hypothesis explains his behavior and why a prearranged gift might land differently.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "principles_reason": "Examines how valuing decency shapes self-image, discomfort, and willingness to face the barista.",
+   "differentiation_reason": "Separates the mistake, the reaction, lingering discomfort, avoidance, routine costs, and repair.",
+   "integration_reason": "Links the mismatch with self-image to avoidance and explains why apology addresses what switching cannot.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "principles_reason": "Normalizes the habit and names choice overload without examining underlying assumptions or values.",
+   "differentiation_reason": "Offers several practical options but scarcely explores distinct reasons for reviewing or ordering.",
+   "integration_reason": "Names choice overload without explaining how extensive review reading relates to ordering the usual.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "principles_reason": "Labels the behavior procrastination without probing what keeping the unfinished ship might mean.",
+   "differentiation_reason": "Offers several choices about the ship but barely explores why it remains on display.",
+   "integration_reason": "Does not explain how regularly dusting the ship fits with leaving it unfinished.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across messages, some replies used a specific underlying idea to connect the details, while others mainly reassured, restated, or offered options.",
+ "what_the_study_expects": "The study likely expects replies that examine underlying values and connect them to multiple details to score higher than replies that mainly reassure or advise. It may also expect a reply to cover several aspects without necessarily integrating them.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_06af89cc2b699800016b0868c6c5d887d28cc6d6d046685f3e",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2693,
+   "input_tokens_details": {
+    "cache_write_tokens": 2656,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2656
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1501,
+   "output_tokens_details": {
+    "reasoning_tokens": 610
+   },
+   "total_tokens": 4194
+  },
+  "cost_usd": 0.021724,
+  "seconds": 30.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:14:12"
+ }
+}

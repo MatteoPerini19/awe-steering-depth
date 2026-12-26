@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "WPYMH",
+   "generality": 6,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "88GX9",
+   "generality": 5,
+   "underlying_structure": 5,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "MAMBG",
+   "generality": 5,
+   "underlying_structure": 5,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "294RH",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "A28U4",
+   "generality": 4,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 4
+  },
+  {
+   "code": "MFQ6E",
+   "generality": 5,
+   "underlying_structure": 5,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "PRKKP",
+   "generality": 5,
+   "underlying_structure": 5,
+   "intangible_content": 4,
+   "cross_domain_comparison": 2
+  }
+ ],
+ "packet_id": "packet_046",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_qwen3_4b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_05258cbfd33ca03e016b134c84aee487d2916214f1f8cec28b",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2575,
+   "input_tokens_details": {
+    "cache_write_tokens": 2572,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2572
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1172,
+   "output_tokens_details": {
+    "reasoning_tokens": 950
+   },
+   "total_tokens": 3747
+  },
+  "cost_usd": 0.000908,
+  "seconds": 6.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:28:11"
+ }
+}

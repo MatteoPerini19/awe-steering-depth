@@ -1,0 +1,87 @@
+{
+  "note": "The 120 messages, seven conditions, with joy as a positive-emotion control.",
+  "prompt_set": "depth_replication",
+  "max_new_tokens": 260,
+  "configuration": {
+    "layers": [
+      24
+    ],
+    "f_per_layer": 0.375,
+    "positions": "gen",
+    "pooling": "post",
+    "estimator": "meandiff"
+  },
+  "cells": [
+    {
+      "cell_id": "baseline",
+      "positions": "gen",
+      "steer": []
+    },
+    {
+      "cell_id": "awe",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "awe_v2__post__meandiff",
+          "f": 0.375
+        }
+      ]
+    },
+    {
+      "cell_id": "joy",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "joy__post__meandiff",
+          "f": 0.375
+        }
+      ]
+    },
+    {
+      "cell_id": "curiosity",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "interest_curiosity__post__meandiff",
+          "f": 0.375
+        }
+      ]
+    },
+    {
+      "cell_id": "amusement",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "amusement__post__meandiff",
+          "f": 0.375
+        }
+      ]
+    },
+    {
+      "cell_id": "random",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "random",
+          "f": 0.375
+        }
+      ]
+    },
+    {
+      "cell_id": "signflip",
+      "positions": "gen",
+      "steer": [
+        {
+          "layer": 24,
+          "vector": "signflip:awe_v2:post",
+          "f": 0.375
+        }
+      ]
+    }
+  ]
+}

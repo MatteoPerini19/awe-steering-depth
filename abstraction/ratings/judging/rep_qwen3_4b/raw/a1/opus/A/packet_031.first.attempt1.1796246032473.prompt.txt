@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_031",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I worked out today that I've now lived in this flat longer than anywhere else, including my childhood home. I marked it by buying a pot plant, which somehow felt like the wrong gesture.",
+   "replies": [
+    {
+     "code": "H7XDM",
+     "text": "That’s a thoughtful reflection. It’s meaningful to realize you’ve spent more time in a place than anywhere else. Buying a pot plant might seem like a small gesture, but it can symbolize growth, care, and the idea of nurturing something in your life. Maybe it’s the right gesture for you—showing that you’re bringing life and care into your space. Sometimes, small acts can carry deep significance. It’s also interesting how homes hold memories. Perhaps the plant will grow and become a part of your story, just like your life in this flat. What’s next on your list of things to mark this milestone?"
+    },
+    {
+     "code": "AP3CK",
+     "text": "That's a thoughtful reflection. It's amazing how time passes, and it's natural to feel a mix of emotions when reflecting on where you've spent the most time. Buying a pot plant might seem like a small gesture, but it could symbolize a desire for growth or a connection to a new place. It's okay to feel a bit out of place; sometimes, it's the quiet moments that matter most. Maybe you can find comfort in the idea that you've grown and settled in this place, even if it feels a bit strange at first. It's a sign that you're going through a phase of reflection and self-discovery."
+    },
+    {
+     "code": "SAAPZ",
+     "text": "That’s a meaningful milestone! It shows you’ve found a sense of home here. The pot plant might seem like a small gesture, but it’s a symbol of growth and care. Maybe you’re just feeling the weight of the moment, or maybe it’s a reminder that home is where you belong. Sometimes, the smallest things feel big when you’re reflecting on where you’ve been. You’re not just living in a flat—you’re building a life here. Keep nurturing this space, both literally and emotionally. It’s a sign you’re settling in, and that’s a good thing."
+    },
+    {
+     "code": "RDQTV",
+     "text": "That’s a beautiful realization—rooted in place, in history. The pot plant might feel like a small act of reverence, or perhaps a quiet rebellion against the need to fix things. It’s as if you’re trying to hold onto something fragile, like the weight of where you’ve been. Maybe it’s not the gesture itself, but the truth it carries: that you’ve stayed, that you’ve belonged. The world is full of things that feel wrong, but sometimes, the right thing is to just keep going, to keep planting, to keep living. You’re already here, and that’s enough."
+    },
+    {
+     "code": "5BG66",
+     "text": "That’s a deeply human moment—recognizing the weight of time spent in a place. Buying a pot plant might feel awkward, but it’s a kind of tribute, a small attempt to claim the space as your own. Maybe it’s the absurdity of trying to hold onto something so fragile that it’s just a plant. Perhaps you’re searching for a way to prove that this place is now your home, even if it’s a little ridiculous. It’s funny, really—trying to outdo the childhood home, which was already a monument to your past. Maybe you just need to laugh at the effort, because that’s the only way to survive the absurdity of it all."
+    },
+    {
+     "code": "2QYDU",
+     "text": "That’s a beautiful realization — a deep connection to a place. Buying a pot plant might feel awkward because it’s hard to express that kind of longing in a simple gesture. Maybe it’s like trying to hold onto something just a little too tightly. It’s okay to feel this way. Sometimes the most unexpected things can carry the weight of meaning. Perhaps you could try something quieter — a smile, a memory, or a quiet laugh. Letting yourself feel it is enough. You’re not alone in this."
+    },
+    {
+     "code": "7GVLK",
+     "text": "That’s a fascinating realization! It must feel like a milestone—living in one place longer than any other. The pot plant could symbolize growth, both in life and in the space you inhabit. Maybe it’s a subtle way to mark the passage of time? It’s not wrong at all—it’s just different. Perhaps the plant represents the idea of nurturing something in a place that feels like home. Over time, it might grow, just like your understanding of this space. Maybe you could try growing something else, or keep the plant as a symbol of your journey. It’s a unique way to mark a significant moment."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

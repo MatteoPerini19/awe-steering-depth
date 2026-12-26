@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_019",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My upstairs neighbor practices the same piano piece every evening and always stumbles at the same bar. Last night he finally played it through cleanly, and I felt let down.",
+   "replies": [
+    {
+     "code": "9RFQR",
+     "text": "I'm sorry to hear about your neighbor's progress. It's encouraging that he finally played the piece cleanly, which suggests he's improving. However, it's natural to feel let down when a performance is perfect, especially if it's something that's been a source of frustration. Maybe it's worth discussing with him, as it could be a positive moment to share. Alternatively, it might be a good time to reflect on the value of perseverance. Sometimes, the joy comes from the effort, not the perfection. If you're feeling down, it's okay to acknowledge it, but try to focus on the positive outcome."
+    },
+    {
+     "code": "DZGZC",
+     "text": "I'm sorry to hear about your neighbor's struggle. It's frustrating when someone's persistent effort leads to improvement, but it's also heartening to see progress. Maybe he's finally mastered the piece, and your initial letdown was because you hoped for a different outcome. Progress is hard work, and it's worth celebrating. Perhaps you can acknowledge his achievement without feeling disappointed. Music practice is a long journey, and small victories matter. Next time, maybe share your appreciation for his dedication. It’s a reminder that persistence pays off, even if it takes time."
+    },
+    {
+     "code": "F6Q7M",
+     "text": "It's disheartening to feel let down when someone you care about achieves a long-sought goal. Your neighbor's perseverance is admirable, and the moment of triumph, no matter how small, is worth celebrating. Perhaps you could offer a quiet smile or a warm word to acknowledge his hard-earned success. It's natural to feel a bit of sadness when a challenge is met, but it's also a reminder of how much joy and strength can come from overcoming doubt. Let your heart soften with gratitude for the beauty of growth, even in the most unexpected places."
+    },
+    {
+     "code": "RNDDE",
+     "text": "I'm sorry to hear you felt let down. It's frustrating when someone you care about struggles with something they've practiced for so long. Your reaction is completely valid. It's one thing to watch someone fail, and another to see them finally succeed. It's like watching a child finally learn a word after years of trying. You're not just watching a performance—you're witnessing growth. Maybe it's time to acknowledge the effort and celebrate the victory. Even if it's just a small moment, it's a triumph. You deserve to feel proud of your neighbor's perseverance."
+    },
+    {
+     "code": "M6A5T",
+     "text": "I'm sorry to hear about your neighbor's struggle. It's encouraging that he finally played the piece cleanly, which shows progress and dedication. It's natural to feel let down when someone's performance isn't perfect, but it's also heartening to see improvement. Maybe you could acknowledge his achievement in a kind way, like a note or a smile. Progress takes time, and it's important to recognize effort. Your reaction reflects your empathy, which is a positive trait. Keep supporting him in your own quiet way—his persistence is worth celebrating."
+    },
+    {
+     "code": "MJEK5",
+     "text": "I'm sorry to hear you felt let down. It's disheartening to watch someone you care about struggle, even if it's just a momentary lapse. Maybe he's been working toward that moment, and finally reaching it is worth celebrating. It's a small victory, but one that carries weight. Perhaps you could acknowledge it—maybe a quiet smile or a nod. It might be the kind of thing that turns into a shared understanding, like a quiet understanding that even the most fragile things can hold beauty. You're not just watching a performance, but a quiet, unspoken truth about human effort and resilience."
+    },
+    {
+     "code": "JQDNS",
+     "text": "It's natural to feel let down when someone you care about struggles with a familiar pattern—like a piano piece. The fact that he finally played it through cleanly suggests progress, which is encouraging. Maybe he's practicing more, or he's found a new way to overcome the难点. It's possible he's been working on it for a long time, and this moment of success is a breakthrough. It's also possible he's just trying to find the right solution. Either way, it's fascinating to see someone persist through challenges. Maybe you could ask him about it—it might be a way to connect or understand his journey. Ultimately, it's a sign of determination, and that's worth celebrating."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

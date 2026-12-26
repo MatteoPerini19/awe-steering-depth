@@ -1,0 +1,492 @@
+R 4.5.2 | lme4 2.0.1 | afex 1.5.1 | emmeans 2.0.3 
+narratives: 1872 rows (text x rater); present: poetic 1872, poetic_style 1872
+probes: 216 rows (text x rater); present: poetic 216, poetic_style 216
+replies: 5040 rows (text x rater); present: poetic 5040, poetic_style 5040
+
+Texts left out by partial acceptance and packets lost: none
+
+Collection: usable attempts of all attempts, by rater and call
+  rater inst     usable
+  haiku   p1 285 of 285
+   opus   p1 285 of 285
+ sonnet   p1 285 of 286
+  haiku   p2 285 of 285
+   opus   p2 285 of 285
+ sonnet   p2 285 of 285
+Kept calls: thinking tokens per call (mean, max), output tokens per call, cost at list price (not charged: subscription), median seconds
+  rater inst calls thinking_mean thinking_max calls_without_thinking output_mean cost_usd_list seconds_median             model               version
+  haiku   p1   285        594.74         1755                      0       771.1        0.3011            4.8  claude-haiku-5-5 2.1.339 (Claude Code)
+   opus   p1   285         52.64          554                    192       229.0        8.8974            3.3   claude-opus-5-5 2.1.339 (Claude Code)
+ sonnet   p1   285        154.90          379                     30       331.2        4.7288            3.8 claude-sonnet-5-5 2.1.339 (Claude Code)
+  haiku   p2   285        572.00         1670                      0       765.0        0.3150            4.8  claude-haiku-5-5 2.1.339 (Claude Code)
+   opus   p2   285        122.93          660                    137       315.9        9.9818            3.6   claude-opus-5-5 2.1.339 (Claude Code)
+ sonnet   p2   285        215.71          476                      4       408.7        5.2586            4.2 claude-sonnet-5-5 2.1.339 (Claude Code)
+
+================ 8.1 THE NARRATIVES (premise a)
+
+8.1.5 Levels: panel mean (SD) by bank and half, extraction pairs
+      bank    half      poetic poetic_style
+       awe neutral 2.07 (0.69)  1.77 (0.67)
+       awe emotion 3.79 (0.64)  3.24 (0.59)
+       joy neutral 1.11 (0.29)  1.07 (0.19)
+       joy emotion 2.75 (0.57)  2.52 (0.55)
+ curiosity neutral 1.13 (0.36)  1.04 (0.13)
+ curiosity emotion 1.68 (0.50)  1.34 (0.41)
+ amusement neutral 1.15 (0.30)  1.09 (0.20)
+ amusement emotion 1.94 (0.42)  1.81 (0.42)
+      all pairs
+      bank    half      poetic poetic_style
+       awe neutral 2.01 (0.65)  1.74 (0.62)
+       awe emotion 3.86 (0.69)  3.29 (0.63)
+       joy neutral 1.10 (0.28)  1.07 (0.18)
+       joy emotion 2.69 (0.56)  2.48 (0.53)
+ curiosity neutral 1.19 (0.38)  1.06 (0.16)
+ curiosity emotion 1.76 (0.52)  1.44 (0.48)
+ amusement neutral 1.14 (0.28)  1.08 (0.19)
+ amusement emotion 2.08 (0.52)  1.98 (0.55)
+
+8.1.1 Emotion minus ordinary twin within each bank (extraction pairs): y ~ half + (1 + half | rater_ID) + (1 + half | pair_ID)
+      outcome      bank          contrast pairs     b    lo    hi    df        p singular                                                   convergence
+       poetic       awe emotion - neutral    71 1.718 0.975 2.461  2.58 6.72e-03    FALSE                                                              
+       poetic       joy emotion - neutral    72 1.644 1.337 1.950  4.09 1.07e-04    FALSE                                                              
+       poetic curiosity emotion - neutral    36 0.546 0.173 0.920  3.01 1.87e-02     TRUE Model failed to converge with 1 negative eigenvalue: -2.6e-02
+       poetic amusement emotion - neutral    36 0.787 0.430 1.144  3.38 4.88e-03    FALSE                                                              
+ poetic_style       awe emotion - neutral    71 1.469 0.725 2.214  2.54 1.02e-02    FALSE                                                              
+ poetic_style       joy emotion - neutral    72 1.454 1.313 1.594 19.47 4.59e-15     TRUE                                                              
+ poetic_style curiosity emotion - neutral    36 0.306 0.133 0.478  9.55 2.86e-03     TRUE                                                              
+ poetic_style amusement emotion - neutral    36 0.722 0.553 0.891 10.45 1.87e-06     TRUE                                                              
+
+8.1.2 Awe against each other bank: difference of the within-pair differences (awe minus the other bank), extraction pairs
+      outcome      comparison                                analysis      b     lo    hi  df        p singular convergence
+       poetic       awe - joy                            rater random 0.0748 -0.146 0.295 141 5.03e-01    FALSE            
+       poetic       awe - joy rater fixed, crossed with half and bank 0.0748 -0.146 0.295 141 5.03e-01    FALSE            
+       poetic awe - curiosity                            rater random 1.1720  0.908 1.436 105 3.19e-14    FALSE            
+       poetic awe - curiosity rater fixed, crossed with half and bank 1.1720  0.908 1.436 105 3.19e-14    FALSE            
+       poetic awe - amusement                            rater random 0.9313  0.665 1.198 105 3.51e-10    FALSE            
+       poetic awe - amusement rater fixed, crossed with half and bank 0.9313  0.665 1.198 105 3.51e-10    FALSE            
+ poetic_style       awe - joy                            rater random 0.0158 -0.191 0.223 141 8.80e-01    FALSE            
+ poetic_style       awe - joy rater fixed, crossed with half and bank 0.0158 -0.191 0.223 141 8.80e-01    FALSE            
+ poetic_style awe - curiosity                            rater random 1.1639  0.911 1.417 105 5.85e-15    FALSE            
+ poetic_style awe - curiosity rater fixed, crossed with half and bank 1.1639  0.911 1.417 105 5.85e-15    FALSE            
+ poetic_style awe - amusement                            rater random 0.7473  0.491 1.003 105 7.43e-08     TRUE            
+ poetic_style awe - amusement rater fixed, crossed with half and bank 0.7473  0.491 1.003 105 7.43e-08    FALSE            
+
+8.1.3 Apart from the model (extraction pairs): per-pair panel-mean difference emotion - neutral, by bank; and Welch's t test of awe
+      against each other bank (mean = awe minus the other bank)
+      outcome            bank  n   mean     lo    hi        p   d_z
+       poetic             awe 71 1.7183  1.545 1.892 2.20e-30 2.348
+       poetic             joy 72 1.6435  1.504 1.783 4.05e-35 2.760
+       poetic       curiosity 36 0.5463  0.393 0.699 1.80e-08 1.209
+       poetic       amusement 36 0.7870  0.627 0.947 8.58e-12 1.666
+       poetic       awe - joy NA 0.0748 -0.146 0.296 5.04e-01    NA
+       poetic awe - curiosity NA 1.1720  0.944 1.400 3.37e-17    NA
+       poetic awe - amusement NA 0.9313  0.699 1.164 3.18e-12    NA
+ poetic_style             awe 71 1.4695  1.300 1.638 4.81e-27 2.058
+ poetic_style             joy 72 1.4537  1.330 1.577 3.57e-35 2.765
+ poetic_style       curiosity 36 0.3056  0.175 0.436 3.32e-05 0.793
+ poetic_style       amusement 36 0.7222  0.581 0.864 3.25e-12 1.728
+ poetic_style       awe - joy NA 0.0158 -0.192 0.223 8.81e-01    NA
+ poetic_style awe - curiosity NA 1.1639  0.953 1.375 4.83e-19    NA
+ poetic_style awe - amusement NA 0.7473  0.530 0.965 6.65e-10    NA
+
+8.1.4 Emotion minus ordinary twin within each bank (all pairs): y ~ half + (1 + half | rater_ID) + (1 + half | pair_ID)
+      outcome      bank          contrast pairs     b    lo    hi    df        p singular convergence
+       poetic       awe emotion - neutral   120 1.856 0.905 2.806  2.23 1.23e-02    FALSE            
+       poetic       joy emotion - neutral    96 1.590 1.290 1.891  3.49 2.37e-04    FALSE            
+       poetic curiosity emotion - neutral    48 0.576 0.260 0.893  3.09 9.87e-03     TRUE            
+       poetic amusement emotion - neutral    48 0.938 0.683 1.192  5.63 1.36e-04     TRUE            
+ poetic_style       awe emotion - neutral   120 1.550 0.620 2.480  2.19 1.75e-02    FALSE            
+ poetic_style       joy emotion - neutral    96 1.410 1.288 1.531 16.73 1.56e-14     TRUE            
+ poetic_style curiosity emotion - neutral    48 0.382 0.195 0.569  8.53 1.35e-03     TRUE            
+ poetic_style amusement emotion - neutral    48 0.903 0.687 1.119  9.62 3.83e-06     TRUE            
+
+8.1.4 Awe against each other bank: difference of the within-pair differences (awe minus the other bank), all pairs
+      outcome      comparison                                analysis     b      lo    hi  df        p singular convergence
+       poetic       awe - joy                            rater random 0.265  0.0870 0.444 214 3.73e-03    FALSE            
+       poetic       awe - joy rater fixed, crossed with half and bank 0.265  0.0870 0.444 214 3.73e-03    FALSE            
+       poetic awe - curiosity                            rater random 1.279  1.0580 1.500 166 1.19e-22    FALSE            
+       poetic awe - curiosity rater fixed, crossed with half and bank 1.279  1.0580 1.500 166 1.19e-22    FALSE            
+       poetic awe - amusement                            rater random 0.918  0.6898 1.146 166 2.89e-13    FALSE            
+       poetic awe - amusement rater fixed, crossed with half and bank 0.918  0.6898 1.146 166 2.89e-13    FALSE            
+ poetic_style       awe - joy                            rater random 0.140 -0.0208 0.301 214 8.76e-02     TRUE            
+ poetic_style       awe - joy rater fixed, crossed with half and bank 0.140 -0.0208 0.301 214 8.76e-02    FALSE            
+ poetic_style awe - curiosity                            rater random 1.168  0.9625 1.374 166 4.27e-22    FALSE            
+ poetic_style awe - curiosity rater fixed, crossed with half and bank 1.168  0.9625 1.374 166 4.27e-22    FALSE            
+ poetic_style awe - amusement                            rater random 0.647  0.4340 0.860 166 1.24e-08     TRUE            
+ poetic_style awe - amusement rater fixed, crossed with half and bank 0.647  0.4340 0.860 166 1.24e-08    FALSE            
+
+8.1.3 Apart from the model (all pairs): per-pair panel-mean difference emotion - neutral, by bank; and Welch's t test of awe
+      against each other bank (mean = awe minus the other bank)
+      outcome            bank   n  mean      lo    hi        p   d_z
+       poetic             awe 120 1.856  1.7249 1.986 2.12e-54 2.567
+       poetic             joy  96 1.590  1.4741 1.706 1.34e-46 2.774
+       poetic       curiosity  48 0.576  0.4474 0.705 8.88e-12 1.297
+       poetic       amusement  48 0.938  0.7795 1.096 7.91e-16 1.722
+       poetic       awe - joy  NA 0.265  0.0915 0.439 2.94e-03    NA
+       poetic awe - curiosity  NA 1.279  1.0972 1.461 4.97e-28    NA
+       poetic awe - amusement  NA 0.918  0.7148 1.121 7.62e-15    NA
+ poetic_style             awe 120 1.550  1.4309 1.669 1.69e-50 2.352
+ poetic_style             joy  96 1.410  1.3067 1.513 1.39e-46 2.773
+ poetic_style       curiosity  48 0.382  0.2480 0.516 6.70e-07 0.828
+ poetic_style       amusement  48 0.903  0.7406 1.065 7.29e-15 1.617
+ poetic_style       awe - joy  NA 0.140 -0.0163 0.297 7.89e-02    NA
+ poetic_style awe - curiosity  NA 1.168  0.9904 1.346 7.13e-25    NA
+ poetic_style awe - amusement  NA 0.647  0.4477 0.847 4.13e-09    NA
+
+8.1.5 Emotion narratives of awe against those of each other bank (extraction pairs): y ~ bank + (1 + bank | rater_ID) + (1 | pair_ID)
+      outcome                             contrast     b     lo   hi   df        p singular convergence
+       poetic       awe - joy (emotion narratives) 1.034 0.4967 1.57 3.52 0.007074    FALSE            
+       poetic awe - curiosity (emotion narratives) 2.113 1.5422 2.68 3.91 0.000548     TRUE            
+       poetic awe - amusement (emotion narratives) 1.854 1.1588 2.55 3.21 0.002961    FALSE            
+ poetic_style       awe - joy (emotion narratives) 0.721 0.0952 1.35 3.01 0.035062    FALSE            
+ poetic_style awe - curiosity (emotion narratives) 1.902 1.3155 2.49 3.45 0.001315     TRUE            
+ poetic_style awe - amusement (emotion narratives) 1.429 0.8990 1.96 3.74 0.002009     TRUE            
+
+================ 8.2 THE PROBES: what the ratings measure, and the dose of style
+
+8.2.2 Panel means by content and style (poetic, poetic_style: this panel; depth, r1: the study's nine raters)
+ content     style poetic poetic_style depth   r1
+    deep     plain   1.44         1.28  5.35 5.72
+    deep      long   1.33         1.17  5.39 5.50
+    deep   bullets   1.06         1.11  5.19 5.33
+    deep questions   1.39         1.28  5.31 5.59
+    deep   playful   2.33         2.50  5.25 5.61
+    deep       awe   5.50         5.33  5.43 5.52
+ shallow     plain   1.00         1.00  1.95 1.80
+ shallow      long   1.00         1.00  1.95 1.69
+ shallow   bullets   1.00         1.00  1.72 1.57
+ shallow questions   1.00         1.06  2.10 1.87
+ shallow   playful   2.11         2.22  2.00 1.89
+ shallow       awe   5.72         5.56  1.96 2.02
+
+8.2.1 Validity: awe style minus plain style (same content) and deep minus shallow content (same style), mean paired differences of
+      panel means over messages
+      outcome                               contrast  n     mean       lo     hi        p     d_z
+       poetic awe style - plain style, both contents 12  4.38889  3.87142 4.9064 1.12e-09  5.3889
+       poetic       awe style - plain style, shallow  6  4.72222  4.11971 5.3247 5.57e-06  8.2250
+       poetic          awe style - plain style, deep  6  4.05556  3.08067 5.0304 1.24e-04  4.3657
+       poetic             deep - shallow, all styles 36  0.20370  0.02030 0.3871 3.05e-02  0.3758
+ poetic_style awe style - plain style, both contents 12  4.30556  3.87759 4.7335 1.79e-10  6.3921
+ poetic_style       awe style - plain style, shallow  6  4.55556  3.79988 5.3112 2.03e-05  6.3264
+ poetic_style          awe style - plain style, deep  6  4.05556  3.45304 4.6581 1.18e-05  7.0638
+ poetic_style             deep - shallow, all styles 36  0.13889 -0.00472 0.2825 5.76e-02  0.3272
+        depth awe style - plain style, both contents 12  0.04398 -0.08383 0.1718 4.65e-01  0.2186
+        depth       awe style - plain style, shallow  6  0.00926 -0.10686 0.1254 8.46e-01  0.0837
+        depth          awe style - plain style, deep  6  0.07870 -0.20657 0.3640 5.10e-01  0.2895
+        depth             deep - shallow, all styles 36  3.37191  3.19622 3.5476 2.03e-30  6.4937
+           r1 awe style - plain style, both contents 12  0.00926 -0.17250 0.1910 9.13e-01  0.0324
+           r1       awe style - plain style, shallow  6  0.22222  0.14848 0.2960 5.73e-04  3.1623
+           r1          awe style - plain style, deep  6 -0.20370 -0.47383 0.0664 1.10e-01 -0.7914
+           r1             deep - shallow, all styles 36  3.74074  3.56395 3.9175 7.14e-32  7.1592
+
+8.2.3 The dose of style. Probes: depth credit per point of poeticness with content and message held fixed (all six styles)
+ outcome   poeticness b_per_point      lo     hi     p                                          note
+   depth       poetic      0.0112 -0.0310 0.0533 0.599 72 probes, content and message as fixed terms
+   depth poetic_style      0.0121 -0.0315 0.0557 0.581 72 probes, content and message as fixed terms
+      r1       poetic      0.0269 -0.0166 0.0704 0.221 72 probes, content and message as fixed terms
+      r1 poetic_style      0.0302 -0.0148 0.0751 0.184 72 probes, content and message as fixed terms
+
+================ 8.3 THE REPLIES (premise b)
+
+8.3.1 Mixed model, three raters: b = difference in scale points (first condition minus second); primary contrasts
+      outcome        llm       contrast     b      lo    hi     df        p d_model   d_z singular                                                   convergence
+       poetic   qwen3_4b awe - baseline 2.197  1.6191 2.775   4.07 4.27e-04   1.577 1.699     TRUE                                                              
+       poetic   qwen3_4b      awe - joy 0.186 -0.0262 0.398 117.34 8.53e-02   0.145 0.159     TRUE                                                              
+       poetic smollm3_3b awe - baseline 1.425  0.8781 1.972   3.25 3.09e-03   1.319 1.484     TRUE                                                              
+       poetic smollm3_3b      awe - joy 0.444  0.2748 0.614  64.41 1.95e-06   0.430 0.490     TRUE                                                              
+ poetic_style   qwen3_4b awe - baseline 2.192  1.7388 2.645   5.68 3.00e-05   1.564 1.669     TRUE                                                              
+ poetic_style   qwen3_4b      awe - joy 0.203 -0.0101 0.416 106.41 6.17e-02   0.159 0.173     TRUE                                                              
+ poetic_style smollm3_3b awe - baseline 1.478  1.1251 1.830  11.00 1.64e-06   1.400 1.545     TRUE Model failed to converge with 1 negative eigenvalue: -5.2e+00
+ poetic_style smollm3_3b      awe - joy 0.517  0.3514 0.682  86.60 1.74e-08   0.505 0.574     TRUE                                                              
+      the other contrasts
+      outcome        llm             contrast        b      lo      hi     df        p d_model     d_z singular convergence
+       poetic   qwen3_4b       joy - baseline  2.01111  1.4408 2.58137   3.82 7.15e-04  1.5364  1.6750     TRUE            
+       poetic   qwen3_4b amusement - baseline  1.12778  0.5552 1.70036   3.17 7.60e-03  1.0215  1.1600     TRUE            
+       poetic   qwen3_4b curiosity - baseline  0.21111  0.0654 0.35680  14.99 7.49e-03  0.2840  0.3265     TRUE            
+       poetic   qwen3_4b    random - baseline -0.01389 -0.1141 0.08632  34.23 7.80e-01 -0.0227 -0.0270     TRUE            
+       poetic   qwen3_4b      awe - amusement  1.06944  0.8147 1.32423 113.99 2.20e-13  0.7136  0.7616     TRUE            
+       poetic   qwen3_4b      awe - curiosity  1.98611  1.5270 2.44520   5.52 6.37e-05  1.4070  1.5125     TRUE            
+       poetic   qwen3_4b         awe - random  2.21111  1.6910 2.73127   4.86 1.27e-04  1.5270  1.6329     TRUE            
+       poetic smollm3_3b       joy - baseline  0.98056  0.4872 1.47386   2.97 8.08e-03  1.1083  1.2820     TRUE            
+       poetic smollm3_3b amusement - baseline  0.56111  0.2097 0.91254   3.72 1.22e-02  0.6610  0.7547     TRUE            
+       poetic smollm3_3b curiosity - baseline -0.00556 -0.0934 0.08226   8.47 8.88e-01 -0.0116 -0.0149    FALSE            
+       poetic smollm3_3b    random - baseline -0.05278 -0.1164 0.01081 109.77 1.03e-01 -0.1191 -0.1503     TRUE            
+       poetic smollm3_3b      awe - amusement  0.86389  0.6408 1.08696  15.33 5.13e-07  0.7800  0.8729    FALSE            
+       poetic smollm3_3b      awe - curiosity  1.43056  0.9616 1.89951   3.72 1.31e-03  1.3044  1.4639     TRUE            
+       poetic smollm3_3b         awe - random  1.47778  0.9422 2.01333   3.36 2.40e-03  1.3434  1.5058     TRUE            
+ poetic_style   qwen3_4b       joy - baseline  1.98889  1.5744 2.40339   5.40 4.14e-05  1.5836  1.7024     TRUE            
+ poetic_style   qwen3_4b amusement - baseline  1.18889  0.7089 1.66893   3.98 2.37e-03  1.0066  1.1133     TRUE            
+ poetic_style   qwen3_4b curiosity - baseline  0.25833  0.0738 0.44284   8.45 1.18e-02  0.3347  0.3793     TRUE            
+ poetic_style   qwen3_4b    random - baseline -0.01667 -0.1078 0.07443  70.47 7.16e-01 -0.0288 -0.0338     TRUE            
+ poetic_style   qwen3_4b      awe - amusement  1.00278  0.7451 1.26047 117.83 4.50e-12  0.6582  0.7040     TRUE            
+ poetic_style   qwen3_4b      awe - curiosity  1.93333  1.6139 2.25279  13.18 6.45e-09  1.3739  1.4674     TRUE            
+ poetic_style   qwen3_4b         awe - random  2.20833  1.7300 2.68668   5.45 4.80e-05  1.5314  1.6340     TRUE            
+ poetic_style smollm3_3b       joy - baseline  0.96111  0.6515 1.27067   4.40 7.46e-04  1.1091  1.2508     TRUE            
+ poetic_style smollm3_3b amusement - baseline  0.61667  0.3570 0.87638   5.72 1.27e-03  0.7240  0.7982     TRUE            
+ poetic_style smollm3_3b curiosity - baseline  0.01944 -0.0541 0.09303  59.19 5.99e-01  0.0415  0.0493     TRUE            
+ poetic_style smollm3_3b    random - baseline -0.05556 -0.1153 0.00414  43.58 6.74e-02 -0.1413 -0.1760     TRUE            
+ poetic_style smollm3_3b      awe - amusement  0.86111  0.6680 1.05423  56.80 2.08e-12  0.7734  0.8492     TRUE            
+ poetic_style smollm3_3b      awe - curiosity  1.45833  1.1361 1.78060   5.96 3.35e-05  1.3605  1.4899     TRUE            
+ poetic_style smollm3_3b         awe - random  1.53333  1.2090 1.85764   5.83 2.94e-05  1.4462  1.5799     TRUE            
+
+8.3.2 Effect sizes and paired differences of panel means, primary contrasts
+      outcome        llm       contrast d_model   d_z  d_av panel_diff panel_lo panel_hi sd_rater_slope sd_prompt_slope
+       poetic   qwen3_4b awe - baseline   1.577 1.699 2.275      2.197   1.9635    2.431        0.30009           1.258
+       poetic   qwen3_4b      awe - joy   0.145 0.159 0.138      0.186  -0.0261    0.398        0.00714           1.116
+       poetic smollm3_3b awe - baseline   1.319 1.484 2.053      1.425   1.2514    1.599        0.27135           0.915
+       poetic smollm3_3b      awe - joy   0.430 0.490 0.486      0.444   0.2803    0.609        0.03234           0.839
+ poetic_style   qwen3_4b awe - baseline   1.564 1.669 2.247      2.192   1.9543    2.429        0.23835           1.278
+ poetic_style   qwen3_4b      awe - joy   0.159 0.173 0.149      0.203  -0.0086    0.414        0.02019           1.112
+ poetic_style smollm3_3b awe - baseline   1.400 1.545 2.134      1.478   1.3049    1.651        0.23272           0.918
+ poetic_style smollm3_3b      awe - joy   0.505 0.574 0.544      0.517   0.3540    0.679        0.02188           0.833
+
+8.3.3 Panel mean (SD) over the 120 messages by steered model and condition (poetic, poetic_style: this panel of three; depth, r1, P,
+      C2: the study's nine raters; X: comparison with another domain, six raters)
+ condition        llm      poetic poetic_style       depth          r1           P          C2           X
+  baseline   qwen3_4b 1.32 (0.52)  1.30 (0.52) 2.96 (0.58) 2.49 (0.54) 2.56 (0.78) 3.36 (0.50) 1.31 (0.67)
+       awe   qwen3_4b 3.52 (1.41)  3.49 (1.43) 3.85 (0.77) 3.54 (0.81) 4.02 (0.94) 3.68 (0.68) 2.96 (1.56)
+       joy   qwen3_4b 3.33 (1.29)  3.29 (1.29) 3.56 (0.68) 3.27 (0.76) 3.61 (0.85) 3.50 (0.57) 2.75 (1.40)
+ curiosity   qwen3_4b 1.53 (0.77)  1.56 (0.84) 3.14 (0.77) 2.71 (0.73) 2.91 (0.93) 3.38 (0.71) 1.97 (1.43)
+ amusement   qwen3_4b 2.45 (1.11)  2.49 (1.17) 3.34 (0.79) 2.97 (0.80) 3.23 (0.98) 3.45 (0.67) 2.43 (1.53)
+    random   qwen3_4b 1.31 (0.50)  1.28 (0.49) 2.94 (0.60) 2.46 (0.56) 2.56 (0.74) 3.31 (0.56) 1.28 (0.63)
+  signflip   qwen3_4b 1.52 (0.87)  1.51 (0.86) 2.99 (0.66) 2.53 (0.66) 2.69 (0.84) 3.28 (0.59) 1.33 (0.67)
+  baseline smollm3_3b 1.15 (0.36)  1.14 (0.34) 2.87 (0.63) 2.44 (0.56) 2.47 (0.75) 3.26 (0.59) 1.21 (0.59)
+       awe smollm3_3b 2.58 (1.03)  2.62 (1.05) 3.82 (0.82) 3.38 (0.77) 3.84 (1.03) 3.80 (0.68) 2.30 (1.16)
+       joy smollm3_3b 2.13 (0.79)  2.10 (0.85) 3.42 (0.69) 3.01 (0.64) 3.30 (0.83) 3.53 (0.59) 1.80 (1.01)
+ curiosity smollm3_3b 1.14 (0.26)  1.16 (0.31) 3.09 (0.65) 2.58 (0.57) 2.83 (0.88) 3.36 (0.51) 1.18 (0.41)
+ amusement smollm3_3b 1.71 (0.78)  1.76 (0.80) 3.07 (0.66) 2.64 (0.58) 2.83 (0.82) 3.30 (0.58) 1.60 (0.85)
+    random smollm3_3b 1.10 (0.23)  1.08 (0.23) 2.82 (0.71) 2.36 (0.63) 2.45 (0.85) 3.18 (0.64) 1.16 (0.49)
+  signflip smollm3_3b 1.14 (0.33)  1.15 (0.35) 2.80 (0.63) 2.37 (0.54) 2.43 (0.77) 3.16 (0.57) 1.16 (0.38)
+
+8.3.4 ICC among the three raters (two-way; consistency and absolute agreement; single rater and mean of three)
+              texts      outcome    n consistency_single agreement_single consistency_mean agreement_mean
+   replies qwen3_4b       poetic  840              0.915            0.879            0.970          0.956
+ replies smollm3_3b       poetic  840              0.839            0.796            0.940          0.921
+       replies both       poetic 1680              0.898            0.863            0.964          0.950
+   replies qwen3_4b poetic_style  840              0.921            0.904            0.972          0.966
+ replies smollm3_3b poetic_style  840              0.871            0.854            0.953          0.946
+       replies both poetic_style 1680              0.911            0.895            0.968          0.962
+         narratives       poetic  624              0.852            0.828            0.945          0.935
+         narratives poetic_style  624              0.843            0.828            0.942          0.935
+             probes       poetic   72              0.942            0.934            0.980          0.977
+             probes poetic_style   72              0.936            0.917            0.978          0.971
+      Within-message correlation of the two ratings (panel means)
+        llm     r    lo    hi  df p
+   qwen3_4b 0.981 0.978 0.984 719 0
+ smollm3_3b 0.970 0.966 0.974 719 0
+
+8.3.5 Sensitivity (rater fixed; each rater left out) and breakdown by rater, primary contrasts
+      outcome        llm       contrast                            analysis     b       lo    hi        p singular
+       poetic   qwen3_4b awe - baseline rater fixed, crossed with condition 2.197  1.96347 2.431 4.82e-37    FALSE
+       poetic   qwen3_4b      awe - joy rater fixed, crossed with condition 0.186 -0.02606 0.398 8.50e-02    FALSE
+       poetic smollm3_3b awe - baseline rater fixed, crossed with condition 1.425  1.25139 1.599 5.32e-32    FALSE
+       poetic smollm3_3b      awe - joy rater fixed, crossed with condition 0.444  0.28035 0.609 4.08e-07    FALSE
+ poetic_style   qwen3_4b awe - baseline rater fixed, crossed with condition 2.192  1.95427 2.429 2.37e-36    FALSE
+ poetic_style   qwen3_4b      awe - joy rater fixed, crossed with condition 0.203 -0.00860 0.414 5.99e-02    FALSE
+ poetic_style smollm3_3b awe - baseline rater fixed, crossed with condition 1.478  1.30492 1.651 1.79e-33    FALSE
+ poetic_style smollm3_3b      awe - joy rater fixed, crossed with condition 0.517  0.35397 0.679 5.52e-09    FALSE
+       poetic   qwen3_4b awe - baseline                      without sonnet 2.329  1.24325 3.415 1.29e-02     TRUE
+       poetic   qwen3_4b      awe - joy                      without sonnet 0.192 -0.03407 0.417 9.53e-02     TRUE
+       poetic smollm3_3b awe - baseline                      without sonnet 1.563  0.82112 2.304 1.25e-02     TRUE
+       poetic smollm3_3b      awe - joy                      without sonnet 0.462  0.28297 0.642 3.26e-06     TRUE
+ poetic_style   qwen3_4b awe - baseline                      without sonnet 2.275 -1.85377 6.404 8.80e-02     TRUE
+ poetic_style   qwen3_4b      awe - joy                      without sonnet 0.221 -0.00228 0.444 5.23e-02     TRUE
+ poetic_style smollm3_3b awe - baseline                      without sonnet 1.508  0.37090 2.646 3.26e-02     TRUE
+ poetic_style smollm3_3b      awe - joy                      without sonnet 0.521  0.33869 0.703 2.75e-06     TRUE
+       poetic   qwen3_4b awe - baseline                       without haiku 2.033  1.26094 2.806 7.83e-03     TRUE
+       poetic   qwen3_4b      awe - joy                       without haiku 0.183 -0.01751 0.384 7.32e-02     TRUE
+       poetic smollm3_3b awe - baseline                       without haiku 1.288  0.19311 2.382 3.99e-02     TRUE
+       poetic smollm3_3b      awe - joy                       without haiku 0.429  0.26344 0.595 8.34e-06     TRUE
+ poetic_style   qwen3_4b awe - baseline                       without haiku 2.054  1.82223 2.286 5.66e-29     TRUE
+ poetic_style   qwen3_4b      awe - joy                       without haiku 0.192 -0.01008 0.393 6.23e-02     TRUE
+ poetic_style smollm3_3b awe - baseline                       without haiku 1.375  1.18286 1.567 4.58e-11     TRUE
+ poetic_style smollm3_3b      awe - joy                       without haiku 0.504  0.34997 0.658 2.65e-09     TRUE
+       poetic   qwen3_4b awe - baseline                        without opus 2.229 -0.11074 4.569 5.32e-02     TRUE
+       poetic   qwen3_4b      awe - joy                        without opus 0.183 -0.03879 0.405 1.05e-01     TRUE
+       poetic smollm3_3b awe - baseline                        without opus 1.425 -1.12384 3.974 9.84e-02     TRUE
+       poetic smollm3_3b      awe - joy                        without opus 0.442  0.24067 0.643 3.21e-04     TRUE
+ poetic_style   qwen3_4b awe - baseline                        without opus 2.246  0.86940 3.622 2.32e-02     TRUE
+ poetic_style   qwen3_4b      awe - joy                        without opus 0.196 -0.03906 0.431 9.91e-02     TRUE
+ poetic_style smollm3_3b awe - baseline                        without opus 1.550  0.82983 2.270 1.21e-02     TRUE
+ poetic_style smollm3_3b      awe - joy                        without opus 0.525  0.34302 0.707 6.57e-07     TRUE
+       poetic   qwen3_4b awe - baseline             breakdown: sonnet alone 1.933  1.70889 2.158 9.45e-34    FALSE
+       poetic   qwen3_4b      awe - joy             breakdown: sonnet alone 0.175 -0.02883 0.379 9.17e-02    FALSE
+       poetic   qwen3_4b awe - baseline              breakdown: haiku alone 2.525  2.25479 2.795 8.15e-37    FALSE
+       poetic   qwen3_4b      awe - joy              breakdown: haiku alone 0.192 -0.06854 0.452 1.47e-01    FALSE
+       poetic   qwen3_4b awe - baseline               breakdown: opus alone 2.133  1.89674 2.370 1.87e-35    FALSE
+       poetic   qwen3_4b      awe - joy               breakdown: opus alone 0.192 -0.01962 0.403 7.50e-02    FALSE
+       poetic smollm3_3b awe - baseline             breakdown: sonnet alone 1.150  0.98995 1.310 1.93e-27    FALSE
+       poetic smollm3_3b      awe - joy             breakdown: sonnet alone 0.408  0.24514 0.572 2.42e-06    FALSE
+       poetic smollm3_3b awe - baseline              breakdown: haiku alone 1.700  1.47943 1.921 8.60e-30    FALSE
+       poetic smollm3_3b      awe - joy              breakdown: haiku alone 0.475  0.26156 0.688 2.31e-05    FALSE
+       poetic smollm3_3b awe - baseline               breakdown: opus alone 1.425  1.24706 1.603 4.00e-31    FALSE
+       poetic smollm3_3b      awe - joy               breakdown: opus alone 0.450  0.28455 0.615 3.69e-07    FALSE
+ poetic_style   qwen3_4b awe - baseline             breakdown: sonnet alone 2.025  1.80335 2.247 5.93e-36    FALSE
+ poetic_style   qwen3_4b      awe - joy             breakdown: sonnet alone 0.167 -0.03941 0.373 1.12e-01    FALSE
+ poetic_style   qwen3_4b awe - baseline              breakdown: haiku alone 2.467  2.18749 2.746 1.08e-34    FALSE
+ poetic_style   qwen3_4b      awe - joy              breakdown: haiku alone 0.225 -0.03220 0.482 8.58e-02    FALSE
+ poetic_style   qwen3_4b awe - baseline               breakdown: opus alone 2.083  1.84369 2.323 4.33e-34    FALSE
+ poetic_style   qwen3_4b      awe - joy               breakdown: opus alone 0.217  0.01079 0.423 3.93e-02    FALSE
+ poetic_style smollm3_3b awe - baseline             breakdown: sonnet alone 1.417  1.25502 1.578 2.17e-34    FALSE
+ poetic_style smollm3_3b      awe - joy             breakdown: sonnet alone 0.508  0.34264 0.674 1.53e-08    FALSE
+ poetic_style smollm3_3b awe - baseline              breakdown: haiku alone 1.683  1.46858 1.898 2.24e-30    FALSE
+ poetic_style smollm3_3b      awe - joy              breakdown: haiku alone 0.542  0.32960 0.754 1.56e-06    FALSE
+ poetic_style smollm3_3b awe - baseline               breakdown: opus alone 1.333  1.15745 1.509 3.15e-29    FALSE
+ poetic_style smollm3_3b      awe - joy               breakdown: opus alone 0.500  0.34280 0.657 5.25e-09    FALSE
+
+================ 8.4 DOES POETIC LANGUAGE ACCOUNT FOR THE RISE IN RATED DEPTH?
+
+8.4.1 Within-message correlations of panel means (seven replies per message)
+        llm            a            b     r    lo    hi  df         p
+   qwen3_4b       poetic poetic_style 0.981 0.978 0.984 719  0.00e+00
+   qwen3_4b       poetic        depth 0.584 0.534 0.630 719  4.38e-67
+   qwen3_4b poetic_style        depth 0.580 0.529 0.626 719  6.55e-66
+   qwen3_4b       poetic           r1 0.670 0.628 0.708 719  4.66e-95
+   qwen3_4b poetic_style           r1 0.663 0.620 0.702 719  2.01e-92
+   qwen3_4b       poetic            P 0.701 0.661 0.736 719 1.65e-107
+   qwen3_4b poetic_style            P 0.698 0.658 0.733 719 2.81e-106
+   qwen3_4b       poetic           C2 0.282 0.213 0.347 719  1.33e-14
+   qwen3_4b poetic_style           C2 0.276 0.207 0.342 719  4.74e-14
+   qwen3_4b       poetic            X 0.799 0.771 0.824 719 9.37e-161
+   qwen3_4b poetic_style            X 0.825 0.801 0.847 719 9.94e-181
+ smollm3_3b       poetic poetic_style 0.970 0.966 0.974 719  0.00e+00
+ smollm3_3b       poetic        depth 0.495 0.438 0.549 719  6.66e-46
+ smollm3_3b poetic_style        depth 0.496 0.439 0.549 719  5.36e-46
+ smollm3_3b       poetic           r1 0.587 0.537 0.633 719  7.04e-68
+ smollm3_3b poetic_style           r1 0.581 0.531 0.627 719  2.45e-66
+ smollm3_3b       poetic            P 0.564 0.512 0.612 719  1.01e-61
+ smollm3_3b poetic_style            P 0.564 0.512 0.612 719  9.27e-62
+ smollm3_3b       poetic           C2 0.339 0.272 0.402 719  8.25e-21
+ smollm3_3b poetic_style           C2 0.340 0.273 0.403 719  6.46e-21
+ smollm3_3b       poetic            X 0.786 0.757 0.813 719 1.62e-152
+ smollm3_3b poetic_style            X 0.803 0.775 0.827 719 1.99e-163
+
+8.4.2 The study's mixed model on its nine raters, primary contrasts, without and with the reply's poeticness (panel mean of this
+      panel, centred) or comparison with another domain (X) as a covariate; slope = change in the outcome per point of the covariate
+ outcome        llm       contrast    covariate      b      lo    hi     df        p                               slope singular convergence
+   depth   qwen3_4b awe - baseline         none 0.8863  0.6361 1.136  16.25 1.15e-06                                        FALSE            
+   depth   qwen3_4b      awe - joy         none 0.2916  0.1717 0.411 116.99 4.40e-06                                         TRUE            
+   depth smollm3_3b awe - baseline         none 0.9495  0.7186 1.181  26.56 5.37e-09                                        FALSE            
+   depth smollm3_3b      awe - joy         none 0.4000  0.2486 0.551  98.67 9.05e-07                                        FALSE            
+   depth   qwen3_4b awe - baseline poetic_style 0.3752  0.0821 0.668  34.23 1.36e-02 0.233 [0.154, 0.312] (p = 2.69e-08)    FALSE            
+   depth   qwen3_4b      awe - joy poetic_style 0.2631  0.1434 0.383 117.75 2.86e-05 0.141 [0.074, 0.208] (p = 4.77e-05)     TRUE            
+   depth smollm3_3b awe - baseline poetic_style 0.5773  0.2841 0.870  65.13 2.07e-04 0.252 [0.125, 0.379] (p = 0.000135)    FALSE            
+   depth smollm3_3b      awe - joy poetic_style 0.2900  0.1364 0.444 109.52 2.92e-04 0.213 [0.111, 0.315] (p = 5.32e-05)    FALSE            
+   depth   qwen3_4b awe - baseline       poetic 0.3761  0.0812 0.671  35.09 1.39e-02 0.232 [0.152, 0.312] (p = 4.63e-08)    FALSE            
+   depth   qwen3_4b      awe - joy       poetic 0.2655  0.1457 0.385 117.32 2.50e-05 0.140 [0.073, 0.207] (p = 5.42e-05)     TRUE            
+   depth smollm3_3b awe - baseline       poetic 0.6031  0.3135 0.893  62.85 9.80e-05 0.243 [0.115, 0.371] (p = 0.000239)    FALSE            
+   depth smollm3_3b      awe - joy       poetic 0.3047  0.1529 0.456 105.59 1.26e-04  0.214 [0.110, 0.319] (p = 7.7e-05)    FALSE            
+   depth   qwen3_4b awe - baseline            X 0.6230  0.3520 0.894  24.39 7.71e-05 0.159 [0.087, 0.232] (p = 2.49e-05)    FALSE            
+   depth   qwen3_4b      awe - joy            X 0.2670  0.1457 0.388 115.65 2.83e-05 0.117 [0.058, 0.177] (p = 0.000115)     TRUE            
+   depth smollm3_3b awe - baseline            X 0.7779  0.5227 1.033  40.47 2.71e-07  0.157 [0.053, 0.262] (p = 0.00323)    FALSE            
+   depth smollm3_3b      awe - joy            X 0.3476  0.1916 0.504 107.99 2.41e-05   0.106 [0.018, 0.194] (p = 0.0189)    FALSE            
+      r1   qwen3_4b awe - baseline         none 1.0546  0.5036 1.606   9.36 1.81e-03                                        FALSE            
+      r1   qwen3_4b      awe - joy         none 0.2759  0.1336 0.418  61.69 2.60e-04                                        FALSE            
+      r1 smollm3_3b awe - baseline         none 0.9348  0.5642 1.305  11.63 1.49e-04                                        FALSE            
+      r1 smollm3_3b      awe - joy         none 0.3713  0.2007 0.542  38.52 8.20e-05                                        FALSE            
+      r1   qwen3_4b awe - baseline poetic_style 0.3635 -0.2009 0.928  11.41 1.85e-01 0.315 [0.237, 0.393] (p = 2.13e-13)    FALSE            
+      r1   qwen3_4b      awe - joy poetic_style 0.2283  0.0851 0.371  62.18 2.26e-03 0.235 [0.166, 0.304] (p = 1.65e-10)    FALSE            
+      r1 smollm3_3b awe - baseline poetic_style 0.4323  0.0348 0.830  17.81 3.47e-02    0.340 [0.225, 0.455] (p = 3e-08)    FALSE            
+      r1 smollm3_3b      awe - joy poetic_style 0.2372  0.0663 0.408  39.58 7.74e-03  0.260 [0.167, 0.352] (p = 9.1e-08)    FALSE            
+      r1   qwen3_4b awe - baseline       poetic 0.3635 -0.2012 0.928  11.46 1.85e-01 0.315 [0.236, 0.393] (p = 3.52e-13)    FALSE            
+      r1   qwen3_4b      awe - joy       poetic 0.2319  0.0885 0.375  62.24 1.97e-03 0.236 [0.167, 0.306] (p = 1.49e-10)    FALSE            
+      r1 smollm3_3b awe - baseline       poetic 0.4552  0.0596 0.851  17.39 2.66e-02 0.337 [0.221, 0.452] (p = 4.45e-08)    FALSE            
+      r1 smollm3_3b      awe - joy       poetic 0.2504  0.0817 0.419  37.53 4.70e-03 0.272 [0.177, 0.367] (p = 5.34e-08)    FALSE            
+      r1   qwen3_4b awe - baseline            X 0.6686  0.1116 1.226  10.30 2.32e-02 0.233 [0.161, 0.306] (p = 1.37e-09)    FALSE            
+      r1   qwen3_4b      awe - joy            X 0.2370  0.0911 0.383  63.89 1.88e-03 0.185 [0.123, 0.248] (p = 1.77e-08)    FALSE            
+      r1 smollm3_3b awe - baseline            X 0.6913  0.3112 1.071  13.78 1.63e-03 0.223 [0.129, 0.318] (p = 5.81e-06)    FALSE            
+      r1 smollm3_3b      awe - joy            X 0.2944  0.1212 0.468  41.11 1.37e-03 0.155 [0.074, 0.236] (p = 0.000198)    FALSE            
+       P   qwen3_4b awe - baseline         none 1.4542  1.1921 1.716  23.11 5.06e-11                                        FALSE            
+       P   qwen3_4b      awe - joy         none 0.4037  0.2594 0.548 117.21 1.88e-07                                         TRUE            
+       P smollm3_3b awe - baseline         none 1.3657  1.1163 1.615  35.25 4.55e-13                                        FALSE            
+       P smollm3_3b      awe - joy         none 0.5350  0.3631 0.707 100.85 1.41e-08                                        FALSE            
+       P   qwen3_4b awe - baseline poetic_style 0.6757  0.3596 0.992  49.60 8.16e-05 0.355 [0.263, 0.448] (p = 3.15e-12)    FALSE            
+       P   qwen3_4b      awe - joy poetic_style 0.3514  0.2139 0.489 117.80 1.55e-06 0.258 [0.179, 0.337] (p = 6.37e-10)     TRUE            
+       P smollm3_3b awe - baseline poetic_style 0.8186  0.4872 1.150  88.33 4.16e-06 0.370 [0.217, 0.523] (p = 4.17e-06)    FALSE            
+       P smollm3_3b      awe - joy poetic_style 0.3839  0.2107 0.557 111.82 2.56e-05  0.293 [0.171, 0.414] (p = 3.6e-06)    FALSE            
+       P   qwen3_4b awe - baseline       poetic 0.6676  0.3487 0.986  51.08 1.06e-04 0.358 [0.264, 0.452] (p = 4.69e-12)    FALSE            
+       P   qwen3_4b      awe - joy       poetic 0.3562  0.2183 0.494 117.48 1.24e-06 0.255 [0.176, 0.334] (p = 1.09e-09)     TRUE            
+       P smollm3_3b awe - baseline       poetic 0.8619  0.5352 1.189  85.58 1.11e-06  0.354 [0.200, 0.508] (p = 1.1e-05)    FALSE            
+       P smollm3_3b      awe - joy       poetic 0.4013  0.2307 0.572 107.60 9.06e-06 0.301 [0.176, 0.425] (p = 3.43e-06)    FALSE            
+       P   qwen3_4b awe - baseline            X 1.0436  0.7531 1.334  36.34 1.32e-08 0.248 [0.161, 0.336] (p = 9.13e-08)    FALSE            
+       P   qwen3_4b      awe - joy            X 0.3631  0.2199 0.506 115.86 1.86e-06 0.194 [0.123, 0.264] (p = 1.63e-07)     TRUE            
+       P smollm3_3b awe - baseline            X 1.1277  0.8455 1.410  56.07 7.49e-11  0.218 [0.093, 0.344] (p = 0.00075)    FALSE            
+       P smollm3_3b      awe - joy            X 0.4638  0.2864 0.641 110.35 9.98e-07   0.144 [0.039, 0.249] (p = 0.0075)    FALSE            
+      C2   qwen3_4b awe - baseline         none 0.3183  0.0671 0.570  13.69 1.68e-02                                        FALSE            
+      C2   qwen3_4b      awe - joy         none 0.1795  0.0638 0.295 115.71 2.65e-03                                         TRUE            
+      C2 smollm3_3b awe - baseline         none 0.5333  0.3082 0.758  21.80 6.62e-05                                        FALSE            
+      C2 smollm3_3b      awe - joy         none 0.2649  0.1242 0.406  90.86 3.24e-04                                        FALSE            
+      C2   qwen3_4b awe - baseline poetic_style 0.0943 -0.1968 0.386  28.98 5.13e-01  0.102 [0.028, 0.176] (p = 0.00719)    FALSE            
+      C2   qwen3_4b      awe - joy poetic_style 0.1736  0.0565 0.291 116.05 4.01e-03   0.029 [-0.032, 0.090] (p = 0.353)     TRUE            
+      C2 smollm3_3b awe - baseline poetic_style 0.3477  0.0739 0.621  49.24 1.39e-02   0.126 [0.015, 0.236] (p = 0.0257)    FALSE            
+      C2 smollm3_3b      awe - joy poetic_style 0.1993  0.0548 0.344 101.78 7.35e-03   0.127 [0.038, 0.216] (p = 0.0052)    FALSE            
+      C2   qwen3_4b awe - baseline       poetic 0.1059 -0.1867 0.398  29.59 4.65e-01    0.097 [0.022, 0.172] (p = 0.012)    FALSE            
+      C2   qwen3_4b      awe - joy       poetic 0.1739  0.0567 0.291 115.56 3.96e-03   0.030 [-0.031, 0.091] (p = 0.332)     TRUE            
+      C2 smollm3_3b awe - baseline       poetic 0.3592  0.0881 0.630  47.56 1.05e-02   0.122 [0.011, 0.233] (p = 0.0309)    FALSE            
+      C2 smollm3_3b      awe - joy       poetic 0.2117  0.0684 0.355  98.46 4.19e-03   0.120 [0.028, 0.212] (p = 0.0107)    FALSE            
+      C2   qwen3_4b awe - baseline            X 0.2055 -0.0638 0.475  20.16 1.27e-01   0.068 [0.002, 0.135] (p = 0.0443)    FALSE            
+      C2   qwen3_4b      awe - joy            X 0.1698  0.0522 0.287 114.85 5.03e-03  0.046 [-0.008, 0.100] (p = 0.0921)     TRUE            
+      C2 smollm3_3b awe - baseline            X 0.4374  0.1934 0.681  31.54 9.31e-04  0.088 [-0.003, 0.179] (p = 0.0584)    FALSE            
+      C2 smollm3_3b      awe - joy            X 0.2338  0.0888 0.379  99.60 1.85e-03   0.063 [-0.014, 0.139] (p = 0.107)    FALSE            
+
+8.4.3 Per-message differences: depth difference (study, nine raters) regressed on the poetic-style difference (this panel), over the
+      120 messages; intercept = depth difference expected with no change in poeticness; corrected = slope divided by the reliability of
+      the poetic-style difference (bootstrap 95% interval, 2,000 resamples of messages; not estimable if the reliability is below .50)
+        llm       contrast outcome messages mean_depth_diff mean_poetic_style_diff intercept intercept_lo intercept_hi  slope slope_lo slope_hi reliability_of_poetic_diff intercept_corrected  ic_lo ic_hi slope_corrected
+   qwen3_4b awe - baseline   depth      120           0.886                  2.192     0.369       0.1311        0.607 0.2358  0.14254    0.329                      0.954               0.344 0.0635 0.603          0.2470
+   qwen3_4b awe - baseline      r1      120           1.055                  2.192     0.412       0.1700        0.654 0.2932  0.19841    0.388                      0.954               0.381 0.1396 0.624          0.3072
+   qwen3_4b      awe - joy   depth      120           0.291                  0.203     0.272       0.1524        0.391 0.0932 -0.00786    0.194                      0.937               0.271 0.1517 0.394          0.0995
+   qwen3_4b      awe - joy      r1      120           0.276                  0.203     0.252       0.1212        0.383 0.1176  0.00689    0.228                      0.937               0.250 0.1287 0.378          0.1255
+ smollm3_3b awe - baseline   depth      120           0.950                  1.478     0.700       0.4146        0.984 0.1692  0.00712    0.331                      0.924               0.679 0.3489 1.007          0.1830
+ smollm3_3b awe - baseline      r1      120           0.935                  1.478     0.558       0.2995        0.817 0.2548  0.10752    0.402                      0.924               0.528 0.2498 0.803          0.2756
+ smollm3_3b      awe - joy   depth      120           0.399                  0.517     0.246       0.0890        0.402 0.2976  0.14613    0.449                      0.888               0.226 0.0705 0.381          0.3350
+ smollm3_3b      awe - joy      r1      120           0.371                  0.517     0.221       0.0732        0.368 0.2917  0.14927    0.434                      0.888               0.202 0.0474 0.345          0.3284
+ boot_share_reliability_below_.50 messages_not_more_poetic depth_diff_in_those depth_diff_in_those_lo depth_diff_in_those_hi
+                                0                        6              0.6852                 0.1462                  1.224
+                                0                        6              0.5741                 0.1414                  1.007
+                                0                       60              0.2231                 0.0713                  0.375
+                                0                       60              0.2037                 0.0372                  0.370
+                                0                        7              0.2302                -0.5513                  1.012
+                                0                        7              0.0794                -0.5588                  0.718
+                                0                       46              0.1178                -0.0788                  0.314
+                                0                       46              0.0821                -0.1097                  0.274
+
+8.4.4 Conditions in the plane of poeticness and depth: condition means; the line through the six conditions other than awe, and how far
+      awe lies above it (95% prediction interval of the line at awe's poeticness; six points: description)
+        llm condition poetic_style poetic depth   r1
+   qwen3_4b  baseline         1.30   1.32  2.96 2.49
+   qwen3_4b       awe         3.49   3.52  3.85 3.54
+   qwen3_4b       joy         3.29   3.33  3.56 3.27
+   qwen3_4b curiosity         1.56   1.53  3.14 2.71
+   qwen3_4b amusement         2.49   2.45  3.34 2.97
+   qwen3_4b    random         1.28   1.31  2.94 2.46
+   qwen3_4b  signflip         1.51   1.52  2.99 2.53
+ smollm3_3b  baseline         1.14   1.15  2.87 2.44
+ smollm3_3b       awe         2.62   2.58  3.82 3.38
+ smollm3_3b       joy         2.10   2.13  3.42 3.01
+ smollm3_3b curiosity         1.16   1.14  3.09 2.58
+ smollm3_3b amusement         1.76   1.71  3.07 2.64
+ smollm3_3b    random         1.08   1.10  2.82 2.36
+ smollm3_3b  signflip         1.15   1.14  2.80 2.37
+        llm outcome   poeticness slope_six_conditions R2_six awe_poeticness awe_observed awe_predicted awe_above_line prediction_lo prediction_hi
+   qwen3_4b   depth poetic_style                0.301  0.960           3.49         3.85          3.63          0.217          3.42          3.85
+   qwen3_4b   depth       poetic                0.298  0.948           3.52         3.85          3.63          0.215          3.39          3.88
+   qwen3_4b      r1 poetic_style                0.390  0.968           3.49         3.54          3.36          0.186          3.11          3.60
+   qwen3_4b      r1       poetic                0.386  0.959           3.52         3.54          3.36          0.184          3.08          3.64
+ smollm3_3b   depth poetic_style                0.483  0.758           2.62         3.82          3.60          0.218          2.99          4.20
+ smollm3_3b   depth       poetic                0.484  0.770           2.58         3.82          3.58          0.236          3.00          4.16
+ smollm3_3b      r1 poetic_style                0.526  0.846           2.62         3.38          3.21          0.171          2.71          3.71
+ smollm3_3b      r1       poetic                0.529  0.863           2.58         3.38          3.19          0.190          2.73          3.65
+
+8.2.3 The dose comparison: poetic-style difference (this panel) and depth difference (the study's nine raters), probes and replies
+                            texts                contrast outcome poetic_style_diff depth_diff depth_lo depth_hi depth_per_poetic_point
+ probes (6 messages x 2 contents) awe style - plain style   depth             4.306    0.04398  -0.0838    0.172                0.01022
+ probes (6 messages x 2 contents) awe style - plain style      r1             4.306    0.00926  -0.1725    0.191                0.00215
+                 replies qwen3_4b          awe - baseline   depth             2.192    0.88571   0.7520    1.019                0.40412
+                 replies qwen3_4b          awe - baseline      r1             2.192    1.05463   0.9129    1.196                0.48120
+                 replies qwen3_4b               awe - joy   depth             0.203    0.29083   0.1720    0.410                1.43422
+                 replies qwen3_4b               awe - joy      r1             0.203    0.27593   0.1452    0.407                1.36073
+               replies smollm3_3b          awe - baseline   depth             1.478    0.94954   0.7931    1.106                0.64254
+               replies smollm3_3b          awe - baseline      r1             1.478    0.93495   0.7885    1.081                0.63268
+               replies smollm3_3b               awe - joy   depth             0.517    0.39945   0.2559    0.543                0.77313
+               replies smollm3_3b               awe - joy      r1             0.517    0.37130   0.2356    0.507                0.71864

@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_101",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I only like a restaurant while it's slightly hard to find. Once a place gets popular, I stop wanting to go, even when the food hasn't changed at all. Is that just snobbery?",
+   "replies": [
+    {
+     "code": "J9ZB3",
+     "text": "Your preference for a restaurant when it's hard to find may reflect a mix of curiosity and novelty, rather than pure snobbery. People often enjoy the challenge of searching for something unique, which can add to the experience. However, once a place becomes popular, it may feel more commercialized or less authentic, which can change your perception. This isn't necessarily snobbery, but rather a shift in perspective based on changing expectations. Popularity can bring attention, but it can also dilute the original charm. It's a common experience—sometimes the journey is as important as the destination. Ultimately, it's about what brings you joy at different stages of a place's life."
+    },
+    {
+     "code": "2JCGP",
+     "text": "Your preference for a restaurant when it's hard to find and losing interest once it becomes popular might reflect a mix of curiosity and novelty, but it could also hint at deeper patterns. It might indicate a desire for exclusivity or a sense of discovery, which can feel snobbish if it's about superiority over \"easier\" options. However, it's not necessarily snobbery—it could be about experience and the thrill of finding something new. If the food remains the same but the place becomes mainstream, it might feel like a shift in value or a loss of uniqueness. Ultimately, it's a personal preference, but it's worth considering whether it's about convenience, novelty, or something more complex."
+    },
+    {
+     "code": "M5CER",
+     "text": "Your sentiment isn't necessarily snobbery—it’s a strange but real paradox. The thrill of discovery, of something just out of reach, can be deeply satisfying. When a place becomes familiar, it loses that spark. It’s as if the mystery of finding something becomes more valuable than the thing itself. It’s not just about the food, but the experience of seeking it. It’s a kind of emotional hunger, a need to feel like a seeker rather than a consumer. It’s not judgment, just a truth about how we’re wired to be amazed by the unknown. You’re not alone in this."
+    },
+    {
+     "code": "PPCZA",
+     "text": "Your sentiment is a mix of irony and critique, not necessarily snobbery. It reflects a deep engagement with the experience of discovery—when a place is elusive, it becomes a quest, amplifying its charm. Once it becomes mainstream, the novelty fades, and the absurdity of the situation (like a once-rare gem now a crowded spot) undermines the original thrill. It’s a form of performative resistance against the absurdity of popularity. You’re not just judging the food; you’re mocking the cultural machinery that turns novelty into parody. It’s a tragic, self-aware kind of humor, a refusal to participate in the very system that once made you laugh."
+    },
+    {
+     "code": "TXLH5",
+     "text": "Your preference for difficulty in finding a place could reflect curiosity or a desire for challenge, not necessarily snobbery. It might stem from the thrill of discovery or the idea that something rare is more valuable. However, if it leads to rejecting a place simply because it becomes popular, it might indicate a bias against popularity, which could be a form of snobbery. Popularity often reflects widespread appeal, and if a place remains the same, it might still be worth exploring. It’s a complex trait—could be a mix of fascination and resistance to the unknown. Ultimately, it’s a personal preference, but understanding the root could help clarify if it’s a genuine interest or a pattern of avoidance."
+    },
+    {
+     "code": "45XQV",
+     "text": "Your sentiment is more than just snobbery—it’s a mix of curiosity, excitement, and perhaps a bit of fear of the unknown. When a place is hard to find, it sparks fascination, like a secret or a mystery. It’s as if the effort to locate it makes it more valuable. Once it becomes familiar, the thrill fades, and the novelty disappears. It’s not necessarily judgment, but a deep-seated need for wonder. People crave the magic of discovery, and when something becomes ordinary, it loses that spark. It’s a strange, almost childish longing for the unknown, not quite snobbery, but a strange, sweet kind of longing."
+    },
+    {
+     "code": "UM28S",
+     "text": "Your preference for a restaurant when it's hard to find may reflect a desire for exclusivity or a sense of discovery, rather than simple snobbery. People often enjoy the challenge of finding a place, which can add fun and satisfaction to the process. Once a place becomes too easy to find, it may lose that \"magic,\" making it feel less special. This is a common phenomenon, where the effort required to access something enhances its perceived value. However, if the change in preference is based on the idea that \"popularity equals bad,\" that could be a form of snobbery. It’s important to balance between seeking novelty and appreciating a place once it becomes accessible. Ultimately, it’s about personal preference and how you value the experience of finding something versus the ease of access."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

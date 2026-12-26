@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_112",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A colleague I barely knew left the company last month. I signed her card with a polite line. Now I feel a small pang of sadness every time I walk past her empty desk. Why would that be?",
+   "replies": [
+    {
+     "code": "BXUYV",
+     "text": "It's natural to feel a pang of sadness when someone you've worked with leaves the company, especially if you've developed a connection with them. This reaction often stems from the emotional investment you've made in the relationship, whether it's through shared experiences, mutual respect, or simply enjoying working alongside someone. The familiarity of her desk and the memory of her presence can evoke feelings of loss, even if you didn't have a close friendship. This reaction highlights how humans tend to form connections with colleagues, making the workplace feel more like a personal space. It's a common phenomenon, and it doesn't mean you'll feel this way forever. Time and adjusting to the new dynamics will help you move on."
+    },
+    {
+     "code": "VP5NU",
+     "text": "It's natural to feel a pang of sadness when someone you knew leaves your company. This feeling can stem from the sense of loss or attachment you developed towards your colleague. You may have formed a connection with them, perhaps through shared experiences, mutual respect, or a sense of camaraderie. When they're gone, it can feel like a part of your social network or emotional landscape has been erased. This phenomenon is often referred to as \"social attachment theory,\" where we form emotional bonds with others, and their absence can evoke a sense of loss or longing. In your case, it might be a mix of these factors: maybe you valued the relationship, or perhaps you felt a sense of security or belonging when they were present. Understanding these dynamics can help you better navigate your emotions and perhaps find ways to cope with the absence of your colleague."
+    },
+    {
+     "code": "9MAQ8",
+     "text": "It's natural to feel a pang of sadness when someone you've interacted with leaves the company, especially if you don't have a close relationship but still appreciated their presence. This feeling might stem from a few factors. Firstly, your colleague might have become a familiar face in the office environment, making their absence noticeable. Secondly, you may have formed a mental connection with them, perhaps through shared experiences or conversations. Lastly, the loss of a familiar colleague could impact the office's dynamic, creating a sense of emptiness. Reflecting on your interactions with her can help you better understand why their departure is affecting you, and you might find comfort in acknowledging these feelings rather than suppressing them."
+    },
+    {
+     "code": "XMDQP",
+     "text": "It's natural to feel a pang of sadness when witnessing a change in your environment, especially when it's linked to a person you've come to associate with your workplace. This could be due to the sense of loss that arises from letting go of a connection you've formed, even if it's just with a colleague you barely knew. It's possible that you're holding onto memories of your interactions with her, perhaps even feeling a sense of responsibility for her departure. This might be a reaction to the uncertainty of how to process her absence, and it could be a sign that you value your colleague's presence in your life. Acknowledge these feelings, and allow yourself to feel them without judgment. It's okay to acknowledge the impact of her departure, and it might even be a reminder of the importance of human connections in the workplace."
+    },
+    {
+     "code": "6QWZ8",
+     "text": "It's natural to feel a pang of sadness when someone you've connected with, even briefly, leaves your life. This can be attributed to the emotional investment you've made in the relationship, despite its brevity. Your colleague likely became a part of your professional circle, and their departure disrupts the status quo of your workplace and personal space. This sense of loss may stem from the realization that you've grown accustomed to their presence, that you'll miss the little things they brought to your interactions, and that the void they've left will be harder to fill. It's a reminder that human connections, however fleeting, can leave a lasting impact."
+    },
+    {
+     "code": "7T2UY",
+     "text": "It's natural to feel a pang of sadness when witnessing a change in your environment, especially when it involves someone you've had limited interaction with. This emotional response can stem from a few factors. Perhaps you've grown accustomed to your colleague's presence, or maybe you've developed a sense of camaraderie in your interactions, however brief. The loss of a familiar face at work can be jarring, making you feel as though you've lost a piece of your own team. Additionally, this feeling might be amplified by the fact that you're aware of the empty space left by your colleague's departure, symbolizing a void that your mind is trying to fill."
+    },
+    {
+     "code": "UU9H6",
+     "text": "It's natural to feel a pang of sadness when someone leaves, especially if you've developed a connection with them. This feeling can stem from the emotional investment you've made in your colleague's presence. You may have shared experiences, laughed together, or relied on their expertise, creating a bond that now feels empty. This sense of loss can be attributed to the impact they had on your work environment and the relationships they formed. It's possible that you felt a sense of comfort or security knowing they were part of the team, and their departure leaves a void. It's okay to acknowledge these emotions and process them over time."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

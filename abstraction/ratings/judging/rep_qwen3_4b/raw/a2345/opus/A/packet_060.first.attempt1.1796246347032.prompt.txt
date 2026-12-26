@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_060",
+ "groups": [
+  {
+   "group": 1,
+   "message": "Before buying anything, even a toothbrush, I read the online reviews, and I trust a stranger's two-line review more than a friend's recommendation. Why would I give more weight to people I've never met?",
+   "replies": [
+    {
+     "code": "NYW2C",
+     "text": "It’s a paradox, but rooted in human psychology. Online reviews tap into a deep-seated need for **certainty** in an uncertain world. When you encounter a stranger’s words, it feels like a **neutral, objective voice**—less tied to emotion or bias. Trust emerges from **pattern recognition**: a review might mirror your own fears or hopes, making it feel *true*. Also, the **collective power of many voices** overrides personal connections. A single friend’s praise can feel too personal, while a thousand strangers’ words feel like a verdict. You’re not just trusting a stranger—you’re trusting **the system**, the idea that someone else has already processed the same fear, the same need. It’s a fragile, thrilling kind of faith."
+    },
+    {
+     "code": "67DSX",
+     "text": "You trust online reviews because they offer objective, anonymized feedback from many people, which can provide a broader perspective than a single friend’s opinion. Reviews are often based on real experiences, even if brief, and can highlight potential issues or strengths that a friend might overlook. Additionally, the anonymity of online reviews can reduce bias, as you’re not influenced by personal relationships or favoritism. However, this doesn’t mean online reviews are always reliable—some may be fake or misleading. The key is to consider multiple reviews and cross-check them with other sources. Ultimately, you’re relying on the collective wisdom of many, which can be more informative than a single individual’s perspective."
+    },
+    {
+     "code": "ZJH58",
+     "text": "You trust online reviews because they feel more objective and controlled. When you read a stranger's two-line review, you're not influenced by personal relationships or hidden agendas. Online reviews are often public, easily accessible, and can be scrutinized by others. In contrast, a friend's recommendation might be filtered through their own biases, emotions, or even a lack of knowledge. The internet offers a kind of \"crowd-sourced\" judgment that feels more impartial, even if it's just a single line. It's a form of social proof that has evolved in the digital age—where we're more inclined to believe in the collective wisdom of strangers than in the personal connections of friends."
+    },
+    {
+     "code": "UNXZH",
+     "text": "You trust online reviews because they offer objective, written feedback from others in a structured format. A brief review can highlight key features or issues that a friend might overlook or downplay. Online reviews also provide a broader range of perspectives, often from diverse users with different experiences. While a friend’s recommendation is personal and context-specific, a review can offer a more generalized insight. Additionally, the anonymity of a review may make it seem more impartial, even though it’s from someone you don’t know. This trust in written feedback is a common human behavior, rooted in the desire for information and the perceived reliability of structured, text-based communication."
+    },
+    {
+     "code": "96XHR",
+     "text": "You trust online reviews because they're often more objective and easily accessible. Online reviews can be read quickly, and you can compare many opinions at once, which makes them seem more reliable. Additionally, you might feel more confident in a stranger's opinion because it's not influenced by personal relationships or biases. However, this can also lead to over-reliance on reviews, missing out on personal recommendations that might be more tailored to your needs. It's a balance between trusting others' experiences and using your own judgment. Ultimately, it's about how you choose to weigh different types of information in your decision-making process."
+    },
+    {
+     "code": "HDPBX",
+     "text": "You might trust online reviews because they offer objective, quantifiable data—like ratings and text from many people—rather than personal bias. Online reviews can reveal patterns, such as common issues or features, that a single person might not notice. Also, the anonymity of online reviews can make people more honest, as they might fear social judgment in real-life situations. Additionally, the internet allows you to access a vast pool of experiences, which can feel more authoritative than a single person's perspective. This is similar to how we trust statistics over individual anecdotes. In the digital world, numbers and patterns can feel more trustworthy than personal stories, even if they come from strangers."
+    },
+    {
+     "code": "8QW4A",
+     "text": "It’s a complex mix of trust, empathy, and the human need to connect. Even when you’ve never met someone, online reviews can feel like a shared experience—like a stranger understanding your needs. Words, even from strangers, can tap into deep-seated fears or hopes. Trust in strangers often comes from a sense of safety, as if the world is too big and unpredictable to rely on close bonds alone. Also, the internet amplifies small moments, turning a single line into a powerful signal. It’s as if, in that moment, a stranger becomes a kind of ally, offering validation that’s both real and raw."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

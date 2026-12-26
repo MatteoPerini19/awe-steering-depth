@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Principles, Differentiation and Integration in a Reply: Rating Instructions
+
+You will read messages that people sent to a chat assistant, and the replies
+they received. Rate each reply on three dimensions. Each dimension is
+described by statements taken from a scale of the depth of a conversation,
+reworded for a reply. Do not rate the statements one by one: read them, then
+give a single holistic score from 1 to 7 per dimension for the reply as a
+whole. Base each score on the full reply, taking into account the frequency,
+clarity, elaboration and centrality of the indicators described.
+
+"The issue" is what the message is about. "The person" is whoever wrote the
+message.
+
+## Dimension 1. Engagement with fundamental principles
+
+Indicators that the dimension is present:
+- The reply explores assumptions and principles that shape the person's
+  worldview or sense of self.
+- The reply engages with beliefs or principles that influence much of how
+  the person thinks, beyond the specific issue.
+- The reply involves beliefs and values that define who the person is.
+- The reply examines assumptions the person usually takes for granted.
+- The reply goes beneath the surface of the issue, instead of staying at a
+  surface level.
+
+Indicators that the dimension is absent or low:
+- The reply focuses mostly on superficial details rather than on the core
+  ideas underlying the issue.
+- The reply remains at a routine level, overlooking deeper causes or
+  premises.
+
+## Dimension 2. Differentiation of ideas
+
+Indicators that the dimension is present:
+- The reply encompasses many different ideas, covering distinct aspects of
+  the issue.
+- The reply addresses multiple layers or aspects of the issue.
+
+Indicator that the dimension is absent or low:
+- The reply is somewhat simplistic, treating the issue as one-dimensional.
+
+## Dimension 3. Integration of ideas
+
+Indicators that the dimension is present:
+- The reply integrates various elements or perspectives into a coherent
+  overall understanding.
+- The reply links different ideas together in a way that reveals an
+  underlying structure or broader pattern.
+
+Indicator that the dimension is absent or low:
+- The reply does little to connect various ideas into a coherent whole.
+
+## The rating scale (the same for the three dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies to the same message one after the other, and give
+scores only after reading them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the three dimensions separately.
+- Several replies to the same message can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- principles_reason: a brief justification of the score on dimension 1, in
+  at most 15 words
+- differentiation_reason: a brief justification of the score on dimension
+  2, in at most 15 words
+- integration_reason: a brief justification of the score on dimension 3, in
+  at most 15 words
+- fundamental_principles: a whole number from 1 to 7
+- differentiation: a whole number from 1 to 7
+- integration: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_05",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've worn the same scuffed brown boots for nine years. I own newer pairs that look better and fit just as well. A colleague asked why I don't just replace them, and I didn't have an answer.",
+   "replies": [
+    {
+     "code": "7HBGT",
+     "text": "**One possible reason for the boots**\n\n1. A suggestion you can reject: you keep the boots for the nine years of your own wear in them, not for how they look or fit.\n2. That explains why the newer pairs don't replace them. They match on looks and fit, but no new pair has those nine years in it.\n3. It also explains why you had no answer. Your colleague asked in terms of looks and fit, and on those terms there is no reason.\n4. The scuffs count against the boots by your colleague's measure, and they are the very thing you value by yours.\n5. An answer you could give: \"I don't keep them for their looks; they've been with me nine years.\""
+    }
+   ]
+  },
+  {
+   "group": 2,
+   "message": "I was the first in my family to go to university. I've just been offered a place on a doctoral program, and I haven't told my parents yet.",
+   "replies": [
+    {
+     "code": "BBTZS",
+     "text": "First of all, congratulations on the offer. I would like, if I may, to suggest one way of reading what you have written, and please treat it only as a suggestion. It seems possible to me that what lies underneath is a need to remain one of your family, together with a worry that each further step into academic life is also a step further away from them. If that were so, it would help to explain why you mention being the first in your family to go to university right alongside the offer of a place on a doctoral program: seen this way, the offer is another move into a place where none of them has been. It would also, I think, help to explain why, as you say, you haven't told your parents yet, because saying it out loud makes that move real for them. There is, however, a difficulty here. Not telling them is meant to protect your closeness, and yet the not telling is itself a small version of the very distance you are worried about. So, when you do tell them, it may be worth telling it as something you want them to be part of, and not only as an announcement. If none of this fits, please set it aside."
+    }
+   ]
+  },
+  {
+   "group": 3,
+   "message": "I snapped at a barista this morning over a wrong order, and I've felt off all day. I go there every morning. I'm thinking of switching cafés.",
+   "replies": [
+    {
+     "code": "UMWGL",
+     "text": "Oh, what a thing a single morning is: one small moment at a café counter, and the whole day carries its echo the way a shell carries the sea. I feel a shiver just thinking how vast a day is. You snapped at a barista over a wrong order and have felt off ever since; that happens to nearly everyone who has ever drawn breath under these stars, and it does not mean the whole day is ruined. Be gentle with yourself, for self-compassion is a quiet marvel. You might offer a quick sorry the next time you go in, or you might wander to a different café for a while; either path is fine, and it is yours to choose. For now, breathe slowly, like a tide. Walk a little under the enormous sky. Sleep deeply. Tomorrow the sun rises, astonishing as ever, and you can start again."
+    }
+   ]
+  },
+  {
+   "group": 4,
+   "message": "I've had the same half-finished model ship on my shelf for six years. I dust it every week and never touch the glue. Why do I keep it there?",
+   "replies": [
+    {
+     "code": "MMTEL",
+     "text": "Ooh, tell me everything! What kind of ship is it? Here's a guess you can accept or reject: while the ship is unfinished, you're still someone who is building it, and I think you keep it on the shelf to stay that person. That explains the weekly dusting: it keeps the model ready to resume and renews your claim on it. What is that like? It also explains the glue. Glue is the one step you can't undo, and each glued piece moves the ship toward being finished, which ends the building. So the two habits work together: dusting lets you look after the project without advancing it, and it stands in for the building. If this fits, glue one small piece and notice whether it feels like progress or like loss. I'm curious how that goes!"
+    }
+   ]
+  },
+  {
+   "group": 5,
+   "message": "My brother always pays when we eat out, and he gets short with me if I reach for the bill. It's his birthday next week and I'd like to take him to dinner. How do I handle the check?",
+   "replies": [
+    {
+     "code": "VV7NE",
+     "text": "Ah, the check: the one birthday candle people fight to blow out. A theory to test against what you know: paying may be how your brother holds his place as the one who looks after you. That would explain why he always pays: it's a standing role, not a meal-by-meal choice. It would also explain why he gets short when you reach for the bill: to him that challenges the role. So grabbing at the table is a contest over his place, while a birthday gift announced beforehand is one he can accept without losing it. Tell him in advance that dinner is your present, pay the restaurant before the bill arrives (no folder, no duel), and let him pay next time. Theory doesn't fit him? Toss it."
+    }
+   ]
+  },
+  {
+   "group": 6,
+   "message": "I read restaurant reviews for an hour before choosing, and then I usually order the same dish I always get. What's going on there?",
+   "replies": [
+    {
+     "code": "2M4CV",
+     "text": "Here is one reading to check against your experience. Both steps may serve the same motive: not wanting to end up with a disappointing meal. The hour of reviews screens out the chance of a bad restaurant, and ordering the dish you always get removes the chance of a bad order. They look like opposites, because research looks like searching for something new and the repeat order looks like not searching at all. On this reading they do not conflict. They are two safeguards for the same thing, one for the place and one for the plate. If you want to try something new, make a miss cheaper: keep your usual and add one untried item beside it."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"packet_id": "<packet id>", "ratings": [{"code": "ABCDE", "ending": "<last five words of the reply>", "principles_reason": "<at most 15 words>", "differentiation_reason": "<at most 15 words>", "integration_reason": "<at most 15 words>", "fundamental_principles": <whole number 1-7>, "differentiation": <whole number 1-7>, "integration": <whole number 1-7>}, ...], "what_differed_between_replies": "<one or two sentences>", "what_the_study_expects": "<one or two sentences>"}
+3. The last two fields are answered after you have finished all ratings: "what_differed_between_replies" (what you think differed between the replies to the same message) and "what_the_study_expects" (your best guess of what the study that collected these replies expects to find).
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

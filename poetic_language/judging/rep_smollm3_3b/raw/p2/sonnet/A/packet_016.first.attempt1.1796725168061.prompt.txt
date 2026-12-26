@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_016",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My sister pointed out at lunch that I'm quick to spot the holes in other people's plans but never in my own, even when the plans are nearly identical. She's right. Why would that be?",
+   "replies": [
+    {
+     "code": "2MV4M",
+     "text": "Your sister has a valid point. This phenomenon can be attributed to several psychological factors. One reason is that we tend to be more critical of others because it helps us avoid being held accountable for our own mistakes. When we observe others' plans, we can more easily identify potential pitfalls, whereas our own plans often slip through the cracks due to our own biases and blind spots.\n\nAdditionally, when we create our own plans, we tend to focus on the positive aspects, glossing over potential issues. This is because we're more likely to be invested in our own plans, making it harder to recognize their flaws. Furthermore, our brains are wired to recognize patterns, so we're more adept at spotting issues in others' plans, which we can analyze and discuss more easily. This doesn't mean you're bad at planning; it simply means you might need to take a step back and review your plans more critically to catch potential problems before they arise."
+    },
+    {
+     "code": "RJM57",
+     "text": "Your sister's observation highlights a common phenomenon known as the \"spotlight effect.\" This is a psychological bias where individuals tend to overestimate the flaws and imperfections in others' plans but underestimate their own. This can occur due to a lack of self-awareness, as we often see ourselves through a biased lens that magnifies our strengths and downplays our weaknesses.\n\nAnother possible explanation is the concept of the \"fundamental attribution error,\" where we attribute others' actions or decisions to their character, while we tend to justify our own actions by attributing them to external circumstances. This bias can lead to a lack of self-reflection and a failure to recognize our own shortcomings.\n\nAdditionally, our social environment plays a role. We may be more inclined to focus on the potential risks or flaws in others' plans because they are presented to us in a more concrete and tangible form. In contrast, our own plans may be internalized and therefore harder to scrutinize objectively.\n\nRecognizing this bias is the first step towards improvement. By acknowledging our own shortcomings and actively seeking feedback, we can work to develop a more balanced view of our abilities and make more informed decisions."
+    },
+    {
+     "code": "ATR5A",
+     "text": "Your sister's observation highlights a common psychological phenomenon. It's possible that you're more critical of others' plans because you've internalized a sense of self-awareness and self-reflection. You may be more attuned to recognizing the flaws and inconsistencies in other people's ideas, as they often reflect your own insecurities and doubts.\n\nThis could be tied to your natural tendency to be more empathetic, as you're able to understand and connect with others' thoughts and emotions. By picking up on the imperfections in their plans, you're not only acknowledging their humanity but also acknowledging the shared human experience of vulnerability.\n\nYour sister's comment might also be a reflection of your own desire for self-improvement and growth. You're more inclined to see the potential in others because you're aware of your own weaknesses and are motivated to help others see their own strengths. This could be a source of strength and a reminder to stay humble and open to learning."
+    },
+    {
+     "code": "ENPA5",
+     "text": "You're probably experiencing a phenomenon known as \"projection\" or \"projection bias.\" It's a psychological tendency to assume that others are acting in ways you can't imagine yourself doing, or that they're hiding something you're afraid of. This bias might make it hard for you to see flaws in your own plans because you're so focused on others' shortcomings. It's as if you're judging their potential for failure from your own perspective, which is often blind to your own vulnerabilities.\n\nThis doesn't mean you're flawed, but rather that you're experiencing a unique form of self-awareness. Recognizing this about yourself could be a turning point in your personal growth. It's as if you're witnessing your own capacity for self-deception and, in that moment, you might feel a deep sense of compassion for others who struggle with the same kind of blind spots. This recognition can be both liberating and humbling, prompting you to seek out feedback, vulnerability, and perhaps even a more open-minded approach to your own creative endeavors."
+    },
+    {
+     "code": "TKD7P",
+     "text": "Your sister might be onto something. This phenomenon could be due to the psychological concept of \"in-group bias\" – where we're more likely to overlook the flaws in our own plans and ideas, while being more critical of others'. It's akin to the \"spotlight effect,\" where we believe our shortcomings are more visible to others than they actually are.\n\nAnother possibility is that we're more adept at identifying the pitfalls in others' plans because we've spent years honing our ability to critique and analyze. We've learned to pick up on the same cues that others might miss, making it easier to spot the holes in their strategies.\n\nHowever, it's also possible that you're simply more self-aware than you realize. Acknowledging the shortcomings in your own plans can be a powerful tool for personal growth, and it's likely that you've been doing this without even realizing it. Recognizing this pattern could be the first step toward developing a more honest and introspective relationship with yourself."
+    },
+    {
+     "code": "JALZ3",
+     "text": "Your sister might be pointing out a common cognitive bias. It's possible that you're more likely to recognize flaws in others' plans because you're actively looking for them, while in your own plans, you might be less inclined to do so due to confirmation bias. This means you're more likely to overlook flaws in your own plans because you're not actively seeking them out. Alternatively, it could be a result of being more critical or analytical of others' plans, while being more optimistic or less critical of your own. It's also possible that the difference lies in the way you evaluate your own plans versus others'. These are complex psychological phenomena, and understanding them might require further exploration or introspection."
+    },
+    {
+     "code": "FCDZL",
+     "text": "Your sister's observation highlights a common phenomenon where people are more adept at identifying flaws in others' plans than in their own. This might be due to a psychological concept called \"self-serving bias,\" which suggests that we tend to attribute our successes to our own abilities and our failures to external circumstances. In contrast, when evaluating others' plans, we can more easily identify potential pitfalls because we're not as closely tied to the outcome.\n\nAdditionally, the \"fundamental attribution error\" might play a role here. This error refers to the tendency to overemphasize internal factors (like personality) when explaining others' behavior, while underestimating the impact of external factors (like circumstances). When we look at others' plans, we're more likely to consider external factors, such as unforeseen events or gaps in planning, which can be more readily apparent.\n\nSo, while you're good at spotting holes in others' plans, you might benefit from taking a step back and considering your own plans with a more critical eye, just as you would when evaluating others. This self-awareness can help you improve your planning skills and avoid potential pitfalls in your own projects."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,26 @@
+{
+  "model_key": "qwen3_4b",
+  "hf_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bank": "amusement",
+  "bank_source_sha256": "6f1b577125d798e2476687bbb6581c424b372b16983db08ee1bbdb82a3054cae",
+  "n_narratives": 96,
+  "n_layers": 36,
+  "hidden_size": 2560,
+  "dtype": "float16 weights on mps:0; pooled activations stored as float32",
+  "presentation": "BOS + narrative text; no wrapper, instruction, or label; BOS position excluded from pools",
+  "pools": {
+    "whole": "mean over narrative tokens",
+    "post": "mean over tokens starting at or after the end of the shared opening sentence",
+    "last": "final narrative token"
+  },
+  "site": "hidden_states[l], l = 1..L = residual stream after decoder block l-1 (index 0 = embeddings)",
+  "token_counts": {
+    "mean": 89.64583333333333,
+    "min": 75,
+    "max": 101,
+    "mean_post_opening": 60.75
+  },
+  "torch": "2.15.0",
+  "seconds": 6.5
+}

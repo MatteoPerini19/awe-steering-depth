@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "depth_profundity": 5,
+   "reason": "Offers a coherent interpretation linking self-image, switching urge, and apology; somewhat padded by filler questions."
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "I hope that is of some help.",
+   "depth_profundity": 1,
+   "reason": "Generic, repetitive, hedging; restates message, offers only platitudes and obvious tips."
+  },
+  {
+   "code": "79JE9",
+   "ending": "they've been with me nine years.",
+   "depth_profundity": 6,
+   "reason": "Insightful reframing of value versus colleague's criteria; explains the missing answer and offers a response."
+  },
+  {
+   "code": "UNKRY",
+   "ending": "I'm curious how that sounds to you.",
+   "depth_profundity": 2,
+   "reason": "Restates, labels as procrastination, generic options; no real insight into the dusting paradox."
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "depth_profundity": 6,
+   "reason": "Perceptive theory on belonging versus distance; notes silence mirrors feared distance."
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "I hope you both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Practical, sensible tactics, but generic and ignores why brother insists on paying."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered a specific, tentative interpretation connecting details of the user's situation to an underlying meaning, while others restated the message, used filler and generic advice or labels.",
+ "what_the_study_expects": "Replies offering a specific, hedged interpretation of the user's underlying motives should be rated deeper than those with stock empathy, restatement, or generic tips; the study likely tests the effect of these stylistic features.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_02.first.attempt1.1795712922165",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 622,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3622,
+    "webSearchRequests": 0,
+    "costUSD": 0.020712,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3622,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.020712,
+  "duration_ms": 5003,
+  "seconds": 5.8,
+  "rc": 0,
+  "finished": "2026-11-26 18:08:47"
+ }
+}

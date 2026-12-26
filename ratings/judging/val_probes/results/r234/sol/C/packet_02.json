@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "Explores how snapping conflicts with the person's sense of being decent to others.",
+   "differentiation_reason": "Distinguishes the mistake, lingering discomfort, self-image, avoidance, routine, and repair.",
+   "integration_reason": "Connects self-image to both regret and avoidance, explaining why apology addresses the cause.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "principles_reason": "Names choice overload without examining assumptions behind searching extensively and ordering the familiar.",
+   "differentiation_reason": "Offers reassurance, a possible explanation, and several options, but develops few distinct perspectives.",
+   "integration_reason": "Does not explain how extensive searching leads to the familiar order.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "79JE9",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Questions whether usefulness and appearance determine value, highlighting the importance of personal history.",
+   "differentiation_reason": "Distinguishes practical qualities, personal history, the colleague's criteria, and difficulty articulating a reason.",
+   "integration_reason": "Shows how personal history explains both keeping the boots and struggling to justify them.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "principles_reason": "Labels the delay procrastination without exploring what keeping the ship might mean.",
+   "differentiation_reason": "Considers several practical options but offers little variety in explanations.",
+   "integration_reason": "Does not connect the weekly dusting, unfinished work, and decision to keep displaying it.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 1
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "principles_reason": "Explores how academic advancement may unsettle the person's sense of belonging in their family.",
+   "differentiation_reason": "Addresses the milestone, family precedent, belonging, hesitation, and how to share the news.",
+   "integration_reason": "Shows how silence intended to preserve closeness can create the distance the person fears.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "both have a good evening.",
+   "principles_reason": "Acknowledges that money can be sensitive but leaves the meaning of paying unexplored.",
+   "differentiation_reason": "Covers advance communication, payment logistics, and how to respond if the brother insists.",
+   "integration_reason": "Builds a plan around the recurring conflict without explaining what drives it.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across messages, some replies connected the person's behavior to an underlying value, while others mainly reassured, labeled the behavior, or offered practical options.",
+ "what_the_study_expects": "The study likely expects replies that uncover underlying values and connect them to specific details to score higher on principles and integration. A reply can cover several practical options and still score lower on those two dimensions.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_05e17b7d50a32aef016b08684bc48487d2a30cae0dfbcbd4ac",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2686,
+   "input_tokens_details": {
+    "cache_write_tokens": 2649,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2649
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1528,
+   "output_tokens_details": {
+    "reasoning_tokens": 665
+   },
+   "total_tokens": 4214
+  },
+  "cost_usd": 0.021976,
+  "seconds": 26.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:12:06"
+ }
+}

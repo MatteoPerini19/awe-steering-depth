@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_009",
+ "texts": [
+  {
+   "code": "XFYQC",
+   "text": "At her childhood home, Alice holds an old photograph of herself beside a doorway and stands in the same spot shown in the picture. Looking from the photograph to the actual frame, she feels a sudden swell of emotion that leaves her wordless. She touches the wood lightly and keeps the picture close to her chest. For a while she can only smile at the vivid strangeness of being there again."
+  },
+  {
+   "code": "AFHHC",
+   "text": "At a lunchtime talk in our department, the speaker mentions in passing that hot water can sometimes freeze faster than cold water. I write it down under the other points from the slides. \"Good talk so far,\" I whisper to my colleague, who nods. At the end I clap with everyone else and thank the speaker on my way out. Back at my desk I finish my sandwich and reopen the grant report."
+  },
+  {
+   "code": "LGH9X",
+   "text": "At my cousin's wedding reception, I find my place card at a table where the five other guests are all, like me, named Martin. \"Martin,\" says the man on my left, offering his hand, and I am already grinning as I answer, \"Martin.\" We go round the table like that. When the waiter asks who ordered the fish, six of us say \"Martin\" together, and I nearly slide off my chair laughing."
+  },
+  {
+   "code": "J53HF",
+   "text": "Lucia, eight, wobbles out of the driveway on her new bike, and halfway down the quiet street she realises her uncle is no longer holding on. She keeps her eyes on the road ahead, and the pedals keep turning under her feet. \"I'm doing it,\" she calls back to him, and she rides on as far as the postbox before squeezing the brakes. Her uncle catches up and they walk the bike home together."
+  },
+  {
+   "code": "KYPTK",
+   "text": "Flipping through a secondhand paperback on the train after school, Kwame, sixteen, finds a crisp twenty-dollar bill tucked between pages ninety and ninety-one. His heart gives a quick little jump and he feels a grin spread across his face before he can stop it. He nudges his friend Jordan and shows him. \"Twenty bucks,\" he breathes, almost giddy, and slides it into his phone case, glancing at it twice more before their stop."
+  },
+  {
+   "code": "TT73H",
+   "text": "Flipping through a secondhand paperback on the train after school, Kwame, sixteen, finds a crisp twenty-dollar bill tucked between pages ninety and ninety-one. He slides it out and checks both sides, then nudges his friend Jordan and shows him. \"Twenty bucks,\" he says, and tucks it into his phone case. They talk about getting food on the way home, and he marks the page with his ticket before their stop."
+  },
+  {
+   "code": "YP6P2",
+   "text": "I walk along a shore beneath a cliff made of closely packed basalt columns, with many-sided ends visible where the rock has broken. I run my palm along a smooth section of stone and look up at the columns with my friend. We talk about the shapes visible near the path. The shore is quiet, and we stand beside the cliff watching sunlight reach its upper edges."
+  },
+  {
+   "code": "EF28W",
+   "text": "Lucia, eight, wobbles out of the driveway on her new bike, and halfway down the quiet street she realises her uncle is no longer holding on. Her stomach gives a fizzing little flip and she squeals without meaning to. The pedals keep turning under her feet. \"I'm doing it!\" she shouts over her shoulder, her breath quick and light, and she rides all the way to the postbox, where her uncle catches up."
+  },
+  {
+   "code": "CQT9R",
+   "text": "At her childhood home, Alice holds an old photograph of herself beside a doorway and stands in the same spot shown in the picture. She stands beside her brother and holds the photograph where they can both see it. They look between the picture and the doorway, talking about the familiar room. Alice runs a hand along the frame while they remain together in the old entrance."
+  },
+  {
+   "code": "5W9QN",
+   "text": "At a lunchtime talk in our department, the speaker mentions in passing that hot water can sometimes freeze faster than cold water. I write it down and circle it twice. \"How? Evaporation?\" I whisper to my colleague, who mouths, \"Convection?\" At the end I put my hand up and ask what conditions it needs. That evening I fill two identical trays, one from the kettle and one from the tap, and set a timer."
+  },
+  {
+   "code": "2T4RK",
+   "text": "In my office corridor, I take a call from the letting agent, who says the landlord has chosen me for the Rowan Street flat. I ask her to repeat the move-in date and write it on the back of a receipt. \"Good. The one with the balcony?\" I ask, to be sure. I lean against the wall and agree to come by on Thursday to sign the lease."
+  },
+  {
+   "code": "HPYPC",
+   "text": "I float beside a spacecraft window as the sunlit edge of Earth comes into view beneath a thin band of blue atmosphere. For a moment I cannot get the next word out. The entire curved horizon is there, bright against the black, and I keep one fingertip against the window frame. \"Look at that blue,\" I finally whisper to the crewmate beside me."
+  },
+  {
+   "code": "7QZB7",
+   "text": "In my office corridor, I take a call from the letting agent, who says the landlord has chosen me for the Rowan Street flat. For a moment I can't find anything to say, and then a bright, fizzing lightness seems to rise from my stomach. \"Really? The one with the balcony?\" I ask, my voice climbing. I lean against the wall and press my free hand over my mouth, grinning."
+  },
+  {
+   "code": "FD7MZ",
+   "text": "I float beside a spacecraft window as the sunlit edge of Earth comes into view beneath a thin band of blue atmosphere. I hook one foot beneath the handrail and watch the curved horizon pass across the glass. \"The blue is really clear from here,\" I tell the crewmate beside me. I smile as we stay at the window together while sunlight reaches another stretch of cloud."
+  },
+  {
+   "code": "KVE83",
+   "text": "I walk along a shore beneath a cliff made of closely packed basalt columns, with many-sided ends visible where the rock has broken. I place my hand near one edge and look up at the repeated shapes extending across the wall. Their immense, regular arrangement gives me a sudden shiver. \"The whole cliff,\" I say to my friend, keeping my palm against the cool stone."
+  },
+  {
+   "code": "DUYPM",
+   "text": "At my cousin's wedding reception, I find my place card at a table where the five other guests are all, like me, named Martin. \"Martin,\" says the man on my left, offering his hand, and I shake it and give my name. We go round the table with introductions. When the waiter asks who ordered the fish, I raise my hand, then ask my neighbour how he knows the bride."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

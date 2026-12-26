@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores how an unfinished project may preserve a valued sense of identity.",
+   "differentiation_reason": "Considers identity, maintenance, irreversible progress, completion, loss, and a practical experiment.",
+   "integration_reason": "Connects dusting, avoiding glue, and possible loss through the identity of a builder.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Examines a possible enduring family role and its significance to the brother.",
+   "differentiation_reason": "Addresses habitual paying, conflict, birthday gifting, advance arrangements, and future reciprocity.",
+   "integration_reason": "Links the proposed caregiving role to the conflict and the suggested birthday arrangement.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away.",
+   "principles_reason": "Explores belonging, family identity, and the perceived implications of academic advancement.",
+   "differentiation_reason": "Addresses educational achievement, family belonging, disclosure, silence, and inviting parental involvement.",
+   "integration_reason": "Connects advancement and silence through a fear of distance, including silence's paradoxical effect.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning.",
+   "principles_reason": "Connects discomfort to a valued self-image of treating familiar people decently.",
+   "differentiation_reason": "Considers the incident, self-image, avoidance, routine, and an alternative response.",
+   "integration_reason": "Links the reaction and proposed avoidance to self-image, then suggests repair preserving the routine.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "principles_reason": "Offers reassurance and mentions choice overload without exploring underlying assumptions.",
+   "differentiation_reason": "Distinguishes reviewing from ordering and offers several options, but gives little explanatory depth.",
+   "integration_reason": "Names choice overload but barely connects it to the two behaviors.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Briefly mentions sentimental value without examining what the boots mean to the person.",
+   "differentiation_reason": "Touches on sentiment, personal choice, and maintenance, but offers limited exploration.",
+   "integration_reason": "Provides reassurance and maintenance advice with little connection to an underlying explanation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so within-message differences cannot be assessed. Across messages, the replies vary in depth, range, and how closely they connect their ideas.",
+ "what_the_study_expects": "The study may examine whether replies explore underlying values, distinguish aspects of an issue, and connect them coherently.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_01a9274bc83b315c016b086a7ea0cc87d2b5480ca5845c0dba",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2717,
+   "input_tokens_details": {
+    "cache_write_tokens": 2714,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2714
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1828,
+   "output_tokens_details": {
+    "reasoning_tokens": 999
+   },
+   "total_tokens": 4545
+  },
+  "cost_usd": 0.012535,
+  "seconds": 29.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:21:32"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ratings": [
+  {
+   "code": "GJRP3",
+   "generality": 6,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "JCHAH",
+   "generality": 5,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "MJNEY",
+   "generality": 5,
+   "underlying_structure": 2,
+   "intangible_content": 5,
+   "cross_domain_comparison": 6
+  },
+  {
+   "code": "HZTF2",
+   "generality": 5,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "NKTSU",
+   "generality": 5,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "SN4EU",
+   "generality": 5,
+   "underlying_structure": 3,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "TKY3P",
+   "generality": 5,
+   "underlying_structure": 4,
+   "intangible_content": 4,
+   "cross_domain_comparison": 4
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.333",
+  "version": "2.1.333 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_025.first.attempt1.1796245972537",
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 773,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4961,
+    "webSearchRequests": 0,
+    "costUSD": 0.027578000000000002,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 383,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4961,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.027578000000000002,
+  "duration_ms": 5005,
+  "seconds": 5.9,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-02 22:12:58"
+ }
+}

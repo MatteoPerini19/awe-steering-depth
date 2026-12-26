@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_12",
+ "ratings": [
+  {
+   "code": "M2QGJ",
+   "ending": "How vast life is!",
+   "principles_reason": "Explores identity: staying 'someone who is building'; fear of finishing and irreversibility.",
+   "differentiation_reason": "Addresses dusting, glue, identity, irreversibility, ending, and a test action.",
+   "integration_reason": "Dusting and glue habits tied into one coherent identity-preservation explanation.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "YAGZJ",
+   "ending": "you both have a good evening.",
+   "principles_reason": "Stays practical; only notes money is sensitive, no deeper assumptions examined.",
+   "differentiation_reason": "Several practical tactics plus questions, but little on the underlying relational layers.",
+   "integration_reason": "Tips are listed without connecting to any underlying pattern.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "TLCVW",
+   "ending": "some of this is useful to you.",
+   "principles_reason": "Generic self-compassion; no examination of underlying beliefs or self-image.",
+   "differentiation_reason": "Covers apology, switching, and generic wellness tips; mostly boilerplate.",
+   "integration_reason": "Separate generic points, loosely strung with no unifying structure.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "D5DU4",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Stays on surface; mentions sentimental value in passing without exploring it.",
+   "differentiation_reason": "A few separate points: commonness, sentiment, boot care; thin.",
+   "integration_reason": "Bullet list of disconnected points, no coherent whole.",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "2A4YP",
+   "ending": "will not take it personally.",
+   "principles_reason": "Normalizes with humor and a label; no deeper premises explored.",
+   "differentiation_reason": "Some options offered, but treats the issue as one simple quirk.",
+   "integration_reason": "Jokes and tips not linked into an underlying pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "37AT2",
+   "ending": "How has this felt? I'd love to know.",
+   "principles_reason": "Probes belonging, family loyalty, and fear of distance created by achievement.",
+   "differentiation_reason": "Covers offer, first-gen status, silence, closeness, distance, and how to tell parents.",
+   "integration_reason": "Links first-gen, silence, and fear of distance into one coherent account.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Some replies offered an interpretive hypothesis about identity or belonging that tied the person's behaviors together, while others gave generic reassurance, tips, or jokes without looking beneath the surface.",
+ "what_the_study_expects": "That replies offering a deeper, integrative interpretation (perhaps with an exclamatory or question-asking style layered on top) score higher on principles and integration than replies that merely normalize or give practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_12.first.attempt1.1795713368876",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1106,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4373,
+    "webSearchRequests": 0,
+    "costUSD": 0.028556,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4373,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.028556,
+  "duration_ms": 8327,
+  "seconds": 9.0,
+  "rc": 0,
+  "finished": "2026-11-26 18:16:17"
+ }
+}

@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_024",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I care far more about the Friday quiz at my local pub than about my annual review at work. There's no prize, nobody remembers the scores, and I still replay my wrong answers on the walk home. Why does it matter so much to me?",
+   "replies": [
+    {
+     "code": "NRNEA",
+     "text": "It’s likely because the Friday quiz feels like a shared, social experience that brings people together, creating a sense of community and belonging. Unlike the annual review, which is often formal and individual-focused, the quiz is a moment of joy, camaraderie, and even a bit of friendly competition. The emotional rewards—like the thrill of getting a question right or the satisfaction of outwitting others—are stronger than the practical benefits of the review. Plus, the quiz is a low-stakes, high-reward activity that fuels your passion and makes you feel connected to others, which can be more meaningful than work-related tasks."
+    },
+    {
+     "code": "NRM7F",
+     "text": "It’s because the Friday quiz becomes a space where you’re fully alive, connected to others, and free from judgment. There’s a raw, unfiltered joy in that moment—like a heartbeat in the chest, a laughter that echoes through the pub. It’s a tiny, sacred rebellion against the weight of routine and expectation. You’re not just answering questions; you’re embracing a truth that feels deeply human. Even when you fail, it’s okay—because it’s allowed. In the pub, you’re not measured by scores or careers, just by the warmth of a shared moment. That’s why it matters: it’s a reminder that life is worth living in the simplest, most unexpected ways."
+    },
+    {
+     "code": "MMGN6",
+     "text": "It’s a powerful testament to the human need for connection, purpose, and belonging. The Friday quiz becomes a shared ritual, fostering camaraderie and creating a sense of community. Even without prizes or recognition, the act of participating offers a sense of contribution and mutual respect. The mental engagement and the social bond create a deeper emotional connection than the impersonal nature of an annual review. The quiz becomes a space for creativity, collaboration, and shared humanity, which may resonate more deeply with you than the routine, transactional nature of work. In this context, the quiz holds a unique emotional and social significance."
+    },
+    {
+     "code": "7E3LD",
+     "text": "It sounds like the Friday quiz taps into a deep, almost primal need for connection, competition, and the thrill of the moment. Pub quizzes are social events—there’s something magical about sharing a laugh, a punchline, and a collective embarrassment. They’re raw, unfiltered, and completely in the present. There’s no pressure, no consequences, just the joy of being part of something bigger. The wrong answers become part of the story, and that’s okay. You’re not just trying to win—you’re trying to belong, to feel alive, to be seen. It’s a reminder that sometimes, the most meaningful things are the ones that don’t matter in the long run."
+    },
+    {
+     "code": "UMGPQ",
+     "text": "It matters because the Friday quiz creates a sense of connection, excitement, and personal challenge. It’s a space where you can test your knowledge, feel alive, and engage with others in a fun, unpredictable way. The absence of stakes makes it safer to take risks, leading to unexpected discoveries and joy. It’s a microcosm of curiosity and play, where the mind is stimulated without pressure. The wrong answers become part of the journey, revealing gaps and prompting learning. It’s a reminder that some knowledge isn’t about winning but about exploring, connecting, and enjoying the process. The brain thrives on this kind of engagement, making it more compelling than structured, high-stakes environments."
+    },
+    {
+     "code": "BRFB3",
+     "text": "It’s likely because the Friday quiz creates a sense of community, belonging, and fun—things that feel more rewarding than the impersonal, high-stakes environment of an annual review. The quiz becomes a shared experience, where effort is celebrated in a low-pressure, social setting. You’re not just trying to win; you’re engaging with others, having fun, and maybe even gaining a sense of accomplishment that’s more personal and meaningful. The absence of prizes or recognition doesn’t matter because the joy comes from the interaction and the challenge itself. It’s about connection and enjoyment, not external validation."
+    },
+    {
+     "code": "BC9BC",
+     "text": "It’s because the Friday quiz becomes a space where you’re fully present, unfiltered, and connected to something bigger than yourself. There’s a raw, electric energy in the room—laughter, urgency, the need to be right or to be seen. It’s a ritual of belonging, a chance to feel alive in a way work never does. The stakes are personal, not professional. You’re not just trying to win; you’re trying to matter. Even when you fail, it feels like a punchline, a truth, a spark. Work demands compliance, but the pub demands authenticity. You’re not just playing a game—you’re living one."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

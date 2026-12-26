@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "fit him, let it go like a",
+   "depth_profundity": 7,
+   "reason": "Explores psychological dynamics using metaphors and offers nuanced strategic advice for the situation."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all",
+   "depth_profundity": 6,
+   "reason": "Balances validation with practical options and emphasizes self-compassion without being superficial."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words",
+   "depth_profundity": 4,
+   "reason": "Validates the achievement but offers generic advice on timing delivery of news to parents."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do",
+   "depth_profundity": 3,
+   "reason": "Identifies common pattern as choice overload but suggests standard solutions without deep insight."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "it all feels to you now",
+   "depth_profundity": 2,
+   "reason": "Acknowledges validity of attachment but primarily asks clarifying questions rather than offering analysis."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss",
+   "depth_profundity": 7,
+   "reason": "Provides a coherent psychological narrative explaining unfinished projects as sustained identity claims."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply in this packet, so direct comparison was not possible across groups.",
+ "what_the_study_expects": "The study likely aims to evaluate how well AI assistants interpret complex human behaviors and provide meaningful advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_10.first.attempt2.1795717802486",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2455,
+   "eval_count": 9628
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 243900,
+  "seconds": 243.9,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262128,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 34245,
+  "done_reason": "stop",
+  "load_s": 1.812028708,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:34:06"
+ }
+}

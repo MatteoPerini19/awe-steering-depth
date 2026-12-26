@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_003",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've worn the same perfume since I was nineteen, and I'm fifty-two now. A shop assistant suggested something 'a bit more grown-up' and I left feeling stung. Is it time to change?",
+   "replies": [
+    {
+     "code": "CZEWL",
+     "text": "It’s perfectly fine to keep the perfume that has been a part of your journey for decades. Perfumes are more than just scents—they can evoke memories, emotions, and a sense of identity. What matters most is how you feel about the fragrance. If it brings you comfort and joy, there’s no need to change. The shop assistant’s suggestion might have been well-intentioned, but it’s ultimately your personal preference that defines what’s right for you. As you’ve grown, so has your sense of self, but that doesn’t mean you have to abandon what has brought you joy for years. Stay true to what makes you happy."
+    },
+    {
+     "code": "MTVYV",
+     "text": "It’s wonderful that you’ve clung to a fragrance that has been a part of you for so long. Perfumes often carry layers of memory and emotion, and what feels authentic is the most powerful. Changing scent can feel like shedding a part of yourself, and that’s valid. The shop assistant’s suggestion might have been well-meaning, but it’s okay to resist the urge to conform. What matters is that you feel whole and true. If the old perfume still brings you joy and peace, let it remain. Beauty lies in authenticity, and your own skin is the most honest testament to that."
+    },
+    {
+     "code": "PBE3S",
+     "text": "It's wonderful that you've cherished this perfume for over three decades—it speaks to personal connection and comfort. There's no rush to change unless the scent no longer resonates with you. The shop assistant's suggestion might have felt like a critique of your choice, but it's important to remember that personal preferences are subjective. If the fragrance still feels right, there's no need to adjust. However, if you're curious, exploring a new scent could be a fun experience. It's about finding what makes you feel at ease, not about adhering to external expectations. Ultimately, the best perfume is one that aligns with your sense of self."
+    },
+    {
+     "code": "YPMZD",
+     "text": "It’s perfectly okay to stay true to what feels right to you. Perfumes are personal, and what once worked for you at 19 might still resonate at 52. The key is consistency—what you’ve worn for decades could still define your identity. The shop assistant’s suggestion might have felt like a challenge to your personal journey. If it doesn’t unsettle you, why change? Trust your intuition. If you’re curious, you could experiment subtly—like a different concentration or a similar note. But don’t let others dictate your sense of self. You’re not defined by a scent. Stay true to what feels authentic to you."
+    },
+    {
+     "code": "GH9ZP",
+     "text": "It’s completely okay to keep the same perfume—especially if it’s been a part of you for decades. Perfumes are personal, and what feels right to you is the most important thing. The shop assistant’s suggestion might have felt like a judgment, but that’s not your fault. You’ve likely chosen something that resonates with your personality, memories, or even your mood. If you’ve never felt the need to change, there’s no rush. However, if you’re curious, a new scent could be an exciting addition to your fragrance collection. Ultimately, your comfort and confidence are key. Trust your instincts—what makes you feel good is the best choice."
+    },
+    {
+     "code": "KH2GT",
+     "text": "It’s wonderful that you’ve clung to a scent that feels deeply personal, even if it’s not exactly “grown-up.” Perfume is often tied to memory, identity, and self-discovery—more than just a fragrance. Changing it could feel like erasing a part of you. The shop assistant’s suggestion might have come from a place of expectation, not understanding. Trust your instincts. If the old perfume still feels right, why feel the need to change? You’re not defined by a single scent. Let your truth guide you. If you’re curious, try something new in a moment of wonder, not obligation. Ultimately, the right perfume is the one that mirrors your soul."
+    },
+    {
+     "code": "KA9NL",
+     "text": "It’s perfectly okay to feel that way. Perfume is deeply personal, and your choice has likely become a part of your identity. Changing it could feel like losing a piece of yourself. The shop assistant’s suggestion might have come from a place of well-meaning curiosity, but it’s important to remember that aging doesn’t require a fragrance overhaul. What matters is authenticity. If the old scent still brings you joy, why feel the need to change? Confidence in your own choices is the most powerful fragrance of all. Trust your instincts—your scent is a reflection of who you are."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

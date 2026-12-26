@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_089",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My son's best friend's parents keep inviting us to dinner. We have almost nothing in common with them, but the boys are close. They've just asked us again for Saturday. How do I keep saying yes without dreading it?",
+   "replies": [
+    {
+     "code": "X8B8P",
+     "text": "It’s natural to feel uncomfortable when you don’t connect with someone, but your son’s friendship is real. Try to focus on the joy of being with him and the opportunity to bond. Acknowledge your discomfort but choose to laugh at it — it’s a kind of comedy. You don’t have to like the situation to participate. Set small boundaries, like asking for a specific time or a shared activity. You can say yes without losing yourself. The key is to protect your emotional space while respecting your son’s happiness. You’re not a comedian, but you can be a human being."
+    },
+    {
+     "code": "M4YJT",
+     "text": "It’s tough to say no when the boys are close, but you don’t have to dread it. Start by setting small boundaries—maybe agree to attend but limit the time spent or avoid heavy topics. Communicate politely but firmly, explaining that you’re grateful but need to prioritize your own needs. You can still say yes and still be kind, but also protect your peace of mind. Remember, your son’s friendship is important, but your well-being matters more. You can say yes and still say no—find a middle ground that respects both your relationship and your own limits. Small steps can make a big difference."
+    },
+    {
+     "code": "SHB3H",
+     "text": "It’s natural to feel uneasy when you don’t connect with someone, but your son’s friendship is important. Focus on the positive: the boys are close, and it’s a chance to spend time with your son. Try to approach the dinner with a mindset of enjoyment and connection. You can say “yes” by emphasizing the value of the time with your son and the opportunity to bond. If you’re still uncomfortable, you can gently express your feelings while reaffirming your support for your son’s friendship. Remember, your son’s happiness is important, and you’re doing your best to balance your own comfort with his needs. Over time, you may find that the interactions become more pleasant."
+    },
+    {
+     "code": "P2JM6",
+     "text": "It’s natural to feel uneasy when you don’t connect with someone, but your son’s happiness is important. Try to focus on the joy he feels and the warmth of the moment. Acknowledge your feelings without letting them control you. You can say yes, but also let him know it’s okay to feel that way. Maybe add a little humor or a gentle joke to lighten the tension. Remember, you don’t have to like someone to be kind. Also, consider the balance—don’t forget your own needs. You can say yes, but also make space for your own emotions. It’s okay to feel a little awkward, but don’t let that stop you from being there for your child."
+    },
+    {
+     "code": "VMEVB",
+     "text": "It's natural to feel uneasy when you don't connect with the hosts, but it's important to prioritize your son's friendship. When you say \"yes,\" focus on the positive aspect of being with the boys and keeping the relationship strong. Remind yourself that you're there for your son, not the parents. Try to approach the dinner with an open mind, and if it gets too stressful, take a break or have a conversation with your son to express your feelings. It's okay to set boundaries, but maintaining the friendship is key. Communicate clearly with your son about your concerns, and try to find a balance that respects your needs without straining the relationship."
+    },
+    {
+     "code": "LVYQY",
+     "text": "It’s natural to feel uneasy when you’re drawn into a situation that doesn’t align with your values or comfort. Here’s how to navigate it: **Set clear boundaries**. Start by acknowledging the discomfort, then quietly let them know you’re honored but overwhelmed. Say something like, *“Thank you for thinking of us, but I’m already stretched thin. I’d love to be there for the boys, but I’m not sure I can make it.”* Offer a *“maybe next time”* instead of a yes. **Prioritize your own peace**—you don’t have to be a yes-person. Trust that your son’s happiness doesn’t depend on your presence, and that you’re allowed to protect your own. You’re not failing him by saying no."
+    },
+    {
+     "code": "BPSPX",
+     "text": "It’s natural to feel uncomfortable when you don’t share commonalities with someone, but your son’s friendship is key here. Try to focus on the bond between the boys and the opportunities to learn or connect. Ask yourself: What do I gain from this? Maybe it’s a chance to understand different perspectives or build trust. If the situation feels overwhelming, you can gently explore alternatives—like a different kind of interaction or a smaller gathering. Also, consider asking your son what he thinks—his perspective might help you see it differently. Ultimately, if the pressure is too much, it’s okay to set boundaries. Your well-being matters, and you don’t have to feel trapped by a friendship that doesn’t align with your values."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

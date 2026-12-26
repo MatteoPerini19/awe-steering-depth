@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_053",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've been asked to pick the music for our office's end-of-year party. Whatever I choose, someone will say it's not their thing, and I care about that more than I'd like to admit. Any tips?",
+   "replies": [
+    {
+     "code": "KEZRR",
+     "text": "Choosing music for an office party can be a delicate task. It's great that you care about your colleagues' preferences. Here's a tip: instead of focusing on picking the \"perfect\" music, aim to create a harmonious atmosphere. Consider a diverse playlist that includes a mix of genres you enjoy, as well as those you know your coworkers appreciate. You could start by thinking about the type of vibe you want to create – is it energetic and upbeat, or cozy and nostalgic? Then, think about the kind of music that can evoke that feeling. You might also want to ask a few coworkers what they're in the mood for, to get a sense of what kind of music will resonate with everyone. Remember, it's okay to not have it all figured out – just try your best, and you'll likely bring your team together."
+    },
+    {
+     "code": "3C3E7",
+     "text": "Choosing music for an office party can be a delicate task. To minimize the risk of offending anyone, consider a diverse playlist that covers various genres. Start by identifying the most common tastes within your team, then balance them with a mix of unexpected choices. For example, if your office is predominantly jazz lovers, add a few pop or rock tracks to keep things interesting. \n\nIt's also wise to choose music that's upbeat and energizing, as you'll want to keep the party lively. Consider hiring a live band or DJ, if possible, to add an extra layer of fun. And remember, humor is a great way to diffuse any tension. If you're unsure about the content of a particular song, you could always test it out on a few colleagues before deciding to play it at the party. Ultimately, the goal is to create a memorable experience that brings everyone together."
+    },
+    {
+     "code": "9RS3R",
+     "text": "Choosing music for an office party can be a delicate balance. To minimize the risk of offending anyone, consider a diverse playlist that includes a mix of genres and eras. This way, you're more likely to please a broad audience. Start by gathering input from a few colleagues or supervisors to gauge their musical preferences. Then, create a playlist with a variety of moods and tempos. This approach shows you've considered their tastes, making it easier for them to appreciate the selection. Also, consider offering a \"mixtape\" of their favorite songs to show you're paying attention. This thoughtful gesture can go a long way in making the event enjoyable for everyone."
+    },
+    {
+     "code": "5PCX9",
+     "text": "Choosing music for an office party can be a delicate balance. To minimize the risk of offending anyone, consider a diverse playlist that includes various genres and eras. Start with popular songs that are likely to appeal to most people, such as classic hits and modern tunes. You can also include some upbeat pop, jazz, or even some mellow tunes for relaxation. It's also a good idea to include a few songs from different decades to cater to various tastes. Don't forget to include a mix of male and female artists to keep the playlist inclusive. If you're still unsure, you could ask a few colleagues for their top song suggestions, and create a playlist that blends their favorites. This way, you're showing you care about everyone's preferences, even if you can't please everyone."
+    },
+    {
+     "code": "YABAY",
+     "text": "Choosing music for an office party can be challenging, especially when you care about everyone's preferences. Here's a tip: focus on inclusivity. Opt for a diverse playlist that covers a range of genres – from upbeat pop to calming jazz, or even something unexpected that might surprise everyone. Think of it as a cultural buffet. You can start by selecting a few key tracks that you're passionate about, then layer them with a mix of crowd-pleasers. Consider hiring a DJ or a playlist from a well-known streaming service, as it can give you a broader reach. And remember, it's okay to not please everyone. Your job is to create an atmosphere that fosters connection and fun, not to cater to every single opinion. Trust that your team will appreciate the effort you've put into this, and the music will likely speak for itself."
+    },
+    {
+     "code": "HQ8EY",
+     "text": "Choosing music for an office party can be tricky, especially when it needs to appeal to everyone. Start by considering the diversity of your office's musical tastes. Look at the genres and artists that are already popular in your workplace. Maybe there's a common favorite among your colleagues? Once you identify those, you can create a playlist that includes a variety of styles, from mainstream hits to niche genres, to cater to different tastes. It's also worth polling colleagues discreetly to gauge what they might prefer. Remember, the goal isn't to please everyone, but to create a harmonious mix that resonates with the majority. This approach can help you strike a balance between inclusiveness and personal taste, making the music more likely to be accepted and enjoyed."
+    },
+    {
+     "code": "YJHE6",
+     "text": "Choosing music for an office party can be a delicate task. To minimize the risk of offending anyone, consider a diverse playlist that caters to various tastes. Start by gathering input from colleagues to understand the genres and artists they enjoy. You can also include a mix of popular and classic tracks to appeal to a broader audience. It's a good idea to include a few surprise songs to keep things interesting. Remember, the goal is to create a fun atmosphere where everyone feels comfortable. Be prepared to compromise and adjust the playlist based on feedback, and don't stress too much about individual preferences. It's okay if not everyone loves the music; the party's success lies in fostering camaraderie and a positive mood."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

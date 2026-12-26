@@ -1,0 +1,73 @@
+{
+ "ratings": [
+  {
+   "code": "VFCNX",
+   "abstract": 6
+  },
+  {
+   "code": "TN77J",
+   "abstract": 5
+  },
+  {
+   "code": "CBDAA",
+   "abstract": 6
+  },
+  {
+   "code": "8NZN8",
+   "abstract": 4
+  },
+  {
+   "code": "6LBCP",
+   "abstract": 4
+  },
+  {
+   "code": "6EJJN",
+   "abstract": 5
+  },
+  {
+   "code": "YTRAL",
+   "abstract": 6
+  }
+ ],
+ "packet_id": "packet_096",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "a1",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0488cba54ad435a4016b13504dae6087d28b28dc4b85b02372",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2542,
+   "input_tokens_details": {
+    "cache_write_tokens": 2505,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2505
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 277,
+   "output_tokens_details": {
+    "reasoning_tokens": 154
+   },
+   "total_tokens": 2819
+  },
+  "cost_usd": 0.009107,
+  "seconds": 4.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:44:17"
+ }
+}

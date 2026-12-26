@@ -1,0 +1,141 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its style
+is, that is, how far its language moves away from plain, literal wording
+and toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of an ordinary account of events.
+
+Judge only the language, that is, how things are told, and not the content,
+that is, what happens and what the people in the narrative feel or do. A
+narrative can tell a strong experience in plain language, or an ordinary
+moment in poetic language.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_025",
+ "texts": [
+  {
+   "code": "C2ZTS",
+   "text": "On the stairs of her building, Ines, thirty-six, hears her grandmother announce that she has signed the lease on the empty flat downstairs. Ines's shoulders lift and drop as she lets out a long, bright laugh. She sits right down on the step, grinning up at her grandmother. \"Downstairs? Our downstairs?\" she says, and reaches out to squeeze the old woman's hands, already picturing Sunday mornings with both doors propped open."
+  },
+  {
+   "code": "37P7A",
+   "text": "I hold one half of a freshly opened geode while a lamp lights the purple crystals lining its hollow center. I keep turning the stone toward my partner, talking about another patch of shining color each time the light shifts. The whole little chamber fills me with an exuberant feeling. \"Inside that plain stone!\" I say, grinning broadly while I move the lamp closer for another look."
+  },
+  {
+   "code": "9KB8G",
+   "text": "I hold one half of a freshly opened geode while a lamp lights the purple crystals lining its hollow center. The purple crystals catch the light as I turn the stone in my hands. I like the view into the hollow center and move it closer to the lamp. My partner takes a turn holding it, and we look at the crystal points together."
+  },
+  {
+   "code": "LQLA6",
+   "text": "On the first public day after a restoration, Arun enters a long hall whose painted walls and vaulted ceiling are fully visible again. He walks beside his partner into the open hall and looks from the painted walls to the ceiling. They pause where daylight falls across the floor. Arun folds the entrance leaflet in his hand while they take their time viewing the long room."
+  },
+  {
+   "code": "XU4SU",
+   "text": "Lucia, seventy-one, reads the flight details her three grandchildren have sent and sees that all of them land in Palermo on the same Friday afternoon. She reads them twice, then once more aloud to the empty room. A soft lightness seems to spread through her, and she feels suddenly years younger. \"All three at once,\" she says, smiling, and goes straight to the cupboard to count the good plates."
+  },
+  {
+   "code": "8WQ58",
+   "text": "At Sunday lunch, Nadia watches her father carry in the roast chicken and solemnly introduce it to each person at the table as Gerald. Nadia feels a giggle coming and rises to greet him. \"Gerald, a pleasure,\" she says, shaking a drumstick by its paper frill, and her little cousin shrieks. Her father does not blink. \"Gerald has had a long morning,\" he says, and Nadia has to hide behind the gravy boat."
+  },
+  {
+   "code": "U3LQ4",
+   "text": "On the stairs of her building, Ines, thirty-six, hears her grandmother announce that she has signed the lease on the empty flat downstairs. Ines looks down the stairwell toward the door of the empty flat. She sits on the step beside her grandmother. \"Downstairs? Our downstairs?\" she says, and asks about the moving date, whether the landlord will repaint first, and who will help carry the heavier furniture in."
+  },
+  {
+   "code": "PB3XS",
+   "text": "During a slow afternoon at my desk, my ballpoint pen comes apart in my hand, dropping a spring and two small notched plastic pieces. I pick the pieces off the keyboard, slide the spring over the refill, and screw the barrel back on. \"My pen just fell apart,\" I tell Dana at the next desk, and she offers a spare. I click mine twice and return to the budget sheet."
+  },
+  {
+   "code": "NH958",
+   "text": "Lucia, seventy-one, reads the flight details her three grandchildren have sent and sees that all of them land in Palermo on the same Friday afternoon. She reads them twice, then copies the arrival times onto the kitchen calendar. \"All three at once,\" she says, and works out that one taxi will be enough. Then she goes to the cupboard to count the plates and starts a shopping list."
+  },
+  {
+   "code": "KZ72M",
+   "text": "On the first public day after a restoration, Arun enters a long hall whose painted walls and vaulted ceiling are fully visible again. He stops beyond the doorway as if the room has reached him before he can enter it. A low exclamation escapes, followed by a smile he cannot contain. He stands beneath the ceiling with his palms open, filled by the scale and color around him."
+  },
+  {
+   "code": "WRAN6",
+   "text": "In the shipyard canteen, the apprentice Olek sits opposite two older welders who tally pallets by touching a thumb to each finger joint. Olek stops eating and copies them under the table and lands on twelve. \"So what do you do after twelve?\" he asks. One of them raises a finger on his other hand. Olek tries it, reaches sixty, and asks where they picked it up before he touches his soup again."
+  },
+  {
+   "code": "HVW8L",
+   "text": "At Sunday lunch, Nadia watches her father carry in the roast chicken and solemnly introduce it to each person at the table as Gerald. Nadia moves the water jug to make room in the middle of the table. \"It smells good, Dad,\" she says, and hands him the carving knife while her little cousin holds out a plate. \"Leg or breast?\" her father asks. \"Leg, please,\" Nadia says, passing the potatoes along."
+  },
+  {
+   "code": "RFTL6",
+   "text": "During a slow afternoon at my desk, my ballpoint pen comes apart in my hand, dropping a spring and two small notched plastic pieces. I fit the notched pieces together and press, and one turns a step. I press again, slower, watching which tooth slides under which. \"Come and see what holds the tip down,\" I tell Dana at the next desk, and I borrow her pen to compare."
+  },
+  {
+   "code": "K65U3",
+   "text": "I stand with my cousin in a field as a total eclipse covers the sun and its pale outer crown becomes visible. The thin light seems to hang above the whole field. I hear myself draw out a single \"Oh,\" then reach for my cousin's elbow without taking my eyes away. For those few moments even speaking softly feels difficult; my chest is full."
+  },
+  {
+   "code": "FHGPP",
+   "text": "In the shipyard canteen, the apprentice Olek sits opposite two older welders who tally pallets by touching a thumb to each finger joint. Olek eats his soup and listens while they agree on thirty-six pallets for the afternoon. \"Is that all for bay four?\" he asks. One of them nods and says the rest go on Friday. Olek writes the number on his sheet and carries his tray to the rack with them."
+  },
+  {
+   "code": "WYVG7",
+   "text": "I stand with my cousin in a field as a total eclipse covers the sun and its pale outer crown becomes visible. The pale light outlines the dark disk while I watch beside my cousin. We trade a few quiet comments about its shape, and I keep my jacket tucked around my arms. It is pleasant to share the view together in the field."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

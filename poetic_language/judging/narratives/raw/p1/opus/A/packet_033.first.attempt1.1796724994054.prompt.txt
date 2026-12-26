@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_033",
+ "texts": [
+  {
+   "code": "8UTVY",
+   "text": "On a guided glacier visit, Elena steps into an accessible ice chamber where daylight filters through the ceiling in deep shades of blue. She raises her chin, then laughs once in pure delight. The color seems to come from everywhere around her, and her eyes grow wet while she traces its changing brightness. She takes her friend's hand and stays facing the blue ceiling in silence."
+  },
+  {
+   "code": "4J8G7",
+   "text": "Every Thursday at dusk, the man across the courtyard carries a folding chair and a radio to the same lamppost while Odile waters her balcony plants. She sets the can down and watches him turn the dial and tilt the aerial toward the roofs. He writes in a notebook, then turns the dial again. She leaves two pots dry and goes down to the courtyard. \"Excuse me,\" she says, \"what are you listening for?\""
+  },
+  {
+   "code": "D8NLQ",
+   "text": "In the letting agent's office on a wet Tuesday, I sign the last page and the agent slides two keys across the desk. I pick them up and check which one is for the main door. \"Thanks,\" I say to the agent, and ask when the meter readings will be done. On the bus I put them in my coat pocket and read through the inventory list on the way."
+  },
+  {
+   "code": "DJPX2",
+   "text": "I watch a transparent-sided 3D printer build a delicate hollow lattice, adding fine strands until the open structure begins to rise from the platform. The emerging form catches me with an unexpectedly powerful delight. I move close to the glass, then step back to see the whole shape, smiling in disbelief. \"It is making that space inside it,\" I tell my friend, following the new strands in a hushed voice."
+  },
+  {
+   "code": "RWZQX",
+   "text": "After I have watched from the touchline for three Sundays, the captain of the neighbourhood five-a-side jogs over and asks if I want to play. I nod and ask what time they usually start. \"Ten sharp,\" he says, and I tell him I will be there. On the walk home I text my brother to ask whether I can borrow his shin pads, and he says yes."
+  },
+  {
+   "code": "YDLBG",
+   "text": "After I have watched from the touchline for three Sundays, the captain of the neighbourhood five-a-side jogs over and asks if I want to play. I feel a hot little surge go right through me, and for a second I can only nod. \"Yes. Yes, definitely,\" I manage. On the walk home I catch myself smiling at strangers and kicking a pebble along the pavement the whole way."
+  },
+  {
+   "code": "Y4T8M",
+   "text": "I arrive at an ancient stone circle as morning light passes through the gaps between its upright slabs. Walking into the ring, I feel a sudden, almost physical intensity in the space around me. I put my palm near the rough edge of a slab and cannot think of anything to say. The quiet between the stones holds me there for several breaths."
+  },
+  {
+   "code": "77PQ3",
+   "text": "I arrive at an ancient stone circle as morning light passes through the gaps between its upright slabs. I walk into the ring and smile at the sunlight coming between the slabs. The morning air is comfortable, and I pause beside a stone with a broad rough edge. My friend joins me, and we talk quietly while looking around the circle."
+  },
+  {
+   "code": "YNHBH",
+   "text": "On a guided glacier visit, Elena steps into an accessible ice chamber where daylight filters through the ceiling in deep shades of blue. She stands beside her friend and looks at the blue ceiling while the guide waits nearby. The filtered light shows clearly along a curved section of ice. Elena points toward it, then holds her gloves together as they continue looking around the chamber."
+  },
+  {
+   "code": "RVDTY",
+   "text": "Dario, sixty-one, is watching the allotment society's online composting talk when the automatic captions render worm bin as warm bun for the second time. When the speaker urges everyone to keep their warm bun moist and well fed, he is laughing silently with his camera off. He types \"Mine prefers butter\" into the chat, and three members answer with bun advice. He reads the best ones aloud to his wife, barely finishing each."
+  },
+  {
+   "code": "SFH89",
+   "text": "I watch a transparent-sided 3D printer build a delicate hollow lattice, adding fine strands until the open structure begins to rise from the platform. I stand beside my friend and follow the new strands as the lattice rises. The transparent side gives us a clear view of the platform. We talk about the shape taking form while I rest one hand on the counter beside the printer."
+  },
+  {
+   "code": "HPX52",
+   "text": "I am serving dinner to four friends when the robot vacuum rolls out from the hallway with one of my slippers balanced on top. It bumps the table leg, so I put the dish down and lift the slipper off. \"Sorry, it runs at seven,\" I tell Luca, and he nudges his chair in to let it pass. I send it back to its dock, then spoon out the rice."
+  },
+  {
+   "code": "W5HK6",
+   "text": "In the letting agent's office on a wet Tuesday, I sign the last page and the agent slides two keys across the desk. I close my fingers around them and feel a quick bright rush go up my arms. \"Mine,\" I say under my breath, and then, to the agent, \"Thank you.\" On the bus I keep them in my fist the whole way, smiling at the rain on the window."
+  },
+  {
+   "code": "DEDM5",
+   "text": "Every Thursday at dusk, the man across the courtyard carries a folding chair and a radio to the same lamppost while Odile waters her balcony plants. She finishes the geraniums and sees him settle into the chair and switch the radio on. \"Good evening,\" she calls down, and he lifts a hand and calls it back. She waters the last two pots, shakes out the can, and goes inside to start supper."
+  },
+  {
+   "code": "J7Z75",
+   "text": "Dario, sixty-one, is watching the allotment society's online composting talk when the automatic captions render worm bin as warm bun for the second time. He follows the speaker's voice instead and notes the advice about keeping the bin moist and well fed. He types \"Captions are a bit off\" into the chat, and the host thanks him. He reads the feeding schedule aloud to his wife, who adds eggshells to their list."
+  },
+  {
+   "code": "FU92C",
+   "text": "I am serving dinner to four friends when the robot vacuum rolls out from the hallway with one of my slippers balanced on top. It circles the table like a waiter with a tray, and I put the dish down before I drop it, giggling. \"Your order, sir,\" I say, pointing Luca toward the slipper. He lifts it off with a bow, and the whole table is laughing."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

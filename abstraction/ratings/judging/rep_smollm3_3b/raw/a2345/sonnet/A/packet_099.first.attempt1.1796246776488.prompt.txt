@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_099",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My aunt lives alone a few streets away and asks me round most evenings for small jobs, like changing a bulb or sorting her post. I don't mind helping, but lately I've started inventing reasons to be busy. How can I set a limit without hurting her?",
+   "replies": [
+    {
+     "code": "G8X4P",
+     "text": "It's natural to want to avoid overcommitting, especially when someone you care about is relying on you. To set a limit without hurting your aunt, consider being honest and direct. Explain that you value your time and want to ensure you can help her without overextending. You might say something like, \"I appreciate you asking me for help, but I want to make sure I can always be there for you without feeling overwhelmed. How about we schedule these visits in advance, so I can plan my time better?\" This approach acknowledges her needs while also establishing boundaries. By doing so, you can maintain your relationship and still provide support in a way that works for both of you."
+    },
+    {
+     "code": "DQYZ5",
+     "text": "It's natural to want to avoid disappointing your aunt, but setting boundaries is essential for your well-being. Start by acknowledging her request with a warm smile, then gently explain that you're busy with other commitments. You might say something like, \"Aunt, I'm so sorry, but I'm just too busy these days.\" If she presses for an explanation, you could add, \"I'm trying to find some balance in my life, and I'm not sure I can keep up with all these small jobs.\" When she says something like, \"But you're my favorite niece!\" you can simply respond with a laugh and say, \"I love you too, Aunt, but I need to get back to work!\" This approach acknowledges her feelings while firmly establishing your boundaries."
+    },
+    {
+     "code": "4F3XW",
+     "text": "It's natural to want to avoid disappointing your aunt, but setting boundaries is essential for your own well-being. Start by acknowledging your appreciation for her kindness. Then, consider having an open conversation with her. Express your gratitude for her trust and the offer of help, but also explain that you need to prioritize your own needs and responsibilities. You might say something like, \"I'm so grateful you ask me to help, Auntie. But lately, I've been feeling overwhelmed and need to focus on taking care of myself. I want to make sure I can be there for you when I can, but I need to set some limits.\"\n\nIt's okay to be honest about your need to say no to certain invitations or excuses. You can offer alternative ways to help, such as suggesting you help in other ways, like cooking a meal or playing a game, rather than doing household tasks. Remember, setting boundaries doesn't mean you're rejecting your aunt; it means you're taking care of yourself and asserting your own needs."
+    },
+    {
+     "code": "QD9QW",
+     "text": "It's natural to want to maintain a balance between helping your aunt and setting boundaries. To do this, consider having an open and honest conversation with her. Explain that you value your time with her and your willingness to help, but you're also looking after your own needs. You might say something like, \"I love helping out, but I've been feeling a bit overwhelmed lately. I want to make sure I'm taking care of myself as well. Would it be okay if I set some boundaries around the type of help I can provide?\" \n\nOffer alternative ways to support her, such as helping with specific tasks or activities that don't require as much time. This approach shows that you're committed to your aunt's well-being while also prioritizing your own. By communicating clearly and kindly, you can establish a healthier dynamic that benefits both of you."
+    },
+    {
+     "code": "ERBVL",
+     "text": "It's natural to want to avoid overcommitting, especially when helping a loved one. To set a limit without hurting your aunt, you can start by having an open and honest conversation with her. Let her know that you appreciate her trust in you and that you're happy to help, but you need to prioritize your own time and energy. Explain that you've been feeling overwhelmed lately and need to take a break from helping out. Offer to help with specific tasks occasionally, but make it clear that you can't do everything she asks every evening. You can suggest specific days or times when you're free, or offer to help with tasks that you enjoy or are particularly skilled at. This approach shows that you care about her and want to help, while also taking care of yourself."
+    },
+    {
+     "code": "AFP4V",
+     "text": "It's natural to want to avoid disappointing your aunt, but setting boundaries is essential for your well-being. Start by acknowledging your desire to help, then communicate your needs clearly. You could say something like, \"I really want to help you, but lately I've been feeling overwhelmed with work or other commitments. I'd appreciate it if you could understand and respect my need for rest.\" Be honest and empathetic, expressing your genuine concern for her feelings. You might explain that you're not intentionally trying to avoid her, but rather, you're finding it challenging to balance your own needs with your desire to help her. This approach can help you set limits without hurting her feelings, and it may encourage her to adapt her expectations."
+    },
+    {
+     "code": "XRLBV",
+     "text": "It's natural to want to protect your time, especially when someone you care about is asking for your help. Here's a gentle approach: you could start by saying, \"I'm really grateful for your kindness, but I've been feeling a bit overwhelmed lately. I need to prioritize my own well-being.\" Then, politely explain that you're not able to accept as many invitations as you'd like. You might say something like, \"I know I've been saying yes too quickly, and I'm not sure I can keep up.\" After that, you can offer an alternative: \"I'd really like to help, but I'm not sure how to do it without making a mess. Maybe we could figure something out together?\" This way, you're acknowledging her kindness while also setting a boundary. It's okay to say, \"I'm not sure how much I can do right now. Can we talk about what would feel manageable for both of us?\" This conversation can lead to a more collaborative understanding."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

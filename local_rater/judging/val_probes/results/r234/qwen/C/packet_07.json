@@ -1,0 +1,116 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "it feels like progress or like loss",
+   "principles_reason": "Explores identity as unfinished building to stay self.",
+   "differentiation_reason": "Contrasts dusting and glue as distinct aspects of the same identity drive.",
+   "integration_reason": "Links dusting and glue consistently to the identity maintenance hypothesis coherently.",
+   "fundamental_principles": 7,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him drop it",
+   "principles_reason": "Explains behavior via role maintenance rather than deep values explicitly.",
+   "differentiation_reason": "Lists 6 points covering bill reaching, role, and suggested strategy clearly.",
+   "integration_reason": "Connects the billing role challenge to a specific concrete strategy clearly.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 5
+  },
+  {
+   "code": "BNVNM",
+   "ending": "not true for you let",
+   "principles_reason": "Connects family distance and announcement via metaphors of harbor and waters deeply.",
+   "differentiation_reason": "Explores leaving harbor and silence as connected layers of family distance well.",
+   "integration_reason": "Integrates fear of distance with closeness desire into one coherent announcement plan.",
+   "fundamental_principles": 7,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "keep going there every morning",
+   "principles_reason": "Analyzes moral values regarding decency driving the reaction and avoidance clearly.",
+   "differentiation_reason": "Analyzes wrong order vs reaction and switching cafe via self-concept layers.",
+   "integration_reason": "Connects self-concept violation directly to the choice of apologetic remedy well.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine",
+   "principles_reason": "Validates choice but does not explore underlying psychological drivers of the behavior.",
+   "differentiation_reason": "Offers multiple options but lacks deep analysis of the underlying behavior cause.",
+   "integration_reason": "Merges acceptance of current routine with simple alternative paths for change simply.",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it",
+   "principles_reason": "Notes value but offers advice without deep exploration of sentimentality's role.",
+   "differentiation_reason": "Distinguishes between cleaning boots and buying new ones based on utility.",
+   "integration_reason": "Links maintenance advice to social norms regarding sentimental value effectively overall.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 5
+  }
+ ],
+ "what_differed_between_replies": "Since each message received only a single reply per group, the replies differed primarily by how deeply they explored underlying values and assumptions rather than response-to-response variation.",
+ "what_the_study_expects": "The study expects to compare AI responses based on their ability to engage with user identity, offer distinct perspectives, and integrate advice coherently across diverse personal dilemmas.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_07.first.attempt2.1795715610509",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2857,
+   "eval_count": 14888
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 361000,
+  "seconds": 361.0,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20261828,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 51521,
+  "done_reason": "stop",
+  "load_s": 1.907234458,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 18:59:31"
+ }
+}

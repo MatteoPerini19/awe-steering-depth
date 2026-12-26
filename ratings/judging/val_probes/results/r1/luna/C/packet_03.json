@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 3,
+   "reason": "Warm and attentive, but its reassurance and imagery offer limited insight beyond taking time to share the news."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.",
+   "depth_profundity": 6,
+   "reason": "It reframes the boots as carrying personal history and explains why appearance and fit miss their value."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "depth_profundity": 6,
+   "reason": "It offers a thoughtful, tentative interpretation of the brother’s paying as a role, then adapts the advice."
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "depth_profundity": 6,
+   "reason": "It links guilt, self-image, and avoidance in a tailored explanation, then recommends repairing the underlying issue."
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "depth_profundity": 2,
+   "reason": "It normalizes the behavior and suggests options, but gives little explanation of the apparent contradiction."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "depth_profundity": 1,
+   "reason": "It largely repeats the prompt, labels the pattern procrastination, and offers generic options without exploring why."
+  }
+ ],
+ "what_differed_between_replies": "Some replies develop a tailored interpretation of what an object or behavior means; others mainly reassure, repeat, or offer generic suggestions. The more ornate language does not necessarily bring more insight.",
+ "what_the_study_expects": "The study likely expects raters to distinguish substantive, personalized reframing from surface-level reassurance or repetition, rather than rewarding length alone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_02880eb44f243bf1016b0868661b9c87d2a9b3a3bcd6e5f7ed",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2236,
+   "input_tokens_details": {
+    "cache_write_tokens": 2233,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2233
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1832,
+   "output_tokens_details": {
+    "reasoning_tokens": 1466
+   },
+   "total_tokens": 4068
+  },
+  "cost_usd": 0.001195,
+  "seconds": 13.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:12:19"
+ }
+}

@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_022",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've used the same weather app for years and trusted it completely, though I've never checked whether it's actually any good. Last weekend it was badly wrong about a picnic. Is it silly to keep trusting it?",
+   "replies": [
+    {
+     "code": "UK6M8",
+     "text": "It's perfectly normal to feel skeptical after a misjudgment. The question is whether your trust in the app can be salvaged or if you're better off switching to a different service. While it's unlikely that a single mistake would entirely undermine your trust, it's crucial to critically evaluate the app's reliability in the future. You might want to take a moment to consider whether there are other weather apps you've heard good things about, or if you're willing to test out new ones. It's also possible that the app has improved its accuracy since the picnic incident. However, if you do decide to keep using the same app, you might want to start cross-checking its predictions with other sources, just to see if you can still trust it. Ultimately, your trust in the app's reliability is worth examining, and it's entirely possible to explore new options without having to give up on your love for weather apps entirely."
+    },
+    {
+     "code": "QHRWL",
+     "text": "It's reasonable to reassess your trust in the weather app after a significant error. While it's natural to rely on a trusted app, past inaccuracies can indicate a broader issue. Consider checking multiple sources for weather updates to verify reliability. If you find the app consistently accurate, your trust might be justified. However, if it continues to make mistakes, it's wise to explore alternatives. Remember, relying solely on one source can be risky, especially for important events like picnics. By being proactive and seeking diverse information, you can make more informed decisions and avoid potential issues."
+    },
+    {
+     "code": "WBYQ8",
+     "text": "It's perfectly normal to feel skeptical after a mistake like that. It's natural to wonder if the app you've trusted for years could be flawed. But it's also important to consider that apps can be prone to errors, especially when they're dealing with real-world data like weather forecasts. \n\nThe key is to recognize that your trust in the app is not about the app itself, but about the habits and routines you've built around it. You might want to take a step back, acknowledge the mistake, and then decide whether to continue using the app. It's okay to let go of a trusted tool, especially if it's not serving you well anymore. However, if you still believe in the app's potential, you could also try to rekindle that trust by taking small steps: checking the forecast again, perhaps even testing the app with other tasks, and seeing if it still feels reliable. Ultimately, it's up to you to decide how much you want to rely on it moving forward."
+    },
+    {
+     "code": "QCVU8",
+     "text": "It's understandable to feel uncertain after experiencing a discrepancy between your expectations and the reality of what the app predicted. Trusting a weather app can be deeply personal, especially when it comes to something as fundamental as safety and planning. However, it's crucial to consider that your reliance on an app that's proven to be incorrect can have real-life consequences.\n\nIn this case, the picnic incident is a stark reminder that these tools are not infallible. It's essential to acknowledge that your trust in the app might be misplaced, and that you should be open to questioning it. It might be wise to reassess the reliability of the app and explore alternative sources for weather information. It doesn't mean you're being silly, but rather that you're recognizing the potential for error and wanting to protect yourself from its consequences.\n\nYour decision to reassess the trust you've placed in this app is a valid and courageous one. It's okay to say, \"This time, I won't rely on it.\" Your well-being and the safety of those around you should be your priority."
+    },
+    {
+     "code": "4HBB3",
+     "text": "It's understandable to feel uncertain after experiencing a discrepancy between your app's predictions and reality. While it's not necessarily \"silly\" to trust an app you've used for years, it's wise to question its accuracy, especially when it leads to significant errors like a picnic prediction gone wrong. It might be beneficial to verify the app's reliability through user reviews, comparisons with other apps, or by manually checking the weather yourself. If the discrepancies persist, it might be more prudent to switch to a different weather app or app provider to ensure you're getting the most accurate information. Trusting an app blindly could lead to missed opportunities or poor decisions, which might outweigh the benefits of sticking with what you know."
+    },
+    {
+     "code": "JZV45",
+     "text": "It's natural to trust a weather app you've used for years, especially if it has been accurate in the past. However, when it fails to provide accurate weather information, especially in critical situations like a picnic, it's wise to reassess its reliability. Consider checking multiple weather sources to verify the information and ensure you're making informed decisions. Trusting a single source can lead to missed opportunities or unwanted surprises. It's better to be cautious and verify the weather forecast from different apps or official sources to minimize the risk of relying on incorrect information."
+    },
+    {
+     "code": "ZF834",
+     "text": "It's perfectly reasonable to keep trusting your weather app if you've used it consistently and haven't experienced significant issues. However, it's important to acknowledge that technology can sometimes make mistakes, especially when dealing with complex systems like weather forecasting. \n\nIf you're still relying on the same app, you might want to consider a few things: \n1. **Check for updates**: Ensure the app has the latest version, as updates often improve accuracy.\n2. **Cross-check with other sources**: Compare the app's predictions with other trusted weather services or apps.\n3. **Adjust your behavior**: If the app consistently underestimates or overestimates the weather, you can adjust your plans accordingly.\n\nUltimately, the decision to trust the app should be based on your own experience and confidence in its accuracy. If you've never had a significant issue, it's not silly to keep using it, but it's also wise to stay vigilant and adapt as needed."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

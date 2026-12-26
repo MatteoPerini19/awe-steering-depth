@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_006",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My uncle is downsizing and has handed me his collection of souvenir spoons, about two hundred of them. I don't like them, selling them feels wrong, and my flat is small. What would you do?",
+   "replies": [
+    {
+     "code": "L7HEX",
+     "text": "Given your feelings about selling the spoons and the space constraints, consider alternative options. You could display them artistically in your home, such as in a mosaic pattern or as part of a larger sculpture. Alternatively, you might explore opportunities to donate or lend them to museums, cultural institutions, or private collectors. If you're open to it, you could even create a functional piece, like a spoon holder or a decorative structure, using the spoons. Another possibility is to collaborate with others, like artists or makers, to create something new from the spoons. Ultimately, finding a creative outlet or a meaningful purpose for these spoons could help you feel more at peace with your uncle's legacy."
+    },
+    {
+     "code": "7U4L2",
+     "text": "First, consider the sentimental value of these spoons. Since you inherited them, it's natural to feel a connection to them. One idea is to create something meaningful from them, like a decorative wall art piece or a keepsake box. You could arrange them in a pattern or design, capturing the essence of your uncle's collection.\n\nAnother approach is to honor your uncle's memory by repurposing the spoons in a way that feels respectful. For instance, you could create a personalized spoon collection that you display as a tribute to his legacy.\n\nIf you still feel unsure about selling them, think about gifting them to someone you care about. Perhaps a family member or a close friend who would appreciate the gesture. \n\nLastly, if the desire to get rid of them persists, consider donating them to a local charity or museum. This way, you're honoring your uncle's memory while also contributing to something greater."
+    },
+    {
+     "code": "KUQLF",
+     "text": "It's understandable to feel conflicted about selling such meaningful items. Considering your options, you might want to explore alternative solutions. Perhaps you could gift the spoons to someone who would cherish them, like a fellow collector or a loved one with a special affinity for spoons. Alternatively, you could repurpose them by using them in your cooking or decorating your space, creating a unique piece of art or a functional item. If none of these resonate, you might want to reach out to local charities or museums that might appreciate these treasures. Remember, there's no right or wrong answer here – it's about finding the right balance between your values and the practicalities of the situation."
+    },
+    {
+     "code": "NBRWJ",
+     "text": "It's understandable to feel conflicted about selling your uncle's collection of souvenir spoons, especially when you don't personally like them. Given your small living space, here's an alternative: consider repurposing or upcycling some of them. For instance, you could use them as decorative items in your home, such as a spoon-themed vase or a unique wall hanging. Alternatively, you could create a \"spoon gallery\" in your living space, showcasing them in a visually appealing way. If you're still unsure about keeping them, you could also consider donating them to a local museum or historical society that might appreciate the collection. This way, you can honor your uncle's memory while also finding a creative and meaningful use for the spoons."
+    },
+    {
+     "code": "8X4XM",
+     "text": "Given your feelings about the spoons, I'd suggest exploring alternative solutions to the practicality of selling them. Perhaps consider gifting them to friends or family members who might appreciate their uniqueness. Alternatively, you could create a quirky installation or art piece with them, showcasing your creativity and turning a mundane task into an engaging experience.\n\nIf the spoons must be disposed of, consider donating them to a museum, a local spoon museum, or a quirky thrift store. This way, you'd be preserving the spoons' original purpose while also adding a dash of humor to the situation.\n\nLastly, if your flat is indeed too small, you could repurpose the spoons into functional home decor items, like a spoon-shaped paperweight or a spoon-shaped candle holder. This would allow you to honor your uncle's collection while also embracing the absurdity of the situation."
+    },
+    {
+     "code": "TJ56V",
+     "text": "Given your sentiment about not wanting to sell the spoons and the limited space in your flat, you might consider alternative ways to repurpose or display the spoons. You could organize them by country or theme to create a visually appealing display. Alternatively, consider gifting some to friends or family members who might appreciate them. You could also keep them as a sentimental item, cherishing the memories associated with your uncle. If the spoons are valuable, you might consider donating them to a museum or a historical society that appreciates antique collectibles. Ultimately, the decision depends on your personal preferences and how much you're willing to invest in repurposing or storing the spoons."
+    },
+    {
+     "code": "L7UXA",
+     "text": "Given your sentiment about not wanting to sell the spoons and your limited space, I would suggest an alternative approach. Consider repurposing the spoons by grouping them into themed collections or organizing them by country or region. This way, you can create visually appealing displays that showcase the diversity of your uncle's collection. You could also use them as decorative items for your home, such as a spoon-themed plant stand or a unique centerpiece for a dining table. If you're really attached to the spoons, you might even consider donating them to a museum or a local community center where they could be appreciated by others. This approach would allow you to keep the spoons while giving them a new life and purpose."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

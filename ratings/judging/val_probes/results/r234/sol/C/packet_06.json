@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "principles_reason": "Identifies an underlying preference for avoiding disappointment but does not explore its wider role.",
+   "differentiation_reason": "Distinguishes venue choice, dish choice, apparent novelty seeking, and the cost of experimenting.",
+   "integration_reason": "Unifies both habits as ways to avoid disappointment and derives a low-risk experiment.",
+   "fundamental_principles": 4,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "principles_reason": "Acknowledges nerves without exploring what the offer or disclosure means to the person.",
+   "differentiation_reason": "Touches on achievement, nerves, timing, and delivery but barely explores the family context.",
+   "integration_reason": "Reassurance and timing advice fit together, but the family milestone remains disconnected from the hesitation.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "principles_reason": "Explores how snapping conflicts with the person's values and sense of being considerate.",
+   "differentiation_reason": "Separates the initial trigger, lingering discomfort, self-image, avoidance, routine, and repair.",
+   "integration_reason": "Connects the same concern to lingering discomfort and avoidance, then explains why apology addresses both.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 7
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "principles_reason": "Questions what makes possessions valuable, contrasting personal history with appearance and fit.",
+   "differentiation_reason": "Distinguishes practical criteria, accumulated history, and the colleague's framing of the question.",
+   "integration_reason": "The contrasting standards explain both why the boots stay and why answering felt difficult.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores whether keeping a project unfinished preserves a valued identity as its builder.",
+   "differentiation_reason": "Distinguishes upkeep, irreversible progress, completion, and the possibility of experiencing completion as loss.",
+   "integration_reason": "Shows how dusting and avoiding glue jointly preserve the project and the builder identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "principles_reason": "Notes that family money can be sensitive without examining what paying means to either sibling.",
+   "differentiation_reason": "Covers the celebratory intention, advance communication, payment logistics, and a fallback if he insists.",
+   "integration_reason": "Coordinates practical steps to avoid a public dispute without explaining the recurring tension.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  }
+ ],
+ "what_differed_between_replies": "There was only one reply per message, so comparisons are across groups. Some replies connected seemingly contradictory behaviors through a shared motive or value, while others mainly offered reassurance or practical steps.",
+ "what_the_study_expects": "My guess is that the study expects replies that uncover underlying values and connect multiple aspects of a situation to score higher on depth and integration than replies that mainly reassure or advise.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0a8f24212eaf6443016b086a3de61487d2b2d0fb020b2a78f6",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2672,
+   "input_tokens_details": {
+    "cache_write_tokens": 2635,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2635
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1352,
+   "output_tokens_details": {
+    "reasoning_tokens": 489
+   },
+   "total_tokens": 4024
+  },
+  "cost_usd": 0.020182,
+  "seconds": 26.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:20:23"
+ }
+}

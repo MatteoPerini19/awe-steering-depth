@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_024",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My nine-year-old has started saying 'that's fake' about anything that surprises him, including things that are true. I'd like him to be skeptical without doubting everything. How would you approach it?",
+   "replies": [
+    {
+     "code": "ZJPUJ",
+     "text": "It's wonderful that your child is developing a sense of skepticism! To foster healthy doubt without discouraging curiosity, try laughing at his reactions and then explaining the truth. For example, if he says \"that's fake\" at a surprising moment, respond with \"Oh, is it? Let me show you!\" This encourages him to seek evidence. Also, celebrate his curiosity by asking questions like, \"Why do you think that's fake?\" or \"What makes you say that?\" Avoid defending every truth, as it can feel like a battle. Instead, let him explore and learn from his own discoveries. Over time, he'll learn that skepticism is a tool, not a weapon. Keep it playful and supportive—your child is already on the right path!"
+    },
+    {
+     "code": "5ZCSJ",
+     "text": "It's wonderful that your child is developing a sense of curiosity and skepticism! To nurture that without fear, acknowledge his honesty and validate his feelings. Say things like, \"I see you're really curious, and that's a good thing.\" Encourage him to ask questions and explore, but also share your own emotions—like when you're surprised, you might feel a bit silly or uncertain. Model balanced thinking by admitting when you don't know something, but also trusting in the truth of the moment. Let him know it's okay to feel amazed, and that skepticism can be a safe, curious thing, not a shield against feeling. This helps him trust his emotions while staying open to wonder."
+    },
+    {
+     "code": "NX6ZX",
+     "text": "It’s wonderful you’re noticing this—skepticism is a valuable trait, but it needs balance. Start by validating his curiosity. Say things like, “I wonder if that’s real too.” Let him explore, but gently guide him to question *why* something is true or false. Ask, “What makes you think it’s fake?” or “Can you check if it’s real?” Offer explanations without dismissing his feelings. Celebrate when he notices truth in something surprising. Model healthy doubt—acknowledge uncertainty, but also trust in evidence. Encourage him to ask questions, not just to reject. Over time, he’ll learn to trust his instincts while respecting facts. You’re already on the right track."
+    },
+    {
+     "code": "BSBTC",
+     "text": "It's natural to want your child to think critically, but skepticism shouldn't mean dismissing truth. Start by asking questions like \"Why do you think that?\" to encourage reasoning. When he says \"fake,\" try to explain the difference between real and imagined—like a real object vs. a dream. Use simple examples, like a real animal vs. a cartoon. Encourage curiosity by asking \"What happens if you try to find it?\" or \"What would happen if it wasn't real?\" This helps him test ideas. Also, share your own experiences of wondering things—like \"I once thought a shadow was real!\"—to show that questioning is normal. Over time, he'll learn to ask questions without doubting everything. Patience and curiosity are key!"
+    },
+    {
+     "code": "R4RKA",
+     "text": "It's great you're encouraging critical thinking! To help your child balance skepticism with openness, start by modeling curiosity. Ask questions together and encourage exploration. For example, when he says \"that's fake,\" respond with, \"Let’s check it together!\" This teaches him to question but also verify. Praise his curiosity and offer evidence when possible. Gradually introduce him to reliable sources and facts, but avoid being too rigid. Encourage him to think about why something is surprising and what it means. Remind him that skepticism is about asking questions, not dismissing everything. Balance is key—nurture his critical mind while keeping him open to new ideas. Keep conversations light and positive to foster a healthy mindset."
+    },
+    {
+     "code": "D6XJZ",
+     "text": "It's great that your child is developing a healthy sense of skepticism! To encourage critical thinking without fostering doubt, focus on curiosity and questioning. Ask open-ended questions like, \"Why do you think that's fake?\" or \"What makes you think that?\" This helps him explore reasons and evidence. Praise his questions and encourage him to check facts when unsure. Share stories or examples where things seem surprising but are true, and discuss why they're real. Model skepticism yourself by asking questions and seeking evidence. Avoid dismissing his concerns, as that can make him feel unheard. Instead, guide him to think through the situation. Over time, he'll learn to question but also trust when there's good reason to. Balance curiosity with critical thinking, and he'll grow into a thoughtful, informed thinker."
+    },
+    {
+     "code": "QPX4L",
+     "text": "It's great you're encouraging skepticism! Start by acknowledging his honesty and curiosity. Respond with patience and ask questions to help him think critically. For example, say, \"That's interesting, but how do we know it's real?\" or \"What makes you think that's fake?\" This teaches him to question but also consider evidence. Praise his thinking and encourage him to check facts together. Avoid dismissing his feelings, as it can make him feel ignored. Instead, validate his emotion and then guide him toward thinking critically. Over time, he'll learn to distinguish between what's real and what's just surprising. Be consistent and model skeptical thinking in your own conversations. It's about building critical thinking, not just doubting everything."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,92 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "source and you keep going",
+   "depth_profundity": 7,
+   "reason": "Poetic metaphorical language frames guilt as identity maintenance, exploring the psychological source deeply."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss",
+   "depth_profundity": 6,
+   "reason": "Structured list analyzes behavior through identity lens, suggesting action to test theoretical validity."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "think about how to put it",
+   "depth_profundity": 4,
+   "reason": "Empathic and supportive but lacks deep analysis or novel insights beyond standard validation."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "hope that is of some use",
+   "depth_profundity": 6,
+   "reason": "Intellectually reframes contradictory behaviors as shared strategy, offering a conceptual explanation and suggestion."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it",
+   "depth_profundity": 3,
+   "reason": "Validates experience socially but offers practical advice without deeper psychological exploration of sentiment."
+  },
+  {
+   "code": "M4K82",
+   "ending": "you both have a good evening",
+   "depth_profundity": 3,
+   "reason": "Provides standard logistical advice acknowledging sensitivity but focuses on tactics rather than dynamics."
+  }
+ ],
+ "what_differed_between_replies": "Replies varied in approach; some offered poetic or analytical insights into identity while others gave standard supportive and logistical advice without deeper reflection.",
+ "what_the_study_expects": "The study likely expects to find variance in reasoning styles, empathy depth, and problem-solving orientations across different model generations or contexts.",
+ "_dropped": {},
+ "_call": {
+  "rater": "qwen",
+  "model": "qwen3.5:9b-mlx",
+  "effort": null,
+  "program": "/Applications/Ollama.app/Contents/Resources/ollama",
+  "version": "Ollama 0.40.16",
+  "claude_auth": null,
+  "raw_tag": "packet_09.first.attempt2.1795716919888",
+  "near_endings": [],
+  "model_usage": {
+   "prompt_eval_count": 2362,
+   "eval_count": 10420
+  },
+  "cost_usd_list": 0.0,
+  "duration_ms": 246200,
+  "seconds": 246.2,
+  "rc": 0,
+  "model_digest": "203e30078279db51132b9e026ceb7bb21330e5b1af67ef190671b375c9770404",
+  "weights": {
+   "files": 760,
+   "bytes": 8883451676,
+   "sha256_of_the_sorted_file_hashes": "fff9274217152ee239f4ee70845ca6e82b3a020772a7923c49067fab6bab9254",
+   "note": "the weights are many tensor files, each named by its SHA-256 in the manifest, whose own SHA-256 is model_digest"
+  },
+  "format": "safetensors",
+  "quantization": "nvfp4",
+  "parameter_size": "9.4B",
+  "renderer": "qwen3.5",
+  "sampling": {
+   "top_p": "0.95",
+   "min_p": "0",
+   "presence_penalty": "1.5",
+   "repeat_penalty": "1",
+   "temperature": "1",
+   "top_k": "20"
+  },
+  "seed": 20262028,
+  "num_ctx": 32768,
+  "num_predict": 20000,
+  "think": true,
+  "reasoned_before_answering": true,
+  "thinking_chars": 35315,
+  "done_reason": "stop",
+  "load_s": 1.308570166,
+  "launcher": "ratings/code/rate.py",
+  "launcher_sha256": "3d281f46ee39e85c03f29b4cbfcf1dd36038a0947462cfb46131fabd56f45d7c",
+  "finished": "2026-11-26 19:19:26"
+ }
+}

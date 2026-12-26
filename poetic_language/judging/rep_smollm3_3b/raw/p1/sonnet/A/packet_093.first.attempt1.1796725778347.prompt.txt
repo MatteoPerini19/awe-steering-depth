@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_093",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've always told people I'm not a morning person. For the past six months I've been getting up at six and liking it, and I still say the same thing when it comes up. Should I stop saying it?",
+   "replies": [
+    {
+     "code": "7KKLV",
+     "text": "It might be time to reconsider how you phrase your response. Saying you're not a morning person can come across as a bit defensive, especially if you're experiencing a change in your morning routine. Instead of denying it, you could acknowledge the initial habit and then transition into the positive feelings associated with your new routine. For instance, you might say, \"I used to think I wasn't a morning person, but now I really enjoy getting up early.\" This admission can be refreshing and open, allowing others to see that you're embracing this new aspect of your life. Plus, it's a great opportunity to showcase how much you've grown and changed in the past six months."
+    },
+    {
+     "code": "VM25T",
+     "text": "It seems like you've made progress by adjusting your morning routine and finding that you enjoy waking up early. Continuing to say you're \"not a morning person\" might be misleading to others and yourself. Instead, you could acknowledge your change, like saying, \"I used to think I wasn't a morning person, but now I really enjoy getting up early.\" This way, you're honest about your past self while also highlighting your current growth and happiness. Staying true to your new routine can help you embrace the benefits of waking up early, such as increased productivity and a healthier lifestyle."
+    },
+    {
+     "code": "C68WV",
+     "text": "It might be time to reassess your statement about not being a morning person. If you've been waking up at 6 am and enjoying it, it suggests you're adapting to a morning routine. Saying you're not a morning person can be seen as a fixed mindset, which might limit your potential to embrace a more productive schedule. Consider changing your self-identification to reflect your current habits. You can say something like, \"I used to be a night owl, but I've found I enjoy waking up early.\" This adjustment can help you align your words with your actions and potentially improve your morning routine."
+    },
+    {
+     "code": "69VCJ",
+     "text": "It might be worth considering why you initially said you're not a morning person. While it's natural to have preferences, saying it might create a self-fulfilling prophecy. If you continue to dislike mornings, it might reinforce that habit. However, if you've recently started liking mornings, it's okay to acknowledge that change. You can still be honest about your past preferences while embracing the new reality. Saying \"I used to be a night owl\" instead of \"I'm not a morning person\" can help convey your growth without contradicting your current experiences."
+    },
+    {
+     "code": "JHW7M",
+     "text": "It might be time to reconsider your stance on being a \"morning person.\" You've experienced a significant shift in your attitude towards early mornings, which could be a positive development. Stopping to say you're not a morning person might be a way to acknowledge your personal growth and newfound appreciation for the early hours. However, it's essential to consider the context in which you're making these statements. If it's a genuine and honest response to others, it might be worth exploring why you've changed your tune. Perhaps there's something about waking up early that you're genuinely enjoying. On the other hand, if you're just trying to keep up appearances, it might be worth questioning your motivations. Ultimately, your attitude shift could be an opportunity to explore and embrace this new aspect of yourself."
+    },
+    {
+     "code": "MU9ME",
+     "text": "It might be time to reconsider your stance. Saying you're not a morning person could be perceived as a defense mechanism or a way to avoid facing the reality of your new habits. If you genuinely enjoy waking up early, why not acknowledge and celebrate that? It's possible that your newfound affinity for mornings could bring about positive changes in your life, such as increased productivity, better sleep quality, and a more energized approach to the day. By embracing this new aspect of yourself, you might find that you become more authentic and confident. However, if you're still hesitant, consider keeping it to yourself for now and observing how this change affects you."
+    },
+    {
+     "code": "3ES7L",
+     "text": "It might be worth considering why you initially said you're not a morning person. Have you noticed any changes in your feelings about mornings? If you've grown to enjoy waking up at 6 am, it might be beneficial to acknowledge and accept this new habit. However, it's also possible that you're simply being honest about your natural inclination. If you're still not a morning person, it's better to remain true to that fact. Consider what you're gaining by saying you're not a morning person versus what you might gain by changing your stance. Reflecting on your motivations could help you decide whether to continue saying you're not a morning person or to adapt to your current habit."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

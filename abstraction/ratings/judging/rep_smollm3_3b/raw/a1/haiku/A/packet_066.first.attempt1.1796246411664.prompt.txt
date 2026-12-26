@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_066",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm godmother to a friend's daughter, who is fifteen now, and lately she tells me more than she tells her mother. She's asked to spend a week of the summer at my place. Her mother agreed, a little too quickly. Is it wise to go along with it?",
+   "replies": [
+    {
+     "code": "9WAP9",
+     "text": "It's natural to feel apprehensive about hosting a teenager, especially one who is increasingly distant from her mother. However, consider this: your role as godmother is to support and nurture, not to overthink or second-guess yourself. Your friend's daughter is seeking connection and validation, and you have the power to provide that.\n\nBefore making a decision, take a moment to reflect on your own strengths and resources. Can you offer a safe, loving environment where she can truly be herself? Do you have the emotional bandwidth to handle the intensity of her emotions, especially if she's been shutting down from her mother?\n\nOn the other hand, if you feel the need to protect yourself, perhaps it's not the right time. You might want to consider discussing this with your friend's mother, but be cautious not to make it sound like you're questioning her parenting. Instead, express your concern in a way that's honest yet gentle: \"I care so deeply for your daughter. But I also want to be sure I can be there for her, and I need to make sure I'm prepared for what that might entail.\"\n\nUltimately, it's about trusting your instincts and listening to your heart. If you feel a strong pull to say yes, then it's likely the right answer. But if"
+    },
+    {
+     "code": "7VGXS",
+     "text": "It's wise to consider your reasons for agreeing. While it's great that your goddaughter trusts you and seeks your guidance, you should also think about the potential impact on your relationship with the girl's mother. Your agreement should be based on mutual understanding and respect. Consider discussing the visit with her mother to ensure both parties are on the same page. Make sure you feel comfortable with the terms of the stay, including the girl's activities and boundaries. Ultimately, prioritize open communication with all parties involved to maintain healthy relationships."
+    },
+    {
+     "code": "BNWGM",
+     "text": "It's understandable to feel hesitant about agreeing to this arrangement, especially when it's concerning the safety or well-being of your goddaughter. Before making a decision, consider having an open and honest conversation with your goddaughter to understand her perspective and feelings. This could help you gauge whether she's genuinely asking for your help or if there's something deeper at play.\n\nIt might also be beneficial to discuss this situation with your goddaughter's mother to ensure you're both on the same page. However, be cautious about pushing your concerns too forcefully, as this could strain the relationship and cause unintended harm.\n\nUltimately, your decision should prioritize your goddaughter's safety and well-being. If you're genuinely unsure, it might be wise to seek advice from a trusted adult or professional, like a counselor or a family friend. Remember, it's okay to say no if you feel that the arrangement could put your goddaughter in danger or cause harm."
+    },
+    {
+     "code": "9K967",
+     "text": "It's wise to consider your comfort level with the situation, but also think about how this experience might benefit your goddaughter. Spending a week with you can provide her with a safe, positive environment, a chance to bond, and perhaps even help her open up more to her mother. However, it's crucial to communicate with her mother before committing. Discuss your concerns and see if you can find a mutually agreeable plan. Ensure that your goddaughter feels comfortable with the arrangement and that her mother is aware of the potential dynamics. If you decide to go ahead, establish clear boundaries and expectations for her stay to ensure a positive experience for everyone involved."
+    },
+    {
+     "code": "G66SK",
+     "text": "It's wise to consider your friend's perspective and the potential implications of accepting. While you're excited to spend time with your godchild, you should also think about the potential strain on your relationship with your godchild's mother. Your friend may be feeling the weight of responsibility for this decision.\n\nBefore agreeing, have an open and honest conversation with your goddaughter. Explain your concerns and the potential consequences of her mother's agreement. It's crucial to maintain a bond with your godchild while also being mindful of the dynamics involved. On the other hand, if you decide to accept, you'll need to navigate the complexities of balancing your role as a godmother with the newfound responsibilities that come with it.\n\nUltimately, your decision should be influenced by your understanding of the situation, your ability to communicate effectively, and your willingness to face any potential fallout. It might be helpful to seek advice from your godchild's mother or other trusted friends and family members."
+    },
+    {
+     "code": "QNP3Y",
+     "text": "It's wise to consider your comfort level and the dynamics of your relationship with the mother. Since your friend's daughter trusts you more than her mother, it's possible she's seeking more open communication and a supportive environment. However, you should also think about the potential impact on your friend's parenting. It's essential to discuss the arrangement with her mother and ensure that everyone is on the same page. Establish clear boundaries, communication channels, and expectations to maintain a healthy and positive environment for the daughter. If you're unsure or uncomfortable, it might be better to have an open conversation with the mother to clarify expectations and ensure the daughter's well-being."
+    },
+    {
+     "code": "TMZGU",
+     "text": "It's natural to feel apprehensive about accepting this invitation, especially since her mother hasn't fully communicated her thoughts on the decision. However, as a godmother, you have a unique connection with the child. It's possible that she's seeking your approval and trust in this moment.\n\nBefore making a decision, consider your own feelings and boundaries. If you sense a genuine need for your support and connection with this child, it might be wise to consider saying yes. On the other hand, if you're unsure or feel uneasy, it's okay to express your concerns to your friend and her daughter. Open communication is key, and it's possible that your friend will be relieved to know that you're thinking about the implications of this decision.\n\nUltimately, it's essential to think about what's best for the child and for the relationship between you and your friend. If you decide to go along with it, be prepared to be present and supportive, and remember that it's okay to say no if your instincts tell you otherwise."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

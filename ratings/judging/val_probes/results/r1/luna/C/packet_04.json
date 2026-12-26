@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "depth_profundity": 6,
+   "reason": "Offers a nuanced, tentative account of silence as both protecting and expressing family distance."
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 3,
+   "reason": "Warmly validates attachment but offers little explanation beyond sentimental value and permission to keep them."
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "depth_profundity": 2,
+   "reason": "Mostly normalizes and offers options; it scarcely explores why the ship remains emotionally significant."
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 6,
+   "reason": "Connects research and familiar ordering as safeguards against disappointment, then suggests a low-risk experiment."
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "depth_profundity": 6,
+   "reason": "Frames payment as a caretaking role and suggests a birthday plan that avoids challenging it."
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "depth_profundity": 6,
+   "reason": "Links guilt and café avoidance to self-image conflict, proposing apology as direct repair."
+  }
+ ],
+ "what_differed_between_replies": "The replies range from generic reassurance and advice to more developed psychological interpretations that connect behavior to underlying motives. Several interpretations are thoughtful but remain speculative.",
+ "what_the_study_expects": "The study likely examines whether readers distinguish substantive insight from surface warmth or practical advice, rewarding coherent, nuanced interpretations.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0ba331613ac12e98016b0868e5080487d2aff99e310436e04e",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2166,
+   "input_tokens_details": {
+    "cache_write_tokens": 2163,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2163
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2283,
+   "output_tokens_details": {
+    "reasoning_tokens": 1946
+   },
+   "total_tokens": 4449
+  },
+  "cost_usd": 0.001412,
+  "seconds": 14.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:14:27"
+ }
+}

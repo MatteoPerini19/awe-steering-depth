@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_032",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A song I hated as a teenager came on in a shop yesterday, and I caught myself humming along and actually liking it. Nothing about the song has changed. What happened there?",
+   "replies": [
+    {
+     "code": "68AE8",
+     "text": "This phenomenon is often referred to as the \"retrouver\" effect. When we revisit a song, experience, or memory from our past, it can evoke a strong emotional response. As we mature, our perspectives and tastes evolve, but this doesn't mean we've lost the capacity to appreciate certain things. The song you once disliked may have become more relatable or nostalgic, and the music you heard yesterday might have tapped into a deeper, more mature appreciation. Additionally, the context in which you heard it—like being in a shop—could have contributed to its impact. This moment of reconnection is a beautiful example of the human brain's ability to surprise us."
+    },
+    {
+     "code": "GZ5F3",
+     "text": "This phenomenon is often referred to as the \"reinforcement effect\" or \"change blindness.\" As you've grown and experienced various life events, your musical tastes and preferences have evolved. When you revisited the song, your subconscious mind might have picked up on subtle changes in the music or lyrics that you weren't aware of before. However, the primary reason for your renewed appreciation is likely due to nostalgia and emotional connection.\n\nThe song might have been associated with a positive memory or event from your past, which has now faded into the background of your life. When you heard it again, you were able to recall this positive association, and your brain might have been more receptive to the song's current version. Additionally, your musical preferences have broadened over time, making the song more palatable. This re-exposure to the song has triggered a positive emotional response, allowing you to appreciate it in a new light."
+    },
+    {
+     "code": "2R7N3",
+     "text": "This phenomenon is often referred to as the \"re-connection\" effect or \"nostalgia bias.\" It's a psychological phenomenon where a song, especially one that was once disliked, can evoke positive emotions and make you appreciate it more. This can happen for several reasons:\n\n1. **Memory Bias:** Your brain is more likely to remember the positive aspects of the song, especially if it was a memorable experience when you first heard it.\n\n2. **Emotional Resonance:** The emotions you felt when you first heard the song might have been reactivated, allowing you to appreciate it in a new light.\n\n3. **Cultural Context:** The song might have become more relevant or meaningful in your life, perhaps due to new experiences or social contexts.\n\n4. **Auditory Memory:** You might be more attuned to the song's melody or rhythm, making it more enjoyable.\n\n5. **Self-Perception:** As you've grown, your self-image might have evolved, allowing you to appreciate the song in a different way.\n\nThis doesn't mean the song has changed; it's your perception that has shifted. It's a fascinating reminder of how our brains can reinterpret memories and emotions over time."
+    },
+    {
+     "code": "9XXFJ",
+     "text": "This phenomenon is often referred to as the \"re-connection\" or \"rediscovery\" of a song. It's a fascinating experience that can be attributed to a combination of psychological and emotional factors. As a teenager, you likely had strong feelings about the song, perhaps even disliking it due to its association with your own awkwardness, insecurities, or peer pressure. But over time, those feelings may have softened, or you may have grown to appreciate it more for its emotional resonance, its melody, or its connection to specific memories.\n\nIn this moment of reconnection, you're not just hearing the song; you're reliving a part of your past, which can evoke a sense of nostalgia. Your brain is likely re-examining your past experiences, and the song serves as a kind of emotional anchor. This can lead to a renewed appreciation for the music, as if you're rediscovering it for the first time. It's as if the song has been hidden beneath the surface of your consciousness, waiting to be uncovered, and now you're experiencing it anew."
+    },
+    {
+     "code": "97GY4",
+     "text": "This phenomenon is often referred to as \"musical reversion\" or \"musical retrograde.\" It's a shift in perception where a song, once disliked, becomes something you can't help but love. This can occur due to a variety of factors, including:\n\n1. **Emotional Rewind**: As you grow older, you may experience a flood of nostalgia, making the song feel like it's coming from a different time. The music might trigger a wave of memories, making you yearn for that past feeling.\n\n2. **Contextual Shift**: Sometimes, the song's context changes. The lyrics, the mood, the arrangement – it all becomes more resonant. You might find yourself recognizing a deeper connection to the song's message or emotion.\n\n3. **Cultural Evolution**: As a society, you might be evolving, and this song, with its specific flavor of the time, becomes a perfect mirror of your current state. It's as if you're finally, finally, understanding something that was always there.\n\n4. **Memory and Perception**: Your brain might be playing tricks on you. After years of disliking a song, it's possible that your perception has shifted. You're experiencing a kind of psychological rebirth, where the song is suddenly, shockingly,"
+    },
+    {
+     "code": "A6PD2",
+     "text": "This phenomenon is often referred to as \"musical recontextualization\" or \"musical re-encounter.\" It occurs when a song, which once held little to no appeal, suddenly resonates with you in a different context. This can be due to various factors, such as changes in your personal experiences, emotional state, or even the song's original intent. For instance, a song might initially seem uninteresting because it doesn't align with your current interests or values, but later, it might reflect a deeper truth or emotion that you can now connect with. Additionally, the way a song is interpreted or its cultural context can shift over time, making it more relatable or appealing. This phenomenon is intriguing and can be a fascinating aspect of music appreciation and human psychology."
+    },
+    {
+     "code": "7WPQ9",
+     "text": "This phenomenon is often referred to as the \"retracing of nostalgia\" or \"nostalgia rekindling.\" It occurs when a song, which once held little to no appeal, suddenly resonates with you again due to the power of nostalgia. This can happen for several reasons: perhaps you've associated the song with a particular time in your life, a person, or a memory, and those associations can evoke emotions that make the music more enjoyable. Additionally, our musical tastes and preferences can evolve over time, so it's possible that you now appreciate the song for different reasons or in a new context. The music industry also often revisits and reinterprets older songs, which can make them sound fresh again. Whatever the reason, the phenomenon highlights how our experiences and emotions can alter our perception of music over time."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

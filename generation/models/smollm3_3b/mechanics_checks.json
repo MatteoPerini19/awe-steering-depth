@@ -1,0 +1,41 @@
+{
+  "model": "smollm3_3b",
+  "layer": 16,
+  "alpha": 4.147029250860214,
+  "no_op": true,
+  "zero_strength_same_block": true,
+  "baseline_equals_unhooked_run": true,
+  "determinism": true,
+  "requested_alpha": 4.147029250860214,
+  "realized_add_norm_rows": [
+    0.0,
+    0.0,
+    4.146977424621582,
+    4.146977424621582
+  ],
+  "realized_norm_ok": true,
+  "mean_projection_on_direction_next_layer_rows": [
+    -0.7864673733711243,
+    -0.7864673733711243,
+    3.3403406143188477,
+    3.7921130657196045
+  ],
+  "downstream_shift_steered_minus_baseline": 4.126807987689972,
+  "relative_perturbation_at_site": 0.6222361196271284,
+  "downstream_shift_ok": true,
+  "steered_differs_from_baseline": true,
+  "gen_vs_all_positions_differ": true,
+  "sample_baseline": "Start by stepping out your front door, feeling the morning air. The sun casts a gentle glow over the pavement as you walk briskly towards the corner shop. The sidewalk is clean, and the street",
+  "sample_steered_gen": "Begin at your doorstep, feeling the familiar tug of the need to be somewhere else. Step out into the world, and let your feet guide you. You find yourself walking, a slow, deliberate motion",
+  "sample_steered_all": "It's as if your senses are being pulled towards a place, a place you can't help but reach for. It's like standing at the edge of a cliff, and the world is rushing to",
+  "gen_mode_max_shift_before_last_position": 0.0,
+  "gen_mode_shift_at_last_position": 4.1469316482543945,
+  "all_mode_min_shift_over_positions": 4.1467180252075195,
+  "positions_ok": true,
+  "nll_baseline_text": 0.9605941772460938,
+  "nll_steered_text": 2.315277099609375,
+  "nll_ok": true,
+  "forward_hooks_remaining_after_close": 0,
+  "failures": [],
+  "torch": "2.15.0"
+}

@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_081",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A colleague and I have talked every day for eight years, but we've never met outside work. I was thinking of inviting him and his wife over for dinner. Would that spoil what we have?",
+   "replies": [
+    {
+     "code": "4VNYJ",
+     "text": "Inviting your colleague and his wife to dinner could be a meaningful gesture, as long as it feels genuine and not forced. Eight years of daily conversation is deep, but it’s also rooted in professional connection. If you’re curious to explore a deeper bond, it might be worth trying—just approach it with sincerity. Consider whether the invitation stems from a genuine desire to connect, not just a need to fill a void. Let your feelings guide you. If you’re unsure, a small, tentative step might be the best start. Ultimately, it’s about authenticity. If it feels right, it could open new doors. If not, it’s okay to step back. Trust your intuition."
+    },
+    {
+     "code": "V4YCZ",
+     "text": "It's wonderful that you and your colleague have shared a deep connection through daily conversations for so long. Inviting him and his wife to dinner could be a meaningful way to deepen that bond beyond words. As long as it feels genuine and not forced, it should enhance rather than spoil the relationship. Consider the context—has he ever expressed a desire to connect more personally? Be sincere and open, and let the moment be natural. Trust that if this connection is real, it will bring joy and warmth. If you're unsure, a small, tentative step might be the best approach."
+    },
+    {
+     "code": "3RGCW",
+     "text": "It’s great that you’ve maintained a strong, meaningful connection with your colleague over eight years. Inviting them and their wife for dinner could be a wonderful way to deepen your relationship beyond work. As long as you approach the invitation with sincerity and respect for their boundaries, it shouldn’t spoil what you have. Consider their comfort and any potential workplace dynamics. If they’re open to it, it could be a meaningful gesture. If not, it’s okay to respect their decision. The key is to maintain a balance between personal connection and professional respect. Your thoughtful approach will likely be well-received."
+    },
+    {
+     "code": "6SYBR",
+     "text": "It's generally safe to invite a long-time colleague for dinner, as long as you respect their comfort level. Since you've shared a deep connection through daily conversations, a casual dinner could enhance your relationship without compromising professionalism. However, consider their perspective—some may feel uneasy about a personal invitation from a close colleague. You could start by asking if they're open to the idea, giving them space to decide. If they agree, keep the evening relaxed and focused on conversation. Ultimately, the key is mutual comfort. If both parties feel at ease, the invitation could strengthen your bond without spoiling anything."
+    },
+    {
+     "code": "DXHFP",
+     "text": "Inviting your colleague and his wife over for dinner could be a fun and meaningful gesture, as long as it feels genuine and not forced. Eight years of daily conversations already speak to a deep connection, so a dinner invitation might just be the next chapter of that bond. It’s important to consider the other person’s comfort and boundaries. If they’re not used to such intimacy, it might take time to adjust. Approach the invitation with lightness and humor, and be prepared for any reaction. The key is to prioritize your own happiness and not let fear of spoiling the relationship stop you from trying. Sometimes, the most unexpected moments are the ones that bring people closest."
+    },
+    {
+     "code": "FA4L4",
+     "text": "It depends on the nature of your relationship. If your colleague has always been a close friend in a non-physical way, it might not spoil things. However, if there's a possibility of attraction, it could create confusion. Consider the context: have you ever felt attraction? If so, it might be better to explore that emotionally first. If not, inviting them could be a way to understand each other better. Be honest with yourself. If you're unsure, start with a simple question to see if there's interest. Ultimately, it's about what feels authentic to you. If you're curious, it could be a fun experiment. If not, it might be better to keep it as a friendship."
+    },
+    {
+     "code": "5PXUX",
+     "text": "Inviting your colleague and his wife for dinner is a thoughtful gesture that can strengthen your relationship. As long as it feels comfortable and respectful, it should not spoil what you have. It’s a chance to build rapport beyond work, which can be positive. Consider his wife’s feelings and ensure the invitation is sincere. If you’re both open to it, it could lead to a meaningful connection. However, if either of you feels uncomfortable, it’s okay to proceed cautiously. Ultimately, it’s about mutual comfort and respect. Proceed with kindness and openness, and it should be a positive step."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "Connects the reaction to decency and a mismatch with the person's self-image.",
+   "differentiation_reason": "Addresses the incident, lingering feelings, avoidance, routine, and possible repair.",
+   "integration_reason": "Unifies the reaction, avoidance, and apology through a coherent account of self-image.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "principles_reason": "Names choice overload but does not examine underlying beliefs or assumptions.",
+   "differentiation_reason": "Offers several options, but gives little account of distinct aspects of the pattern.",
+   "integration_reason": "Lists suggestions without developing a coherent explanation of the two behaviors.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "79JE9",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Challenges appearance and fit as the only measures, emphasizing personal history as value.",
+   "differentiation_reason": "Distinguishes practical qualities, accumulated history, contrasting judgments, and difficulty explaining the choice.",
+   "integration_reason": "Uses the value of history to connect the scuffs, preference, and unanswered question.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "principles_reason": "Does not explore underlying values or assumptions behind keeping the model.",
+   "differentiation_reason": "Mentions procrastination and practical options, but minimally explores reasons for the behavior.",
+   "integration_reason": "Does not connect dusting, unfinished work, and keeping the model into an explanation.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "principles_reason": "Explores family belonging and the assumed tension between academic advancement and closeness.",
+   "differentiation_reason": "Addresses family identity, unfamiliar academic territory, silence, distance, and communicating the news.",
+   "integration_reason": "Links advancement, belonging, silence, and its unintended distancing effect into one account.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "both have a good evening.",
+   "principles_reason": "Notes family sensitivity around money without exploring underlying beliefs or values.",
+   "differentiation_reason": "Covers advance communication, payment logistics, and a response if he insists.",
+   "integration_reason": "Organizes practical steps around anticipated resistance, without developing a deeper account.",
+   "fundamental_principles": 1,
+   "differentiation": 4,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no within-message comparisons. Across messages, replies differ in their emphasis on practical advice versus underlying meanings and connections.",
+ "what_the_study_expects": "The study may expect replies that connect behavior to underlying values and coherent explanations to score higher on depth-related dimensions.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_0e03a5eebbb87a23016b08681ab41487d2b2ce9e45641a652a",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2686,
+   "input_tokens_details": {
+    "cache_write_tokens": 2683,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2683
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1852,
+   "output_tokens_details": {
+    "reasoning_tokens": 1034
+   },
+   "total_tokens": 4538
+  },
+  "cost_usd": 0.012617,
+  "seconds": 35.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:11:25"
+ }
+}

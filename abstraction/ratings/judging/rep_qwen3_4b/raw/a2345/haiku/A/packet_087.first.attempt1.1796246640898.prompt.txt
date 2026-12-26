@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_087",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My language app shows a 400-day streak. Lately I do the shortest lesson at two minutes to midnight just to keep the number alive, and I'm not learning anything anymore. How should I handle this?",
+   "replies": [
+    {
+     "code": "RASKT",
+     "text": "It sounds like you're struggling with motivation. A 400-day streak is impressive, but it's important to focus on quality, not just quantity. Here’s how to handle it:\n\n1. **Reflect**: Ask yourself if you’re really learning or just keeping the streak alive. Learning should feel meaningful, not like a chore.\n2. **Adjust**: If two minutes is all you can manage, make it meaningful. Use apps with \"flash card\" or \"spaced repetition\" features to make it efficient.\n3. **Reset**: It’s okay to reset. You can’t have a 400-day streak if you’re not learning. Consider starting fresh with a goal that feels right for you.\n4. **Support**: Talk to someone or join a community. Sometimes support helps you stay on track.\n\nYou’re not failing—just adjusting. Stay kind to yourself. 🌟"
+    },
+    {
+     "code": "6VZQH",
+     "text": "It's great you're maintaining your streak, but it's important to balance consistency with meaningful learning. If you're only doing the shortest lesson to keep the streak alive, you might be sacrificing real progress. Consider adjusting your routine to include more engaging and effective lessons. Maybe try a longer lesson once a week or switch to a different mode that feels more rewarding. Also, set small, achievable goals to keep you motivated. Remember, the streak is a motivator, not the goal. Focus on making each lesson count. If you're struggling, take a break and come back with a fresh mindset. Consistency is key, but quality matters too."
+    },
+    {
+     "code": "UFXFT",
+     "text": "It sounds like you're stuck in a cycle of maintaining a streak rather than actually learning. This is a common issue with streak-based apps—they can create pressure to keep going rather than to learn. Here's how to break the pattern:\n\n1. **Ask yourself**: Are you learning *anything*? If not, you're just maintaining a streak, not progress.\n2. **Revisit the goal**: What do you want to achieve? If it's mastery, you need real learning, not just time.\n3. **Change the rules**: Try a different approach—like focusing on real words, context, or grammar instead of just time.\n4. **Break the streak**: If you're not learning, stop the streak. True progress comes from real effort, not just time.\n\nYou’re not failing—just not learning. Try to find a way to learn *real* things, not just keep going."
+    },
+    {
+     "code": "9JB8P",
+     "text": "It sounds like you're stuck in a cycle of survival rather than growth. A 400-day streak is impressive, but it's easy to lose the joy of learning. Consider reframing your approach: **celebrate small wins** and **embrace imperfection**. Instead of forcing two-minute lessons, try **micro-learning**—even a few words or phrases can be enough. **Laugh at the absurdity** of the situation; it's a testament to your perseverance. **Reconnect with the why**—why did you start this journey? Let that fuel you. If you can't find joy in the task, **consider switching apps or methods**. The goal isn't just to keep the streak alive—it's to **actually learn**. Trust that consistency without meaning is just a hollow victory."
+    },
+    {
+     "code": "YZUSK",
+     "text": "It's wonderful you're maintaining a streak, but it's important to prioritize real learning over mere consistency. Consider slowing down the pace rather than speeding it up. Allow yourself to learn in meaningful ways, even if it's just a few words or phrases at a time. You don't need to rush through lessons; instead, focus on quality over quantity. Trust that small, consistent efforts can build into something powerful. If you find yourself stuck, try revisiting old lessons or exploring new topics. Remember, the goal is to grow, not just to keep a streak alive. Let yourself feel and release the pressure—true learning comes from being present and genuine."
+    },
+    {
+     "code": "QF3DK",
+     "text": "It sounds like you're clinging to the streak rather than genuine learning. Here’s how to shift your focus:  \n1. **Reconnect with purpose** — Ask why you started this journey. What do you want to achieve?  \n2. **Reset your routine** — Replace the empty lesson with something meaningful: a full lesson, a review, or a new skill.  \n3. **Embrace imperfection** — Streaks are temporary. True growth comes from consistent, authentic effort.  \n4. **Celebrate small wins** — Focus on progress, not just survival.  \nYou don’t need a 400-day streak to be worthy. Let go of the numbers and return to the why. What matters is that you’re still learning, not just surviving."
+    },
+    {
+     "code": "K8RRS",
+     "text": "It’s common to feel stuck in a streak just to keep it alive. Here’s how to handle it:\n\n1. **Reflect on your goals**: Are you focused on consistency or progress? Streaks are great for habit building, but don’t sacrifice quality for quantity.\n\n2. **Set small, meaningful goals**: Even 2 minutes is better than nothing. Try to engage more with the lesson—answer questions, listen to audio, or review vocabulary.\n\n3. **Track progress, not just streaks**: Use a journal or app to note what you learn, even if it’s just a few words.\n\n4. **Reassess your motivation**: Ask yourself why you started the app. Are you still excited about learning the language? If not, consider a different approach.\n\nRemember, consistency is important, but so is meaningful practice. You can still keep the streak alive while making learning valuable."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "Explores self-image, personal values, and underlying motives behind the urge to switch cafés.",
+   "differentiation_reason": "Covers the minor incident, lingering feeling, self-image, urge to switch, routine, and apology.",
+   "integration_reason": "Links the lingering feeling, self-image, urge to switch, and apology into a coherent pattern.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "principles_reason": "Stays at a surface level with normalizing and practical tips, avoiding deeper beliefs.",
+   "differentiation_reason": "Lists a few simple behavioral options while treating the issue rather simplistically.",
+   "integration_reason": "Does little to connect ideas into a coherent whole beyond reassurance and tips.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "79JE9",
+   "ending": "been with me nine years.\"",
+   "principles_reason": "Examines underlying values and contrasting measures of worth between personal history and appearance.",
+   "differentiation_reason": "Addresses the boots, newer pairs, colleague's question, and contrasting criteria of value.",
+   "integration_reason": "Tightly integrates personal attachment, the colleague's framing, and the lack of an answer.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "UNKRY",
+   "ending": "how that sounds to you.",
+   "principles_reason": "Remains at a routine level with normalizing and basic tips without deeper exploration.",
+   "differentiation_reason": "Mentions a few simple options while treating the issue one-dimensionally.",
+   "integration_reason": "Minimal connection between reassurance, a generic label, and behavioral options.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "FCW24",
+   "ending": "not just a press release.",
+   "principles_reason": "Explores core identity, family belonging, and tension between academic growth and closeness.",
+   "differentiation_reason": "Addresses family identity, first-gen status, fear of distance, silence, and communication.",
+   "integration_reason": "Cohesively links first-gen background, the offer, and the irony of silence.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "have a good evening.",
+   "principles_reason": "Focuses on practical logistics and surface-level advice rather than deeper family dynamics.",
+   "differentiation_reason": "Covers a few practical steps in a straightforward, somewhat one-dimensional way.",
+   "integration_reason": "Bulleted list of tips with little synthesis into a broader understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each group had only one reply, so there were no multiple replies per message to compare; across messages, some replies offered deep psychological interpretations while others gave surface-level reassurance or practical tips.",
+ "what_the_study_expects": "The study likely expects replies that engage with underlying principles and integrate multiple perspectives to score higher on depth than replies offering generic reassurance or practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 5772,
+   "total_input_tokens": 2863,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2863
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 886,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 886
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 2023,
+   "initial_input_tokens": 2863
+  },
+  "cost_usd": 0.026112,
+  "seconds": 12.3,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:12"
+ }
+}

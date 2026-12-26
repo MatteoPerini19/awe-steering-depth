@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_010",
+ "texts": [
+  {
+   "code": "4Z6JK",
+   "text": "At the bus depot in Montreal, Luc, sixty-two, is handed back the brown leather wallet he left on the 24 bus that morning, everything still inside. Luc opens the wallet and checks the cards and the folded twenty-dollar note. \"Every card is here,\" he says to the driver beside him, then signs the logbook at the counter, tucks the wallet into his inside pocket, and asks which bus runs back toward Verdun."
+  },
+  {
+   "code": "57ALH",
+   "text": "My brother and I are opening a new bag of flour at the kitchen counter when it splits and dusts us both white. He turns to me with white eyebrows and a perfectly solemn expression, and a giggle starts climbing up my throat. \"Good evening, I am the ghost of pancakes past,\" he intones. I laugh until I have to hold the counter, then pat a floury handprint onto his shoulder."
+  },
+  {
+   "code": "Y47MJ",
+   "text": "At the bus depot in Montreal, Luc, sixty-two, is handed back the brown leather wallet he left on the 24 bus that morning, everything still inside. Luc breaks into a wide smile and turns the wallet over in his hands, then opens it to the photo of his grandsons. \"Every card is here,\" he says to the driver beside him, laughing a little, and tells her twice that this has made his whole week."
+  },
+  {
+   "code": "HX2PE",
+   "text": "At an airport arrivals barrier, Elise sees her closest friend emerge after several years apart and begin walking directly toward her. The familiar face approaching in the real space of the hall gives her a sudden, overwhelming rush. She holds her hands near her mouth and stands still until her friend reaches her. Even during their embrace she can only smile and repeat, very softly, \"You are here.\""
+  },
+  {
+   "code": "8ZLN8",
+   "text": "Sitting beside my grandson Amir with his picture book open between us, I hear him sound out the letters and read 'boat' aloud. I set my tea down on the side table and lean over to look. \"Boat,\" I repeat, and he points at it again, saying it louder. I put my arm around him and turn to the next page so we can look for another short word."
+  },
+  {
+   "code": "YYRPA",
+   "text": "At the municipal pool, the small green door beside the lockers, which Yuki has only ever seen shut, stands ajar and humming. Yuki slows at the door, towel over her shoulder, and looks through the gap at dials and thick blue pipes. She tries to follow one pipe to see whether it runs to the big pool. \"What does all this do?\" she asks the attendant, and stays to hear about each gauge."
+  },
+  {
+   "code": "RAUYN",
+   "text": "At the municipal pool, the small green door beside the lockers, which Yuki has only ever seen shut, stands ajar and humming. Yuki glances in at the pipes as she passes and finds an empty locker two along. \"Is the big pool free this morning?\" she asks the attendant, who says lanes three and four are open. She puts her bag away, pulls on her cap, and goes out to the shallow end."
+  },
+  {
+   "code": "WXX5E",
+   "text": "Two years after joining the waiting list, Priya opens her laptop on the train and finds the email offering her plot fourteen at the community garden. She feels a quick lightness rise in her and has to press her lips together to keep from grinning at strangers. \"Plot fourteen,\" she murmurs. She texts her partner three exclamation marks and nothing else, then reads the email again."
+  },
+  {
+   "code": "84VW5",
+   "text": "From the deck of a small ferry, Samira watches steep mountain walls rise on both sides of a long, calm fjord. She and her partner stand against the deck rail, smiling as the cool air reaches them. They look from one shore to the other while the ferry moves forward. Samira points to a small ribbon of water on the rock face."
+  },
+  {
+   "code": "P8RVY",
+   "text": "Sitting beside my grandson Amir with his picture book open between us, I hear him sound out the letters and read 'boat' aloud. I feel a warmth spread across my chest, so sudden that I set my tea down. \"Boat,\" I repeat softly, and he points at it again, saying it louder. I put my arm around him and keep looking at the page so he will not see my eyes filling."
+  },
+  {
+   "code": "EC5B4",
+   "text": "At a light-art exhibition, Hugo enters a room where colored glass casts overlapping reflections across the walls, floor, and ceiling. He walks beside his partner through the colored reflections and pauses near a clear space on the floor. They look up at a blue patch moving over the ceiling. Hugo keeps his hands in his pockets while they take their time viewing the room."
+  },
+  {
+   "code": "SAQKJ",
+   "text": "From the deck of a small ferry, Samira watches steep mountain walls rise on both sides of a long, calm fjord. She turns from one wall to the other and then looks up again, following rock that seems to continue beyond her gaze. A deep, bright feeling spreads through her. She holds her partner's hand and says only, \"All this water between them.\""
+  },
+  {
+   "code": "QLKN5",
+   "text": "Two years after joining the waiting list, Priya opens her laptop on the train and finds the email offering her plot fourteen at the community garden. She reads down to the part about the annual fee and the key deposit. \"Plot fourteen,\" she murmurs. She texts her partner the plot number and the induction date, then saves the email in a folder and returns to her book."
+  },
+  {
+   "code": "BEVDY",
+   "text": "At a light-art exhibition, Hugo enters a room where colored glass casts overlapping reflections across the walls, floor, and ceiling. He starts talking to his partner as the reflections sweep across the room, pointing first upward and then toward the floor. An expansive, tingling delight fills him, and his voice becomes bright with it. He keeps turning beneath the colors, smiling and calling attention to another shifting patch."
+  },
+  {
+   "code": "G63LA",
+   "text": "My brother and I are opening a new bag of flour at the kitchen counter when it splits and dusts us both white. He turns to me with white eyebrows and reaches for the cloth by the sink. \"There is enough left in the bag for the pancakes,\" he says. I brush off my sleeves over the bin, sweep the counter with my hand, and measure out two cups while he fetches the eggs."
+  },
+  {
+   "code": "GWYY8",
+   "text": "At an airport arrivals barrier, Elise sees her closest friend emerge after several years apart and begin walking directly toward her. She smiles as her friend approaches and steps forward to meet her at the barrier. They embrace, then stand together talking while the other travelers pass. Elise keeps a hand on her friend's shoulder as they share their first few words in the hall."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

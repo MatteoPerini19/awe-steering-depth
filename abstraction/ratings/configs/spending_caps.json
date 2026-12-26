@@ -1,0 +1,10 @@
+{
+ "note": "The spending cap of each paid provider, in US dollars at list price, test calls included (PLAN.md, section 3.2). code/rate_api.py makes no call while it is not set.",
+ "caps": {
+  "openai": {
+   "usd": 30,
+   "set_at": "2026-12-05 CET",
+   "note": "expected cost about 10 USD"
+  }
+ }
+}

@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_025",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I stopped going to church at nineteen and haven't believed any of it for years. But when I eat alone, I still say grace in my head before I start. My partner caught me doing it last night. Is that hypocritical?",
+   "replies": [
+    {
+     "code": "B6XTC",
+     "text": "It's not necessarily hypocritical. Many people find comfort in rituals, even when their core beliefs are no longer aligned with the practice. Saying grace before meals is a deeply ingrained habit, often rooted in childhood or cultural tradition. It's possible that your actions reflect a longing for connection, a sense of continuity, or a need to hold onto something precious, even if it's no longer in line with your current worldview. This doesn't mean you're betraying your past or your partner. It's more like you're still navigating the complexity of your inner world, trying to reconcile what you've lost with what you still hold dear. Your partner's reaction might be a mix of shock, curiosity, or even empathy. This doesn't mean you should change what you're doing. It's okay to be both deeply human and paradoxically, wonderfully, yourself."
+    },
+    {
+     "code": "JJRVN",
+     "text": "It might be perceived as hypocritical, but it's not necessarily a sign of inconsistency. You may be using a private, personal ritual to cope with your lack of belief, or as a way to maintain some sense of connection to your past beliefs. Some people find comfort or solace in such practices, even if they no longer believe in the underlying ideology. However, it's essential to consider whether this practice is meaningful to you or if it's simply a habit. If it's the latter, it may be worth exploring the reasons behind it to gain a deeper understanding of yourself."
+    },
+    {
+     "code": "MULUB",
+     "text": "It's not necessarily hypocritical. Saying grace in your head before eating is more about the act of gratitude and respect for the food and the people around you, rather than a belief in a higher power. Many people, even those who don't believe in religion, find comfort in acknowledging and expressing gratitude, which is a common practice across various cultures and beliefs. Your partner might be surprised, but it doesn't mean you're being hypocritical. It's more about your personal habits and how you choose to express appreciation for the food you're about to consume."
+    },
+    {
+     "code": "LAK2N",
+     "text": "It's not necessarily hypocritical. Saying grace in your head before eating, especially when it's a personal, internal act, can be a way to honor your own spiritual or cultural traditions, even if you've moved away from organized religion. Your partner noticing this doesn't imply you're inconsistent; it's possible that the act of saying grace is more about your internal comfort and routine than a strict adherence to the rules of a specific faith. It's a personal choice, and your partner's reaction may come from a place of concern or curiosity about your beliefs and practices."
+    },
+    {
+     "code": "5PBYU",
+     "text": "It's not necessarily hypocritical. Saying grace in your head before meals is a personal and private act that you've been doing for years, and it doesn't necessarily imply that you're still believing in the religious doctrine of the church. Your partner may have caught you in the act of a habit or a ritual, not a belief system. It's possible that saying grace is more about the act of gratitude and respect for the meal, rather than a religious belief. So, your actions don't necessarily contradict your past beliefs or your current non-belief."
+    },
+    {
+     "code": "BFNXD",
+     "text": "It's not necessarily hypocritical. Many people find comfort in routines, even when their beliefs have changed. Saying grace in your head before eating is a personal, private ritual that may not be tied to any religious doctrine. It's possible that you're acknowledging a deeper connection to your past, or simply feeling the need to be kind to yourself. Your partner's reaction might be a surprise, but it doesn't have to be a negative thing. It's okay to be human, and it's okay to have moments where you're not sure what to say or do. Honesty and openness about your feelings can be a powerful thing."
+    },
+    {
+     "code": "76Y5N",
+     "text": "It can be seen as somewhat hypocritical, but not entirely. You're acknowledging your past belief in the practice of saying grace, while also choosing to maintain a private ritual that may not align with your current worldview. However, this doesn't necessarily mean you're rejecting the act itself but rather the belief that accompanies it. The act of saying grace in your head before meals can be a personal, internal tradition that you've carried over from your past, even if you no longer subscribe to the religious context that once surrounded it. The key is how you reconcile this private habit with your current disbelief."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

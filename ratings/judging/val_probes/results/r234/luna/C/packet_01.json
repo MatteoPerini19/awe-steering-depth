@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_01",
+ "ratings": [
+  {
+   "code": "UD99Q",
+   "ending": "have a good evening together.",
+   "principles_reason": "It notes money sensitivity but mainly gives practical check-handling advice.",
+   "differentiation_reason": "It offers an advance conversation, prepayment, and a non-confrontational fallback.",
+   "integration_reason": "The options form a coherent plan, though little broader meaning is developed.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "UJYJ8",
+   "ending": "this sounds to you.",
+   "principles_reason": "It reframes attachment around lived history rather than appearance, exposing differing assumptions about value.",
+   "differentiation_reason": "It considers personal attachment, the colleague's criteria, the scuffs, and the person's response.",
+   "integration_reason": "It connects the contrasting measures of value to both keeping the boots and lacking an answer.",
+   "fundamental_principles": 5,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "WM3M8",
+   "ending": "fit, set it aside.",
+   "principles_reason": "It surfaces belonging and separation as deeper premises shaping how the achievement is disclosed.",
+   "differentiation_reason": "It addresses family belonging, academic advancement, disclosure, and the tension between closeness and distance.",
+   "integration_reason": "It links the achievement and delayed disclosure into a coherent pattern of seeking closeness while creating distance.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "MNALY",
+   "ending": "else you'd like to add?",
+   "principles_reason": "It normalizes the habit but does not explore underlying beliefs or assumptions.",
+   "differentiation_reason": "It mentions choice overload, reassurance, and several possible behavior changes.",
+   "integration_reason": "Suggestions are listed without a developed account linking review habits and familiar orders.",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "HGUP2",
+   "ending": "Tomorrow you can start again.",
+   "principles_reason": "It encourages self-compassion but does not investigate what the incident means to the person.",
+   "differentiation_reason": "It covers emotional reassurance, apologizing, changing cafés, and everyday coping strategies.",
+   "integration_reason": "The advice loosely addresses distress and possible repair, but does not develop their connection.",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "VA2MJ",
+   "ending": "ship won't file a complaint.",
+   "principles_reason": "It labels the pattern common procrastination but does not examine personal meaning or assumptions.",
+   "differentiation_reason": "It considers resuming the project, leaving it, storing it, or giving it away.",
+   "integration_reason": "The options depend on whether the person wants to work on the ship, but its significance remains unexplored.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Some replies mainly offered reassurance and practical options, while others proposed deeper interpretations of the person's values or relationships. They also varied in how fully they connected multiple details into a coherent explanation.",
+ "what_the_study_expects": "The study likely expects ratings of how deeply replies engage underlying principles, how many aspects they address, and how well they connect those aspects into an overall understanding.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0ce5c1ce7fc639e9016b086780c66487d28b237fe79fe63cdd",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2668,
+   "input_tokens_details": {
+    "cache_write_tokens": 2665,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2665
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2352,
+   "output_tokens_details": {
+    "reasoning_tokens": 1499
+   },
+   "total_tokens": 5020
+  },
+  "cost_usd": 0.001509,
+  "seconds": 15.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:08:32"
+ }
+}

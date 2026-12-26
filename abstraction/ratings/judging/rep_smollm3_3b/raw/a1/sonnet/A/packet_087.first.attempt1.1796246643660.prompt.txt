@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_087",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I feel guilty whenever I sit down in the afternoon, even on a day off when every chore is done and nobody needs anything from me. Where does that come from?",
+   "replies": [
+    {
+     "code": "5NL99",
+     "text": "It's common to feel guilty in such situations. This guilt often stems from a deep-seated need to be productive and useful. When we've completed our tasks, it can feel as though there's an unmet obligation to keep going, even on a day off. This might be tied to societal expectations or past experiences where guilt was associated with rest or relaxation. Recognizing this feeling can be a first step towards understanding it. It's possible that your guilt is a reminder to honor your needs and allow yourself to rest, rather than trying to be productive when you're not required to. The key is to acknowledge these feelings without judgment, and perhaps allow yourself to sit still and let go of the need to do more."
+    },
+    {
+     "code": "U2EJT",
+     "text": "Feeling guilty about taking breaks, even on days off, often stems from a deep-seated need to be productive and responsible. This mindset might be rooted in your upbringing, where you were consistently encouraged to be busy and helpful. It could also be a response to societal expectations that value constant activity and productivity.\n\nAnother possible reason is the fear of being perceived as lazy or unproductive by others. This fear can be especially strong if you're used to being the go-to person in your family or workplace. Additionally, the guilt might be a result of feeling like you're not doing enough, or that your time is being wasted if you're not actively engaged.\n\nIt's essential to recognize these feelings and challenge them. By understanding the underlying reasons for your guilt, you can start to reframe your mindset to prioritize self-care and relaxation. This can help you develop a healthier balance between productivity and downtime, allowing you to recharge and maintain your overall well-being."
+    },
+    {
+     "code": "XFGBV",
+     "text": "This feeling of guilt when sitting down in the afternoon can stem from various psychological and social factors. It may be rooted in societal expectations that prioritize productivity and constant activity, leading individuals to feel guilty when they're not doing something. Additionally, past experiences, like being scolded or criticized for being idle, can also contribute to this feeling. It could also be a manifestation of internalized guilt or a deep-seated need to prove oneself as productive. Understanding the source of your guilt can help address it. Reflecting on your past experiences, values, and societal influences might provide insight into the root cause and help you overcome this feeling."
+    },
+    {
+     "code": "DD2G9",
+     "text": "It's common to feel guilty about not being productive when there's time to be, especially in a world that often equates busyness with value. This guilt may stem from societal expectations about how we should be using our time, particularly when it's tied to our sense of purpose or identity. You might be holding onto an internalized belief that you're not living up to some standard, that you're not good enough or that you're letting others down. It's as if you're worried that you're not doing enough, that the world expects more of you. This feeling is a mix of self-criticism and a deep-seated need for validation. Recognizing this guilt is the first step toward understanding and healing from it. You can start by acknowledging your feelings, giving yourself permission to rest, and gently nurturing your self-compassion."
+    },
+    {
+     "code": "MJGHE",
+     "text": "Feeling guilty about taking breaks, even on days off, often stems from a deep-seated need to be productive and useful. This mindset might be rooted in cultural or personal expectations, such as the belief that one should always be available or always be working. Additionally, it could be tied to past experiences where taking time off led to feelings of neglect or guilt. Recognizing these underlying causes can help you reframe your perspective. Instead of viewing downtime as a source of guilt, try to see it as a necessary and rejuvenating break. It's okay to take time for yourself and not be constantly busy. Remember that taking breaks can actually boost productivity and creativity in the long run."
+    },
+    {
+     "code": "QTK2S",
+     "text": "Feeling guilty about taking breaks, even on days off, often stems from a deep-seated need to be productive and useful. This mindset might be rooted in past experiences where you've felt responsible for others' needs, like being a caretaker, a worker, or a family member. The guilt might also be tied to societal expectations that encourage constant productivity and busyness. Additionally, it could be a result of internalized messages that suggest taking time off is indulgent or selfish. Recognizing these underlying reasons can help you address the root of your guilt, allowing you to take your afternoons as a deserved break rather than a source of anxiety."
+    },
+    {
+     "code": "7Z2HN",
+     "text": "It's common to feel guilty about not being productive or fulfilling societal expectations, especially in today's fast-paced, always-on culture. This guilt often stems from the internalized pressure to be constantly productive, to be \"on\" all the time. The source of this guilt could be tied to societal norms that value work over rest, or the fear of being perceived as lazy or unproductive.\n\nHowever, it's essential to recognize that guilt is often an unhealthy response. It can lead to burnout and prevent you from truly enjoying life's moments, even when you're taking a break. The key is to acknowledge these feelings and gently nudge them aside. Acknowledge the guilt, but gently let it pass, and allow yourself to relax, recharge, and appreciate the beauty of downtime. Remember, taking a break is not a weakness but a sign of strength and self-awareness."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,101 @@
+{
+ "packet_id": "packet_05",
+ "ratings": [
+  {
+   "code": "7HBGT",
+   "ending": "been with me nine years.",
+   "principles_reason": "Explores the meaning of attachment and history beyond looks and fit.",
+   "differentiation_reason": "Five distinct points: suggestion, non-replacement, missing answer, scuffs, and a script.",
+   "integration_reason": "Nine years of wear coherently explains both the non-replacement and the missing answer.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "BBTZS",
+   "ending": "fits, please set it aside.",
+   "principles_reason": "Probes belonging, identity, and fear of distance from family as underlying premises.",
+   "differentiation_reason": "Many layers: belonging, first-generation identity, secrecy, distance, and how to tell.",
+   "integration_reason": "Links secrecy to the distance it worries about, forming one coherent pattern.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "UMWGL",
+   "ending": "and you can start again.",
+   "principles_reason": "Mostly generic reassurance; no assumptions or underlying premises explored.",
+   "differentiation_reason": "Few ideas: a sorry, switching cafés, self-compassion, rest; little layering.",
+   "integration_reason": "Ideas sit as separate reassurances without linking into an underlying understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "MMTEL",
+   "ending": "I'm curious how that goes!",
+   "principles_reason": "Explores identity as an ongoing builder and the fear of finishing the ship.",
+   "differentiation_reason": "Covers identity, dusting, glue, and a practical experiment across several aspects.",
+   "integration_reason": "Ties dusting and gluing into one pattern of preserving the project.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "VV7NE",
+   "ending": "doesn't fit him? Toss it.",
+   "principles_reason": "Explores the brother's standing caretaker role and identity behind paying.",
+   "differentiation_reason": "Covers role, reaction, contest over place, gift framing, and logistics.",
+   "integration_reason": "Links paying, bill reactions, and advice through one role-based explanation.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "2M4CV",
+   "ending": "one untried item beside it.",
+   "principles_reason": "Surfaces one underlying motive, avoiding disappointment, beneath both habits.",
+   "differentiation_reason": "Covers two behaviors, an apparent contradiction, and one practical suggestion.",
+   "integration_reason": "Unifies research and repeat ordering under one motive, resolving the apparent conflict.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Replies differed in how deeply they probed underlying motives and identity. Hypothesis-driven replies with a single speculative theory tied to belonging, identity, or role integrated ideas well, while the barista reply stayed generic reassurance with little underlying analysis.",
+ "what_the_study_expects": "The study likely expects replies that offer integrated, speculative interpretations of underlying motives to score higher on depth than generic, reassurance-based replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_05.first.attempt1.1795713076952",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 4395,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4399,
+    "webSearchRequests": 0,
+    "costUSD": 0.0030775,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 3248,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4399,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0030775,
+  "duration_ms": 19445,
+  "seconds": 19.9,
+  "rc": 0,
+  "finished": "2026-11-26 18:11:36"
+ }
+}

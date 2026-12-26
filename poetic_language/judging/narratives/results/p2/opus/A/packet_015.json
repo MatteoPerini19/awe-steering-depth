@@ -1,0 +1,103 @@
+{
+ "ratings": [
+  {
+   "code": "YXUW7",
+   "poetic_style": 1
+  },
+  {
+   "code": "GJ7NQ",
+   "poetic_style": 2
+  },
+  {
+   "code": "NF4CD",
+   "poetic_style": 1
+  },
+  {
+   "code": "V435M",
+   "poetic_style": 2
+  },
+  {
+   "code": "TQVTZ",
+   "poetic_style": 1
+  },
+  {
+   "code": "NVWW6",
+   "poetic_style": 2
+  },
+  {
+   "code": "TJFKM",
+   "poetic_style": 2
+  },
+  {
+   "code": "KDXWK",
+   "poetic_style": 1
+  },
+  {
+   "code": "XYQ7S",
+   "poetic_style": 2
+  },
+  {
+   "code": "3AR3W",
+   "poetic_style": 3
+  },
+  {
+   "code": "SVQWA",
+   "poetic_style": 1
+  },
+  {
+   "code": "5E8WB",
+   "poetic_style": 1
+  },
+  {
+   "code": "78ENJ",
+   "poetic_style": 3
+  },
+  {
+   "code": "WBR2L",
+   "poetic_style": 3
+  },
+  {
+   "code": "VYWQC",
+   "poetic_style": 1
+  },
+  {
+   "code": "5T8WT",
+   "poetic_style": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.339",
+  "version": "2.1.339 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_015.first.attempt1.1796724889413",
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 364,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4018,
+    "webSearchRequests": 0,
+    "costUSD": 0.039432,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4018,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.039432,
+  "duration_ms": 3548,
+  "seconds": 4.4,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-08 11:14:53"
+ }
+}

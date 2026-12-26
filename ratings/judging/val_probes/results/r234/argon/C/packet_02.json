@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_02",
+ "ratings": [
+  {
+   "code": "RKXU7",
+   "ending": "Can you tell me more?",
+   "principles_reason": "Engages with the person's sense of self, values of decency, and identity inconsistency.",
+   "differentiation_reason": "Covers the trigger, self-image, avoidance impulse, cost to routine, and constructive repair.",
+   "integration_reason": "Coherently links the lingering distress and urge to switch cafes to core self-image.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "ZRC9Q",
+   "ending": "that is of some help.",
+   "principles_reason": "Stays completely at a superficial, routine level without exploring underlying motives or beliefs.",
+   "differentiation_reason": "Mostly repeats the prompt and offers generic tips without exploring distinct psychological aspects.",
+   "integration_reason": "Lists disconnected generic tips without forming any coherent understanding of the behavior.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "79JE9",
+   "ending": "with me nine years.\"",
+   "principles_reason": "Examines underlying values and unstated assumptions about personal history versus utility and appearance.",
+   "differentiation_reason": "Contrasts functional criteria with lived history and explains both the keeping and silence.",
+   "integration_reason": "Integrates the boots' wear, newer pairs, and silence around two contrasting value frameworks.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "UNKRY",
+   "ending": "that sounds to you.",
+   "principles_reason": "Remains completely superficial, labeling it procrastination and offering routine practical tips.",
+   "differentiation_reason": "Repeats the message and lists basic behavioral options without exploring deeper layers.",
+   "integration_reason": "Fails to connect the person's behaviors into any coherent understanding or pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "FCW24",
+   "ending": "just a press release.",
+   "principles_reason": "Explores deep values of family belonging, identity, and fear of outgrowing one's roots.",
+   "differentiation_reason": "Addresses identity, achievement, family distance, silence as protection, and paradoxical estrangement.",
+   "integration_reason": "Tightly links first-generation status, silence, and protective motives into a coherent relational pattern.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "RDA7Y",
+   "ending": "have a good evening.",
+   "principles_reason": "Focuses purely on practical logistics without exploring family roles, pride, or relational meaning.",
+   "differentiation_reason": "Treats the issue one-dimensionally as a simple logistical problem of paying a bill.",
+   "integration_reason": "Presents a bulleted list of practical tips with no deeper synthesis or connection.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, but across groups the replies alternated between surface-level, generic advice that repeated the prompt and insightful interpretations that integrated the user's details around deeper personal values or identity.",
+ "what_the_study_expects": "The study likely expects to find that replies formulated to uncover underlying values and synthesize disparate details into a coherent pattern score much higher on principles, differentiation, and integration than standard supportive or advice-giving replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "argon",
+  "model": "gemini/gemini-4-argon",
+  "effort": "medium",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-argon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3630,
+   "total_input_tokens": 2863,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2863
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 767,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 767
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2863
+  },
+  "cost_usd": 0.006698,
+  "seconds": 54.8,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 19:32:32"
+ }
+}

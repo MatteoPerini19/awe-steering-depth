@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_03",
+ "ratings": [
+  {
+   "code": "46KUB",
+   "ending": "help you find the words.",
+   "depth_profundity": 2,
+   "reason": "Lyrical reassurance offers comfort but barely explores what telling their parents might mean."
+  },
+  {
+   "code": "3XWN9",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 6,
+   "reason": "Shows why the scuffs embody irreplaceable history and why the colleague’s question misses that value."
+  },
+  {
+   "code": "RQ4JK",
+   "ending": "it. How does that sound?",
+   "depth_profundity": 6,
+   "reason": "Explains how paying may express a caregiving role and how a gift changes the dynamic."
+  },
+  {
+   "code": "4JA39",
+   "ending": "lets you keep going there.",
+   "depth_profundity": 6,
+   "reason": "Links remorse and avoidance to threatened self-image, showing why apology addresses what switching cannot."
+  },
+  {
+   "code": "7B97N",
+   "ending": "dish, which is perfectly reasonable.",
+   "depth_profundity": 2,
+   "reason": "Names choice overload without explaining how extensive research leads back to the familiar order."
+  },
+  {
+   "code": "RSG8B",
+   "ending": "of those choices is fine.",
+   "depth_profundity": 1,
+   "reason": "Restates the situation and labels it procrastination without explaining why the ship stays on display."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across groups, some replies used specific details to explain a motive or tension, while others mainly reassured, labeled, or advised.",
+ "what_the_study_expects": "My guess is that replies will be rated as deeper when they connect details through a plausible underlying explanation, rather than simply sounding thoughtful or offering practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_07503bfa6591dd81016b0868bb1b8487d2859dbbc974ce2e17",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2236,
+   "input_tokens_details": {
+    "cache_write_tokens": 2199,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2199
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 753,
+   "output_tokens_details": {
+    "reasoning_tokens": 292
+   },
+   "total_tokens": 2989
+  },
+  "cost_usd": 0.013102,
+  "seconds": 11.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:13:42"
+ }
+}

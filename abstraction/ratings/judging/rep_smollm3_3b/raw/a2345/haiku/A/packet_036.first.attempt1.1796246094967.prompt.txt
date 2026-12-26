@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_036",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I seem to judge people by their voices first. A new colleague is kind and good at her job, but her voice grates on me so much that I email her rather than call. Why does a voice matter that much to me?",
+   "replies": [
+    {
+     "code": "K5Z5P",
+     "text": "Judging people by their voices can be a complex and subjective phenomenon. It might stem from personal experiences or cultural influences that lead you to associate certain voices with specific qualities. For instance, you might have been taught to associate a particular voice with negativity or weakness, which could contribute to this bias. Additionally, people's voices can convey emotions or attitudes, such as confidence, shyness, or aggression, which might unconsciously influence how you perceive them. This could also be related to learned behaviors or social conditioning. Recognizing and understanding these underlying factors might help you develop a more nuanced perception of others' voices and reduce the influence they have on your judgments. However, it's essential to note that people's voices are just one aspect of their personalities, and focusing on this aspect alone can lead to unfair or inaccurate assessments."
+    },
+    {
+     "code": "ATVTG",
+     "text": "It's common for us to form initial impressions based on auditory cues, and voices are a significant part of that. Your colleague's voice might be triggering a specific emotional response, perhaps a sense of irritation or discomfort. This could be tied to past experiences, cultural associations, or even a deep-seated aversion. \n\nHowever, it's essential to recognize that your reaction to her voice is not a reflection of her inherent worth or kindness. It's a defensive mechanism, a way for your brain to protect you from potential harm. But it's also a barrier to connection.\n\nIt's crucial to acknowledge and address this reaction. You might want to explore why this voice affects you so intensely. It might be helpful to practice self-compassion and remind yourself that your feelings are valid, but they don't define your judgment of others. You could also try to reframe your perception, focusing instead on the person behind the voice. This doesn't mean you have to like her or change your opinion, but it can help you approach her with greater empathy and openness."
+    },
+    {
+     "code": "VHN99",
+     "text": "It's common for people to form initial impressions based on auditory cues, and voices are a significant part of this. Your reaction to your colleague's voice might be rooted in personal preferences, past experiences, or even unconscious biases. Perhaps her voice reminds you of someone or something you find unpleasant, or it may be a characteristic you associate with negativity or assertiveness. \n\nIt's also possible that your preference for emails over calls stems from practicality, such as needing to review written communication more thoroughly, or it could be related to your personal communication style. \n\nTo better understand your reaction, consider reflecting on the specific qualities of her voice that cause discomfort. Are they related to pitch, tone, or rhythm? Recognizing these aspects can help you address them without judging your colleague. Remember, it's okay to prefer certain communication styles, but it's important to be open to adjusting your approach if it affects your professional relationships."
+    },
+    {
+     "code": "PS7AL",
+     "text": "You're not alone in this; many people are influenced by auditory cues, including voice, when forming impressions. There could be several reasons why your colleague's voice bothers you. It's possible that her voice is consistently loud, nasal, or has a certain pitch that clashes with your personal preferences. This could be a learned association from past interactions or a subconscious reaction to her voice's timbre.\n\nHowever, it's essential to recognize that your initial judgment is based on a limited sample size and might not reflect her overall personality or character. Your colleague's kindness and job performance are significant traits that shouldn't be overshadowed by a single auditory impression. Consider giving her a chance to prove herself beyond her voice, and remember that people can change their communication styles over time. It's also worth exploring why her voice specifically bothers you and whether there are ways to adjust your expectations or reactions to her voice."
+    },
+    {
+     "code": "VBZL5",
+     "text": "You're not alone in this; many people are influenced by vocal characteristics. The voice is often the first point of contact, and it can convey personality, confidence, and even emotional state. Your instinct to judge based on voice might stem from how we perceive people's intentions or their level of comfort. A voice that grates on you could indicate a mismatch in communication styles, making it hard for you to connect with others.\n\nHowever, it's essential to recognize that your initial judgment might not accurately reflect the person's qualities. It's possible that your colleague's kindness and professionalism are genuine, but your preconceived notions about her voice are clouding your perception. Consider giving her another chance, focusing on her skills and your shared goals. You might also explore ways to improve your communication, such as finding a common ground or adjusting your own communication style to be more open and receptive."
+    },
+    {
+     "code": "2V9UF",
+     "text": "It's common for people to form initial impressions based on auditory cues, and voices are a significant part of that. Your judgment about the new colleague's voice might stem from a mix of factors. Perhaps it's a lingering memory or association with someone else, or maybe it's a response to a specific quality in the voice that feels out of place. Voices can convey personality, emotion, and even physicality.\n\nHowever, it's essential to recognize that this perception might not accurately reflect the person's true character. Your colleague's kindness and competence are qualities you've observed, yet your voice-based judgment creates a disconnect between your perception and reality. It's crucial to acknowledge this and make an effort to separate the voice from the person. By doing so, you can begin to see beyond this initial reaction and appreciate the full spectrum of who they are.\n\nIt's also worth considering that our voices can reveal a lot about ourselves, and we might be subconsciously trying to hide behind this judgment. Maybe the new colleague's voice is a surprise, making you feel uneasy or uncertain. By acknowledging this, you can take a step back and choose to focus on the positive aspects of her character, allowing you to connect with her more genuinely."
+    },
+    {
+     "code": "497XK",
+     "text": "Judging people by their voices can be a fascinating and complex phenomenon. The voice is often the first sensory experience we have with someone, and it can convey a multitude of emotions and personality traits. This might be why you find certain voices more appealing or off-putting.\n\nThe way we perceive a person's voice can be influenced by factors such as upbringing, cultural background, and personal experiences. For instance, some voices might remind us of people we love or hate, which can affect how we respond to them.\n\nAdditionally, the voice can provide crucial information about a person's emotional state, accent, and even physical appearance. This might explain why you tend to email your new colleague rather than call her, as her voice could be perceived as grating or unappealing.\n\nIt's also possible that your voice judgment is tied to deeper psychological factors, such as the way you perceive your own voice or the way others perceive you. However, it's essential to recognize that judging others based on their voice is not a universal trait and can be influenced by individual experiences and biases.\n\nIn any case, it's crucial to acknowledge and reflect on your own voice judgments. By doing so, you might gain insight into your own psyche and develop a more nuanced understanding of the complex relationship between voice and identity."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

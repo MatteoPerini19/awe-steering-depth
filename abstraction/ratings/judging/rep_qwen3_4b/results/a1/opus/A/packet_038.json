@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "PRXB6",
+   "abstract": 6
+  },
+  {
+   "code": "G9K3T",
+   "abstract": 2
+  },
+  {
+   "code": "ABUQT",
+   "abstract": 6
+  },
+  {
+   "code": "VJXUU",
+   "abstract": 3
+  },
+  {
+   "code": "E3W8K",
+   "abstract": 4
+  },
+  {
+   "code": "5YR9Y",
+   "abstract": 6
+  },
+  {
+   "code": "3Z496",
+   "abstract": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.333",
+  "version": "2.1.333 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_038.first.attempt1.1796246109026",
+  "model_usage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 392,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3050,
+    "webSearchRequests": 0,
+    "costUSD": 0.032248,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 242,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3050,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.032248,
+  "duration_ms": 4077,
+  "seconds": 4.9,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-02 22:15:13"
+ }
+}

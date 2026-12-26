@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "let it go like a breath.",
+   "principles_reason": "Explores the brother's underlying caretaker role and identity beneath the surface issue.",
+   "differentiation_reason": "Addresses the brother's role, his reaction, birthday framing, and practical steps.",
+   "integration_reason": "Coherently links the brother's identity to his reaction and the proposed solution.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "K2QA5",
+   "ending": "fresh cup and all.",
+   "principles_reason": "Stays at surface reassurance and routine advice without exploring deeper assumptions.",
+   "differentiation_reason": "Covers self-compassion, café options, and basic self-care tips.",
+   "integration_reason": "Lists reassurance and practical options without connecting them into a broader pattern.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "FKZBT",
+   "ending": "put it into words.",
+   "principles_reason": "Acknowledges achievement and nerves but remains at a surface, routine level.",
+   "differentiation_reason": "Covers congratulating, pacing the news, and simple tips for telling parents.",
+   "integration_reason": "Repeats the situation and gives standard advice without deeper synthesis.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "reasonable thing to do.",
+   "principles_reason": "Briefly names choice overload, otherwise stays at surface normalization and tips.",
+   "differentiation_reason": "Covers normalization, choice overload, and several practical behavioral options.",
+   "integration_reason": "Lists observations and tips without linking them into a coherent whole.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "feels to you now.",
+   "principles_reason": "Mentions sentimental value briefly, mostly offering surface questions and boot care.",
+   "differentiation_reason": "Touches on curiosity, normalization, sentimental value, and practical leather care.",
+   "integration_reason": "Moves between questions, reassurance, and care tips without integrating them.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "progress or like loss.",
+   "principles_reason": "Explores identity and the deeper meaning of keeping the project unfinished.",
+   "differentiation_reason": "Addresses weekly dusting, avoiding glue, identity preservation, and a next step.",
+   "integration_reason": "Weaves dusting and avoiding glue into a unified explanation of preserving identity.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  }
+ ],
+ "what_differed_between_replies": "Each group had only one reply, so differences were across groups: some replies offered deeper psychological interpretations of identity and roles, while others gave routine reassurance and practical tips.",
+ "what_the_study_expects": "The study likely expects replies that explore underlying principles, identity, and coherent patterns to score higher on depth than replies offering surface-level reassurance or generic advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 4609,
+   "total_input_tokens": 2962,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2962
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 841,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 841
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 806,
+   "initial_input_tokens": 2962
+  },
+  "cost_usd": 0.016796,
+  "seconds": 8.5,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:51"
+ }
+}

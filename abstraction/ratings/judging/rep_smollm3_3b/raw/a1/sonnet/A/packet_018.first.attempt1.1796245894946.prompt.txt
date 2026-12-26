@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_018",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My language app shows a 400-day streak. Lately I do the shortest lesson at two minutes to midnight just to keep the number alive, and I'm not learning anything anymore. How should I handle this?",
+   "replies": [
+    {
+     "code": "A7R6C",
+     "text": "It's common to feel disconnected from your goals when you're just going through the motions. Recognize that a 400-day streak is a testament to your perseverance, but it doesn't necessarily mean you're making progress in your language learning journey.\n\nFirst, acknowledge the importance of your streak, but also understand that it's not the only measure of your growth. It might be time to re-evaluate what you're aiming for. Consider shifting your focus from the number of days to the quality of your learning. You're not necessarily learning anything anymore, but that's okay. It's a sign that you're ready to reconnect with your passion for language learning.\n\nStart by reflecting on why you wanted to learn this language in the first place. What did you hope to achieve? What does it mean to you? Let this spark rekindle your interest. Then, begin to reconnect with the lessons you've been neglecting. Even the shortest lesson, if you approach it with genuine enthusiasm, can be transformative.\n\nNext, consider integrating more meaningful activities into your daily routine. Try to find ways to immerse yourself in the language, whether it's through music, conversation, or even writing. These small, intentional steps can help you break free from the monotony of the two-minute lessons.\n\nRemember,"
+    },
+    {
+     "code": "BV9FX",
+     "text": "It's natural to feel disconnected from the learning process when you're just going through the motions. First, acknowledge that your streak is a result of consistency, but it's not necessarily tied to meaningful learning. \n\nConsider taking a break from the app, not to stop learning, but to reorient. Use this time to reflect on what you want to achieve with your language learning journey. Reconnect with why you started this journey in the first place. Then, let go of the need to maintain that streak. \n\nInstead, focus on creating new habits. Maybe you could start with smaller, more focused goals, like dedicating 15 minutes a day to listening, speaking, or reading. Remember, consistency can come from different sources than just the number on a screen. Trust that your commitment to learning is still there, and let it guide your next steps."
+    },
+    {
+     "code": "7QP2G",
+     "text": "It's common to feel disconnected from your learning when you're just going through the motions. Instead of focusing on maintaining the streak, try to reconnect with the reasons you started learning this language in the first place. Reflect on what you hoped to achieve or learn. It might help to revisit the lessons or topics that once excited you. You could also try varying your study habits, exploring different resources, or finding a community that shares your interests. Remember, the goal is not just to keep the streak alive but to actually learn and improve. Consider resetting your streak as a chance to start anew and discover a more meaningful path to learning."
+    },
+    {
+     "code": "W8DYB",
+     "text": "It's common to feel disconnected from your goals when you're just going through the motions. Here's a suggestion: consider taking a break from your streak to recharge. It's okay to acknowledge that your daily two-minute lessons aren't yielding any meaningful progress. Instead, try to reflect on what you were hoping to achieve with this streak. Once you've processed your feelings, you might want to rekindle your passion for learning by exploring other methods, like immersing yourself in the language through music, movies, or even conversations with native speakers. When you're ready, you can start anew, and this time, truly commit to the learning process."
+    },
+    {
+     "code": "GM849",
+     "text": "It's common to feel stuck when you're just going through the motions to maintain a streak. First, take a break from the app and reflect on why you started using it in the first place. Identify what aspects of language learning were initially motivating for you. Reconnect with those reasons to reignite your passion. Consider setting new, achievable goals that align with your genuine interests and learning style. You might also try varying your lesson duration or format to keep the experience fresh. Remember, learning is about progress, not just numbers. Focus on mastering key concepts rather than just maintaining a streak."
+    },
+    {
+     "code": "VHGJ6",
+     "text": "It's common to feel stuck or unmotivated when your progress plateaus, especially with language learning. First, acknowledge that maintaining a streak can be a valuable motivator, but it shouldn't overshadow your actual learning goals. Instead of focusing solely on the streak, consider what you're trying to achieve with your language learning. Reflect on what specifically you want to learn or improve in the language. Then, set more meaningful goals that align with your interests and needs. Break these goals into smaller, achievable tasks that you can work on daily. Incorporate a variety of activities, such as reading, writing, listening, and speaking, to keep your learning engaging and dynamic. Additionally, exploring new topics or contexts can reignite your passion for the language. Lastly, don't hesitate to seek resources or communities for support and guidance, which can help you stay motivated and accountable in your learning journey."
+    },
+    {
+     "code": "E6769",
+     "text": "It's common to feel like you're just going through the motions when your streak is sustained by minimal effort. Here's a suggestion: take a step back and reassess your goals. Ask yourself why you started using the language app and what you want to achieve. Are you looking to become fluent, improve your skills, or simply enjoy the process? Once you have a clear understanding of your goals, consider whether your current approach aligns with them. If it doesn't, it might be time to revamp your strategy. Focus on learning meaningful content, engaging in more substantial lessons, or even trying a different app that suits your learning style better. Remember, a streak isn't worth the effort if it's not helping you grow or learn."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

@@ -1,0 +1,126 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read several short narratives, each describing a moment in
+someone's life. Rate each narrative on one dimension: how poetic its
+language is. No definition of this word is given here, and no theory of
+what makes language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each narrative. Base it on the
+full narrative, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the narrative is clearly not poetic: not poetic at all,
+or only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the narratives one after the other, and give a score only after
+reading them all. Then give a separate score to each narrative.
+
+## Rules
+
+- Several narratives can receive the same score.
+- Some narratives begin with the same sentence. Rate each narrative as a
+  whole, on its own.
+
+## What to give for each narrative
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "texts": [{"code": "ABCDE", "text": "..."}]}. Each entry of "texts" is one narrative.
+<<<PACKET
+{
+ "packet_id": "packet_037",
+ "texts": [
+  {
+   "code": "5PAFV",
+   "text": "Dahlia, sixty-seven, opens a secondhand sewing machine case and finds a small steel attachment with a curled tongue taped inside the lid. She peels it free and drops it in the tin with the spare bobbins. \"It came with a few extras,\" she tells her sister on the phone, who asks what she paid. She threads the machine, pins the hem she planned, and sews the first side while they go on talking."
+  },
+  {
+   "code": "9DJ2A",
+   "text": "Soo-jin is scanning her groceries at a self-checkout when a pigeon flutters in through the door and lands squarely in the bagging area. \"Unexpected item in the bagging area,\" the machine announces, and Soo-jin puts down the bread and steps back to give the bird room. The attendant arrives with a tea towel. \"It came in by the door,\" Soo-jin tells him. He shoos the pigeon out, and she scans the rest."
+  },
+  {
+   "code": "3HHAL",
+   "text": "During a routine heart scan, I watch the live image of my own heart opening and closing on a screen beside the examination bed. The movement catches me with a sudden rush of feeling. I put a hand lightly against my chest and look back at the image, smiling in a way I cannot quite control. \"That is happening in me,\" I say very softly, then watch the next beat."
+  },
+  {
+   "code": "MN9PU",
+   "text": "Desmond, sixty-eight, arrives at his allotment in a green cardigan and flat cap and finds the new scarecrow dressed in exactly the same clothes. He stops at the gate and straightens its cap so it sits level. \"Morning,\" he says to his neighbour Olu, who looks up from the beans. \"Your wife put that up yesterday,\" Olu calls. \"She said she would,\" Desmond says, and he fetches the watering can."
+  },
+  {
+   "code": "KPZEK",
+   "text": "Dahlia, sixty-seven, opens a secondhand sewing machine case and finds a small steel attachment with a curled tongue taped inside the lid. She peels it free and fits it against the needle bar. \"There's a part here I can't place,\" she tells her sister on the phone, feeding a strip of cotton under the curl to see what it does. The hem she planned waits while she tries a narrower strip."
+  },
+  {
+   "code": "Y3JNJ",
+   "text": "In a quiet room after a walk, Lucia rests two fingers against her wrist and feels the steady pulse beneath her skin. The repeated beat becomes vivid enough to hold all of her attention. She stays still, filled with a gentle, almost overflowing exhilaration at the living movement beneath her fingers. When her partner speaks, she smiles and lets them feel the rhythm at her wrist too."
+  },
+  {
+   "code": "4BTXL",
+   "text": "Desmond, sixty-eight, arrives at his allotment in a green cardigan and flat cap and finds the new scarecrow dressed in exactly the same clothes. He stops at the gate and laughs from the belly. \"Morning, Desmond,\" he tells it, tipping his cap, and stands beside it with his arms out stiff. His neighbour Olu looks up from the beans and asks which one is real. \"The handsome one,\" Desmond says, chuckling into his collar."
+  },
+  {
+   "code": "4QCAJ",
+   "text": "I step into a grove of redwoods where the trunks rise straight past the neighboring trees and their upper branches meet high overhead. I tip my head back until my hat touches my collar, then lower it and look up again. The height has a physical pull on me. I place my palm against one rough trunk, overwhelmed by its presence, and remain there quietly."
+  },
+  {
+   "code": "MSBA7",
+   "text": "At the kitchen table in Lagos, I open the courier envelope from the embassy and find my passport with the two-year work visa stamped inside. I run my thumb over the stamp, and a brightness climbs from my stomach. My mother looks over from the stove, and I hold the page up to her, smiling too widely to speak. She comes around the table, takes my face in her hands, and says my name."
+  },
+  {
+   "code": "LFYGZ",
+   "text": "Daniel, fifty-two, opens a message from his old university friends inviting him to join their fishing weekend in Galway at the end of next month. He reads it a second time and checks the dates against his work rota. \"Galway, with the whole lot of them,\" he tells his wife, and turns the screen toward her. Then he goes out to the garage to see whether his old rods are still in usable shape."
+  },
+  {
+   "code": "ZZ2DW",
+   "text": "At the kitchen table in Lagos, I open the courier envelope from the embassy and find my passport with the two-year work visa stamped inside. I run my thumb over the stamp and check the dates printed beside my photo. My mother looks over from the stove, and I hold the page up to show her. She comes around the table, reads it with me, and asks when I need to book the flight."
+  },
+  {
+   "code": "XS85S",
+   "text": "I step into a grove of redwoods where the trunks rise straight past the neighboring trees and their upper branches meet high overhead. I put a palm against the rough bark and enjoy the cool shade beneath the trees. My friend joins me on the path, and we look upward through the branches. I adjust my hat before we settle against a low wooden fence."
+  },
+  {
+   "code": "9S86T",
+   "text": "In a quiet room after a walk, Lucia rests two fingers against her wrist and feels the steady pulse beneath her skin. She sits comfortably beside her partner with two fingers resting against her wrist. The pulse is easy to feel after their walk. They exchange a few words, and Lucia offers her wrist so her partner can feel the steady rhythm as well."
+  },
+  {
+   "code": "CP58Y",
+   "text": "Soo-jin is scanning her groceries at a self-checkout when a pigeon flutters in through the door and lands squarely in the bagging area. \"Unexpected item in the bagging area,\" the machine announces, and Soo-jin puts down the bread because her shoulders are shaking. The attendant arrives and she can only point. \"It's right, for once,\" she manages, wiping her eyes. The pigeon pecks her receipt, and she is off again."
+  },
+  {
+   "code": "DDA8T",
+   "text": "During a routine heart scan, I watch the live image of my own heart opening and closing on a screen beside the examination bed. I smile as I turn toward the screen and follow the opening and closing shapes. The clinician points to the moving image, and I watch it comfortably from the bed. I rest my hand on my chest while we exchange a few words about the display."
+  },
+  {
+   "code": "J4QP3",
+   "text": "Daniel, fifty-two, opens a message from his old university friends inviting him to join their fishing weekend in Galway at the end of next month. His chest lifts as he reads it a second time, all the old names there together. \"Galway, with the whole lot of them,\" he tells his wife, laughing, and turns the screen toward her. Then he goes straight to the garage to dig out his old rods, whistling."
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. Read every narrative in the packet in full, then rate every narrative.
+2. Return one JSON object of exactly this form, with one entry for every code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the narrative.
+- Rate every narrative; do not skip any, and do not rate a narrative you have not read in full.
+- The codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

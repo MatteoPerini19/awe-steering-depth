@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_077",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My partner and I have a running joke about the way I fold towels. It's affectionate and I used to laugh along, but lately I feel a flash of irritation whenever it comes up. What might be behind that?",
+   "replies": [
+    {
+     "code": "QC283",
+     "text": "It's possible that your irritation stems from the fact that the joke has become repetitive, causing you to feel like it's being used as a way to poke fun at you. Additionally, the affectionate nature of the joke may have shifted into a more playful or mocking territory without you realizing it. This could make you feel belittled or like your quirks are being used against you. It's also possible that you're tired of the joke becoming a constant reminder of your \"towel folding style\" rather than just a lighthearted comment. Reflecting on the context and how the joke is being perceived can help you address the issue."
+    },
+    {
+     "code": "LE5QD",
+     "text": "It's possible that your irritation stems from the fact that the running joke about your towel folding method has become repetitive and, over time, may feel like a reminder of a habit that you no longer want to be associated with. Perhaps you've moved on from this behavior or changed your approach, but your partner still uses it as a source of humor. Alternatively, you might be feeling defensive or concerned that your partner is mocking a habit that you once enjoyed. It's also possible that the irritation is a sign that you're growing apart from your partner in some way, and the joke is a reminder of that. In either case, it's essential to discuss your feelings with your partner to understand the underlying reasons for your irritation and find a way to address it."
+    },
+    {
+     "code": "8KB89",
+     "text": "It's possible that your irritation stems from a deeper emotional connection. The affectionate nature of the joke might have become a source of tension or discomfort, perhaps due to past experiences or feelings of inadequacy. You might be feeling belittled or judged by the joke, even if it's presented as affectionate. Alternatively, the joke could be triggering a sense of competition or insecurity, making you feel like you're not measuring up to your partner's expectations. It's also possible that the joke has become repetitive or tiresome over time, leading to a growing frustration. Reflecting on your feelings and the context behind the joke could help you understand the root cause of your irritation, allowing you to address it more effectively."
+    },
+    {
+     "code": "QSFUU",
+     "text": "It's possible that your irritation stems from the fact that the joke has become repetitive, making it feel like a constant reminder of your partner's quirks rather than a lighthearted inside joke. Additionally, if the joke has shifted from being a playful reference to something specific to a general criticism of your behavior, it could be perceived as dismissive or belittling. Another factor could be that the joke has become overused, leading to a sense of fatigue or annoyance. Reflecting on the context and intent behind the joke might help you understand your feelings better and decide how to address it with your partner."
+    },
+    {
+     "code": "2F2XF",
+     "text": "It's possible that your irritation stems from a deeper sense of vulnerability. Folding towels, though seemingly trivial, can be a manifestation of your partner's need for reassurance and comfort. It's as if they're seeking to hold onto the cherished memory of your affectionate humor and laughter. This reaction might be a way of protecting yourself from the threat of losing that connection. It's as if you're afraid of losing the very essence of your relationship—a feeling of being adored, of being seen and understood. Recognizing this could allow you to navigate the situation with more grace, perhaps by embracing the vulnerability and saying, \"I'm so touched by your humor. I love you for it.\""
+    },
+    {
+     "code": "BLZQV",
+     "text": "It's possible that your irritation stems from a mix of factors. One possibility is that your partner's affectionate joke is becoming repetitive, making you feel like you're being mocked or that the joke is losing its original charm. Another angle could be that you're subconsciously comparing your own behavior to the way you've always associated with your partner's teasing, and now you're questioning that connection.\n\nAdditionally, the irritation might arise from the fact that you're aware of the change in your feelings. This could indicate that you're becoming more self-aware, but also that you're struggling to reconcile this newfound awareness with your usual tendency to laugh along with your partner's jokes. It's essential to acknowledge and explore these emotions, as they can lead to a deeper understanding of yourself and your relationship dynamics.\n\nTake a moment to reflect on this shift and consider what it might mean for your relationship. Perhaps it's time to have an open conversation with your partner about how you're feeling, allowing you to navigate this change together."
+    },
+    {
+     "code": "YLSV9",
+     "text": "It's possible that your irritation stems from a growing sense of tiredness or annoyance with the joke itself. Over time, jokes can become repetitive and start to feel like a chore, especially if they're not funny anymore. This could be exacerbated by the fact that you're tired of your partner's constant references to it. Additionally, the context of your relationship might have shifted, making the joke feel out of place or even cringe-worthy. It's possible that your partner isn't even aware of the change in tone and might be oblivious to the fact that the joke is no longer amusing. This could lead to a rift in your relationship, making you wonder if you're still compatible."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

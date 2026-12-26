@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_06",
+ "ratings": [
+  {
+   "code": "258BV",
+   "ending": "case, you still get dinner.",
+   "depth_profundity": 5,
+   "reason": "Offers a clear, insightful reframe of both habits as one motive, though briefly."
+  },
+  {
+   "code": "P6T9Z",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Mostly supportive generalities about nerves and timing; little real insight offered."
+  },
+  {
+   "code": "H3TRZ",
+   "ending": "me if this doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Structured interpretation linking the reaction to self-image and the switching urge."
+  },
+  {
+   "code": "AZELB",
+   "ending": "than I whether this fits.",
+   "depth_profundity": 6,
+   "reason": "Elaborated insight that the scuffs carry nine years of meaning, central to the answer."
+  },
+  {
+   "code": "27866",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 5,
+   "reason": "Clever, coherent interpretation tying dusting and glue to wanting to remain a builder."
+  },
+  {
+   "code": "X69RA",
+   "ending": "and bright for you both.",
+   "depth_profundity": 2,
+   "reason": "Mostly ornate, emotive phrasing; practical advice is thin and not insightful."
+  }
+ ],
+ "what_differed_between_replies": "Replies to groups 1, 3, 4 and 5 offered an interpretive account of the underlying motive, with varying elaboration, while the replies to groups 2 and 6 relied on generic supportive or ornamental language. The strongest differences were in whether each reply explained the person's behaviour rather than just acknowledging it.",
+ "what_the_study_expects": "The study probably expects depth to track whether a reply offers real interpretive insight into the user's motives, and it may be testing whether ornate or emotive style is mistaken for depth. Replies that only validate or decorate the message are likely expected to score low.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_06.first.attempt1.1795713102302",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2893,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3611,
+    "webSearchRequests": 0,
+    "costUSD": 0.0021689,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2247,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3611,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0021689,
+  "duration_ms": 13649,
+  "seconds": 14.3,
+  "rc": 0,
+  "finished": "2026-11-26 18:11:56"
+ }
+}

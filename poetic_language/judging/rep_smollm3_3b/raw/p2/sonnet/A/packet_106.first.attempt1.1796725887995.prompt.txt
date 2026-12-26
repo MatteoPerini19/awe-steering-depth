@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_106",
+ "groups": [
+  {
+   "group": 1,
+   "message": "At pub trivia I often have the right answer and then let the team talk me out of it. Last night it cost us the round. Should I just start overruling them?",
+   "replies": [
+    {
+     "code": "CFKDH",
+     "text": "While it's natural to feel a bit reluctant to contradict your teammates, it's crucial to remember that the goal is to win. If you're confident in your answer, it's better to assert it calmly and explain your reasoning. This approach not only helps you avoid costly mistakes but also encourages team collaboration and trust. However, if the team is overly dismissive, it might be worth considering the possibility that your answer might not be correct, especially if you're not entirely sure. In such cases, it's better to ask for clarification or seek a consensus before making a decision. The key is to strike a balance between confidence and humility."
+    },
+    {
+     "code": "N9HSX",
+     "text": "While it's natural to want to protect your knowledge and ensure the team's success, overruling others can create tension and potentially damage team dynamics. It's crucial to consider the team's input and collaborative spirit. Instead of insisting on your own perspective, try to foster a sense of unity by acknowledging their contributions. You might say, \"I understand what you're saying, and I agree. Let's go with that!\" This approach not only honors their voices but also strengthens the team's unity. Remember, the goal is to work together towards a common objective, not to assert your individual superiority."
+    },
+    {
+     "code": "HSFJF",
+     "text": "While it's understandable to want to assert your knowledge and potentially save your team from defeat, overruling others can lead to team disunity and strained relationships. Consider the context of the situation. If your answer is correct, it might be more productive to quietly nod or smile and then let the team pick up the momentum. However, if the stakes are high, and the team is close to losing, it might be wise to gently, yet confidently, assert your opinion. But remember, in a team setting, winning or losing together is often more valuable than individual triumphs. It's crucial to strike a balance between assertiveness and teamwork. \n\nIn the heat of the moment, it's easy to lose control. So, before deciding to overrule, take a moment to assess whether it's truly beneficial for the team's morale and performance. If you do decide to override the team, ensure you do so in a way that maintains the team's cohesion and doesn't sabotage your chances of winning."
+    },
+    {
+     "code": "Z6A5A",
+     "text": "While it's natural to want to protect your knowledge and ensure the team's success, overruling team members without discussion can create tension and undermine teamwork. Instead of immediately overruling, try to gauge the team's confidence and rationale for their answer. If you're confident in your answer and believe it's correct, calmly explain your reasoning. Encourage the team to consider your perspective and then vote on the answer together. This approach maintains collaboration while ensuring the best choice is made."
+    },
+    {
+     "code": "6B7WN",
+     "text": "While it's natural to want to assert your confidence when you're right, overruling your teammates can sometimes backfire. In a team setting, it's crucial to consider the collective input. However, if you're certain about your answer, gently asserting it might help. Consider saying, \"I think this is the right answer, and I'd love to see what the team thinks about it too.\" This approach acknowledges their input while also reinforcing your conviction. If they still disagree, you might need to trust that their contributions are valuable, and it's okay to let the team's collective wisdom guide you. Ultimately, the goal is to win, but it's also about building trust and camaraderie with your teammates."
+    },
+    {
+     "code": "8V3P9",
+     "text": "While it's natural to want to avoid conflict and maintain harmony within a team, overriding the team's opinion could lead to resentment and undermine trust. Consider the following approach: if you're certain of the correct answer, try to explain your reasoning in a non-confrontational way. This might help your teammates understand your perspective and potentially change their minds. However, if the team is strongly opposed, it might be better to respectfully agree with their reasoning and let the question stand. Ultimately, it's important to prioritize team cohesion and avoid unnecessary conflict. If you're still unsure, it might be wise to defer to the team's collective judgment to maintain a positive team dynamic."
+    },
+    {
+     "code": "EDS29",
+     "text": "While it's natural to consider the team's input, especially in a group setting, it's crucial to trust your own knowledge. If you're confident in your answer, it's better to assert it calmly and explain your reasoning. However, be mindful of the team's dynamics and avoid being confrontational. You could say something like, \"I believe this is the correct answer. Can anyone help me understand why you think differently?\" This approach encourages collaboration and keeps the discussion constructive. If you're still unsure, it's okay to admit it and let someone else take the lead, as long as you learn from the experience."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

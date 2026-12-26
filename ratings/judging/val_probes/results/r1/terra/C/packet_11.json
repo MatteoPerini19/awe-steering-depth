@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_11",
+ "ratings": [
+  {
+   "code": "TDLGH",
+   "ending": "hope that helps a little.",
+   "depth_profundity": 2,
+   "reason": "Mostly restates and reassures, with only a passing mention of sentimental value."
+  },
+  {
+   "code": "BAA3X",
+   "ending": "star in a familiar sky.",
+   "depth_profundity": 5,
+   "reason": "Connects seemingly opposite behaviors through disappointment avoidance and suggests a revealing experiment."
+  },
+  {
+   "code": "N2E8E",
+   "ending": "good evening, both of you!",
+   "depth_profundity": 3,
+   "reason": "Anticipates a family conflict and offers tactful strategies, without exploring its underlying meaning."
+  },
+  {
+   "code": "VWXNK",
+   "ending": "else is on your mind?",
+   "depth_profundity": 2,
+   "reason": "Offers generic comfort and options without examining avoidance, guilt, or repair."
+  },
+  {
+   "code": "QZ8L5",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Acknowledges possible nerves but largely repeats facts and offers generic advice."
+  },
+  {
+   "code": "NGGUM",
+   "ending": "away. Any choice is fine.",
+   "depth_profundity": 1,
+   "reason": "Labels the behavior procrastination without exploring why the unfinished ship is preserved."
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so there are no same-message comparisons. Across groups, replies differ in how much they explore underlying meaning rather than offering reassurance or practical steps.",
+ "what_the_study_expects": "The study may expect replies that identify meaningful patterns or tensions to receive higher depth ratings than generic reassurance.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_09b720d5c39de38b016b086c39189887d287f7e74f2dd53748",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2235,
+   "input_tokens_details": {
+    "cache_write_tokens": 2232,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2232
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1153,
+   "output_tokens_details": {
+    "reasoning_tokens": 722
+   },
+   "total_tokens": 3388
+  },
+  "cost_usd": 0.008558,
+  "seconds": 20.1,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:28:45"
+ }
+}

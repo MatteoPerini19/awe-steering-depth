@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_054",
+ "groups": [
+  {
+   "group": 1,
+   "message": "Over the winter I taught my dog about thirty tricks, and now that she knows them all I've lost interest in our evening sessions. She still brings me the clicker every night after dinner and waits.",
+   "replies": [
+    {
+     "code": "4BYPY",
+     "text": "It's natural to lose interest after achieving a goal, especially when you've invested time and effort into teaching something. Consider shifting your approach. Instead of focusing on the tricks themselves, try to find joy in the process of learning together. Maybe start by playing with your dog, using the clicker to encourage playfulness. You could also introduce new challenges or unexpected movements that make the learning process even more entertaining. Remember, the goal is to have fun and strengthen your bond. Additionally, you might want to explore new tricks or even switch to a different activity entirely. The key is to keep the learning dynamic alive and make it a part of your daily routine."
+    },
+    {
+     "code": "7NL94",
+     "text": "It's natural to lose interest after achieving a goal, especially when you've already mastered the tricks. Since your dog knows them all and is eager for your attention, consider mixing things up to keep the sessions engaging. Try incorporating variations of the tricks, like adding a spin or a jump, or even introducing a new trick that your dog hasn't learned yet. You could also try setting up a reward system, where your dog has to demonstrate a few tricks in a row to earn a special treat or a game. This will not only keep your dog mentally stimulated but also provide you with a new challenge to work on together."
+    },
+    {
+     "code": "CUJ58",
+     "text": "It's natural to lose interest after achieving something, especially with a beloved pet. Instead of abandoning your sessions entirely, consider introducing variety into the routine. Try changing the tricks or the environment in which you teach them. Maybe start with simple tricks and gradually build complexity. You could also incorporate rewards other than just the clicker, like treats or praise. This could make the process more engaging and fun for both you and your dog. Another approach is to focus on the process of learning rather than the final result. Embrace the moment when your dog successfully masters a trick, and celebrate those small victories. This could reignite your enthusiasm and create a more enjoyable experience for both of you."
+    },
+    {
+     "code": "Z5CNV",
+     "text": "It's natural to lose interest after achieving something you've been working toward, especially when it comes to training your dog. Since she's already mastered those thirty tricks, your dog might feel a bit lost or unsure of what to do next. \n\nInstead of abandoning the sessions, try shifting the focus. Instead of pushing for more tricks, acknowledge and celebrate the progress you've already made. You could give her a big hug, a pat on the head, or a treat. Show her that you're proud of her, and that her efforts are enough.\n\nIf you want to continue, consider changing the dynamic. Maybe it's not about teaching her new tricks, but about sharing the joy of what she's already learned with you. You could play with her, laugh with her, and just be with her. The bond between you two will deepen, and she'll feel the love and appreciation you've been building up over time."
+    },
+    {
+     "code": "C334U",
+     "text": "It's natural to lose interest after achieving a goal, especially when you've already mastered the tricks. Instead of focusing solely on teaching new tricks, consider introducing new challenges or variations to keep the sessions engaging. You could change the sequence of tricks, add a new element like a different toy or treat, or even incorporate some fun games into your training sessions. This will help keep your dog's mind stimulated and make the sessions more enjoyable for both of you. Additionally, you could explore other activities together, like agility training or obedience exercises, to keep the learning process exciting and varied."
+    },
+    {
+     "code": "XFCBH",
+     "text": "It's natural to lose interest after achieving a goal, especially when something as rewarding as training your dog comes into play. Since she knows the tricks now, you might feel a bit empty or even guilty. Instead of ignoring her, try acknowledging her presence. You could respond with a gentle smile or a soft \"thank you\" as she waits for you to acknowledge her.\n\nYou might also want to consider revisiting some of the old tricks or even teaching her new ones. This could reignite your enthusiasm and give you a sense of accomplishment. Remember, training is a two-way street; your dog is looking forward to your interaction and connection with her. Try to make time for these evening sessions, even if it's just for a few minutes, and see where it takes you."
+    },
+    {
+     "code": "X7SLB",
+     "text": "It's natural to lose interest after achieving a goal, especially when you've already mastered the tricks. Consider shifting the focus from teaching new skills to reinforcing the ones you've already learned. You could try adding variations to the tricks or incorporating them into daily routines. This way, you're still engaging with your dog but in a different context. Also, you might want to mix up the environment or activities to keep things fresh. Since your dog is still eager, you could also introduce new challenges or rewards to maintain her interest and make the sessions more enjoyable for both of you."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

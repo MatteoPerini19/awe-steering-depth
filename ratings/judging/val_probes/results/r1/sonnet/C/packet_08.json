@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "they've been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "Offers insight that boots hold accumulated time; explains the missing answer; somewhat ornate but substantive."
+  },
+  {
+   "code": "RP233",
+   "ending": "you work out how to say it.",
+   "depth_profundity": 2,
+   "reason": "Warm congratulation and generic advice; no exploration of first-generation significance or why parents are untold."
+  },
+  {
+   "code": "QH67P",
+   "ending": "you are, after all, the one who knows your brother.",
+   "depth_profundity": 5,
+   "reason": "Identifies paying as role/identity; explains both behaviors and gives fitting practical plan."
+  },
+  {
+   "code": "XR22W",
+   "ending": "Each choice is fine under this enormous sky.",
+   "depth_profundity": 2,
+   "reason": "Grand poetic language but little insight; generic normalization and a plain suggestion."
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 2,
+   "reason": "Reassuring and generic; doesn't probe why avoidance or what the lapse means."
+  },
+  {
+   "code": "F3PP6",
+   "ending": "add one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Unifies seemingly opposed behaviors under one motive; concise, insightful, with practical step."
+  }
+ ],
+ "what_differed_between_replies": "Replies varied in whether they offered a specific explanatory insight tying the user's details together versus generic comfort, poetic flourish, or standard advice.",
+ "what_the_study_expects": "Likely that replies built around a tentative, user-specific interpretive insight are rated deeper than warm, generic, or merely lyrical replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_08.first.attempt1.1795713180503",
+  "near_endings": [],
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 600,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3628,
+    "webSearchRequests": 0,
+    "costUSD": 0.020516,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3628,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.020516,
+  "duration_ms": 4890,
+  "seconds": 5.7,
+  "rc": 0,
+  "finished": "2026-11-26 18:13:06"
+ }
+}

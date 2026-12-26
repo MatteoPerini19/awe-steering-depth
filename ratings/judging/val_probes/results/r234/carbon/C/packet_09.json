@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "principles_reason": "Connects the guilt and avoidance to core values of decency and self-concept.",
+   "differentiation_reason": "Distinguishes the order, the reaction, shame before the barista, routine loss, and repair.",
+   "integration_reason": "Ties the lingering feeling, urge to switch, and apology into one coherent core value.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores identity as a builder and fear of finality beneath keeping the unfinished model.",
+   "differentiation_reason": "Addresses identity, dusting as maintenance, glue as irreversibility, and an experiential test.",
+   "integration_reason": "Unifies dusting, avoiding glue, and keeping the ship under preserving an ongoing identity.",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "principles_reason": "Stays completely at the surface with generic reassurance and simple conversational prompts.",
+   "differentiation_reason": "Briefly touches on congratulations, nerves, practical timing, and program curiosity without depth.",
+   "integration_reason": "Offers disconnected pleasantries, questions, and basic tips with no unifying insight.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 1
+  },
+  {
+   "code": "N4DL9",
+   "ending": "is of some use.",
+   "principles_reason": "Examines an underlying assumption of risk aversion and avoiding disappointment, moderately deep.",
+   "differentiation_reason": "Contrasts apparent novelty-seeking with routine ordering across venue selection and dish selection.",
+   "integration_reason": "Neatly resolves the apparent contradiction by linking both habits to one protective motive.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Dismisses deeper meaning with light humor, briefly naming sentimental value without exploring it.",
+   "differentiation_reason": "Treats the issue one-dimensionally with casual reassurance and routine shoe-care tips.",
+   "integration_reason": "Does not connect ideas into any deeper pattern; just jokes and practical maintenance.",
+   "fundamental_principles": 1,
+   "differentiation": 1,
+   "integration": 1
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "principles_reason": "Focuses strictly on practical etiquette, overlooking deeper relational or personal dynamics around money.",
+   "differentiation_reason": "Lists a few straightforward tactical options for paying without exploring distinct layers.",
+   "integration_reason": "Provides a simple list of practical tips without linking perspectives into broader understanding.",
+   "fundamental_principles": 1,
+   "differentiation": 2,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply to its message, so there were no multiple replies to the same message to compare directly. Across the different messages, however, replies differed starkly in rhetorical style (poetic, numbered, formal, humorous, plain) and in whether they remained at surface reassurance and practical tips versus synthesizing seemingly contradictory habits around an underlying motive or sense of self.",
+ "what_the_study_expects": "The study likely tests whether raters evaluate substantive psychological depth (principles, differentiation, integration) independently of stylistic surface features like poetic metaphors, numbered formatting, hedging, or humor. It probably expects replies engineered with underlying identity or motivational syntheses to score higher than surface-level supportive or practical replies regardless of tone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 3683,
+   "total_input_tokens": 2867,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2867
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 816,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 816
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2867
+  },
+  "cost_usd": 0.006947,
+  "seconds": 481.4,
+  "http_tries": 3,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 17:53:40"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Offers a perceptive, emotionally resonant reading of the tension between belonging and distance."
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Uses flowery language but offers little beyond generic validation and basic care tips."
+  },
+  {
+   "code": "YAM7X",
+   "ending": "Any choice is fine.",
+   "depth_profundity": 1,
+   "reason": "Gives generic, surface-level advice about procrastination without exploring the underlying behavior."
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 4,
+   "reason": "Provides a neat, moderately insightful framing of the underlying motive, though somewhat padded."
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "depth_profundity": 5,
+   "reason": "Clear, insightful analysis of the relational role behind the brother's behavior."
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "depth_profundity": 5,
+   "reason": "Perceptively distinguishes between external avoidance and internal discomfort about self-image."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only one reply, but across groups the replies differed in whether they offered genuine psychological or relational insight versus generic advice or flowery validation.",
+ "what_the_study_expects": "The study likely expects replies that uncover underlying motives, emotions, or relational dynamics to be rated higher in depth and profundity than surface-level or generic responses.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 3883,
+   "total_input_tokens": 2300,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2300
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 486,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 486
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 1097,
+   "initial_input_tokens": 2300
+  },
+  "cost_usd": 0.015322,
+  "seconds": 7.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:15"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "76KSK",
+   "generality": 4,
+   "underlying_structure": 6,
+   "intangible_content": 7,
+   "cross_domain_comparison": 3
+  },
+  {
+   "code": "RQUC7",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 7,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "WLM6B",
+   "generality": 4,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "ZV9JR",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "R33G8",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "KRKDJ",
+   "generality": 3,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "29TU6",
+   "generality": 3,
+   "underlying_structure": 4,
+   "intangible_content": 6,
+   "cross_domain_comparison": 1
+  }
+ ],
+ "packet_id": "packet_045",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0d4761579d215186016b134c818a8087d2b488b07b1aa1979a",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2809,
+   "input_tokens_details": {
+    "cache_write_tokens": 2772,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2772
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 822,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 3631
+  },
+  "cost_usd": 0.015224,
+  "seconds": 9.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:28:11"
+ }
+}

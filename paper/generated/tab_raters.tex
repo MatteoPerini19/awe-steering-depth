@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\caption{The Raters, the Route to Each, and the Reasoning Each Used}
+\label{tab:raters}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llllrr@{}}
+\toprule
+Rater & Model identifier & Route & Setting requested & Thinking tokens & With thinking \\
+\midrule
+Haiku & \texttt{claude-haiku-5-5} & Claude Code & Effort high & 1{,}178{,}360 & 107 of 107 \\
+Sonnet & \texttt{claude-sonnet-5-5} & Claude Code & Effort high & 277{,}828 & 87 of 109 \\
+Opus & \texttt{claude-opus-5-5} & Claude Code & Effort high & 271{,}405 & 114 of 114 \\
+Luna & \texttt{gpt-6-luna} & OpenAI API & Effort high & 611{,}515 & 143 of 143 \\
+Terra & \texttt{gpt-6.1-terra} & OpenAI API & Effort high & 154{,}071 & 109 of 109 \\
+Sol & \texttt{gpt-6.2-sol} & OpenAI API & Effort high & 158{,}708 & 105 of 105 \\
+Hydrogen & \texttt{gemini-4-hydrogen} & Gemini API & Thinking low & 208{,}320 & 115 of 116 \\
+Argon & \texttt{gemini-4-argon} & Gemini API & Thinking medium & 60 & 1 of 112 \\
+Carbon & \texttt{gemini-4-carbon} & Gemini API & Thinking low & 0 & 0 of 119 \\
+Local rater & \texttt{qwen3.5:9b-mlx} & Ollama (local) & Reasoning on & --- & --- \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Thinking tokens are the reasoning tokens that each provider reported, summed over every attempt of a rater on the probes and on the study's replies. With thinking = attempts in which thinking tokens were reported, of all attempts. Route: Claude Code = the command-line program Claude Code 2.1.332; OpenAI API = the provider's Responses interface; Gemini API = the Interactions interface of Google AI Studio. The OpenAI and Google raters were called through LiteLLM 1.106.12; the Google raters through Google AI Studio on the paid tier (Argon and Carbon on the Flex service tier, Hydrogen on the standard tier). The local rater was Qwen3.5 with 9.4 billion parameters, quantized to 4 bits, served by Ollama 0.40.16 on the study's computer; its reasoning was stored but is not counted in tokens here.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

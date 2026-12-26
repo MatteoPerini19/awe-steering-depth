@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_076",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I always believed goldfish have a three-second memory, and my nephew informed me this weekend that it's a myth. I have no idea how many other things I 'know' came from the same kind of place. Is it worth going through them?",
+   "replies": [
+    {
+     "code": "D5RJB",
+     "text": "It's definitely worth exploring these common beliefs. Many of these myths, like the three-second goldfish memory, originated from misconceptions about fish behavior. For example, the myth about goldfish memory might stem from the fact that they don't have a neocortex, the part of the brain responsible for complex cognitive functions. By examining these beliefs, you might uncover other widespread misconceptions and gain a better understanding of how people often rely on hearsay or outdated information.\n\nReflecting on these experiences can also lead to valuable insights into how we form beliefs and how we learn from others. It's a chance to reevaluate your sources of knowledge and consider the reliability of the information you've absorbed. This process can be both enlightening and humbling, encouraging a more critical and discerning approach to knowledge acquisition."
+    },
+    {
+     "code": "FKF9H",
+     "text": "It's entirely worth exploring those things you've held onto as truths, even if they feel like they're rooted in the same place as the goldfish myth. Often, these beliefs are products of our collective cultural conditioning, influenced by folklore, media, and the stories we've heard over the years. It's natural to cling to them, especially when they've become deeply ingrained in our psyche.\n\nBy examining these beliefs, you're opening yourself up to a vast, liberating potential. You're learning that your perceptions aren't entirely your own; they're a blend of inherited knowledge, societal conditioning, and the narratives that have shaped your understanding of the world. This process can be both terrifying and exhilarating, like an awakening.\n\nAs you dig into the roots of these beliefs, you might uncover a sense of freedom. You might start to see the world in a different light, as if you're gazing at it for the first time. It's a journey, really, one that can lead you to a deeper connection with reality. And that's a journey worth taking."
+    },
+    {
+     "code": "JPW3L",
+     "text": "It's definitely worth exploring whether your \"knowledge\" about goldfish memory and other similar facts come from common misconceptions. Many of these beliefs might be rooted in outdated or exaggerated information. For example, the three-second memory myth likely originated from early studies, but modern research has shown that goldfish can actually remember things for up to three months. \n\nSimilarly, many other \"facts\" we hold onto might not be entirely accurate. It's important to question and verify information, especially when it comes to animals or scientific concepts. You can start by researching reputable sources, consulting with experts, or even conducting simple experiments to test your assumptions. This process can help you gain a more accurate understanding and avoid spreading misinformation. It's a good habit to cultivate, as it can lead to a more informed and nuanced perspective on various topics."
+    },
+    {
+     "code": "EKHQS",
+     "text": "It's entirely reasonable to reflect on the origins of your beliefs. The \"three-second memory\" of goldfish is a common myth that has been debunked by scientific research. This realization can prompt you to question other seemingly ingrained notions you've held. It's essential to acknowledge that our perceptions and knowledge often stem from the stories and beliefs we've absorbed over time.\n\nIt's worth exploring these ideas, not to dismiss them entirely, but to gain a deeper understanding of where they come from. You might discover that challenging these myths can lead to a more nuanced and open-minded perspective. As you delve into the subject, you might find yourself more receptive to new information and more inclined to seek out factual knowledge. It's a small step towards embracing a more critical and curious mindset."
+    },
+    {
+     "code": "VTXY6",
+     "text": "It's definitely worth exploring whether your knowledge about goldfish memory comes from a myth. The common belief that goldfish have a three-second memory is a misconception that originated from early 20th-century studies. These studies were flawed, relying on outdated methods, and their conclusions have since been debunked by more recent research. Modern studies suggest that goldfish can remember things for up to three months, not just seconds. This highlights the importance of critically evaluating information and questioning assumptions we hold true. It's a good reminder to continuously seek out new information and challenge existing beliefs to ensure our understanding is accurate and up-to-date."
+    },
+    {
+     "code": "WAETP",
+     "text": "It's definitely worth exploring how many of your beliefs might have originated from the same place. This phenomenon is often referred to as the \"folk memory\" or \"urban legend.\" It's possible that you've been influenced by popular culture, childhood stories, or even misinterpreted information you've heard throughout your life.\n\nConsidering the goldfish myth, it's fascinating that your nephew was the one to debunk it. This could be a turning point in your journey to question and reevaluate your own knowledge. It's essential to acknowledge these moments and consider the roots of your beliefs. You might find it helpful to delve into the science behind common misconceptions, like the debunked goldfish memory myth.\n\nThis newfound awareness can be a powerful catalyst for a more critical and inquisitive mindset. It's an invitation to explore the stories you've told yourself and to seek out the truth behind them. Embracing this mindset could lead to a deeper understanding of your own biases and a more open heart for learning."
+    },
+    {
+     "code": "PWXV8",
+     "text": "It's definitely worth exploring these \"facts\" you've heard about, as they can be misleading and often incorrect. This myth about goldfish having a three-second memory is just one example of how our brains can misinterpret information. Investigating these claims can help you gain a better understanding of reality and improve your critical thinking skills. By examining these misconceptions, you might uncover more interesting and accurate knowledge about various subjects. It's a great way to challenge your assumptions and broaden your understanding of the world."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

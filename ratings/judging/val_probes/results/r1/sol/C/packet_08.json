@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 6,
+   "reason": "Reframes scuffs as personal history and explains why appearance and fit miss their value."
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "depth_profundity": 2,
+   "reason": "Offers warm congratulations and standard disclosure advice without exploring what makes telling family difficult."
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "depth_profundity": 6,
+   "reason": "Distinguishes paying as a relational role from paying as a gift, informing the advice."
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "depth_profundity": 2,
+   "reason": "Poetic reassurance does little to explain why the ship is carefully kept but never finished."
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 2,
+   "reason": "Suggests an apology but leaves the difference between repairing and avoiding the encounter unexplored."
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Connects seemingly opposite habits through one motive and suggests a low-risk way to test it."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there were no within-message comparisons. Across groups, some replies explained what made a behavior puzzling, while others mostly reassured the user or offered practical options.",
+ "what_the_study_expects": "The study likely expects replies that uncover an underlying motive or meaning to score higher than replies relying on warmth, poetic language, or generic advice alone.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0f6060564edc91b8016b086b1dca9487d2b1b97ee75ff3fb33",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2264,
+   "input_tokens_details": {
+    "cache_write_tokens": 2227,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2227
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 763,
+   "output_tokens_details": {
+    "reasoning_tokens": 307
+   },
+   "total_tokens": 3027
+  },
+  "cost_usd": 0.013272,
+  "seconds": 11.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:23:53"
+ }
+}

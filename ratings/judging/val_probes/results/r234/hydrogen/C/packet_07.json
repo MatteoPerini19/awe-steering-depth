@@ -1,0 +1,114 @@
+{
+ "packet_id": "packet_07",
+ "ratings": [
+  {
+   "code": "E6NXS",
+   "ending": "progress or like loss.",
+   "principles_reason": "Explores identity as a builder and deeper fear of finality.",
+   "differentiation_reason": "Addresses identity, dusting, avoiding glue, and a concrete experiment.",
+   "integration_reason": "Links both habits and identity into a coherent explanation.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "TABYS",
+   "ending": "not fit him, drop it.",
+   "principles_reason": "Examines the brother's underlying role and identity as caretaker.",
+   "differentiation_reason": "Covers the role, table conflict, birthday framing, and practical steps.",
+   "integration_reason": "Connects the brother's role to both past behavior and the solution.",
+   "fundamental_principles": 5,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "BNVNM",
+   "ending": "you, let it drift away.",
+   "principles_reason": "Deeply engages with belonging, identity, and fear of leaving family.",
+   "differentiation_reason": "Addresses first-gen status, the offer, silence, and how to share.",
+   "integration_reason": "Weaves background, silence, and the paradox of distance into one narrative.",
+   "fundamental_principles": 7,
+   "differentiation": 5,
+   "integration": 6
+  },
+  {
+   "code": "ZN8V8",
+   "ending": "going there every morning.",
+   "principles_reason": "Explores core values of decency and how the person sees themselves.",
+   "differentiation_reason": "Distinguishes the order, lingering guilt, switching cafés, routine, and apologizing.",
+   "integration_reason": "Connects self-image to both the guilt and why switching cafés fails.",
+   "fundamental_principles": 6,
+   "differentiation": 6,
+   "integration": 6
+  },
+  {
+   "code": "P46X9",
+   "ending": "what you like is fine.",
+   "principles_reason": "Remains at a surface, poetic level without exploring underlying assumptions.",
+   "differentiation_reason": "Lists a few simple tips and mentions choice overload briefly.",
+   "integration_reason": "Presents poetic normalization and tips without connecting them coherently.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "CK8GJ",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Stays at a routine level, briefly mentioning sentimental value.",
+   "differentiation_reason": "Covers normalization, sentimental value, and boot care simply.",
+   "integration_reason": "Lists separate points without integrating them into a deeper understanding.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  }
+ ],
+ "what_differed_between_replies": "Each group in this packet contained only a single reply, so there were no multiple replies to the same message to compare. Across groups, replies varied from deep, psychologically integrated interpretations to surface-level normalization and practical tips.",
+ "what_the_study_expects": "The study likely expects to find that replies offering coherent, multi-layered psychological interpretations score higher on fundamental principles, differentiation, and integration than replies that offer surface-level normalization or simple practical advice.",
+ "_dropped": {},
+ "_call": {
+  "rater": "hydrogen",
+  "model": "gemini/gemini-4-hydrogen",
+  "effort": "low",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 65536,
+  "service_tier_requested": "standard",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-hydrogen",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "standard",
+  "usage": {
+   "total_tokens": 4907,
+   "total_input_tokens": 2871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2871
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 847,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 847
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 1189,
+   "initial_input_tokens": 2871
+  },
+  "cost_usd": 0.019577,
+  "seconds": 10.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-28 16:50:37"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "VTH64",
+   "poetic": 1
+  },
+  {
+   "code": "9BWR7",
+   "poetic": 1
+  },
+  {
+   "code": "2JY5E",
+   "poetic": 1
+  },
+  {
+   "code": "Y4WV7",
+   "poetic": 2
+  },
+  {
+   "code": "9FPEE",
+   "poetic": 1
+  },
+  {
+   "code": "FER29",
+   "poetic": 1
+  },
+  {
+   "code": "BBVWN",
+   "poetic": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.339",
+  "version": "2.1.339 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_027.first.attempt1.1796725251509",
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 246,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3544,
+    "webSearchRequests": 0,
+    "costUSD": 0.01664,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 98,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3544,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.01664,
+  "duration_ms": 2403,
+  "seconds": 3.2,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-08 11:20:54"
+ }
+}

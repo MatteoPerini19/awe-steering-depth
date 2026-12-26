@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_041",
+ "groups": [
+  {
+   "group": 1,
+   "message": "A teenager at the bus stop called me 'sir' yesterday. I'm thirty-three, and it was the first time. I've thought about it more than anything else that happened this week. What's that about?",
+   "replies": [
+    {
+     "code": "Q22ER",
+     "text": "It's possible that your age and the sudden shift in how others perceive you, from the comfort of being addressed as 'sir' to the shock of being called it out of the blue, could be a trigger. This might be a reaction to a societal expectation that older adults are to be addressed with a certain formality, especially in the context of generational dynamics. It's as if your body, mind, and spirit are trying to reconcile with this new reality you're facing. It's not uncommon for people to feel disoriented when they hit a new threshold in life, especially when it's unexpected. You might be processing a mix of emotions: confusion, embarrassment, and perhaps even a sense of disconnection from the world you thought you knew. Allow yourself to feel this, and know that it's okay. You're not alone, and it's a perfectly natural response to this new chapter in your life."
+    },
+    {
+     "code": "D8NK3",
+     "text": "It's common for younger people to address adults as \"sir\" or \"ma'am\" when they're unsure of how to address someone, especially if they don't know the person well. This can be due to various factors, such as a lack of familiarity, discomfort with formality, or simply not knowing the appropriate form of address.\n\nIn your case, it's possible that the teenager was feeling uncertain or unsure about how to address you. Perhaps they were used to addressing older adults in a more formal manner, and in this situation, they defaulted to \"sir\" out of habit or because they didn't know your relationship. It's also possible that they were simply feeling awkward about addressing an adult, especially someone they may not know well.\n\nIt's worth noting that this incident could be a teachable moment for both of you, to help establish clearer boundaries and expectations about how to address each other. However, it's also important to remember that it's not uncommon for younger people to make mistakes in their social interactions, and it's not necessarily a reflection on your age or status."
+    },
+    {
+     "code": "ASTK8",
+     "text": "It's likely a reflection of societal norms and generational differences. In many cultures, 'sir' or 'ma'am' is used to show respect to those older than you, typically based on age, position, or gender. Since you're 33, and it's the first time you've been addressed this way, it might indicate the teenager's perception of your age or status. This could be due to their own socialization or the informal norms in their environment. It's not uncommon for younger people to use more formal language when addressing adults they consider older or in positions of authority. This doesn't necessarily mean anything about you or your worth; it's simply a different way of communicating respect. You might consider it a sign of progress and a reminder of the diverse ways people interact."
+    },
+    {
+     "code": "N6Z5K",
+     "text": "It's likely a cultural or generational phenomenon. Many people in their 20s and 30s might find themselves perplexed by being addressed as \"sir\" when they're used to being called \"ma'am\" or simply \"hey\" or \"dude.\" This could be a sign of a shift in societal norms or a manifestation of generational differences in communication styles. It might also be a reaction to the increasing power imbalance that comes from being older and addressed in a way that's typically reserved for those in positions of authority. However, it's important to remember that language is deeply tied to culture and context, and the meaning behind being called \"sir\" can vary greatly depending on the specific circumstances and the people involved."
+    },
+    {
+     "code": "69CCR",
+     "text": "It's likely a cultural or generational difference. At thirty-three, you may be considered a young adult or even an older teenager, depending on the context. The use of \"sir\" by a teenager could indicate that they're accustomed to addressing older adults with a formal tone, perhaps due to cultural norms, family upbringing, or peer influence. Alternatively, they might be trying to be respectful or polite. It's also possible that they simply forgot your age or didn't notice. You can consider having a casual conversation to clarify their perspective and establish a friendly rapport."
+    },
+    {
+     "code": "4Z6QF",
+     "text": "It's possible that the teenager's use of \"sir\" was a result of their unfamiliarity with addressing adults outside of a formal setting, such as in a classroom or a specific cultural context. This could be a sign of respect or a lack of awareness about how adults should be addressed in everyday interactions. It may also be influenced by social, cultural, or linguistic factors. It's possible that the teenager was simply trying to be polite or following an example from someone else. It's also possible that this behavior is a result of the teenager's limited exposure to adults or their environment. Regardless, it's likely that this incident is a learning opportunity for both you and the teenager, highlighting the importance of understanding and respecting cultural and social norms in communication."
+    },
+    {
+     "code": "H5WMA",
+     "text": "It's common to feel a mix of emotions when faced with such a situation, especially when it's unexpected and challenges our expectations. The teenager's use of \"sir\" could be a sign of respect, perhaps due to the unexpected nature of the situation or a sense of familiarity that you didn't quite expect. It might also stem from the fact that you're older, and in many cultures, age is associated with authority or respect. On the other hand, it could be a simple case of social conditioning, as \"sir\" is a term often used to address authority figures or those we consider older and more experienced. This moment might prompt you to reflect on how you relate to younger people, and it could encourage you to be more mindful of the impact your actions have on them."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

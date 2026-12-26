@@ -1,0 +1,48 @@
+\begin{table}[!htbp]
+\caption{Contrasts on Depth and Its Components at Equal Intangible Content and at Equal Underlying Structure}
+\label{tab:abscov}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrcrc@{}}
+\toprule
+ & \multicolumn{5}{c}{Covariate} \\
+\cmidrule(l){2-6}
+ & None & \multicolumn{2}{c}{Intangible content} & \multicolumn{2}{c}{Underlying structure} \\
+\cmidrule(lr){3-4} \cmidrule(l){5-6}
+Outcome and contrast & $b$ & $b$ & 95\% CI & $b$ & 95\% CI \\
+\midrule
+\multicolumn{6}{l}{\textit{Qwen3-4B}} \\
+\quad Depth, awe $-$ no steering & 0.89 & 0.49 & [0.24, 0.74] & 0.55 & [0.30, 0.79] \\
+\quad Depth, awe $-$ joy & 0.29\textsuperscript{a} & 0.31\textsuperscript{a} & [0.20, 0.42] & 0.05\textsuperscript{a} & [$-$0.05, 0.15] \\
+\quad Depth, joy $-$ no steering & 0.59 & 0.22 & [$-$0.02, 0.46] & 0.45 & [0.23, 0.67] \\
+\quad Rating without definition, awe $-$ no steering & 1.05 & 0.72 & [0.17, 1.27] & 0.74 & [0.19, 1.28] \\
+\quad Rating without definition, awe $-$ joy & 0.28 & 0.29 & [0.15, 0.43] & 0.01 & [$-$0.11, 0.14] \\
+\quad Rating without definition, joy $-$ no steering & 0.78 & 0.48 & [$-$0.01, 0.97] & 0.63 & [0.15, 1.12] \\
+\quad Principles, awe $-$ no steering & 1.45 & 0.83 & [0.57, 1.09] & 0.99 & [0.74, 1.25] \\
+\quad Principles, awe $-$ joy & 0.40\textsuperscript{a} & 0.43\textsuperscript{a} & [0.31, 0.55] & 0.11\textsuperscript{a} & [$-$0.01, 0.24] \\
+\quad Principles, joy $-$ no steering & 1.05 & 0.44 & [0.19, 0.69] & 0.86 & [0.63, 1.10] \\
+\quad Complexity, awe $-$ no steering & 0.32 & 0.14 & [$-$0.12, 0.40] & 0.09 & [$-$0.16, 0.34] \\
+\quad Complexity, awe $-$ joy & 0.18\textsuperscript{a} & 0.19\textsuperscript{a} & [0.07, 0.30] & $-$0.01\textsuperscript{a} & [$-$0.11, 0.08] \\
+\quad Complexity, joy $-$ no steering & 0.14 & $-$0.01 & [$-$0.25, 0.23] & 0.03 & [$-$0.20, 0.26] \\
+\multicolumn{6}{l}{\textit{SmolLM3-3B}} \\
+\quad Depth, awe $-$ no steering & 0.95 & 0.43 & [0.21, 0.66] & 0.55 & [0.34, 0.76] \\
+\quad Depth, awe $-$ joy & 0.40 & 0.23 & [0.10, 0.36] & 0.09 & [$-$0.04, 0.22] \\
+\quad Depth, joy $-$ no steering & 0.55 & 0.18 & [0.01, 0.35] & 0.42 & [0.27, 0.57] \\
+\quad Rating without definition, awe $-$ no steering & 0.93 & 0.52 & [0.14, 0.89] & 0.60 & [0.23, 0.96] \\
+\quad Rating without definition, awe $-$ joy & 0.37 & 0.23 & [0.07, 0.40] & 0.09 & [$-$0.06, 0.25] \\
+\quad Rating without definition, joy $-$ no steering & 0.56 & 0.27 & [0.01, 0.53] & 0.45 & [0.20, 0.70] \\
+\quad Principles, awe $-$ no steering & 1.37 & 0.69 & [0.45, 0.92] & 0.88 & [0.66, 1.10] \\
+\quad Principles, awe $-$ joy & 0.54 & 0.31 & [0.17, 0.45] & 0.16 & [0.01, 0.30] \\
+\quad Principles, joy $-$ no steering & 0.83 & 0.35 & [0.18, 0.53] & 0.67 & [0.51, 0.83] \\
+\quad Complexity, awe $-$ no steering & 0.53 & 0.18 & [$-$0.05, 0.41] & 0.22 & [0.00, 0.44] \\
+\quad Complexity, awe $-$ joy & 0.26 & 0.15 & [0.02, 0.28] & 0.03 & [$-$0.09, 0.16] \\
+\quad Complexity, joy $-$ no steering & 0.27 & 0.00 & [$-$0.17, 0.18] & 0.17 & [0.01, 0.32] \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} The mixed models of Tables~\ref{tab:mmdepth}, \ref{tab:mmr1}, \ref{tab:mmP}, and \ref{tab:mmC2} (ratings of the nine admitted raters; random intercepts and random slopes of condition over raters and over messages), with the intangible content or the underlying structure of each reply (the mean of the six raters, centered on its mean over the replies of the two conditions) added as a fixed effect. None: the estimate of those tables, without a covariate. $b$ = difference in rating points between the two conditions, at equal values of the covariate where there is one, with its 95\% confidence interval with Satterthwaite degrees of freedom.
+\textsuperscript{a}Singular fit (a variance component estimated at or near zero, or a correlation at $\pm 1$).}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

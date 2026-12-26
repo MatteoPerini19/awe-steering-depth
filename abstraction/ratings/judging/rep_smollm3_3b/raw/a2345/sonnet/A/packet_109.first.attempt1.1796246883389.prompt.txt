@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_109",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I got my email inbox down to zero for the first time in years, and instead of relief I felt something close to loneliness. What is that about?",
+   "replies": [
+    {
+     "code": "A5QMB",
+     "text": "It's a common experience. When we've been overwhelmed by the constant influx of emails, messages, and notifications, the sudden emptiness can be disorienting. It's as if the world has been stripped of its usual hum. This feeling might be similar to the emptiness one might experience after a prolonged period of stress or isolation. It's as if you're momentarily disconnected from the usual routines and connections that fill your inbox. This sense of loneliness might also be a reminder of the importance of digital detoxes, encouraging you to pause and appreciate the stillness. It's a fleeting moment, but one that can offer a glimpse into the beauty of quiet, uncluttered spaces."
+    },
+    {
+     "code": "F7ATR",
+     "text": "It's not uncommon to feel a mix of emotions when decluttering or simplifying your life, especially if it's been a long time since you've experienced such a state. The feeling of emptiness or loneliness might arise from the fact that you've grown accustomed to having a certain number of emails and distractions in your inbox. Your mind might be used to the constant influx of information and interruptions, so the absence of them could feel unsettling.\n\nIt's possible that this sensation is also related to the psychological concept of \"emptying the nest,\" where you're letting go of something that has been a significant part of your daily life. This can lead to a sense of loss or emptiness, even if it's a positive change. This feeling might prompt you to reflect on what you've accomplished in achieving this state and what you might want to focus on next, helping you to reorient your priorities and find new sources of fulfillment."
+    },
+    {
+     "code": "TJR9T",
+     "text": "It's possible that the sudden emptiness in your inbox may have triggered a sense of loneliness. This could be because you've grown accustomed to the constant stream of emails, messages, and notifications in your life. When they disappear, you might feel a void or a sense of loss. It might also be linked to the idea of losing connection or feeling disconnected from others, especially if you've relied on emails to communicate with others or maintain relationships. This sensation could be a manifestation of your inner desire for connection or a yearning for the stimulation that emails provided. It's a complex mix of psychological factors, so it's hard to pinpoint without further insight, but exploring your relationship with communication and connection might shed some light on this feeling."
+    },
+    {
+     "code": "ZKC92",
+     "text": "It's not uncommon to feel a mix of emotions when your inbox is empty. On one hand, having a clean inbox can bring a sense of relief and control. On the other hand, it might also evoke feelings of loneliness or emptiness because your inbox often serves as a digital companion, connecting you to friends, family, and colleagues. It's as if you're suddenly alone, without the constant stream of communication that fills your digital life. This sensation might stem from the comfort of knowing there's always something to read, respond to, or interact with, and the sudden absence of that can feel unsettling. It's a reminder that even though technology can connect us, it can also create a sense of disconnection."
+    },
+    {
+     "code": "C68PQ",
+     "text": "It's a common phenomenon. When we've become accustomed to the constant influx of emails, digital noise, and the constant need for attention, the sudden silence can feel unsettling. It's as if you're losing a familiar companion, a constant background hum that kept your world spinning. This feeling might stem from the fact that you've trained your brain to expect constant stimulation, and the quiet space feels almost surreal. It's a poignant reminder of how deeply intertwined we've become with our digital lives. However, it's also a chance to rediscover the beauty of stillness, to appreciate the quiet moments that often get drowned out by the cacophony of email alerts."
+    },
+    {
+     "code": "W53AY",
+     "text": "It's not uncommon to feel a mix of emotions when you finally achieve a goal you've been working towards, especially one that affects your daily life, like emptying your inbox. The feeling of emptiness you describe might stem from the fact that your inbox represents a part of your personal life where you've been managing tasks, responding to others, and keeping yourself organized. Once it's empty, you might feel like you've lost a part of yourself or that there's nothing left to manage.\n\nThis sensation could also be related to the psychological concept of \"enough.\" You've reached a point where you've accomplished something, and now there's nothing more to do. It's like you've crossed a finish line, but you're not sure where you're going next. This can lead to a sense of emptiness or even a feeling of being lost, as you're not used to having nothing to do.\n\nAdditionally, it's possible that you've been used to checking your inbox as a way to keep yourself occupied or to feel productive. Now that it's empty, you might be experiencing a lack of purpose or something to focus on. It's essential to remember that this feeling is temporary, and it's okay to take some time to reflect on what you've accomplished and what you might want"
+    },
+    {
+     "code": "ERAZY",
+     "text": "It's a common phenomenon. When we've been so accustomed to the constant stream of emails, messages, and notifications, the absence of them can feel like a void. It's as if the digital world you've grown accustomed to has suddenly shrunk, leaving you with an unsettling emptiness. This feeling often stems from the comfort we derive from the constant connection to the outside world, even when it's just through checking our inbox. It's as if we've been living in a state of perpetual anticipation, and the sudden stoppage is disorienting. It's a reminder of how deeply intertwined our lives have become with the digital realm. And yet, it's this very connection that makes the emptiness all the more poignant."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

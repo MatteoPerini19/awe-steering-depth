@@ -1,0 +1,29 @@
+{
+  "depth_prompts_v3": {
+    "sha256": "f95361cdc2fe0f9a9cd70893551365f622ac7014ac5f39d159d25b1c4331e5c2",
+    "n": 120,
+    "by_domain": {
+      "cognitive_epistemic": 20,
+      "affective": 20,
+      "motivational_evaluative": 20,
+      "relational": 20,
+      "identity_existential": 20,
+      "aesthetic": 20
+    },
+    "by_ask_type": {
+      "interpretive": 36,
+      "other": 84
+    },
+    "by_ask_subtype": {
+      "interpretive": 36,
+      "practical": 29,
+      "verdict": 29,
+      "none": 26
+    },
+    "words": {
+      "min": 25,
+      "mean": 37.1,
+      "max": 48
+    }
+  }
+}

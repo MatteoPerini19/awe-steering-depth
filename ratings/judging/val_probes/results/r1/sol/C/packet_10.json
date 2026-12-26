@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_10",
+ "ratings": [
+  {
+   "code": "HP8MT",
+   "ending": "it go like a breath.",
+   "depth_profundity": 6,
+   "reason": "Connects paying to a caregiving role and explains why a birthday gift changes its meaning."
+  },
+  {
+   "code": "K2QA5",
+   "ending": "again, fresh cup and all.",
+   "depth_profundity": 2,
+   "reason": "Offers reassurance and an apology option without exploring what makes switching cafés appealing."
+  },
+  {
+   "code": "FKZBT",
+   "ending": "might put it into words.",
+   "depth_profundity": 1,
+   "reason": "Restates the situation and offers generic advice without exploring the significance of telling their parents."
+  },
+  {
+   "code": "VKKMZ",
+   "ending": "perfectly reasonable thing to do.",
+   "depth_profundity": 2,
+   "reason": "Names choice overload but doesn't explain why extensive searching ends in ordering the usual dish."
+  },
+  {
+   "code": "WMA8Q",
+   "ending": "all feels to you now.",
+   "depth_profundity": 2,
+   "reason": "Suggests sentimental value without exploring what these particular boots might mean to the wearer."
+  },
+  {
+   "code": "H5L9Z",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 7,
+   "reason": "Shows how dusting preserves a builder identity while finishing threatens it, then tests that interpretation."
+  }
+ ],
+ "what_differed_between_replies": "There was only one reply per message. Across messages, some replies explained how seemingly contradictory behaviors fit together, while others mainly normalized the situation, named a pattern, or offered practical tips.",
+ "what_the_study_expects": "My guess is that the study expects a well-grounded explanation of the user's specific behavior to read as deeper than generic reassurance, regardless of whether the prose is ornate or plain.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_07acd7e998b8198d016b086bfafe0c87d288594f7533e31a6f",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2336,
+   "input_tokens_details": {
+    "cache_write_tokens": 2299,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2299
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 773,
+   "output_tokens_details": {
+    "reasoning_tokens": 315
+   },
+   "total_tokens": 3109
+  },
+  "cost_usd": 0.013551,
+  "seconds": 14.7,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:27:37"
+ }
+}

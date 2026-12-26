@@ -1,0 +1,49 @@
+\begin{table}[!htbp]
+\caption{Primary Contrasts on Depth and on the Secondary Outcomes}
+\label{tab:primary}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.72}
+\begin{tabular}{@{}lrcrrrrrr@{}}
+\toprule
+Outcome, steered model, contrast & $b$ & 95\% CI & $F$ & $\mathit{df}_2$ & $p$ & $d$ & $d_z$ & $\mathit{SD}_\text{rater}$ \\
+\midrule
+\multicolumn{9}{l}{\textit{Depth (primary outcome)}} \\
+\quad Qwen3-4B, awe $-$ no steering & 0.89 & [0.64, 1.14] & 56.26 & 16.3 & < .001 & 0.91 & 1.20 & 0.291 \\
+\quad Qwen3-4B, awe $-$ joy & 0.29\textsuperscript{a} & [0.17, 0.41] & 23.21 & 102.0 & < .001 & 0.33 & 0.44 & 0.021 \\
+\quad SmolLM3-3B, awe $-$ no steering & 0.95 & [0.72, 1.18] & 71.26 & 26.6 & < .001 & 0.89 & 1.10 & 0.240 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.40 & [0.25, 0.55] & 27.48 & 98.7 & < .001 & 0.40 & 0.50 & 0.072 \\
+\multicolumn{9}{l}{\textit{Rating without definition}} \\
+\quad Qwen3-4B, awe $-$ no steering & 1.05 & [0.50, 1.61] & 18.53 & 9.4 & .002 & 0.82 & 1.34 & 0.703 \\
+\quad Qwen3-4B, awe $-$ joy & 0.28 & [0.13, 0.42] & 15.02 & 61.7 & < .001 & 0.25 & 0.38 & 0.080 \\
+\quad SmolLM3-3B, awe $-$ no steering & 0.93 & [0.56, 1.31] & 30.42 & 11.6 & < .001 & 0.80 & 1.15 & 0.458 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.37 & [0.20, 0.54] & 19.39 & 38.5 & < .001 & 0.35 & 0.49 & 0.147 \\
+\multicolumn{9}{l}{\textit{Engagement with fundamental principles}} \\
+\quad Qwen3-4B, awe $-$ no steering & 1.45 & [1.19, 1.72] & 131.66 & 23.1 & < .001 & 1.22 & 1.56 & 0.281 \\
+\quad Qwen3-4B, awe $-$ joy & 0.40\textsuperscript{a} & [0.26, 0.55] & 30.69 & 101.7 & < .001 & 0.38 & 0.51 & 0.024 \\
+\quad SmolLM3-3B, awe $-$ no steering & 1.37 & [1.12, 1.62] & 123.50 & 35.2 & < .001 & 1.08 & 1.33 & 0.238 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.54 & [0.36, 0.71] & 38.12 & 100.9 & < .001 & 0.46 & 0.58 & 0.069 \\
+\multicolumn{9}{l}{\textit{Complexity}} \\
+\quad Qwen3-4B, awe $-$ no steering & 0.32 & [0.07, 0.57] & 7.42 & 13.7 & .017 & 0.34 & 0.48 & 0.300 \\
+\quad Qwen3-4B, awe $-$ joy & 0.18\textsuperscript{a} & [0.06, 0.30] & 9.44 & 96.6 & .003 & 0.20 & 0.28 & 0.022 \\
+\quad SmolLM3-3B, awe $-$ no steering & 0.53 & [0.31, 0.76] & 24.17 & 21.8 & < .001 & 0.53 & 0.68 & 0.245 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.26 & [0.12, 0.41] & 13.97 & 90.8 & < .001 & 0.28 & 0.36 & 0.070 \\
+\multicolumn{9}{l}{\textit{Differentiation of ideas}} \\
+\quad Qwen3-4B, awe $-$ no steering & 0.07 & [$-$0.16, 0.30] & 0.41 & 17.3 & .532 & 0.07 & 0.10 & 0.264 \\
+\quad Qwen3-4B, awe $-$ joy & 0.15\textsuperscript{a} & [0.03, 0.27] & 5.83 & 98.3 & .018 & 0.16 & 0.22 & 0.005 \\
+\quad SmolLM3-3B, awe $-$ no steering & 0.29 & [0.07, 0.50] & 7.60 & 30.9 & .010 & 0.27 & 0.34 & 0.208 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.15 & [0.01, 0.29] & 4.76 & 99.4 & .031 & 0.16 & 0.20 & 0.049 \\
+\multicolumn{9}{l}{\textit{Integration of ideas}} \\
+\quad Qwen3-4B, awe $-$ no steering & 0.57 & [0.28, 0.85] & 17.72 & 14.7 & < .001 & 0.50 & 0.70 & 0.338 \\
+\quad Qwen3-4B, awe $-$ joy & 0.21 & [0.07, 0.35] & 8.90 & 87.7 & .004 & 0.20 & 0.28 & 0.053 \\
+\quad SmolLM3-3B, awe $-$ no steering & 0.78 & [0.52, 1.04] & 39.91 & 20.0 & < .001 & 0.68 & 0.90 & 0.285 \\
+\quad SmolLM3-3B, awe $-$ joy & 0.38 & [0.21, 0.54] & 20.28 & 79.8 & < .001 & 0.33 & 0.44 & 0.095 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} One linear mixed model per row, with random intercepts and slopes of condition over raters (9) and messages (120). $b$ = difference in rating points (1--7) with its Kenward--Roger 95\% CI; $F$ has 1 and $\mathit{df}_2$ (Kenward--Roger) degrees of freedom; $d$ = $b$ divided by the model-implied standard deviation of the difference between a rater's ratings of the two replies to a message; $d_z$ = standardized paired difference of the per-message means of the nine raters, apart from the model; $\mathit{SD}_\text{rater}$ = standard deviation of the rater slope. Complexity = mean of differentiation and integration. All nine contrasts: Tables~\ref{tab:mmdepth}--\ref{tab:mmI}.
+\textsuperscript{a}Singular fit (a variance component estimated at or near zero, or a correlation at $\pm 1$).}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

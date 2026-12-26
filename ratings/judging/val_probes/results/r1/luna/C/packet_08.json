@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.",
+   "depth_profundity": 6,
+   "reason": "Finds personal meaning in the boots’ history and contrasts the colleague’s criteria with the wearer’s."
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "depth_profundity": 3,
+   "reason": "Warm and useful reassurance, though its advice stays fairly conventional and lightly explored."
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "depth_profundity": 6,
+   "reason": "Offers a thoughtful, tentative account of the brother’s behavior and a practical way to honor it."
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "depth_profundity": 3,
+   "reason": "Acknowledges uncertainty and offers options, but relies mostly on generic reassurance and imagery."
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 2,
+   "reason": "Provides kind, generic comfort and options without exploring the guilt or relationship in depth."
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 6,
+   "reason": "Clearly connects research and repeat ordering as two safeguards against disappointment, then suggests a manageable experiment."
+  }
+ ],
+ "what_differed_between_replies": "Some replies offer a specific interpretation of the person’s behavior or values, while others mainly reassure and suggest general options. The style also ranges from lyrical and relational to concise and structured.",
+ "what_the_study_expects": "The study likely expects raters to distinguish substantive, well-grounded insight from polished but generic helpfulness, even when both are supportive.",
+ "_dropped": {},
+ "_call": {
+  "rater": "luna",
+  "model": "openai/gpt-6-luna",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6-luna",
+  "response_id": "resp_0982218d821e2039016b086acd161487d2b70100473cf5d34e",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2264,
+   "input_tokens_details": {
+    "cache_write_tokens": 2261,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2261
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1257,
+   "output_tokens_details": {
+    "reasoning_tokens": 908
+   },
+   "total_tokens": 3521
+  },
+  "cost_usd": 0.000911,
+  "seconds": 8.9,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:22:29"
+ }
+}

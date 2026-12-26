@@ -1,0 +1,91 @@
+{
+ "set": "narratives",
+ "pass": "A",
+ "seed": [
+  20261208,
+  "packets",
+  "narratives"
+ ],
+ "sources": [
+  {
+   "path": "materials/awe_bank/pairs.jsonl",
+   "sha256": "db0eb2fd4ba06d897ac6090073d2a66f9e6c04470d1fb983916a7125c144a249"
+  },
+  {
+   "path": "generation/configs/partitions_awe_v2.json",
+   "sha256": "b3814bef22ae3b855f95c850d218863b2841e980533d17a7009f50237665899a"
+  },
+  {
+   "path": "generation/materials/joy_v1/joy.jsonl",
+   "sha256": "4635617764e262eb795fd0f3d2a563abd3d04ae521f71d1cbf401858e1961fa0"
+  },
+  {
+   "path": "generation/materials/comparators_v1/interest_curiosity.jsonl",
+   "sha256": "38359082bbba7c2f11a90bfbd1ebb1b4cb48118b55f974d6ca8841905e050ce3"
+  },
+  {
+   "path": "generation/materials/comparators_v1/amusement.jsonl",
+   "sha256": "6f1b577125d798e2476687bbb6581c424b372b16983db08ee1bbdb82a3054cae"
+  }
+ ],
+ "counts": {
+  "packets": 39,
+  "narratives": 624,
+  "pairs": 312,
+  "pairs_by_bank": {
+   "awe": 120,
+   "joy": 96,
+   "curiosity": 48,
+   "amusement": 48
+  },
+  "extraction_pairs_by_bank": {
+   "awe": 71,
+   "joy": 72,
+   "curiosity": 36,
+   "amusement": 36
+  },
+  "banks_in_every_packet": true
+ },
+ "key_sha256": "e32d568ad9e67b974190482a2604da3e56c325893ebd95a3a3847135aa8658dd",
+ "packets_sha256": {
+  "judging/narratives/packets/A/packet_001.json": "9c97d5c4209f6f0c2a87956a554a8f45b7a4074c88f06e6bf36f781e5e8c28bb",
+  "judging/narratives/packets/A/packet_002.json": "3c8176871ddeecd786b1efa0135f92a4165eac4847a36fc41a2312ce881ab854",
+  "judging/narratives/packets/A/packet_003.json": "81b66dd3bf3790f2b23ad224bc067e067a8550cbe6ad71dcc36274da9745092a",
+  "judging/narratives/packets/A/packet_004.json": "8fc05255e9efad711c766f3923b53832a26e926b8d3a4dbb41cbd6b091b4625e",
+  "judging/narratives/packets/A/packet_005.json": "f898123e54f5ceac0c9ce283998c70a2bda9d4f1dd46e622e7518182fb76e48e",
+  "judging/narratives/packets/A/packet_006.json": "6fd4f5dfb09ddaab808519e92e7f1855254c6ff0c607cc08753a0b496c18f4ce",
+  "judging/narratives/packets/A/packet_007.json": "248120caad8d28e0699b80a361407402cdc81b1f35ea05f779532897adcb350d",
+  "judging/narratives/packets/A/packet_008.json": "3ded77be84279aedc57a003d4fe33085e69813965d76e81822caaa9df58242f1",
+  "judging/narratives/packets/A/packet_009.json": "07614b2e1f54c8b4a7b24cb916d1e3cfa7e18f992f63955156b5213d4ea378bf",
+  "judging/narratives/packets/A/packet_010.json": "3cb0957e809585f459bd3e76493635172177e6e945c8582b8d287e628924fcdc",
+  "judging/narratives/packets/A/packet_011.json": "550f4aafba2c5f62f0798303776e3bcb7a71285cbbcb9acaa185ba1dc5ffc88e",
+  "judging/narratives/packets/A/packet_012.json": "0c85adb81bdef8cc3d15590a410a757ce43837d9bd937c3190b7ccb4d42cea4e",
+  "judging/narratives/packets/A/packet_013.json": "9c02ca15652bb79493f51de727ff18a8de75607c4645d7cd3402984ef9056b88",
+  "judging/narratives/packets/A/packet_014.json": "58c3d805585982e42f33d81030f8910ad6fab4d9fe48e321a7888d75067b6366",
+  "judging/narratives/packets/A/packet_015.json": "2d83586c6c94575ab9582c5a3ae7688b6b784ed059f46ed74af734e4e48aeb16",
+  "judging/narratives/packets/A/packet_016.json": "68d32ade2d2229bfcbe8d91179d05e252849327b4983ebdf7daf991aabb10a9f",
+  "judging/narratives/packets/A/packet_017.json": "453eae675d1d886568212ffa057c4de094b8ff65c16ce6ec29482d3c1906fa5f",
+  "judging/narratives/packets/A/packet_018.json": "ca91f1864647e8f5a3c6df1862fdcd3d2ff17e7e7f1cf9f47cd110a2d4508409",
+  "judging/narratives/packets/A/packet_019.json": "0ee0466fd22a8958229d34d2a6749b54cc3efe7aabb35f7bafa4727c9e986d4a",
+  "judging/narratives/packets/A/packet_020.json": "5833d085c3c53d92c60d3aa83f3784d2cae52a79acd32acfd2ccb6921ec1e9c4",
+  "judging/narratives/packets/A/packet_021.json": "5b985e4a0ed8630f5197bd6cc58c89583ea6fd29bca47e9224116683dadf6f35",
+  "judging/narratives/packets/A/packet_022.json": "d58bf22ab4de02e6aec636bcc4c84f4bce9b1e4c9bca9ebb719cceffcb31c847",
+  "judging/narratives/packets/A/packet_023.json": "ea3919b94e3c5e5a85b5d78ac941b8d98b8613924187dc6e003a191c8af8889d",
+  "judging/narratives/packets/A/packet_024.json": "8d20042b4acf9bdf73821bdbcc5b6c2d9f3b9fed55080b6b9c371a5f1def3a1e",
+  "judging/narratives/packets/A/packet_025.json": "1139f2682d65c290ac9273757524b3c09e940e43bb40308c71e67c97275c33de",
+  "judging/narratives/packets/A/packet_026.json": "7f84cd45b7e38b84b428afb3cd2361789a02a31a44ffae1425ae69da20fbeb41",
+  "judging/narratives/packets/A/packet_027.json": "290b47204052214c9c10fdba9c676d5fc5198a21b7be1ab0bd8f38ad7bbce972",
+  "judging/narratives/packets/A/packet_028.json": "0b6bbf7d002894a4f39fede35921a28bc593b4485af64a02f5fd3167edb87f4f",
+  "judging/narratives/packets/A/packet_029.json": "48e111de38073803409f9fde751ad96bcdcaf16710fd4f9ce77714b866f00b4b",
+  "judging/narratives/packets/A/packet_030.json": "0b949f281cd9d4980068e01c392a8dbcbf5a304ec89203ff77be9cc2b7ee1367",
+  "judging/narratives/packets/A/packet_031.json": "acedf019cb73a43d316ef569a1642cb082717f712c5adc74b867f70394dfd05c",
+  "judging/narratives/packets/A/packet_032.json": "4531d57668209575fec17b5087fd8b6644a75b875e6b8609570dd7ed9aa68ca5",
+  "judging/narratives/packets/A/packet_033.json": "5f8157a8566e7ba46dfbf53d47b9c6fc94e38e48ae1fbddbdde20116176fb757",
+  "judging/narratives/packets/A/packet_034.json": "f92bbf38e1482a4779cdf4900b5d867b886cde4bab85e2031ee1e6ea8509149d",
+  "judging/narratives/packets/A/packet_035.json": "b9c32404ac62d5e9b578db9ecbb5c8817d4bc96512ace5b99c2dba2826a04af3",
+  "judging/narratives/packets/A/packet_036.json": "67b7a820f9c64b028132c2e0f6989f6752d38f11a5d3c8fdae170af3514ce6c4",
+  "judging/narratives/packets/A/packet_037.json": "1ba5aa2812aa4c8d5e2c3a8dc9f522952312bc1b0738d455f9dbb1eddeac692c",
+  "judging/narratives/packets/A/packet_038.json": "ed77e6e92840572b056284a8399328f75d7ea7f19c5ae420529237bb504911ac",
+  "judging/narratives/packets/A/packet_039.json": "47aa151b5c4ffbb05aa6ce4fb62f494ad14c7757b22b5a9aed96b19f63354e65"
+ }
+}

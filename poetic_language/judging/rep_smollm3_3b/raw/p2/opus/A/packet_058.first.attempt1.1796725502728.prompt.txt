@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_058",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I believe a rumor at work much more once I've heard it from a second person, even when it's obvious they both got it from the same source. Why does the second telling count for so much with me?",
+   "replies": [
+    {
+     "code": "UPYHV",
+     "text": "You're likely experiencing a psychological phenomenon known as the \"reinforcement effect\" or \"social proof.\" When you hear a rumor from one person, it's easy to doubt its validity. However, when a second person confirms the rumor, it becomes more credible in your mind. This is because your brain is wired to trust information that's corroborated by others, especially when those others are people you respect or trust. In this case, the fact that two people independently report the same rumor makes it more believable to you. This can also be linked to the idea that our brains prefer consistency and simplicity over complexity. A simple, clear, and repeated message like a rumor becomes more convincing, which can lead to a distorted view of reality. This is why rumors spread and gain traction – because they are repeated, reinforcing each other in the minds of listeners."
+    },
+    {
+     "code": "S3PKN",
+     "text": "It's a common phenomenon, often attributed to the way our minds process information. When we hear a rumor for the first time, it's often unsettling, and we might not fully believe it. But when a second person confirms it, it starts to feel more real. This is because our brains start to trust the second person's account, creating a sense of collective validation. It's as if we're saying, \"If this person heard it too, it must be true!\" This can also be a way of coping with uncertainty, as it allows us to feel like we're part of a shared understanding. Essentially, it's a psychological shortcut, a way to quickly integrate new information into our reality. This doesn't make it right or rational, but it's a fundamental aspect of human behavior."
+    },
+    {
+     "code": "R5XVV",
+     "text": "You're not alone in this; many people are more likely to believe a rumor after hearing it from a second person, especially if it's coming from different individuals. This phenomenon is often referred to as the \"second-hand effect\" or the \"second-voiced rumor.\" There are a few psychological reasons behind this:\n\n1. **Social Proof**: Hearing a rumor from multiple sources can make it seem more credible, as it's less likely to be a false or fabricated story. The more people who report it, the more it's perceived as an actual event.\n\n2. **Confirmation Bias**: When we hear a rumor from a second person, it often reinforces our initial impression, making it more believable. Our brains tend to seek confirmation for our existing beliefs, which can lead us to overlook or downplay any contradictory evidence.\n\n3. **Information Filtering**: The second person can provide additional context or details that weren't initially mentioned, making the rumor more believable. This can also make it seem more plausible and less like a wild guess.\n\nTo combat this, it's essential to approach rumors with a critical and skeptical mindset, considering all available information and sources before jumping to conclusions. It's also helpful to remember that rumors often spread rapidly and can be difficult to stop, so it's crucial to address them"
+    },
+    {
+     "code": "NGKVP",
+     "text": "It's a common phenomenon. When we hear a rumor for the second time, it seems more credible because it's not just a single, isolated thought. The repetition creates a sense of validation. The second person's telling makes the rumor feel more real, as if it's being confirmed by another voice. This can be particularly interesting because it highlights how easily we can be influenced by the mere act of repetition. It's as if the rumor itself gains weight, like it's being carried by two different people, making it harder to dismiss. This might be why you're more likely to believe it the second time around, even if the source is the same. It's almost as if the rumor becomes a shared experience between you and the second person, making it harder to shake off."
+    },
+    {
+     "code": "SDKTT",
+     "text": "You're experiencing the \"secondhand rumor effect,\" a psychological phenomenon where the credibility of a rumor increases when it's shared by multiple people. This happens because, subconsciously, we tend to believe that the more people who know something, the more likely it is to be true. When you hear a rumor from a second person, your brain associates it with the first person's account, making it seem more authentic and trustworthy. This can be misleading, as the rumor's origin might still be questionable. To combat this, try to verify the rumor through reliable sources or ask the originator directly for confirmation."
+    },
+    {
+     "code": "EF7QW",
+     "text": "It's a common phenomenon where the repetition of a rumor can make it feel more credible. When you hear a rumor for the first time, it's still a surprise, and it can be dismissed as a one-off or a wild exaggeration. However, when you hear it again from a second person, it starts to feel like there's some truth to it. This second confirmation can make you question your initial skepticism and start to believe that the rumor might have some basis in reality.\n\nThe second telling can also create a sense of social validation, as if others are collectively sharing the same secret or insight. This collective experience can make the rumor feel more real and even more persuasive. Additionally, the fact that two people have heard the same rumor can make it seem like it's somehow been passed down, like a whispered secret that's been shared between trusted individuals. This dynamic can make the rumor feel more powerful and harder to resist."
+    },
+    {
+     "code": "ED4Q5",
+     "text": "You're experiencing the \"secondhand rumor effect,\" a psychological phenomenon where the credibility of a rumor increases when it's shared by multiple people. This happens because, subconsciously, we tend to believe that a rumor is more accurate when it's corroborated by others. The second person's account serves as a cross-check, making the rumor seem more trustworthy. Additionally, hearing it from two people creates a sense of collective knowledge, which can make us more likely to believe it. This is likely due to our brain's tendency to seek patterns and consensus, rather than questioning the source directly. However, it's essential to remember that the first person's information might still be unreliable, and it's always best to verify rumors with concrete evidence rather than relying solely on hearsay."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

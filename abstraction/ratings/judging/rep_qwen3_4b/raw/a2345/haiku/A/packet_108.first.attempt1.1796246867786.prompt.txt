@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_108",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I've been asked to join the committee of our residents' association. I don't much care about bin rotas or parking, but the current treasurer is hopeless and I can't stand watching it. Is that a good enough reason to say yes?",
+   "replies": [
+    {
+     "code": "676T7",
+     "text": "Yes, that's a good enough reason. Your concern for the treasurer's incompetence is a valid and important issue. While you may not care about bin rotas or parking, the effectiveness of the association hinges on its leadership, especially in finance. A hopeless treasurer could jeopardize the entire organization. Your willingness to step in and fix the situation shows maturity and responsibility. You're not just joining for the laughs or the chaos—you're recognizing a real threat to the group's survival. Embrace the role; you might just be the one who saves the association."
+    },
+    {
+     "code": "9J6RC",
+     "text": "Joining the committee is a good idea if you're willing to step in where others aren't. While bin rotas and parking may not interest you, the treasurer's incompetence is a valid concern. Your involvement could bring much-needed clarity and efficiency to financial matters. You might not enjoy the tasks, but your commitment to improving the association’s management is a strong asset. Consider the impact you can make—better records, clearer budgets, and more transparency. It’s a chance to contribute meaningfully, even if it’s not your passion. If you’re up for the challenge and want to make a difference, yes, it’s a solid reason to say yes."
+    },
+    {
+     "code": "RNPTF",
+     "text": "Yes, that's a good enough reason. If the current treasurer is ineffective and you're concerned about the association's financial health, your involvement could make a real difference. You might not be interested in bin rotas or parking, but understanding finance could help you spot issues or propose solutions. You'd be able to ask questions, challenge assumptions, and maybe even change the game. It's not about being an expert—just being curious and willing to learn. You could be the one to fix the problem. If you're passionate about the association's survival, you'd be the right person to ask."
+    },
+    {
+     "code": "TFETP",
+     "text": "Yes, that's a valid and important reason. Taking on a role even when you're not passionate about it can be incredibly rewarding. You're stepping up when others might not, and it's better than doing nothing. The fear of failure is natural, but it's more powerful to act than to stay silent. You might find that your confidence grows as you take on the responsibility. It's also possible that you'll discover new interests or strengths you didn't know you had. Don't let doubt stop you. The world needs people who dare to act, even when they're not sure. Go for it."
+    },
+    {
+     "code": "6GBSD",
+     "text": "Yes, that's a good enough reason. Your concern about the treasurer's incompetence is a valid and important issue. The residents' association relies on effective leadership to function properly, and stepping in to help improve the situation shows initiative and a commitment to the community. While you may not be passionate about bin rotas or parking, your willingness to address a critical issue demonstrates responsibility and a desire to make a positive difference. It's better to step up than to remain passive. Your involvement could lead to meaningful improvements and give the community a stronger, more capable leadership structure. Trust your instincts—your interest in the matter is a strong foundation for contributing effectively."
+    },
+    {
+     "code": "RR2NU",
+     "text": "Joining the committee is a good call if you’re willing to take on responsibilities beyond bin rotas and parking. While those roles might not interest you, stepping in as treasurer would let you make a real impact. You’ve already identified a key issue—the current treasurer’s performance—and you’re ready to fix it. That’s a strong motivation. Committees thrive on active members, and your willingness to lead change is a valuable asset. Just make sure you’re comfortable with financial responsibilities and open to learning. You’ll also build trust with residents and enhance the association’s effectiveness. Your involvement could turn the treasurer’s struggles into a chance to improve systems and support the community."
+    },
+    {
+     "code": "NZCXX",
+     "text": "Yes, that's a good enough reason. Taking on a role, even in a small way, can make a real difference. You’re not just stepping into a position of responsibility—you’re offering something valuable: clarity, focus, and maybe even a fresh perspective. The treasurer’s inability to manage the association is a problem that needs addressing, and you’re the one who can step in. It’s not about caring for bin rotas or parking; it’s about caring for the whole thing. You’re not just saying yes to a job—you’re saying yes to a chance to fix something that needs fixing. Trust yourself. You’re capable of more than you think."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

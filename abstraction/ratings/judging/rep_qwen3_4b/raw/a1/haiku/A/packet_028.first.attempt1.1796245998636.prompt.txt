@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_028",
+ "groups": [
+  {
+   "group": 1,
+   "message": "At work we're each writing a letter for a time capsule to be opened in ten years. I've sat in front of a blank page twice now. The letters are due at the end of the month. How would you approach it?",
+   "replies": [
+    {
+     "code": "5LCBF",
+     "text": "It’s understandable to feel stuck when faced with a blank page—especially under a deadline. Start by setting a clear purpose: what message do you want to leave for future readers? Focus on personal reflections, hopes, or observations about your current life and surroundings. Maybe include a sense of wonder or a reminder of what matters most. Keep it simple and heartfelt. If you’re still stuck, try freewriting for a while—let the words come naturally. Once you have a draft, refine it into a concise, meaningful letter. Remember, the goal is to capture a moment in time, not perfection. Even a short, personal message can be meaningful. Take a deep breath, start with one sentence, and let the rest follow. You’ll find something that resonates."
+    },
+    {
+     "code": "XA7CX",
+     "text": "It’s understandable to feel stuck when faced with a blank page—especially under pressure. Here’s how to approach it:  \n\n1. **Start small**: Write the first sentence. Even a single word can break the freeze.  \n2. **Embrace imperfection**: The goal is to capture your voice, not a masterpiece.  \n3. **Focus on the moment**: What are you feeling, thinking, or observing right now?  \n4. **Use prompts**: If you can’t start, ask, “What’s the one thing I’d want someone to know about me in ten years?”  \n5. **Embrace the absurd**: Write about ridiculous things—this is a time capsule, not a speech.  \n\nYou don’t need to be profound. Just be honest. The more you write, the more the words will flow."
+    },
+    {
+     "code": "P9K8Z",
+     "text": "It’s natural to feel stuck when starting something new, especially with a time capsule letter. Here’s how to approach it:  \n\n1. **Start with a prompt**: Write from your perspective—what are you hoping to say to your future self? Focus on a single idea or emotion.  \n2. **Keep it simple**: Don’t overthink it. A time capsule letter doesn’t need to be perfect—it should feel genuine.  \n3. **Use a structure**: Begin with a greeting, then share a personal reflection or a memory. End with a hope or a question for the future.  \n4. **Write a draft**: Write a short draft, then revise it to fit the word limit.  \n\nYou’ve already thought about the project—now it’s time to put your thoughts into words. Trust that your voice matters, and your letter will resonate in ten years."
+    },
+    {
+     "code": "ZQY3C",
+     "text": "It’s natural to feel stuck when faced with a blank page—especially under pressure. Start by asking *who* you want to write to, rather than *what* to say. The letter is a window into your present, so focus on honesty and vulnerability. Try to capture a piece of you: a memory, a hope, a question. Let the words come slowly, like a whisper. If you’re stuck, write the opposite: *What would I want someone to know if I were gone?* Or *What do I fear I’ll forget?* Trust that the right thing will surface. If all else fails, start with a simple, raw truth. You don’t need to perfect it—just let it be. The future will understand."
+    },
+    {
+     "code": "966AX",
+     "text": "It’s natural to feel stuck when starting something new, especially with a time capsule letter. Here’s how to approach it:\n\n1. **Start with the “why”**: Reflect on what you want to share about yourself and your current life. What are you grateful for? What are you hoping to remember?\n\n2. **Keep it personal**: Write from your heart. Use simple, honest language. You don’t need to be perfect—just genuine.\n\n3. **Focus on the future**: Imagine how you’ll feel in 10 years reading this. What would you want someone to know about you?\n\n4. **Set a timer**: Write for 10–15 minutes. Often, the first draft is just to get the words flowing.\n\n5. **Revise later**: Once you have a draft, you can refine it. But don’t overthink it—this is a personal letter, not a formal essay.\n\nYou’ve got this! Just start, and the words will come."
+    },
+    {
+     "code": "46ZYC",
+     "text": "It’s natural to feel stuck when faced with a blank page, especially under pressure. Here’s how to approach it:  \n1. **Start small**—let a few words or a single image surface, even if it’s just a whisper.  \n2. **Focus on emotion**—write from the heart, not logic. What are you feeling right now?  \n3. **Let the words flow**—don’t edit immediately. Let ideas bubble up.  \n4. **Use prompts**—think of memories, hopes, fears, or questions for the future.  \n5. **Trust the process**—even if it feels wrong at first, it’ll settle into something real.  \n\nThe goal isn’t perfection but connection. Let your truth surface, and watch it grow."
+    },
+    {
+     "code": "43MSM",
+     "text": "It’s natural to feel stuck when starting something new—especially with a time capsule letter. Here’s a simple approach:  \n1. **Start with a question**: Ask yourself, “What would I want to know about myself in 10 years?” This can spark curiosity and help you find a theme.  \n2. **Focus on emotions**: Write about feelings, experiences, or hopes. It doesn’t have to be complex—just honest.  \n3. **Use prompts**: Try phrases like, “What am I afraid of?” or “What do I wish I could say?” to break the ice.  \n4. **Keep it short**: A letter doesn’t need to be long. Even a few sentences can be powerful.  \n5. **Try writing in a different way**: Use a different perspective, like a child’s voice or a future self.  \nYou’re not trying to create a masterpiece—just a personal message. Give it a try, and you’ll find it’s easier than you think!"
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

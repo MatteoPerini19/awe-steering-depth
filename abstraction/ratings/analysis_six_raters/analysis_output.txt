@@ -1,0 +1,858 @@
+R 4.5.2 | lme4 2.0.1 | afex 1.5.1 | emmeans 2.0.3 
+Rows (reply x rater): 10080; ratings present: abstract 10080, generality 10080, underlying_structure 10080, intangible_content 10080, cross_domain_comparison 10080
+
+8.10 Replies left out by partial acceptance and packets lost: none
+
+Collection: attempts in the ledgers by rater and instrument (usable = an answer that passed the check, of all attempts;
+    for the API raters, attempts = ledger lines, usable = kept answers)
+  rater  inst     usable
+  haiku    a1 240 of 240
+   opus    a1 240 of 240
+ sonnet    a1 240 of 240
+  haiku a2345 240 of 240
+   opus a2345 240 of 240
+ sonnet a2345 240 of 240
+   luna    a1 240 of 240
+    sol    a1 240 of 240
+  terra    a1 240 of 240
+   luna a2345 240 of 240
+    sol a2345 240 of 240
+  terra a2345 240 of 240
+Kept calls: thinking tokens per call (mean, max), output and input tokens per call, cost at list price (Claude raters: not
+    charged, subscription; OpenAI raters: charged), median seconds, kept answers at attempt 1
+  rater  inst calls thinking_mean thinking_max output_mean input_mean cost_usd seconds_median at_attempt_1             model               version
+  haiku    a1   240        781.17         1502       930.8         NA   0.2690           5.30          240  claude-haiku-5-5 2.1.333 (Claude Code)
+   luna    a1   240        393.37          811       477.7       1828   0.1120           3.00          240        gpt-6-luna      LiteLLM 1.106.12
+   opus    a1   240        243.84          612       393.4         NA   8.1320           4.80          240   claude-opus-5-5 2.1.333 (Claude Code)
+    sol    a1   240        238.05          371       355.7       1828   1.9423           5.30          240       gpt-6.2-sol      LiteLLM 1.106.12
+ sonnet    a1   240        306.23          550       455.7         NA   4.2193           4.20          240 claude-sonnet-5-5 2.1.333 (Claude Code)
+  terra    a1   240        343.00          674       427.3       1828   1.0591           7.20          240     gpt-6.1-terra      LiteLLM 1.106.12
+  haiku a2345   240       1300.75         2305      1688.3         NA   0.4095           8.20          240  claude-haiku-5-5 2.1.333 (Claude Code)
+   luna a2345   240       1043.02         1850      1267.3       2543   0.2284           7.25          240        gpt-6-luna      LiteLLM 1.106.12
+   opus a2345   240         54.01          545       441.6         NA  10.3473           4.10          240   claude-opus-5-5 2.1.333 (Claude Code)
+    sol a2345   240        618.68         1189       921.6       2543   3.7335          13.10          240       gpt-6.2-sol      LiteLLM 1.106.12
+ sonnet a2345   240        308.19          561       696.0         NA   5.7881           5.80          240 claude-sonnet-5-5 2.1.333 (Claude Code)
+  terra a2345   240        968.75         1958      1193.1       2543   2.1945          20.15          240     gpt-6.1-terra      LiteLLM 1.106.12
+
+Panel mean (SD) over the 120 messages, by steered model and condition
+ condition        llm    abstract  generality underlying_structure intangible_content cross_domain_comparison    S_minus_T    G_minus_T
+  baseline   qwen3_4b 4.18 (1.06) 3.67 (1.02)          3.66 (0.81)        4.72 (1.08)             1.31 (0.67) -1.06 (0.81) -1.06 (1.09)
+       awe   qwen3_4b 5.68 (0.97) 3.55 (0.86)          4.29 (0.73)        5.87 (0.76)             2.96 (1.56) -1.58 (0.71) -2.32 (0.99)
+       joy   qwen3_4b 5.68 (0.80) 3.85 (0.97)          3.94 (0.71)        5.90 (0.68)             2.75 (1.40) -1.96 (0.75) -2.05 (0.95)
+ curiosity   qwen3_4b 4.40 (1.10) 3.65 (1.00)          4.02 (0.96)        4.88 (1.06)             1.97 (1.43) -0.86 (0.89) -1.23 (1.05)
+ amusement   qwen3_4b 4.91 (1.14) 3.62 (1.03)          4.00 (0.82)        5.19 (0.97)             2.43 (1.53) -1.19 (0.70) -1.57 (1.02)
+    random   qwen3_4b 4.20 (0.98) 3.67 (1.08)          3.64 (0.79)        4.69 (1.06)             1.28 (0.63) -1.05 (0.74) -1.02 (1.09)
+  signflip   qwen3_4b 4.40 (1.16) 3.76 (1.03)          3.69 (0.83)        4.84 (1.07)             1.33 (0.67) -1.15 (0.87) -1.08 (1.02)
+  baseline smollm3_3b 3.97 (1.02) 3.37 (1.03)          3.52 (0.91)        4.40 (1.09)             1.21 (0.59) -0.88 (0.71) -1.03 (1.08)
+       awe smollm3_3b 5.33 (0.98) 3.47 (0.98)          4.21 (0.74)        5.57 (0.81)             2.30 (1.16) -1.37 (0.70) -2.10 (1.00)
+       joy smollm3_3b 4.99 (0.93) 3.33 (0.87)          3.76 (0.73)        5.28 (0.81)             1.80 (1.01) -1.52 (0.60) -1.94 (0.81)
+ curiosity smollm3_3b 4.78 (1.07) 3.50 (1.04)          3.78 (0.80)        5.00 (1.09)             1.18 (0.41) -1.22 (0.76) -1.50 (1.11)
+ amusement smollm3_3b 4.65 (1.05) 3.44 (1.12)          3.63 (0.80)        4.86 (0.99)             1.60 (0.85) -1.23 (0.69) -1.43 (1.05)
+    random smollm3_3b 4.14 (1.08) 3.35 (1.01)          3.46 (0.89)        4.45 (1.14)             1.16 (0.49) -0.99 (0.67) -1.10 (1.03)
+  signflip smollm3_3b 4.05 (0.95) 3.36 (1.01)          3.55 (0.88)        4.46 (1.05)             1.16 (0.38) -0.92 (0.76) -1.10 (1.01)
+
+8.1 Mixed model, 6 raters (sonnet, haiku, opus, luna, terra, sol): b = difference  in scale points (first condition minus second)
+    primary contrasts
+                 outcome        llm       contrast         b      lo       hi     df        p   d_model       d_z singular convergence
+                abstract   qwen3_4b awe - baseline  1.51e+00  1.1329  1.87824  16.22 2.07e-07  9.58e-01  1.12e+00    FALSE            
+                abstract   qwen3_4b      awe - joy  1.73e-13 -0.1724  0.17245  97.49 1.00e+00  1.45e-13 -1.03e-16     TRUE            
+                abstract smollm3_3b awe - baseline  1.36e+00  1.0419  1.68035  19.76 2.39e-08  9.31e-01  1.10e+00    FALSE            
+                abstract smollm3_3b      awe - joy  3.40e-01  0.1627  0.51783  82.24 2.65e-04  2.88e-01  3.64e-01     TRUE            
+              generality   qwen3_4b awe - baseline -1.17e-01 -0.3306  0.09725  52.80 2.79e-01 -8.82e-02 -1.09e-01    FALSE            
+              generality   qwen3_4b      awe - joy -2.99e-01 -0.4747 -0.12252  22.48 1.92e-03 -2.67e-01 -3.84e-01    FALSE            
+              generality smollm3_3b awe - baseline  1.04e-01 -0.1129  0.32127  24.22 3.32e-01  8.77e-02  1.13e-01    FALSE            
+              generality smollm3_3b      awe - joy  1.40e-01  0.0118  0.26875 118.93 3.26e-02  1.39e-01  1.97e-01     TRUE            
+    underlying_structure   qwen3_4b awe - baseline  6.25e-01  0.4619  0.78810  39.87 1.79e-09  6.08e-01  7.93e-01    FALSE            
+    underlying_structure   qwen3_4b      awe - joy  3.49e-01  0.2236  0.47359  32.82 2.55e-06  3.90e-01  5.83e-01     TRUE            
+    underlying_structure smollm3_3b awe - baseline  6.88e-01  0.5035  0.87153  47.18 1.33e-09  6.12e-01  7.64e-01    FALSE            
+    underlying_structure smollm3_3b      awe - joy  4.46e-01  0.3162  0.57548  58.85 4.34e-09  4.68e-01  6.43e-01    FALSE            
+      intangible_content   qwen3_4b awe - baseline  1.15e+00  0.9264  1.37085  44.92 1.48e-13  9.48e-01  1.10e+00     TRUE            
+      intangible_content   qwen3_4b      awe - joy -3.19e-02 -0.1609  0.09704 111.72 6.25e-01 -3.55e-02 -4.51e-02     TRUE            
+      intangible_content smollm3_3b awe - baseline  1.18e+00  0.9315  1.42130  23.39 7.38e-10  9.77e-01  1.17e+00    FALSE            
+      intangible_content smollm3_3b      awe - joy  2.97e-01  0.1656  0.42883  85.21 2.22e-05  3.21e-01  4.24e-01     TRUE            
+ cross_domain_comparison   qwen3_4b awe - baseline  1.65e+00  1.2284  2.07998  14.22 7.76e-07  1.02e+00  1.15e+00     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - joy  2.10e-01 -0.0526  0.47206 118.96 1.16e-01  1.26e-01  1.45e-01     TRUE            
+ cross_domain_comparison smollm3_3b awe - baseline  1.09e+00  0.6526  1.52797   9.39 2.87e-04  7.75e-01  9.43e-01     TRUE            
+ cross_domain_comparison smollm3_3b      awe - joy  4.96e-01  0.2348  0.75690  26.69 5.87e-04  3.57e-01  4.40e-01    FALSE            
+               S_minus_T   qwen3_4b awe - baseline -5.24e-01 -0.7221 -0.32514  32.07 6.66e-06 -4.24e-01 -5.66e-01    FALSE            
+               S_minus_T   qwen3_4b      awe - joy  3.81e-01  0.2048  0.55634  47.47 7.08e-05  3.21e-01  4.36e-01     TRUE            
+               S_minus_T smollm3_3b awe - baseline -4.89e-01 -0.7281 -0.24969  10.65 9.51e-04 -4.34e-01 -6.42e-01    FALSE            
+               S_minus_T smollm3_3b      awe - joy  1.49e-01  0.0294  0.26787 105.24 1.51e-02  1.45e-01  2.27e-01     TRUE            
+               G_minus_T   qwen3_4b awe - baseline -1.27e+00 -1.5457 -0.98481  37.90 4.08e-11 -7.92e-01 -9.69e-01    FALSE            
+               G_minus_T   qwen3_4b      awe - joy -2.67e-01 -0.4735 -0.05980  26.80 1.35e-02 -2.01e-01 -2.82e-01    FALSE            
+               G_minus_T smollm3_3b awe - baseline -1.07e+00 -1.3732 -0.77125  14.78 1.76e-06 -7.43e-01 -9.84e-01    FALSE            
+               G_minus_T smollm3_3b      awe - joy -1.57e-01 -0.3087 -0.00519 101.91 4.28e-02 -1.30e-01 -1.89e-01     TRUE            
+    the other contrasts
+                 outcome        llm             contrast        b       lo       hi     df        p  d_model      d_z singular convergence
+                abstract   qwen3_4b       joy - baseline  1.50556  1.19683  1.81428  17.18 9.26e-09  1.08022  1.30868    FALSE            
+                abstract   qwen3_4b amusement - baseline  0.72778  0.40113  1.05442  17.21 2.01e-04  0.49939  0.59948    FALSE            
+                abstract   qwen3_4b curiosity - baseline  0.22222  0.02232  0.42213  89.58 2.98e-02  0.17083  0.20975     TRUE            
+                abstract   qwen3_4b    random - baseline  0.01667 -0.14071  0.17405  63.69 8.33e-01  0.01502  0.02047     TRUE            
+                abstract   qwen3_4b      awe - amusement  0.77778  0.54211  1.01344 117.23 1.71e-09  0.51734  0.59950     TRUE            
+                abstract   qwen3_4b      awe - curiosity  1.28333  0.97147  1.59520  21.85 2.09e-08  0.86745  1.02503    FALSE            
+                abstract   qwen3_4b         awe - random  1.48889  1.07726  1.90052  10.75 7.70e-06  1.01475  1.23450    FALSE            
+                abstract smollm3_3b       joy - baseline  1.02083  0.75673  1.28493  30.56 7.36e-09  0.73746  0.87801    FALSE            
+                abstract smollm3_3b amusement - baseline  0.68750  0.43888  0.93612  68.91 5.64e-07  0.46876  0.54500    FALSE            
+                abstract smollm3_3b curiosity - baseline  0.81389  0.54974  1.07803  48.14 1.25e-07  0.55593  0.64457    FALSE            
+                abstract smollm3_3b    random - baseline  0.17083 -0.00800  0.34966  68.25 6.08e-02  0.14331  0.18500     TRUE            
+                abstract smollm3_3b      awe - amusement  0.67361  0.46437  0.88286  37.22 1.21e-07  0.54779  0.68699    FALSE            
+                abstract smollm3_3b      awe - curiosity  0.54722  0.16791  0.92653  11.14 8.78e-03  0.39444  0.48050    FALSE            
+                abstract smollm3_3b         awe - random  1.19028  0.81966  1.56090  14.04 7.37e-06  0.79653  0.94666    FALSE            
+              generality   qwen3_4b       joy - baseline  0.18194 -0.07954  0.44343  23.62 1.64e-01  0.13420  0.16649    FALSE            
+              generality   qwen3_4b amusement - baseline -0.04306 -0.22563  0.13952  43.73 6.37e-01 -0.03630 -0.04774    FALSE            
+              generality   qwen3_4b curiosity - baseline -0.02083 -0.15636  0.11470 118.59 7.61e-01 -0.01947 -0.02779     TRUE            
+              generality   qwen3_4b    random - baseline  0.00694 -0.11835  0.13224 109.25 9.13e-01  0.00683  0.01008     TRUE            
+              generality   qwen3_4b      awe - amusement -0.07361 -0.24014  0.09292 110.85 3.83e-01 -0.06120 -0.08053     TRUE            
+              generality   qwen3_4b      awe - curiosity -0.09583 -0.28936  0.09770  45.50 3.24e-01 -0.07733 -0.10019    FALSE            
+              generality   qwen3_4b         awe - random -0.12361 -0.34020  0.09298  66.55 2.59e-01 -0.09132 -0.11112    FALSE            
+              generality smollm3_3b       joy - baseline -0.03611 -0.22756  0.15534  29.06 7.02e-01 -0.03164 -0.04168    FALSE            
+              generality smollm3_3b amusement - baseline  0.06806 -0.10780  0.24391  51.93 4.41e-01  0.05859  0.07627    FALSE            
+              generality smollm3_3b curiosity - baseline  0.13194 -0.06241  0.32630  42.83 1.78e-01  0.10678  0.13875    FALSE            
+              generality smollm3_3b    random - baseline -0.01528 -0.15591  0.12536 117.53 8.30e-01 -0.01412 -0.01966     TRUE            
+              generality smollm3_3b      awe - amusement  0.03611 -0.12807  0.20029  75.83 6.63e-01  0.03208  0.04191     TRUE            
+              generality smollm3_3b      awe - curiosity -0.02778 -0.22579  0.17023  65.06 7.80e-01 -0.02166 -0.02709    FALSE            
+              generality smollm3_3b         awe - random  0.11944 -0.08137  0.32026  25.55 2.32e-01  0.10350  0.13600    FALSE            
+    underlying_structure   qwen3_4b       joy - baseline  0.27639  0.11576  0.43702  36.51 1.29e-03  0.27258  0.36030    FALSE            
+    underlying_structure   qwen3_4b amusement - baseline  0.34028  0.16936  0.51119  42.94 2.34e-04  0.31808  0.40876    FALSE            
+    underlying_structure   qwen3_4b curiosity - baseline  0.35139  0.18162  0.52116  44.68 1.38e-04  0.33577  0.42860     TRUE            
+    underlying_structure   qwen3_4b    random - baseline -0.02361 -0.13730  0.09008 116.90 6.82e-01 -0.02599 -0.03759     TRUE            
+    underlying_structure   qwen3_4b      awe - amusement  0.28472  0.14456  0.42488  44.88 1.76e-04  0.29411  0.41032     TRUE            
+    underlying_structure   qwen3_4b      awe - curiosity  0.27361  0.07099  0.47623  24.35 1.02e-02  0.25151  0.31799    FALSE            
+    underlying_structure   qwen3_4b         awe - random  0.64861  0.48912  0.80810  56.63 4.14e-11  0.61453  0.79278    FALSE            
+    underlying_structure smollm3_3b       joy - baseline  0.24167  0.07668  0.40665  70.59 4.68e-03  0.22238  0.27876    FALSE            
+    underlying_structure smollm3_3b amusement - baseline  0.11667 -0.05302  0.28635  61.19 1.74e-01  0.10718  0.13413    FALSE            
+    underlying_structure smollm3_3b curiosity - baseline  0.26389  0.09249  0.43529  76.36 3.00e-03  0.23542  0.29099    FALSE            
+    underlying_structure smollm3_3b    random - baseline -0.05972 -0.19190  0.07245  68.99 3.71e-01 -0.06226 -0.08622     TRUE            
+    underlying_structure smollm3_3b      awe - amusement  0.57083  0.38711  0.75456  24.14 1.22e-06  0.55350  0.72343    FALSE            
+    underlying_structure smollm3_3b      awe - curiosity  0.42361  0.26305  0.58417 115.02 7.82e-07  0.38475  0.47948     TRUE            
+    underlying_structure smollm3_3b         awe - random  0.74722  0.56221  0.93224  32.93 1.76e-09  0.68886  0.87869    FALSE            
+      intangible_content   qwen3_4b       joy - baseline  1.18056  0.96614  1.39497  25.89 1.60e-11  1.06307  1.29702     TRUE            
+      intangible_content   qwen3_4b amusement - baseline  0.47222  0.29975  0.64470  77.83 5.70e-07  0.43100  0.52708     TRUE            
+      intangible_content   qwen3_4b curiosity - baseline  0.15694  0.00732  0.30657 113.38 4.00e-02  0.15046  0.19087     TRUE            
+      intangible_content   qwen3_4b    random - baseline -0.02778 -0.14366  0.08811 116.20 6.36e-01 -0.03030 -0.04340     TRUE            
+      intangible_content   qwen3_4b      awe - amusement  0.67639  0.49373  0.85905  76.62 1.65e-10  0.61281  0.71624    FALSE            
+      intangible_content   qwen3_4b      awe - curiosity  0.99167  0.78633  1.19701  46.32 9.29e-13  0.86634  1.01396    FALSE            
+      intangible_content   qwen3_4b         awe - random  1.17639  0.94965  1.40313  36.08 1.53e-12  0.98111  1.14418    FALSE            
+      intangible_content smollm3_3b       joy - baseline  0.87917  0.66856  1.08978  34.61 5.79e-10  0.75629  0.91979     TRUE            
+      intangible_content smollm3_3b amusement - baseline  0.46528  0.26926  0.66129  79.25 9.83e-06  0.37633  0.45168    FALSE            
+      intangible_content smollm3_3b curiosity - baseline  0.60278  0.39124  0.81431  43.81 8.13e-07  0.49982  0.59927    FALSE            
+      intangible_content smollm3_3b    random - baseline  0.05278 -0.08166  0.18722 108.01 4.38e-01  0.05293  0.07163     TRUE            
+      intangible_content smollm3_3b      awe - amusement  0.71111  0.55664  0.86558  22.69 2.14e-09  0.76779  1.07361     TRUE            
+      intangible_content smollm3_3b      awe - curiosity  0.57361  0.38917  0.75805  41.95 1.60e-07  0.53417  0.65420    FALSE            
+      intangible_content smollm3_3b         awe - random  1.12361  0.90061  1.34662  25.69 1.15e-10  0.97825  1.18726    FALSE            
+ cross_domain_comparison   qwen3_4b       joy - baseline  1.44444  1.01469  1.87419  12.40 7.90e-06  0.92373  1.06675    FALSE            
+ cross_domain_comparison   qwen3_4b amusement - baseline  1.12361  0.78773  1.45949  34.83 7.26e-08  0.68555  0.75625     TRUE            
+ cross_domain_comparison   qwen3_4b curiosity - baseline  0.65972  0.41035  0.90909 107.50 7.92e-07  0.44943  0.49328    FALSE            
+ cross_domain_comparison   qwen3_4b    random - baseline -0.02361 -0.14715  0.09993 118.92 7.06e-01 -0.02769 -0.03455     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - amusement  0.53056  0.18328  0.87783  99.43 3.11e-03  0.26652  0.29119     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - curiosity  0.99444  0.57689  1.41199  27.76 3.93e-05  0.51465  0.56696    FALSE            
+ cross_domain_comparison   qwen3_4b         awe - random  1.67778  1.25070  2.10486  16.05 3.21e-07  0.98959  1.11000     TRUE            
+ cross_domain_comparison smollm3_3b       joy - baseline  0.59444  0.32433  0.86456  13.63 3.45e-04  0.53478  0.65306     TRUE            
+ cross_domain_comparison smollm3_3b amusement - baseline  0.39444  0.16259  0.62630  17.06 2.25e-03  0.36630  0.45498     TRUE            
+ cross_domain_comparison smollm3_3b curiosity - baseline -0.03333 -0.14811  0.08145 118.96 5.66e-01 -0.04333 -0.05250     TRUE            
+ cross_domain_comparison smollm3_3b    random - baseline -0.04861 -0.15087  0.05365 112.89 3.48e-01 -0.06952 -0.08663     TRUE            
+ cross_domain_comparison smollm3_3b      awe - amusement  0.69583  0.41041  0.98125  22.95 4.21e-05  0.48390  0.59296     TRUE            
+ cross_domain_comparison smollm3_3b      awe - curiosity  1.12361  0.68497  1.56226   9.20 2.46e-04  0.81105  0.98709     TRUE            
+ cross_domain_comparison smollm3_3b         awe - random  1.13889  0.68533  1.59245   9.35 2.73e-04  0.79901  0.95847     TRUE            
+               S_minus_T   qwen3_4b       joy - baseline -0.90417 -1.15637 -0.65196  13.92 2.23e-06 -0.73132 -1.00764     TRUE            
+               S_minus_T   qwen3_4b amusement - baseline -0.13194 -0.27473  0.01084 117.90 6.98e-02 -0.11535 -0.16714     TRUE            
+               S_minus_T   qwen3_4b curiosity - baseline  0.19444  0.04000  0.34889  52.60 1.46e-02  0.16810  0.24581     TRUE            
+               S_minus_T   qwen3_4b    random - baseline  0.00417 -0.10202  0.11035  98.59 9.38e-01  0.00409  0.00715     TRUE            
+               S_minus_T   qwen3_4b      awe - amusement -0.39167 -0.56918 -0.21415  28.09 1.03e-04 -0.34267 -0.48522     TRUE            
+               S_minus_T   qwen3_4b      awe - curiosity -0.71806 -0.96395 -0.47216  18.25 8.15e-06 -0.56038 -0.74056    FALSE            
+               S_minus_T   qwen3_4b         awe - random -0.52778 -0.71967 -0.33588  35.46 2.65e-06 -0.42991 -0.57584    FALSE            
+               S_minus_T smollm3_3b       joy - baseline -0.63750 -0.85554 -0.41946  10.76 5.24e-05 -0.58179 -0.89176    FALSE            
+               S_minus_T smollm3_3b amusement - baseline -0.34861 -0.49635 -0.20087  33.78 3.19e-05 -0.31084 -0.46673    FALSE            
+               S_minus_T smollm3_3b curiosity - baseline -0.33889 -0.52360 -0.15417  16.74 1.25e-03 -0.30535 -0.45278    FALSE            
+               S_minus_T smollm3_3b    random - baseline -0.11250 -0.22912  0.00412  97.73 5.85e-02 -0.10722 -0.17610     TRUE            
+               S_minus_T smollm3_3b      awe - amusement -0.14028 -0.36373  0.08318  11.78 1.96e-01 -0.12401 -0.18422    FALSE            
+               S_minus_T smollm3_3b      awe - curiosity -0.15000 -0.33012  0.03012  17.32 9.70e-02 -0.13784 -0.20336    FALSE            
+               S_minus_T smollm3_3b         awe - random -0.37639 -0.62193 -0.13085   8.78 7.20e-03 -0.34492 -0.54239    FALSE            
+               G_minus_T   qwen3_4b       joy - baseline -0.99861 -1.33372 -0.66351  14.04 1.66e-05 -0.65715 -0.85144    FALSE            
+               G_minus_T   qwen3_4b amusement - baseline -0.51528 -0.72077 -0.30978  32.21 1.43e-05 -0.38740 -0.53048    FALSE            
+               G_minus_T   qwen3_4b curiosity - baseline -0.17778 -0.34041 -0.01514 118.87 3.24e-02 -0.13840 -0.19760     TRUE            
+               G_minus_T   qwen3_4b    random - baseline  0.03472 -0.08820  0.15764 108.18 5.77e-01  0.03081  0.05128     TRUE            
+               G_minus_T   qwen3_4b      awe - amusement -0.75000 -0.95600 -0.54400  89.03 1.57e-10 -0.52819 -0.68166     TRUE            
+               G_minus_T   qwen3_4b      awe - curiosity -1.08750 -1.33158 -0.84342  44.49 1.51e-11 -0.72272 -0.91467    FALSE            
+               G_minus_T   qwen3_4b         awe - random -1.30000 -1.57196 -1.02804  50.31 5.85e-13 -0.80662 -0.97698    FALSE            
+               G_minus_T smollm3_3b       joy - baseline -0.91528 -1.18817 -0.64239  14.38 4.06e-06 -0.66632 -0.92023    FALSE            
+               G_minus_T smollm3_3b amusement - baseline -0.39722 -0.62862 -0.16582  26.08 1.57e-03 -0.28166 -0.38374    FALSE            
+               G_minus_T smollm3_3b curiosity - baseline -0.47083 -0.67482 -0.26684  36.30 3.92e-05 -0.34365 -0.47375    FALSE            
+               G_minus_T smollm3_3b    random - baseline -0.06806 -0.22240  0.08629 118.84 3.84e-01 -0.05335 -0.07971     TRUE            
+               G_minus_T smollm3_3b      awe - amusement -0.67500 -0.86086 -0.48914  27.72 4.45e-08 -0.53500 -0.77335    FALSE            
+               G_minus_T smollm3_3b      awe - curiosity -0.60139 -0.84344 -0.35934  27.01 2.34e-05 -0.42741 -0.56034    FALSE            
+               G_minus_T smollm3_3b         awe - random -1.00417 -1.28495 -0.72339  14.95 1.58e-06 -0.72136 -0.97427    FALSE            
+
+8.2 and 8.3 Effect sizes and paired differences of panel means (primary contrasts)
+                 outcome        llm       contrast        F     F_df   d_model       d_z      d_av panel_diff panel_lo panel_hi sd_rater_slope sd_prompt_slope sigma
+                abstract   qwen3_4b awe - baseline 7.32e+01  1, 16.2  9.58e-01  1.12e+00  1.48e+00   1.51e+00   1.2630  1.74814        0.30951           1.299 0.586
+                abstract   qwen3_4b      awe - joy 3.98e-24  1, 97.5  1.45e-13 -1.03e-16 -1.08e-16  -9.58e-17  -0.1682  0.16821        0.04475           0.869 0.576
+                abstract smollm3_3b awe - baseline 7.92e+01  1, 19.8  9.31e-01  1.10e+00  1.36e+00   1.36e+00   1.1370  1.58524        0.25186           1.196 0.567
+                abstract smollm3_3b      awe - joy 1.45e+01  1, 82.2  2.88e-01  3.64e-01  3.56e-01   3.40e-01   0.1711  0.50941        0.06344           0.878 0.558
+              generality   qwen3_4b awe - baseline 1.20e+00  1, 52.8 -8.82e-02 -1.09e-01 -1.25e-01  -1.17e-01  -0.3093  0.07596        0.10701           1.008 0.601
+              generality   qwen3_4b      awe - joy 1.23e+01  1, 22.5 -2.67e-01 -3.84e-01 -3.27e-01  -2.99e-01  -0.4392 -0.15807        0.11462           0.691 0.617
+              generality smollm3_3b awe - baseline 9.80e-01  1, 24.2  8.77e-02  1.13e-01  1.04e-01   1.04e-01  -0.0632  0.27152        0.15361           0.867 0.563
+              generality smollm3_3b      awe - joy 4.67e+00 1, 118.9  1.39e-01  1.97e-01  1.51e-01   1.40e-01   0.0118  0.26875        0.00138           0.635 0.553
+    underlying_structure   qwen3_4b awe - baseline 6.00e+01  1, 39.9  6.08e-01  7.93e-01  8.11e-01   6.25e-01   0.4825  0.76750        0.08941           0.732 0.507
+    underlying_structure   qwen3_4b      awe - joy 3.22e+01  1, 32.8  3.90e-01  5.83e-01  4.82e-01   3.49e-01   0.2406  0.45663        0.06910           0.519 0.513
+    underlying_structure smollm3_3b awe - baseline 5.65e+01  1, 47.2  6.12e-01  7.64e-01  8.34e-01   6.88e-01   0.5247  0.85025        0.09839           0.850 0.514
+    underlying_structure smollm3_3b      awe - joy 4.74e+01  1, 58.8  4.68e-01  6.43e-01  6.08e-01   4.46e-01   0.3205  0.57113        0.03408           0.628 0.507
+      intangible_content   qwen3_4b awe - baseline 1.08e+02  1, 44.9  9.48e-01  1.10e+00  1.25e+00   1.15e+00   0.9596  1.33765        0.13549           1.011 0.461
+      intangible_content   qwen3_4b      awe - joy 2.41e-01 1, 111.7 -3.55e-02 -4.51e-02 -4.45e-02  -3.19e-02  -0.1598  0.09595        0.01984           0.663 0.430
+      intangible_content smollm3_3b awe - baseline 9.85e+01  1, 23.4  9.77e-01  1.17e+00  1.23e+00   1.18e+00   0.9943  1.35846        0.18310           0.967 0.491
+      intangible_content smollm3_3b      awe - joy 2.02e+01  1, 85.2  3.21e-01  4.24e-01  3.66e-01   2.97e-01   0.1704  0.42403        0.04100           0.648 0.467
+ cross_domain_comparison   qwen3_4b awe - baseline 6.92e+01  1, 14.2  1.02e+00  1.15e+00  1.49e+00   1.65e+00   1.3951  1.91321        0.36672           1.400 0.527
+ cross_domain_comparison   qwen3_4b      awe - joy 2.51e+00 1, 119.0  1.26e-01  1.45e-01  1.42e-01   2.10e-01  -0.0526  0.47202        0.00566           1.404 0.634
+ cross_domain_comparison smollm3_3b awe - baseline 3.14e+01   1, 9.4  7.75e-01  9.43e-01  1.25e+00   1.09e+00   0.8813  1.29925        0.40082           1.114 0.537
+ cross_domain_comparison smollm3_3b      awe - joy 1.52e+01  1, 26.7  3.57e-01  4.40e-01  4.56e-01   4.96e-01   0.2924  0.69932        0.18348           1.069 0.613
+               S_minus_T   qwen3_4b awe - baseline 2.89e+01  1, 32.1 -4.24e-01 -5.66e-01 -6.91e-01  -5.24e-01  -0.6909 -0.35629        0.11888           0.852 0.628
+               S_minus_T   qwen3_4b      awe - joy 1.90e+01  1, 47.5  3.21e-01  4.36e-01  5.23e-01   3.81e-01   0.2229  0.53820        0.08836           0.796 0.618
+               S_minus_T smollm3_3b awe - baseline 2.04e+01  1, 10.7 -4.34e-01 -6.42e-01 -6.94e-01  -4.89e-01  -0.6265 -0.35126        0.20325           0.671 0.624
+               S_minus_T smollm3_3b      awe - joy 6.10e+00 1, 105.2  1.45e-01  2.27e-01  2.29e-01   1.49e-01   0.0302  0.26706        0.01534           0.552 0.613
+               G_minus_T   qwen3_4b awe - baseline 8.34e+01  1, 37.9 -7.92e-01 -9.69e-01 -1.21e+00  -1.27e+00  -1.5014 -1.02914        0.17268           1.242 0.700
+               G_minus_T   qwen3_4b      awe - joy 7.00e+00  1, 26.8 -2.01e-01 -2.82e-01 -2.75e-01  -2.67e-01  -0.4377 -0.09565        0.12724           0.852 0.713
+               G_minus_T smollm3_3b awe - baseline 5.78e+01  1, 14.8 -7.43e-01 -9.84e-01 -1.03e+00  -1.07e+00  -1.2692 -0.87528        0.24490           1.010 0.708
+               G_minus_T smollm3_3b      awe - joy 4.21e+00 1, 101.9 -1.30e-01 -1.89e-01 -1.74e-01  -1.57e-01  -0.3070 -0.00688        0.02567           0.731 0.680
+
+No primary contrast gave a convergence warning.
+
+8.3 ICC among the 6 raters (two-way; consistency and absolute agreement; single rater and mean of 6)
+                 outcome        llm replies consistency_single agreement_single consistency_mean agreement_mean
+                abstract   qwen3_4b     840              0.795            0.744            0.959          0.946
+                abstract smollm3_3b     840              0.780            0.702            0.955          0.934
+                abstract       both    1680              0.789            0.726            0.957          0.941
+              generality   qwen3_4b     840              0.721            0.663            0.939          0.922
+              generality smollm3_3b     840              0.738            0.683            0.944          0.928
+              generality       both    1680              0.733            0.677            0.943          0.926
+    underlying_structure   qwen3_4b     840              0.714            0.398            0.937          0.799
+    underlying_structure smollm3_3b     840              0.726            0.417            0.941          0.811
+    underlying_structure       both    1680              0.722            0.411            0.940          0.807
+      intangible_content   qwen3_4b     840              0.832            0.772            0.968          0.953
+      intangible_content smollm3_3b     840              0.815            0.734            0.964          0.943
+      intangible_content       both    1680              0.825            0.756            0.966          0.949
+ cross_domain_comparison   qwen3_4b     840              0.860            0.824            0.974          0.966
+ cross_domain_comparison smollm3_3b     840              0.747            0.712            0.947          0.937
+ cross_domain_comparison       both    1680              0.832            0.798            0.967          0.960
+
+Mean rating by rater (all conditions)
+ rater_ID        llm abstract generality underlying_structure intangible_content cross_domain_comparison
+    haiku   qwen3_4b     5.23       3.57                 3.37               5.29                    1.80
+     luna   qwen3_4b     4.41       4.22                 4.72               5.40                    2.52
+     opus   qwen3_4b     4.50       3.47                 3.04               4.66                    1.90
+      sol   qwen3_4b     4.83       3.77                 4.82               5.46                    2.17
+   sonnet   qwen3_4b     5.14       3.82                 2.99               4.85                    1.98
+    terra   qwen3_4b     4.57       3.24                 4.42               5.29                    1.66
+    haiku smollm3_3b     5.13       3.35                 3.28               4.95                    1.34
+     luna smollm3_3b     4.15       3.92                 4.56               5.22                    1.86
+     opus smollm3_3b     4.29       3.18                 2.80               4.27                    1.44
+      sol smollm3_3b     4.61       3.43                 4.61               5.22                    1.55
+   sonnet smollm3_3b     4.96       3.57                 2.82               4.50                    1.51
+    terra smollm3_3b     4.21       2.97                 4.14               5.00                    1.23
+
+8.4 Within-message correlations of panel means (seven replies per message; lexical measures from ../analysis;
+    P, C2, depth, r1 = the study's ratings by its nine raters)
+                       a                       b           r.qwen3_4b         r.smollm3_3b
+                abstract              generality    0.23 [0.16, 0.29]    0.39 [0.33, 0.45]
+                abstract    underlying_structure    0.45 [0.39, 0.51]    0.60 [0.55, 0.65]
+              generality    underlying_structure    0.26 [0.19, 0.33]    0.41 [0.34, 0.46]
+                abstract      intangible_content    0.92 [0.91, 0.93]    0.87 [0.85, 0.88]
+              generality      intangible_content    0.26 [0.19, 0.32]    0.34 [0.28, 0.40]
+    underlying_structure      intangible_content    0.51 [0.45, 0.56]    0.70 [0.66, 0.73]
+                abstract cross_domain_comparison    0.55 [0.49, 0.60]    0.38 [0.31, 0.44]
+              generality cross_domain_comparison -0.18 [-0.25, -0.11]  -0.01 [-0.08, 0.07]
+    underlying_structure cross_domain_comparison    0.32 [0.25, 0.38]    0.24 [0.17, 0.31]
+      intangible_content cross_domain_comparison    0.46 [0.40, 0.52]    0.34 [0.28, 0.41]
+                abstract                    conc -0.24 [-0.30, -0.17] -0.31 [-0.38, -0.25]
+              generality                    conc -0.22 [-0.28, -0.15] -0.22 [-0.29, -0.15]
+    underlying_structure                    conc  -0.05 [-0.12, 0.03] -0.21 [-0.28, -0.14]
+      intangible_content                    conc -0.30 [-0.37, -0.23] -0.36 [-0.43, -0.30]
+ cross_domain_comparison                    conc    0.15 [0.08, 0.23]    0.13 [0.06, 0.20]
+                abstract                 spec_wn -0.08 [-0.15, -0.01] -0.21 [-0.28, -0.14]
+              generality                 spec_wn -0.18 [-0.25, -0.11] -0.20 [-0.27, -0.13]
+    underlying_structure                 spec_wn -0.07 [-0.15, -0.00] -0.15 [-0.22, -0.08]
+      intangible_content                 spec_wn -0.12 [-0.20, -0.05] -0.20 [-0.27, -0.13]
+ cross_domain_comparison                 spec_wn   0.05 [-0.02, 0.12]  -0.04 [-0.12, 0.03]
+                abstract               spec_norm   0.02 [-0.05, 0.09] -0.15 [-0.22, -0.08]
+              generality               spec_norm -0.21 [-0.27, -0.13] -0.21 [-0.28, -0.14]
+    underlying_structure               spec_norm   0.05 [-0.03, 0.12] -0.10 [-0.17, -0.03]
+      intangible_content               spec_norm  -0.04 [-0.12, 0.03] -0.14 [-0.21, -0.07]
+ cross_domain_comparison               spec_norm    0.29 [0.22, 0.35]    0.15 [0.08, 0.22]
+                abstract                 overlap -0.37 [-0.43, -0.31] -0.34 [-0.41, -0.28]
+              generality                 overlap -0.19 [-0.26, -0.12] -0.22 [-0.29, -0.15]
+    underlying_structure                 overlap -0.17 [-0.24, -0.10] -0.20 [-0.27, -0.13]
+      intangible_content                 overlap -0.35 [-0.41, -0.29] -0.32 [-0.39, -0.25]
+ cross_domain_comparison                 overlap -0.24 [-0.31, -0.17] -0.22 [-0.29, -0.15]
+                abstract                 n_words  -0.05 [-0.12, 0.03]    0.22 [0.15, 0.29]
+              generality                 n_words  -0.02 [-0.09, 0.05]    0.08 [0.00, 0.15]
+    underlying_structure                 n_words    0.09 [0.01, 0.16]    0.28 [0.21, 0.34]
+      intangible_content                 n_words  -0.01 [-0.08, 0.07]    0.29 [0.22, 0.36]
+ cross_domain_comparison                 n_words   0.01 [-0.07, 0.08]    0.25 [0.18, 0.32]
+                abstract                       P    0.71 [0.67, 0.74]    0.68 [0.64, 0.72]
+              generality                       P   0.04 [-0.04, 0.11]    0.20 [0.13, 0.27]
+    underlying_structure                       P    0.64 [0.59, 0.68]    0.72 [0.68, 0.75]
+      intangible_content                       P    0.75 [0.71, 0.78]    0.77 [0.74, 0.80]
+ cross_domain_comparison                       P    0.54 [0.49, 0.59]    0.42 [0.36, 0.48]
+                abstract                      C2    0.28 [0.21, 0.34]    0.47 [0.41, 0.52]
+              generality                      C2   0.03 [-0.04, 0.10]    0.22 [0.15, 0.29]
+    underlying_structure                      C2    0.58 [0.53, 0.63]    0.65 [0.60, 0.69]
+      intangible_content                      C2    0.34 [0.27, 0.40]    0.54 [0.49, 0.59]
+ cross_domain_comparison                      C2    0.21 [0.13, 0.27]    0.27 [0.20, 0.34]
+                abstract                   depth    0.59 [0.54, 0.63]    0.62 [0.58, 0.67]
+              generality                   depth   0.04 [-0.04, 0.11]    0.22 [0.15, 0.29]
+    underlying_structure                   depth    0.66 [0.62, 0.70]    0.72 [0.69, 0.76]
+      intangible_content                   depth    0.64 [0.59, 0.68]    0.71 [0.68, 0.75]
+ cross_domain_comparison                   depth    0.45 [0.39, 0.50]    0.38 [0.32, 0.44]
+                abstract                      r1    0.57 [0.52, 0.62]    0.58 [0.53, 0.63]
+              generality                      r1  -0.02 [-0.09, 0.06]    0.18 [0.11, 0.25]
+    underlying_structure                      r1    0.64 [0.59, 0.68]    0.70 [0.66, 0.74]
+      intangible_content                      r1    0.61 [0.56, 0.66]    0.68 [0.63, 0.71]
+ cross_domain_comparison                      r1    0.51 [0.46, 0.56]    0.46 [0.40, 0.51]
+
+8.5 Rating with no definition (a1) regressed on the four features, and on the lexical measures (within-message,
+    standardized; description: the intervals do not take the grouping by message into account)
+        llm    predictors                    term    beta      lo       hi    R2
+   qwen3_4b four features              generality  0.0555  0.0277  0.08330 0.868
+   qwen3_4b four features    underlying_structure -0.0515 -0.0810 -0.02207 0.868
+   qwen3_4b four features      intangible_content  0.8463  0.8142  0.87848 0.868
+   qwen3_4b four features cross_domain_comparison  0.1843  0.1543  0.21433 0.868
+   qwen3_4b       lexical                    conc -0.2299 -0.2971 -0.16269 0.057
+   qwen3_4b       lexical                 spec_wn -0.0332 -0.1004  0.03403 0.057
+ smollm3_3b four features              generality  0.1353  0.0993  0.17131 0.772
+ smollm3_3b four features    underlying_structure -0.0491 -0.0959 -0.00222 0.772
+ smollm3_3b four features      intangible_content  0.8156  0.7683  0.86278 0.772
+ smollm3_3b four features cross_domain_comparison  0.1116  0.0767  0.14652 0.772
+ smollm3_3b       lexical                    conc -0.2808 -0.3466 -0.21505 0.117
+ smollm3_3b       lexical                 spec_wn -0.1380 -0.2038 -0.07226 0.117
+
+8.6 Primary contrasts with lexical concreteness and WordNet specificity as covariates
+              outcome        llm       contrast       b      lo      hi        p             b_conc          b_spec_wn singular
+ underlying_structure   qwen3_4b awe - baseline  0.6214  0.4594  0.7835 1.99e-09 -0.450 (p = 0.144) -2.726 (p = 0.162)    FALSE
+ underlying_structure   qwen3_4b      awe - joy  0.3487  0.2204  0.4771 3.10e-06  0.014 (p = 0.956) -0.125 (p = 0.946)     TRUE
+ underlying_structure smollm3_3b awe - baseline  0.6229  0.4423  0.8035 1.24e-08 -1.097 (p = 0.001) -3.875 (p = 0.059)    FALSE
+ underlying_structure smollm3_3b      awe - joy  0.4333  0.3006  0.5661 1.47e-08 -0.406 (p = 0.192) -3.059 (p = 0.101)    FALSE
+           generality   qwen3_4b awe - baseline -0.1175 -0.3294  0.0944 2.71e-01 -0.989 (p = 0.009) -3.806 (p = 0.116)    FALSE
+           generality   qwen3_4b      awe - joy -0.2249 -0.3993 -0.0504 1.39e-02 -1.147 (p = 0.000) -4.323 (p = 0.058)    FALSE
+           generality smollm3_3b awe - baseline  0.0146 -0.1988  0.2279 8.89e-01 -1.005 (p = 0.008) -8.086 (p = 0.001)    FALSE
+           generality smollm3_3b      awe - joy  0.1088 -0.0194  0.2371 9.55e-02 -0.577 (p = 0.103) -7.505 (p = 0.000)     TRUE
+   intangible_content   qwen3_4b awe - baseline  1.1674  0.9519  1.3828 1.06e-13 -1.746 (p = 0.000) -0.427 (p = 0.849)     TRUE
+   intangible_content   qwen3_4b      awe - joy  0.0274 -0.0968  0.1516 6.63e-01 -1.212 (p = 0.000) -1.283 (p = 0.506)     TRUE
+   intangible_content smollm3_3b awe - baseline  1.0594  0.8237  1.2951 1.05e-08 -2.234 (p = 0.000) -5.709 (p = 0.008)    FALSE
+   intangible_content smollm3_3b      awe - joy  0.2780  0.1479  0.4081 5.55e-05 -1.655 (p = 0.000) -5.164 (p = 0.006)     TRUE
+    with the length of the reply in words as a covariate
+                 outcome        llm       contrast       b      lo      hi        p          b_n_words singular
+                abstract   qwen3_4b awe - baseline  1.5010  1.1272  1.8748 2.02e-07 -0.002 (p = 0.763)    FALSE
+                abstract   qwen3_4b      awe - joy -0.0119 -0.1866  0.1628 8.93e-01 -0.005 (p = 0.258)     TRUE
+                abstract smollm3_3b awe - baseline  1.3542  1.0262  1.6822 1.55e-08  0.000 (p = 0.865)    FALSE
+                abstract smollm3_3b      awe - joy  0.3523  0.1741  0.5305 1.74e-04  0.002 (p = 0.323)     TRUE
+              generality   qwen3_4b awe - baseline -0.1219 -0.3375  0.0937 2.62e-01 -0.002 (p = 0.705)    FALSE
+              generality   qwen3_4b      awe - joy -0.3201 -0.4950 -0.1452 9.98e-04 -0.010 (p = 0.027)    FALSE
+              generality smollm3_3b awe - baseline  0.0225 -0.2034  0.2484 8.40e-01  0.004 (p = 0.026)    FALSE
+              generality smollm3_3b      awe - joy  0.1571  0.0284  0.2857 1.71e-02  0.002 (p = 0.096)     TRUE
+    underlying_structure   qwen3_4b awe - baseline  0.6387  0.4743  0.8031 1.07e-09  0.005 (p = 0.212)    FALSE
+    underlying_structure   qwen3_4b      awe - joy  0.3672  0.2430  0.4914 1.01e-06  0.009 (p = 0.014)     TRUE
+    underlying_structure smollm3_3b awe - baseline  0.6292  0.4381  0.8203 1.79e-08  0.003 (p = 0.066)    FALSE
+    underlying_structure smollm3_3b      awe - joy  0.4541  0.3236  0.5846 2.92e-09  0.001 (p = 0.370)    FALSE
+      intangible_content   qwen3_4b awe - baseline  1.1560  0.9321  1.3799 1.13e-13  0.003 (p = 0.569)     TRUE
+      intangible_content   qwen3_4b      awe - joy -0.0351 -0.1655  0.0953 5.95e-01 -0.001 (p = 0.707)     TRUE
+      intangible_content smollm3_3b awe - baseline  1.1102  0.8577  1.3626 1.25e-09  0.003 (p = 0.061)    FALSE
+      intangible_content smollm3_3b      awe - joy  0.3192  0.1887  0.4496 5.25e-06  0.003 (p = 0.023)     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline  1.6483  1.2215  2.0751 7.68e-07 -0.002 (p = 0.626)     TRUE
+ cross_domain_comparison   qwen3_4b      awe - joy  0.2357 -0.0245  0.4959 7.54e-02  0.012 (p = 0.131)     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline  1.0791  0.6391  1.5191 2.86e-04  0.001 (p = 0.710)     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy  0.5045  0.2425  0.7665 5.02e-04  0.001 (p = 0.536)    FALSE
+
+8.7 The study's principles and depth, primary contrasts, with its nine raters and with the raters of this analysis alone
+ study_outcome                                raters        llm       contrast     b    lo    hi        p singular
+    principles                           nine raters   qwen3_4b awe - baseline 1.454 1.192 1.716 5.06e-11    FALSE
+    principles                           nine raters   qwen3_4b      awe - joy 0.404 0.259 0.548 1.88e-07     TRUE
+    principles                           nine raters smollm3_3b awe - baseline 1.366 1.116 1.615 4.55e-13    FALSE
+    principles                           nine raters smollm3_3b      awe - joy 0.535 0.363 0.707 1.41e-08    FALSE
+    principles sonnet, haiku, opus, luna, terra, sol   qwen3_4b awe - baseline 1.290 1.095 1.484 7.79e-16    FALSE
+    principles sonnet, haiku, opus, luna, terra, sol   qwen3_4b      awe - joy 0.401 0.265 0.536 5.06e-08     TRUE
+    principles sonnet, haiku, opus, luna, terra, sol smollm3_3b awe - baseline 1.226 1.039 1.414 8.43e-23    FALSE
+    principles sonnet, haiku, opus, luna, terra, sol smollm3_3b      awe - joy 0.485 0.325 0.644 2.45e-08     TRUE
+         depth                           nine raters   qwen3_4b awe - baseline 0.886 0.636 1.136 1.15e-06    FALSE
+         depth                           nine raters   qwen3_4b      awe - joy 0.292 0.172 0.411 4.40e-06     TRUE
+         depth                           nine raters smollm3_3b awe - baseline 0.950 0.719 1.181 5.37e-09    FALSE
+         depth                           nine raters smollm3_3b      awe - joy 0.400 0.249 0.551 9.05e-07    FALSE
+         depth sonnet, haiku, opus, luna, terra, sol   qwen3_4b awe - baseline 0.711 0.543 0.879 4.24e-09    FALSE
+         depth sonnet, haiku, opus, luna, terra, sol   qwen3_4b      awe - joy 0.285 0.169 0.401 6.41e-06    FALSE
+         depth sonnet, haiku, opus, luna, terra, sol smollm3_3b awe - baseline 0.806 0.645 0.967 6.44e-16    FALSE
+         depth sonnet, haiku, opus, luna, terra, sol smollm3_3b      awe - joy 0.348 0.215 0.481 9.45e-07     TRUE
+
+8.8 Sensitivity analyses, primary contrasts
+                 outcome        llm       contrast                            analysis         b       lo       hi        p singular
+                abstract   qwen3_4b awe - baseline rater fixed, crossed with condition  1.51e+00  1.26297  1.74814 6.51e-23    FALSE
+                abstract   qwen3_4b      awe - joy rater fixed, crossed with condition  4.31e-14 -0.16821  0.16821 1.00e+00    FALSE
+                abstract smollm3_3b awe - baseline rater fixed, crossed with condition  1.36e+00  1.13698  1.58524 2.75e-22    FALSE
+                abstract smollm3_3b      awe - joy rater fixed, crossed with condition  3.40e-01  0.17114  0.50941 1.17e-04    FALSE
+              generality   qwen3_4b awe - baseline rater fixed, crossed with condition -1.17e-01 -0.30930  0.07596 2.33e-01    FALSE
+              generality   qwen3_4b      awe - joy rater fixed, crossed with condition -2.99e-01 -0.43915 -0.15807 5.04e-05    FALSE
+              generality smollm3_3b awe - baseline rater fixed, crossed with condition  1.04e-01 -0.06319  0.27152 2.20e-01    FALSE
+              generality smollm3_3b      awe - joy rater fixed, crossed with condition  1.40e-01  0.01181  0.26875 3.26e-02    FALSE
+    underlying_structure   qwen3_4b awe - baseline rater fixed, crossed with condition  6.25e-01  0.48250  0.76750 2.39e-14    FALSE
+    underlying_structure   qwen3_4b      awe - joy rater fixed, crossed with condition  3.49e-01  0.24059  0.45663 3.36e-09    FALSE
+    underlying_structure smollm3_3b awe - baseline rater fixed, crossed with condition  6.88e-01  0.52475  0.85025 1.33e-13    FALSE
+    underlying_structure smollm3_3b      awe - joy rater fixed, crossed with condition  4.46e-01  0.32054  0.57113 1.29e-10    FALSE
+      intangible_content   qwen3_4b awe - baseline rater fixed, crossed with condition  1.15e+00  0.95957  1.33765 2.66e-22    FALSE
+      intangible_content   qwen3_4b      awe - joy rater fixed, crossed with condition -3.19e-02 -0.15984  0.09595 6.22e-01    FALSE
+      intangible_content smollm3_3b awe - baseline rater fixed, crossed with condition  1.18e+00  0.99432  1.35846 4.19e-24    FALSE
+      intangible_content smollm3_3b      awe - joy rater fixed, crossed with condition  2.97e-01  0.17041  0.42403 8.98e-06    FALSE
+ cross_domain_comparison   qwen3_4b awe - baseline rater fixed, crossed with condition  1.65e+00  1.39512  1.91321 9.43e-24    FALSE
+ cross_domain_comparison   qwen3_4b      awe - joy rater fixed, crossed with condition  2.10e-01 -0.05258  0.47202 1.16e-01    FALSE
+ cross_domain_comparison smollm3_3b awe - baseline rater fixed, crossed with condition  1.09e+00  0.88131  1.29925 3.01e-18    FALSE
+ cross_domain_comparison smollm3_3b      awe - joy rater fixed, crossed with condition  4.96e-01  0.29235  0.69932 4.19e-06    FALSE
+               S_minus_T   qwen3_4b awe - baseline rater fixed, crossed with condition -5.24e-01 -0.69093 -0.35629 8.56e-09    FALSE
+               S_minus_T   qwen3_4b      awe - joy rater fixed, crossed with condition  3.81e-01  0.22291  0.53820 5.06e-06    FALSE
+               S_minus_T smollm3_3b awe - baseline rater fixed, crossed with condition -4.89e-01 -0.62652 -0.35126 1.37e-10    FALSE
+               S_minus_T smollm3_3b      awe - joy rater fixed, crossed with condition  1.49e-01  0.03016  0.26706 1.44e-02    FALSE
+               G_minus_T   qwen3_4b awe - baseline rater fixed, crossed with condition -1.27e+00 -1.50141 -1.02914 6.49e-19    FALSE
+               G_minus_T   qwen3_4b      awe - joy rater fixed, crossed with condition -2.67e-01 -0.43769 -0.09565 2.51e-03    FALSE
+               G_minus_T smollm3_3b awe - baseline rater fixed, crossed with condition -1.07e+00 -1.26916 -0.87528 2.54e-19    FALSE
+               G_minus_T smollm3_3b      awe - joy rater fixed, crossed with condition -1.57e-01 -0.30701 -0.00688 4.05e-02    FALSE
+                abstract   qwen3_4b awe - baseline                      without sonnet  1.57e+00  1.16977  1.96690 2.65e-06    FALSE
+                abstract   qwen3_4b      awe - joy                      without sonnet  1.00e-02 -0.16268  0.18268 9.09e-01     TRUE
+                abstract smollm3_3b awe - baseline                      without sonnet  1.41e+00  1.06197  1.75136 9.43e-07    FALSE
+                abstract smollm3_3b      awe - joy                      without sonnet  3.45e-01  0.16488  0.52512 3.22e-04     TRUE
+              generality   qwen3_4b awe - baseline                      without sonnet -1.13e-01 -0.34261  0.11594 3.20e-01    FALSE
+              generality   qwen3_4b      awe - joy                      without sonnet -3.03e-01 -0.50484 -0.10183 6.55e-03    FALSE
+              generality smollm3_3b awe - baseline                      without sonnet  9.67e-02 -0.15165  0.34499 4.17e-01    FALSE
+              generality smollm3_3b      awe - joy                      without sonnet  1.35e-01  0.00518  0.26482 4.17e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                      without sonnet  6.23e-01  0.44431  0.80236 3.57e-07    FALSE
+    underlying_structure   qwen3_4b      awe - joy                      without sonnet  3.32e-01  0.20427  0.45907 1.30e-05     TRUE
+    underlying_structure smollm3_3b awe - baseline                      without sonnet  7.00e-01  0.50372  0.89628 6.89e-08    FALSE
+    underlying_structure smollm3_3b      awe - joy                      without sonnet  4.40e-01  0.30493  0.57507 1.22e-07    FALSE
+      intangible_content   qwen3_4b awe - baseline                      without sonnet  1.11e+00  0.89344  1.31989 2.77e-13     TRUE
+      intangible_content   qwen3_4b      awe - joy                      without sonnet -3.17e-02 -0.15764  0.09431 6.19e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                      without sonnet  1.12e+00  0.89284  1.33716 1.39e-10     TRUE
+      intangible_content smollm3_3b      awe - joy                      without sonnet  2.82e-01  0.15486  0.40848 3.05e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                      without sonnet  1.64e+00  1.12310  2.15690 5.65e-05     TRUE
+ cross_domain_comparison   qwen3_4b      awe - joy                      without sonnet  2.23e-01 -0.04529  0.49196 1.02e-01     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline                      without sonnet  1.07e+00  0.52531  1.62469 2.76e-03     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                      without sonnet  5.15e-01  0.21768  0.81232 2.04e-03     TRUE
+               S_minus_T   qwen3_4b awe - baseline                      without sonnet -4.83e-01 -0.67070 -0.29597 7.43e-06     TRUE
+               S_minus_T   qwen3_4b      awe - joy                      without sonnet  3.63e-01  0.18518  0.54149 2.31e-04     TRUE
+               S_minus_T smollm3_3b awe - baseline                      without sonnet -4.15e-01 -0.61207 -0.21793 5.49e-04     TRUE
+               S_minus_T smollm3_3b      awe - joy                      without sonnet  1.58e-01  0.03110  0.28557 1.69e-02    FALSE
+               G_minus_T   qwen3_4b awe - baseline                      without sonnet -1.22e+00 -1.50457 -0.93543 6.63e-10    FALSE
+               G_minus_T   qwen3_4b      awe - joy                      without sonnet -2.72e-01 -0.50464 -0.03870 2.54e-02    FALSE
+               G_minus_T smollm3_3b awe - baseline                      without sonnet -1.02e+00 -1.33790 -0.69877 2.67e-05    FALSE
+               G_minus_T smollm3_3b      awe - joy                      without sonnet -1.47e-01 -0.30096  0.00762 6.22e-02     TRUE
+                abstract   qwen3_4b awe - baseline                       without haiku  1.57e+00  1.17937  1.96397 2.13e-06    FALSE
+                abstract   qwen3_4b      awe - joy                       without haiku  1.83e-02 -0.15146  0.18813 8.31e-01     TRUE
+                abstract smollm3_3b awe - baseline                       without haiku  1.40e+00  1.04703  1.75297 1.57e-06    FALSE
+                abstract smollm3_3b      awe - joy                       without haiku  3.68e-01  0.19618  0.54049 4.62e-05     TRUE
+              generality   qwen3_4b awe - baseline                       without haiku -7.67e-02 -0.28640  0.13307 4.68e-01    FALSE
+              generality   qwen3_4b      awe - joy                       without haiku -3.37e-01 -0.51376 -0.15957 5.92e-04    FALSE
+              generality smollm3_3b awe - baseline                       without haiku  1.60e-01 -0.03485  0.35485 1.05e-01     TRUE
+              generality smollm3_3b      awe - joy                       without haiku  1.62e-01  0.02943  0.29390 1.70e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                       without haiku  6.57e-01  0.49724  0.81610 1.24e-10    FALSE
+    underlying_structure   qwen3_4b      awe - joy                       without haiku  3.45e-01  0.20835  0.48165 4.23e-05     TRUE
+    underlying_structure smollm3_3b awe - baseline                       without haiku  7.22e-01  0.53927  0.90406 1.06e-10    FALSE
+    underlying_structure smollm3_3b      awe - joy                       without haiku  4.57e-01  0.32142  0.59191 3.00e-08    FALSE
+      intangible_content   qwen3_4b awe - baseline                       without haiku  1.16e+00  0.92220  1.40114 3.26e-10    FALSE
+      intangible_content   qwen3_4b      awe - joy                       without haiku -2.50e-02 -0.15914  0.10914 7.12e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                       without haiku  1.19e+00  0.90957  1.47043 3.80e-07    FALSE
+      intangible_content smollm3_3b      awe - joy                       without haiku  3.13e-01  0.17753  0.44914 1.76e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                       without haiku  1.71e+00  1.23184  2.19483 1.41e-05    FALSE
+ cross_domain_comparison   qwen3_4b      awe - joy                       without haiku  2.28e-01 -0.04615  0.50282 1.02e-01     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline                       without haiku  1.15e+00  0.63860  1.66474 1.14e-03     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                       without haiku  5.38e-01  0.26331  0.81336 5.38e-04    FALSE
+               S_minus_T   qwen3_4b awe - baseline                       without haiku -5.05e-01 -0.71606 -0.29394 9.34e-05    FALSE
+               S_minus_T   qwen3_4b      awe - joy                       without haiku  3.70e-01  0.18837  0.55163 2.71e-04     TRUE
+               S_minus_T smollm3_3b awe - baseline                       without haiku -4.68e-01 -0.75804 -0.17863 6.54e-03    FALSE
+               S_minus_T smollm3_3b      awe - joy                       without haiku  1.43e-01  0.01204  0.27463 3.37e-02    FALSE
+               G_minus_T   qwen3_4b awe - baseline                       without haiku -1.24e+00 -1.53666 -0.94001 1.56e-08    FALSE
+               G_minus_T   qwen3_4b      awe - joy                       without haiku -3.12e-01 -0.50997 -0.11336 3.16e-03    FALSE
+               G_minus_T smollm3_3b awe - baseline                       without haiku -1.03e+00 -1.36611 -0.69389 5.28e-05    FALSE
+               G_minus_T smollm3_3b      awe - joy                       without haiku -1.52e-01 -0.30849  0.00515 5.78e-02     TRUE
+                abstract   qwen3_4b awe - baseline                        without opus  1.46e+00  1.03954  1.87379 1.25e-05    FALSE
+                abstract   qwen3_4b      awe - joy                        without opus -1.67e-03 -0.17395  0.17061 9.85e-01     TRUE
+                abstract smollm3_3b awe - baseline                        without opus  1.31e+00  0.97132  1.63868 5.58e-07    FALSE
+                abstract smollm3_3b      awe - joy                        without opus  3.28e-01  0.14911  0.50755 5.31e-04     TRUE
+              generality   qwen3_4b awe - baseline                        without opus -1.20e-01 -0.34735  0.10735 2.89e-01    FALSE
+              generality   qwen3_4b      awe - joy                        without opus -2.97e-01 -0.49862 -0.09471 7.61e-03    FALSE
+              generality smollm3_3b awe - baseline                        without opus  1.02e-01 -0.14640  0.34974 3.92e-01    FALSE
+              generality smollm3_3b      awe - joy                        without opus  1.33e-01  0.00303  0.26364 4.50e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                        without opus  5.93e-01  0.44091  0.74576 1.39e-09    FALSE
+    underlying_structure   qwen3_4b      awe - joy                        without opus  3.32e-01  0.20400  0.45933 1.69e-05     TRUE
+    underlying_structure smollm3_3b awe - baseline                        without opus  6.57e-01  0.47498  0.83836 4.43e-09    FALSE
+    underlying_structure smollm3_3b      awe - joy                        without opus  4.37e-01  0.29949  0.57385 1.20e-07    FALSE
+      intangible_content   qwen3_4b awe - baseline                        without opus  1.12e+00  0.89159  1.34175 1.54e-11     TRUE
+      intangible_content   qwen3_4b      awe - joy                        without opus -2.83e-02 -0.15688  0.10021 6.63e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                        without opus  1.14e+00  0.87672  1.40662 1.63e-07     TRUE
+      intangible_content smollm3_3b      awe - joy                        without opus  2.87e-01  0.15791  0.41542 3.33e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                        without opus  1.67e+00  1.15344  2.18322 4.60e-05    FALSE
+ cross_domain_comparison   qwen3_4b      awe - joy                        without opus  2.12e-01 -0.05826  0.48160 1.23e-01     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline                        without opus  1.10e+00  0.55394  1.65273 2.40e-03     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                        without opus  4.95e-01  0.19470  0.79530 3.10e-03    FALSE
+               S_minus_T   qwen3_4b awe - baseline                        without opus -5.23e-01 -0.74649 -0.30018 9.83e-05     TRUE
+               S_minus_T   qwen3_4b      awe - joy                        without opus  3.60e-01  0.18067  0.53933 2.73e-04     TRUE
+               S_minus_T smollm3_3b awe - baseline                        without opus -4.85e-01 -0.78161 -0.18839 6.56e-03    FALSE
+               S_minus_T smollm3_3b      awe - joy                        without opus  1.50e-01  0.02167  0.27833 2.42e-02    FALSE
+               G_minus_T   qwen3_4b awe - baseline                        without opus -1.24e+00 -1.53336 -0.93998 1.37e-08    FALSE
+               G_minus_T   qwen3_4b      awe - joy                        without opus -2.68e-01 -0.50163 -0.03503 2.71e-02    FALSE
+               G_minus_T smollm3_3b awe - baseline                        without opus -1.04e+00 -1.38718 -0.69282 7.49e-05    FALSE
+               G_minus_T smollm3_3b      awe - joy                        without opus -1.53e-01 -0.30529 -0.00138 4.80e-02     TRUE
+                abstract   qwen3_4b awe - baseline                        without luna  1.41e+00  1.07021  1.74646 2.44e-08    FALSE
+                abstract   qwen3_4b      awe - joy                        without luna -2.00e-02 -0.19956  0.15956 8.26e-01     TRUE
+                abstract smollm3_3b awe - baseline                        without luna  1.28e+00  0.98165  1.58835 7.34e-09    FALSE
+                abstract smollm3_3b      awe - joy                        without luna  3.17e-01  0.13014  0.50320 1.13e-03     TRUE
+              generality   qwen3_4b awe - baseline                        without luna -1.57e-01 -0.36528  0.05195 1.39e-01    FALSE
+              generality   qwen3_4b      awe - joy                        without luna -3.12e-01 -0.51466 -0.10868 5.22e-03    FALSE
+              generality smollm3_3b awe - baseline                        without luna  5.33e-02 -0.15106  0.25773 5.98e-01    FALSE
+              generality smollm3_3b      awe - joy                        without luna  1.42e-01  0.00527  0.27806 4.19e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                        without luna  6.35e-01  0.45188  0.81812 1.43e-07    FALSE
+    underlying_structure   qwen3_4b      awe - joy                        without luna  3.62e-01  0.22561  0.49773 9.68e-06     TRUE
+    underlying_structure smollm3_3b awe - baseline                        without luna  6.98e-01  0.49467  0.90200 8.34e-08    FALSE
+    underlying_structure smollm3_3b      awe - joy                        without luna  4.70e-01  0.33710  0.60290 2.61e-10     TRUE
+      intangible_content   qwen3_4b awe - baseline                        without luna  1.16e+00  0.91306  1.40694 3.39e-10     TRUE
+      intangible_content   qwen3_4b      awe - joy                        without luna -4.83e-02 -0.18087  0.08420 4.72e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                        without luna  1.21e+00  0.93875  1.47791 4.78e-08    FALSE
+      intangible_content smollm3_3b      awe - joy                        without luna  2.98e-01  0.15639  0.44027 8.97e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                        without luna  1.54e+00  1.16223  1.92444 4.36e-07     TRUE
+ cross_domain_comparison   qwen3_4b      awe - joy                        without luna  2.10e-01 -0.04734  0.46734 1.09e-01    FALSE
+ cross_domain_comparison smollm3_3b awe - baseline                        without luna  9.63e-01  0.60053  1.32614 1.84e-04     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                        without luna  4.35e-01  0.20066  0.66934 6.67e-04    FALSE
+               S_minus_T   qwen3_4b awe - baseline                        without luna -5.25e-01 -0.75482 -0.29518 1.43e-04     TRUE
+               S_minus_T   qwen3_4b      awe - joy                        without luna  4.10e-01  0.22875  0.59125 3.41e-05     TRUE
+               S_minus_T smollm3_3b awe - baseline                        without luna -5.10e-01 -0.80002 -0.21998 4.06e-03    FALSE
+               S_minus_T smollm3_3b      awe - joy                        without luna  1.72e-01  0.03449  0.30885 1.55e-02     TRUE
+               G_minus_T   qwen3_4b awe - baseline                        without luna -1.32e+00 -1.60292 -1.03042 2.12e-11     TRUE
+               G_minus_T   qwen3_4b      awe - joy                        without luna -2.63e-01 -0.50329 -0.02337 3.34e-02    FALSE
+               G_minus_T smollm3_3b awe - baseline                        without luna -1.15e+00 -1.42060 -0.88940 1.04e-08    FALSE
+               G_minus_T smollm3_3b      awe - joy                        without luna -1.57e-01 -0.31906  0.00573 5.85e-02     TRUE
+                abstract   qwen3_4b awe - baseline                       without terra  1.52e+00  1.06734  1.96266 2.36e-05     TRUE
+                abstract   qwen3_4b      awe - joy                       without terra  3.33e-03 -0.17860  0.18527 9.71e-01     TRUE
+                abstract smollm3_3b awe - baseline                       without terra  1.39e+00  1.02824  1.75509 2.21e-06    FALSE
+                abstract smollm3_3b      awe - joy                       without terra  3.40e-01  0.14791  0.53209 9.16e-04     TRUE
+              generality   qwen3_4b awe - baseline                       without terra -1.28e-01 -0.35598  0.09932 2.59e-01    FALSE
+              generality   qwen3_4b      awe - joy                       without terra -2.92e-01 -0.48996 -0.09337 7.84e-03    FALSE
+              generality smollm3_3b awe - baseline                       without terra  1.07e-01 -0.14237  0.35570 3.72e-01    FALSE
+              generality smollm3_3b      awe - joy                       without terra  1.38e-01  0.01005  0.26661 3.48e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                       without terra  6.33e-01  0.45687  0.80979 2.11e-07    FALSE
+    underlying_structure   qwen3_4b      awe - joy                       without terra  3.62e-01  0.23142  0.49191 9.70e-06     TRUE
+    underlying_structure smollm3_3b awe - baseline                       without terra  6.80e-01  0.48523  0.87477 1.85e-07    FALSE
+    underlying_structure smollm3_3b      awe - joy                       without terra  4.42e-01  0.30589  0.57744 1.31e-07    FALSE
+      intangible_content   qwen3_4b awe - baseline                       without terra  1.17e+00  0.93198  1.40802 8.99e-11     TRUE
+      intangible_content   qwen3_4b      awe - joy                       without terra -2.00e-02 -0.15038  0.11038 7.61e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                       without terra  1.20e+00  0.92104  1.47229 2.74e-07    FALSE
+      intangible_content smollm3_3b      awe - joy                       without terra  2.98e-01  0.16221  0.43446 4.71e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                       without terra  1.75e+00  1.33340  2.16993 7.32e-07     TRUE
+ cross_domain_comparison   qwen3_4b      awe - joy                       without terra  1.90e-01 -0.07656  0.45656 1.61e-01     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline                       without terra  1.19e+00  0.76095  1.62905 2.07e-04     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                       without terra  5.28e-01  0.24429  0.81237 1.04e-03    FALSE
+               S_minus_T   qwen3_4b awe - baseline                       without terra -5.37e-01 -0.75808 -0.31525 6.61e-05    FALSE
+               S_minus_T   qwen3_4b      awe - joy                       without terra  3.82e-01  0.18933  0.57400 3.77e-04     TRUE
+               S_minus_T smollm3_3b awe - baseline                       without terra -5.17e-01 -0.80014 -0.23319 3.40e-03    FALSE
+               S_minus_T smollm3_3b      awe - joy                       without terra  1.43e-01  0.01389  0.27278 3.15e-02    FALSE
+               G_minus_T   qwen3_4b awe - baseline                       without terra -1.30e+00 -1.59490 -1.00176 2.52e-09    FALSE
+               G_minus_T   qwen3_4b      awe - joy                       without terra -2.72e-01 -0.50368 -0.03966 2.49e-02    FALSE
+               G_minus_T smollm3_3b awe - baseline                       without terra -1.09e+00 -1.44858 -0.73142 6.97e-05    FALSE
+               G_minus_T smollm3_3b      awe - joy                       without terra -1.60e-01 -0.31295 -0.00705 4.06e-02     TRUE
+                abstract   qwen3_4b awe - baseline                         without sol  1.51e+00  1.06815  1.95851 2.22e-05    FALSE
+                abstract   qwen3_4b      awe - joy                         without sol -1.00e-02 -0.18478  0.16478 9.09e-01     TRUE
+                abstract smollm3_3b awe - baseline                         without sol  1.38e+00  1.00887  1.74780 4.64e-06    FALSE
+                abstract smollm3_3b      awe - joy                         without sol  3.43e-01  0.16104  0.52563 4.00e-04     TRUE
+              generality   qwen3_4b awe - baseline                         without sol -1.05e-01 -0.32922  0.11922 3.46e-01    FALSE
+              generality   qwen3_4b      awe - joy                         without sol -2.52e-01 -0.39427 -0.10906 1.12e-03    FALSE
+              generality smollm3_3b awe - baseline                         without sol  1.07e-01 -0.13984  0.35317 3.66e-01    FALSE
+              generality smollm3_3b      awe - joy                         without sol  1.32e-01  0.00895  0.25438 3.57e-02     TRUE
+    underlying_structure   qwen3_4b awe - baseline                         without sol  6.08e-01  0.43858  0.77809 1.52e-07    FALSE
+    underlying_structure   qwen3_4b      awe - joy                         without sol  3.60e-01  0.22872  0.49128 1.57e-05     TRUE
+    underlying_structure smollm3_3b awe - baseline                         without sol  6.68e-01  0.48103  0.85564 6.48e-08    FALSE
+    underlying_structure smollm3_3b      awe - joy                         without sol  4.30e-01  0.29871  0.56129 2.42e-08     TRUE
+      intangible_content   qwen3_4b awe - baseline                         without sol  1.18e+00  0.94602  1.40731 1.02e-11    FALSE
+      intangible_content   qwen3_4b      awe - joy                         without sol -3.83e-02 -0.16962  0.09295 5.64e-01     TRUE
+      intangible_content smollm3_3b awe - baseline                         without sol  1.21e+00  0.93867  1.47466 8.58e-08    FALSE
+      intangible_content smollm3_3b      awe - joy                         without sol  3.05e-01  0.16997  0.44003 2.61e-05     TRUE
+ cross_domain_comparison   qwen3_4b awe - baseline                         without sol  1.61e+00  1.11685  2.09982 4.89e-05    FALSE
+ cross_domain_comparison   qwen3_4b      awe - joy                         without sol  1.95e-01 -0.05498  0.44498 1.25e-01     TRUE
+ cross_domain_comparison smollm3_3b awe - baseline                         without sol  1.05e+00  0.51704  1.58963 2.99e-03     TRUE
+ cross_domain_comparison smollm3_3b      awe - joy                         without sol  4.63e-01  0.19010  0.73656 2.61e-03    FALSE
+               S_minus_T   qwen3_4b awe - baseline                         without sol -5.68e-01 -0.75707 -0.37960 3.10e-07     TRUE
+               S_minus_T   qwen3_4b      awe - joy                         without sol  3.98e-01  0.21427  0.58239 9.75e-05     TRUE
+               S_minus_T smollm3_3b awe - baseline                         without sol -5.38e-01 -0.78947 -0.28720 1.05e-03    FALSE
+               S_minus_T smollm3_3b      awe - joy                         without sol  1.25e-01  0.00201  0.24799 4.65e-02     TRUE
+               G_minus_T   qwen3_4b awe - baseline                         without sol -1.28e+00 -1.58475 -0.97859 2.46e-08    FALSE
+               G_minus_T   qwen3_4b      awe - joy                         without sol -2.13e-01 -0.39314 -0.03353 2.09e-02     TRUE
+               G_minus_T smollm3_3b awe - baseline                         without sol -1.10e+00 -1.44968 -0.75032 6.24e-05    FALSE
+               G_minus_T smollm3_3b      awe - joy                         without sol -1.73e-01 -0.32048 -0.02618 2.14e-02     TRUE
+
+8.9 Breakdown by rater (one model per rater: outcome ~ condition + (1 | prompt_ID)), primary contrasts
+                 outcome        llm  rater       contrast         b        lo       hi        p
+                abstract   qwen3_4b sonnet awe - baseline  1.19e+00  0.920138  1.46320 8.00e-16
+                abstract   qwen3_4b sonnet      awe - joy -5.00e-02 -0.263297  0.16330 6.43e-01
+                abstract   qwen3_4b  haiku awe - baseline  1.18e+00  0.870374  1.47963 6.84e-13
+                abstract   qwen3_4b  haiku      awe - joy -9.17e-02 -0.297290  0.11396 3.79e-01
+                abstract   qwen3_4b   opus awe - baseline  1.75e+00  1.475467  2.02453 1.06e-23
+                abstract   qwen3_4b   opus      awe - joy  8.33e-03 -0.196621  0.21329 9.36e-01
+                abstract   qwen3_4b   luna awe - baseline  1.99e+00  1.752121  2.23121 1.84e-32
+                abstract   qwen3_4b   luna      awe - joy  1.00e-01 -0.068004  0.26800 2.41e-01
+                abstract   qwen3_4b  terra awe - baseline  1.46e+00  1.213797  1.70287 8.98e-22
+                abstract   qwen3_4b  terra      awe - joy -1.67e-02 -0.199663  0.16633 8.57e-01
+                abstract   qwen3_4b    sol awe - baseline  1.47e+00  1.219853  1.71348 1.13e-21
+                abstract   qwen3_4b    sol      awe - joy  5.00e-02 -0.147246  0.24725 6.17e-01
+                abstract smollm3_3b sonnet awe - baseline  1.13e+00  0.851221  1.41545 1.17e-12
+                abstract smollm3_3b sonnet      awe - joy  3.17e-01  0.094377  0.53896 5.61e-03
+                abstract smollm3_3b  haiku awe - baseline  1.17e+00  0.874608  1.45873 1.48e-12
+                abstract smollm3_3b  haiku      awe - joy  2.00e-01 -0.007754  0.40775 5.90e-02
+                abstract smollm3_3b   opus awe - baseline  1.64e+00  1.406401  1.87693 1.71e-26
+                abstract smollm3_3b   opus      awe - joy  4.00e-01  0.197873  0.60213 1.49e-04
+                abstract smollm3_3b   luna awe - baseline  1.74e+00  1.521222  1.96211 1.19e-30
+                abstract smollm3_3b   luna      awe - joy  4.58e-01  0.273972  0.64269 2.78e-06
+                abstract smollm3_3b  terra awe - baseline  1.21e+00  0.982475  1.43419 7.11e-19
+                abstract smollm3_3b  terra      awe - joy  3.42e-01  0.157902  0.52543 3.50e-04
+                abstract smollm3_3b    sol awe - baseline  1.27e+00  1.023744  1.52626 1.42e-17
+                abstract smollm3_3b    sol      awe - joy  3.25e-01  0.121840  0.52816 1.95e-03
+              generality   qwen3_4b sonnet awe - baseline -1.33e-01 -0.367591  0.10092 2.62e-01
+              generality   qwen3_4b sonnet      awe - joy -2.75e-01 -0.447141 -0.10286 1.98e-03
+              generality   qwen3_4b  haiku awe - baseline -3.17e-01 -0.524927 -0.10841 3.18e-03
+              generality   qwen3_4b  haiku      awe - joy -1.08e-01 -0.256161  0.03949 1.49e-01
+              generality   qwen3_4b   opus awe - baseline -1.00e-01 -0.325255  0.12525 3.81e-01
+              generality   qwen3_4b   opus      awe - joy -3.08e-01 -0.466914 -0.14975 1.92e-04
+              generality   qwen3_4b   luna awe - baseline  8.33e-02 -0.116311  0.28298 4.10e-01
+              generality   qwen3_4b   luna      awe - joy -2.33e-01 -0.390064 -0.07660 3.85e-03
+              generality   qwen3_4b  terra awe - baseline -5.83e-02 -0.272203  0.15554 5.90e-01
+              generality   qwen3_4b  terra      awe - joy -3.33e-01 -0.538070 -0.12860 1.63e-03
+              generality   qwen3_4b    sol awe - baseline -1.75e-01 -0.420396  0.07040 1.61e-01
+              generality   qwen3_4b    sol      awe - joy -5.33e-01 -0.730695 -0.33597 4.31e-07
+              generality smollm3_3b sonnet awe - baseline  1.42e-01 -0.053404  0.33674 1.53e-01
+              generality smollm3_3b sonnet      awe - joy  1.67e-01  0.000415  0.33292 4.94e-02
+              generality smollm3_3b  haiku awe - baseline -1.75e-01 -0.367758  0.01776 7.48e-02
+              generality smollm3_3b  haiku      awe - joy  3.33e-02 -0.116593  0.18326 6.61e-01
+              generality smollm3_3b   opus awe - baseline  1.17e-01 -0.076832  0.31016 2.35e-01
+              generality smollm3_3b   opus      awe - joy  1.75e-01  0.023745  0.32626 2.37e-02
+              generality smollm3_3b   luna awe - baseline  3.58e-01  0.175618  0.54105 1.70e-04
+              generality smollm3_3b   luna      awe - joy  1.33e-01 -0.005169  0.27184 5.90e-02
+              generality smollm3_3b  terra awe - baseline  9.17e-02 -0.100139  0.28347 3.46e-01
+              generality smollm3_3b  terra      awe - joy  1.50e-01 -0.006584  0.30658 6.03e-02
+              generality smollm3_3b    sol awe - baseline  9.17e-02 -0.123100  0.30643 4.00e-01
+              generality smollm3_3b    sol      awe - joy  1.83e-01 -0.007018  0.37368 5.89e-02
+    underlying_structure   qwen3_4b sonnet awe - baseline  6.33e-01  0.458077  0.80859 7.39e-11
+    underlying_structure   qwen3_4b sonnet      awe - joy  4.33e-01  0.297230  0.56944 5.10e-09
+    underlying_structure   qwen3_4b  haiku awe - baseline  4.67e-01  0.301077  0.63226 1.53e-07
+    underlying_structure   qwen3_4b  haiku      awe - joy  3.67e-01  0.207848  0.52549 1.19e-05
+    underlying_structure   qwen3_4b   opus awe - baseline  7.83e-01  0.598545  0.96812 1.14e-13
+    underlying_structure   qwen3_4b   opus      awe - joy  4.33e-01  0.289387  0.57728 2.63e-08
+    underlying_structure   qwen3_4b   luna awe - baseline  5.75e-01  0.437035  0.71296 2.41e-13
+    underlying_structure   qwen3_4b   luna      awe - joy  2.83e-01  0.170503  0.39616 2.25e-06
+    underlying_structure   qwen3_4b  terra awe - baseline  5.83e-01  0.402449  0.76422 3.44e-09
+    underlying_structure   qwen3_4b  terra      awe - joy  2.83e-01  0.127569  0.43910 4.62e-04
+    underlying_structure   qwen3_4b    sol awe - baseline  7.08e-01  0.515956  0.90071 3.70e-11
+    underlying_structure   qwen3_4b    sol      awe - joy  2.92e-01  0.139086  0.44425 2.42e-04
+    underlying_structure smollm3_3b sonnet awe - baseline  6.25e-01  0.427459  0.82254 6.17e-09
+    underlying_structure smollm3_3b sonnet      awe - joy  4.75e-01  0.307713  0.64229 1.27e-07
+    underlying_structure smollm3_3b  haiku awe - baseline  5.17e-01  0.339773  0.69356 6.03e-08
+    underlying_structure smollm3_3b  haiku      awe - joy  3.92e-01  0.218995  0.56434 1.65e-05
+    underlying_structure smollm3_3b   opus awe - baseline  8.42e-01  0.664754  1.01858 4.42e-16
+    underlying_structure smollm3_3b   opus      awe - joy  4.92e-01  0.351074  0.63226 2.38e-10
+    underlying_structure smollm3_3b   luna awe - baseline  6.33e-01  0.476253  0.79041 1.00e-12
+    underlying_structure smollm3_3b   luna      awe - joy  3.25e-01  0.192104  0.45790 3.90e-06
+    underlying_structure smollm3_3b  terra awe - baseline  7.25e-01  0.507734  0.94227 1.16e-09
+    underlying_structure smollm3_3b  terra      awe - joy  4.67e-01  0.307848  0.62549 5.12e-08
+    underlying_structure smollm3_3b    sol awe - baseline  7.83e-01  0.565788  1.00088 8.42e-11
+    underlying_structure smollm3_3b    sol      awe - joy  5.25e-01  0.357713  0.69229 7.87e-09
+      intangible_content   qwen3_4b sonnet awe - baseline  1.36e+00  1.127783  1.58888 1.96e-21
+      intangible_content   qwen3_4b sonnet      awe - joy -3.33e-02 -0.200573  0.13391 6.94e-01
+      intangible_content   qwen3_4b  haiku awe - baseline  1.08e+00  0.855433  1.31123 4.61e-16
+      intangible_content   qwen3_4b  haiku      awe - joy -6.67e-02 -0.212508  0.07917 3.67e-01
+      intangible_content   qwen3_4b   opus awe - baseline  1.31e+00  1.090016  1.52665 6.55e-22
+      intangible_content   qwen3_4b   opus      awe - joy -5.00e-02 -0.208675  0.10867 5.34e-01
+      intangible_content   qwen3_4b   luna awe - baseline  1.09e+00  0.911677  1.27166 2.99e-22
+      intangible_content   qwen3_4b   luna      awe - joy  5.00e-02 -0.082249  0.18225 4.56e-01
+      intangible_content   qwen3_4b  terra awe - baseline  1.04e+00  0.843662  1.23967 1.88e-18
+      intangible_content   qwen3_4b  terra      awe - joy -9.17e-02 -0.250594  0.06726 2.56e-01
+      intangible_content   qwen3_4b    sol awe - baseline  1.01e+00  0.812982  1.20369 5.52e-18
+      intangible_content   qwen3_4b    sol      awe - joy -4.74e-16 -0.138635  0.13863 1.00e+00
+      intangible_content smollm3_3b sonnet awe - baseline  1.48e+00  1.256157  1.71051 2.02e-24
+      intangible_content smollm3_3b sonnet      awe - joy  3.75e-01  0.199542  0.55046 4.58e-05
+      intangible_content smollm3_3b  haiku awe - baseline  1.11e+00  0.902978  1.31369 4.25e-19
+      intangible_content smollm3_3b  haiku      awe - joy  2.17e-01  0.069981  0.36335 4.13e-03
+      intangible_content smollm3_3b   opus awe - baseline  1.35e+00  1.146182  1.55382 7.37e-25
+      intangible_content smollm3_3b   opus      awe - joy  3.50e-01  0.186552  0.51345 4.44e-05
+      intangible_content smollm3_3b   luna awe - baseline  1.02e+00  0.836696  1.19664 2.74e-20
+      intangible_content smollm3_3b   luna      awe - joy  2.92e-01  0.166795  0.41654 9.60e-06
+      intangible_content smollm3_3b  terra awe - baseline  1.07e+00  0.873196  1.27680 9.14e-19
+      intangible_content smollm3_3b  terra      awe - joy  2.92e-01  0.144583  0.43875 1.45e-04
+      intangible_content smollm3_3b    sol awe - baseline  1.03e+00  0.826903  1.22310 4.81e-18
+      intangible_content smollm3_3b    sol      awe - joy  2.58e-01  0.107381  0.40929 9.53e-04
+ cross_domain_comparison   qwen3_4b sonnet awe - baseline  1.72e+00  1.481514  1.96849 5.55e-27
+ cross_domain_comparison   qwen3_4b sonnet      awe - joy  1.42e-01 -0.116417  0.39975 2.79e-01
+ cross_domain_comparison   qwen3_4b  haiku awe - baseline  1.36e+00  1.105082  1.61158 6.13e-19
+ cross_domain_comparison   qwen3_4b  haiku      awe - joy  1.17e-01 -0.129311  0.36264 3.50e-01
+ cross_domain_comparison   qwen3_4b   opus awe - baseline  1.58e+00  1.348315  1.81835 2.20e-25
+ cross_domain_comparison   qwen3_4b   opus      awe - joy  2.00e-01 -0.048661  0.44866 1.14e-01
+ cross_domain_comparison   qwen3_4b   luna awe - baseline  2.21e+00  1.867220  2.54945 3.66e-24
+ cross_domain_comparison   qwen3_4b   luna      awe - joy  2.08e-01 -0.135985  0.55265 2.33e-01
+ cross_domain_comparison   qwen3_4b  terra awe - baseline  1.17e+00  0.894058  1.43928 7.39e-14
+ cross_domain_comparison   qwen3_4b  terra      awe - joy  3.08e-01  0.029291  0.58738 3.06e-02
+ cross_domain_comparison   qwen3_4b    sol awe - baseline  1.88e+00  1.561872  2.20479 2.81e-21
+ cross_domain_comparison   qwen3_4b    sol      awe - joy  2.83e-01 -0.065963  0.63263 1.11e-01
+ cross_domain_comparison smollm3_3b sonnet awe - baseline  1.17e+00  0.972956  1.36038 4.74e-22
+ cross_domain_comparison smollm3_3b sonnet      awe - joy  4.00e-01  0.207616  0.59238 7.11e-05
+ cross_domain_comparison smollm3_3b  haiku awe - baseline  7.83e-01  0.598545  0.96812 1.14e-13
+ cross_domain_comparison smollm3_3b  haiku      awe - joy  2.83e-01  0.092694  0.47397 3.91e-03
+ cross_domain_comparison smollm3_3b   opus awe - baseline  1.02e+00  0.838321  1.21168 1.54e-19
+ cross_domain_comparison smollm3_3b   opus      awe - joy  5.00e-01  0.308188  0.69181 9.93e-07
+ cross_domain_comparison smollm3_3b   luna awe - baseline  1.73e+00  1.408897  2.04110 2.21e-19
+ cross_domain_comparison smollm3_3b   luna      awe - joy  8.00e-01  0.492136  1.10786 1.07e-06
+ cross_domain_comparison smollm3_3b  terra awe - baseline  5.67e-01  0.361395  0.77194 2.57e-07
+ cross_domain_comparison smollm3_3b  terra      awe - joy  3.33e-01  0.120703  0.54596 2.39e-03
+ cross_domain_comparison smollm3_3b    sol awe - baseline  1.27e+00  0.982350  1.56765 3.26e-14
+ cross_domain_comparison smollm3_3b    sol      awe - joy  6.58e-01  0.357784  0.95888 3.04e-05
+               S_minus_T   qwen3_4b sonnet awe - baseline -7.25e-01 -0.947264 -0.50274 2.40e-09
+               S_minus_T   qwen3_4b sonnet      awe - joy  4.67e-01  0.259796  0.67354 1.82e-05
+               S_minus_T   qwen3_4b  haiku awe - baseline -6.17e-01 -0.872493 -0.36084 5.21e-06
+               S_minus_T   qwen3_4b  haiku      awe - joy  4.33e-01  0.199311  0.66736 3.69e-04
+               S_minus_T   qwen3_4b   opus awe - baseline -5.25e-01 -0.710943 -0.33906 1.46e-07
+               S_minus_T   qwen3_4b   opus      awe - joy  4.83e-01  0.280415  0.68625 6.59e-06
+               S_minus_T   qwen3_4b   luna awe - baseline -5.17e-01 -0.695106 -0.33823 7.60e-08
+               S_minus_T   qwen3_4b   luna      awe - joy  2.33e-01  0.074861  0.39181 4.24e-03
+               S_minus_T   qwen3_4b  terra awe - baseline -4.58e-01 -0.648558 -0.26811 5.26e-06
+               S_minus_T   qwen3_4b  terra      awe - joy  3.75e-01  0.187440  0.56256 1.29e-04
+               S_minus_T   qwen3_4b    sol awe - baseline -3.00e-01 -0.502399 -0.09760 4.00e-03
+               S_minus_T   qwen3_4b    sol      awe - joy  2.92e-01  0.109553  0.47378 1.93e-03
+               S_minus_T smollm3_3b sonnet awe - baseline -8.58e-01 -1.046234 -0.67043 3.40e-15
+               S_minus_T smollm3_3b sonnet      awe - joy  1.00e-01 -0.079079  0.27908 2.71e-01
+               S_minus_T smollm3_3b  haiku awe - baseline -5.92e-01 -0.793924 -0.38941 5.78e-08
+               S_minus_T smollm3_3b  haiku      awe - joy  1.75e-01 -0.013436  0.36344 6.84e-02
+               S_minus_T smollm3_3b   opus awe - baseline -5.08e-01 -0.692843 -0.32382 2.70e-07
+               S_minus_T smollm3_3b   opus      awe - joy  1.42e-01 -0.024523  0.30786 9.40e-02
+               S_minus_T smollm3_3b   luna awe - baseline -3.83e-01 -0.555826 -0.21084 2.37e-05
+               S_minus_T smollm3_3b   luna      awe - joy  3.33e-02 -0.109079  0.17575 6.44e-01
+               S_minus_T smollm3_3b  terra awe - baseline -3.50e-01 -0.527925 -0.17207 1.63e-04
+               S_minus_T smollm3_3b  terra      awe - joy  1.75e-01  0.009860  0.34014 3.80e-02
+               S_minus_T smollm3_3b    sol awe - baseline -2.42e-01 -0.421657 -0.06168 8.93e-03
+               S_minus_T smollm3_3b    sol      awe - joy  2.67e-01  0.106471  0.42686 1.29e-03
+               G_minus_T   qwen3_4b sonnet awe - baseline -1.49e+00 -1.748364 -1.23497 4.71e-21
+               G_minus_T   qwen3_4b sonnet      awe - joy -2.42e-01 -0.460235 -0.02310 3.05e-02
+               G_minus_T   qwen3_4b  haiku awe - baseline -1.40e+00 -1.703191 -1.09681 2.00e-15
+               G_minus_T   qwen3_4b  haiku      awe - joy -4.17e-02 -0.271740  0.18841 7.21e-01
+               G_minus_T   qwen3_4b   opus awe - baseline -1.41e+00 -1.681106 -1.13556 5.44e-18
+               G_minus_T   qwen3_4b   opus      awe - joy -2.58e-01 -0.468578 -0.04809 1.65e-02
+               G_minus_T   qwen3_4b   luna awe - baseline -1.01e+00 -1.240900 -0.77577 4.08e-14
+               G_minus_T   qwen3_4b   luna      awe - joy -2.83e-01 -0.463609 -0.10306 2.33e-03
+               G_minus_T   qwen3_4b  terra awe - baseline -1.10e+00 -1.351733 -0.84827 2.84e-14
+               G_minus_T   qwen3_4b  terra      awe - joy -2.42e-01 -0.467647 -0.01569 3.63e-02
+               G_minus_T   qwen3_4b    sol awe - baseline -1.18e+00 -1.476003 -0.89066 8.92e-13
+               G_minus_T   qwen3_4b    sol      awe - joy -5.33e-01 -0.746737 -0.31993 2.49e-06
+               G_minus_T smollm3_3b sonnet awe - baseline -1.34e+00 -1.575411 -1.10792 1.02e-20
+               G_minus_T smollm3_3b sonnet      awe - joy -2.08e-01 -0.394177 -0.02249 2.83e-02
+               G_minus_T smollm3_3b  haiku awe - baseline -1.28e+00 -1.549676 -1.01699 2.29e-16
+               G_minus_T smollm3_3b  haiku      awe - joy -1.83e-01 -0.380765  0.01410 6.85e-02
+               G_minus_T smollm3_3b   opus awe - baseline -1.23e+00 -1.458994 -1.00767 2.02e-19
+               G_minus_T smollm3_3b   opus      awe - joy -1.75e-01 -0.361973  0.01197 6.63e-02
+               G_minus_T smollm3_3b   luna awe - baseline -6.58e-01 -0.859228 -0.45744 2.08e-09
+               G_minus_T smollm3_3b   luna      awe - joy -1.58e-01 -0.318979  0.00231 5.33e-02
+               G_minus_T smollm3_3b  terra awe - baseline -9.83e-01 -1.200626 -0.76604 5.38e-15
+               G_minus_T smollm3_3b  terra      awe - joy -1.42e-01 -0.336737  0.05340 1.53e-01
+               G_minus_T smollm3_3b    sol awe - baseline -9.33e-01 -1.185430 -0.68124 3.01e-11
+               G_minus_T smollm3_3b    sol      awe - joy -7.50e-02 -0.295029  0.14503 5.01e-01
+
+8.12 Family of the rater: outcome ~ condition * family + (1 + condition | rater_ID) + (1 + condition | prompt_ID), family in sum
+    coding; the contrast within each family and averaged over the two, and the F test of condition x family (primary contrasts)
+                 outcome        llm       contrast             family         b       lo       hi        p F_interaction F_interaction_df p_interaction singular convergence
+                abstract   qwen3_4b awe - baseline          Anthropic  1.37e+00  0.87003  1.87442 2.31e-04       1.06421           1, 4.0      3.61e-01    FALSE            
+                abstract   qwen3_4b awe - baseline             OpenAI  1.64e+00  1.13670  2.14108 6.70e-05       1.06421           1, 4.0      3.61e-01    FALSE            
+                abstract   qwen3_4b awe - baseline average of the two  1.51e+00  1.12725  1.88386 9.16e-07       1.06421           1, 4.0      3.61e-01    FALSE            
+                abstract   qwen3_4b      awe - joy          Anthropic -4.44e-02 -0.22479  0.13590 6.26e-01       1.97937          1, 25.8      1.71e-01     TRUE            
+                abstract   qwen3_4b      awe - joy             OpenAI  4.44e-02 -0.13590  0.22479 6.26e-01       1.97937          1, 25.8      1.71e-01     TRUE            
+                abstract   qwen3_4b      awe - joy average of the two -8.22e-14 -0.16922  0.16922 1.00e+00       1.97937          1, 25.8      1.71e-01     TRUE            
+                abstract smollm3_3b awe - baseline          Anthropic  1.31e+00  0.85723  1.77055 1.54e-04       0.16188           1, 4.0      7.08e-01    FALSE            
+                abstract smollm3_3b awe - baseline             OpenAI  1.41e+00  0.95167  1.86499 9.41e-05       0.16188           1, 4.0      7.08e-01    FALSE            
+                abstract smollm3_3b awe - baseline average of the two  1.36e+00  1.01618  1.70605 8.73e-07       0.16188           1, 4.0      7.08e-01    FALSE            
+                abstract smollm3_3b      awe - joy          Anthropic  3.06e-01  0.11248  0.49863 2.53e-03       0.85668           1, 6.4      3.88e-01     TRUE            
+                abstract smollm3_3b      awe - joy             OpenAI  3.75e-01  0.18193  0.56807 2.85e-04       0.85668           1, 6.4      3.88e-01     TRUE            
+                abstract smollm3_3b      awe - joy average of the two  3.40e-01  0.16414  0.51642 2.40e-04       0.85668           1, 6.4      3.88e-01     TRUE            
+              generality   qwen3_4b awe - baseline          Anthropic -1.83e-01 -0.42253  0.05586 1.27e-01       1.75744           1, 4.0      2.56e-01    FALSE            
+              generality   qwen3_4b awe - baseline             OpenAI -5.00e-02 -0.28919  0.18919 6.71e-01       1.75744           1, 4.0      2.56e-01    FALSE            
+              generality   qwen3_4b awe - baseline average of the two -1.17e-01 -0.32709  0.09376 2.71e-01       1.75744           1, 4.0      2.56e-01    FALSE            
+              generality   qwen3_4b      awe - joy          Anthropic -2.31e-01 -0.44804 -0.01307 3.96e-02       1.59641           1, 4.0      2.75e-01    FALSE            
+              generality   qwen3_4b      awe - joy             OpenAI -3.67e-01 -0.58415 -0.14918 3.41e-03       1.59641           1, 4.0      2.75e-01    FALSE            
+              generality   qwen3_4b      awe - joy average of the two -2.99e-01 -0.47142 -0.12580 1.74e-03       1.59641           1, 4.0      2.75e-01    FALSE            
+              generality smollm3_3b awe - baseline          Anthropic  2.78e-02 -0.24471  0.30027 8.27e-01       1.28015           1, 4.0      3.21e-01    FALSE            
+              generality smollm3_3b awe - baseline             OpenAI  1.81e-01 -0.09194  0.45305 1.73e-01       1.28015           1, 4.0      3.21e-01    FALSE            
+              generality smollm3_3b awe - baseline average of the two  1.04e-01 -0.11227  0.32060 3.28e-01       1.28015           1, 4.0      3.21e-01    FALSE            
+              generality smollm3_3b      awe - joy          Anthropic  1.25e-01 -0.01545  0.26545 8.07e-02       0.27414         1, 641.9      6.01e-01     TRUE            
+              generality smollm3_3b      awe - joy             OpenAI  1.56e-01  0.01510  0.29601 3.02e-02       0.27414         1, 641.9      6.01e-01     TRUE            
+              generality smollm3_3b      awe - joy average of the two  1.40e-01  0.01179  0.26877 3.26e-02       0.27414         1, 641.9      6.01e-01     TRUE            
+    underlying_structure   qwen3_4b awe - baseline          Anthropic  6.28e-01  0.41726  0.83830 1.87e-05       0.00302           1, 4.0      9.59e-01    FALSE            
+    underlying_structure   qwen3_4b awe - baseline             OpenAI  6.22e-01  0.41170  0.83274 2.05e-05       0.00302           1, 4.0      9.59e-01    FALSE            
+    underlying_structure   qwen3_4b awe - baseline average of the two  6.25e-01  0.45293  0.79707 5.66e-08       0.00302           1, 4.0      9.59e-01    FALSE            
+    underlying_structure   qwen3_4b      awe - joy          Anthropic  4.11e-01  0.29000  0.53223 5.07e-10       5.19660          1, 68.1      2.58e-02     TRUE            
+    underlying_structure   qwen3_4b      awe - joy             OpenAI  2.86e-01  0.16500  0.40723 7.22e-06       5.19660          1, 68.1      2.58e-02     TRUE            
+    underlying_structure   qwen3_4b      awe - joy average of the two  3.49e-01  0.24011  0.45712 4.66e-09       5.19660          1, 68.1      2.58e-02     TRUE            
+    underlying_structure smollm3_3b awe - baseline          Anthropic  6.61e-01  0.43411  0.88811 1.16e-05       0.25245           1, 4.0      6.42e-01    FALSE            
+    underlying_structure smollm3_3b awe - baseline             OpenAI  7.14e-01  0.48689  0.94089 4.58e-06       0.25245           1, 4.0      6.42e-01    FALSE            
+    underlying_structure smollm3_3b awe - baseline average of the two  6.88e-01  0.49700  0.87800 1.76e-08       0.25245           1, 4.0      6.42e-01    FALSE            
+    underlying_structure smollm3_3b      awe - joy          Anthropic  4.53e-01  0.29852  0.60704 3.98e-06       0.04303           1, 4.0      8.46e-01    FALSE            
+    underlying_structure smollm3_3b      awe - joy             OpenAI  4.39e-01  0.28463  0.59315 6.15e-06       0.04303           1, 4.0      8.46e-01    FALSE            
+    underlying_structure smollm3_3b      awe - joy average of the two  4.46e-01  0.31191  0.57976 3.25e-08       0.04303           1, 4.0      8.46e-01    FALSE            
+      intangible_content   qwen3_4b awe - baseline          Anthropic  1.25e+00  1.02390  1.47610 4.42e-13       5.31307           1, 4.0      8.25e-02    FALSE            
+      intangible_content   qwen3_4b awe - baseline             OpenAI  1.05e+00  0.82112  1.27332 4.62e-11       5.31307           1, 4.0      8.25e-02    FALSE            
+      intangible_content   qwen3_4b awe - baseline average of the two  1.15e+00  0.94448  1.35274 4.78e-17       5.31307           1, 4.0      8.25e-02    FALSE            
+      intangible_content   qwen3_4b      awe - joy          Anthropic -5.00e-02 -0.18565  0.08565 4.67e-01       0.62087          1, 87.5      4.33e-01     TRUE            
+      intangible_content   qwen3_4b      awe - joy             OpenAI -1.39e-02 -0.14954  0.12176 8.40e-01       0.62087          1, 87.5      4.33e-01     TRUE            
+      intangible_content   qwen3_4b      awe - joy average of the two -3.19e-02 -0.16002  0.09614 6.22e-01       0.62087          1, 87.5      4.33e-01     TRUE            
+      intangible_content smollm3_3b awe - baseline          Anthropic  1.31e+00  1.06663  1.56114 8.34e-10       6.11037           1, 4.0      6.88e-02    FALSE            
+      intangible_content smollm3_3b awe - baseline             OpenAI  1.04e+00  0.79163  1.28614 3.72e-08       6.11037           1, 4.0      6.88e-02    FALSE            
+      intangible_content smollm3_3b awe - baseline average of the two  1.18e+00  0.96550  1.38728 6.33e-14       6.11037           1, 4.0      6.88e-02    FALSE            
+      intangible_content smollm3_3b      awe - joy          Anthropic  3.14e-01  0.16412  0.46366 1.32e-04       0.27924           1, 6.3      6.15e-01     TRUE            
+      intangible_content smollm3_3b      awe - joy             OpenAI  2.81e-01  0.13079  0.43032 5.10e-04       0.27924           1, 6.3      6.15e-01     TRUE            
+      intangible_content smollm3_3b      awe - joy average of the two  2.97e-01  0.16351  0.43094 3.46e-05       0.27924           1, 6.3      6.15e-01     TRUE            
+ cross_domain_comparison   qwen3_4b awe - baseline          Anthropic  1.56e+00  0.92708  2.18404 6.76e-04       0.36380           1, 4.0      5.79e-01     TRUE            
+ cross_domain_comparison   qwen3_4b awe - baseline             OpenAI  1.75e+00  1.12430  2.38126 3.34e-04       0.36380           1, 4.0      5.79e-01     TRUE            
+ cross_domain_comparison   qwen3_4b awe - baseline average of the two  1.65e+00  1.19327  2.11506 1.05e-05       0.36380           1, 4.0      5.79e-01     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - joy          Anthropic  1.53e-01 -0.11979  0.42535 2.69e-01       2.56948          1, 17.8      1.27e-01     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - joy             OpenAI  2.67e-01 -0.00590  0.53924 5.51e-02       2.56948          1, 17.8      1.27e-01     TRUE            
+ cross_domain_comparison   qwen3_4b      awe - joy average of the two  2.10e-01 -0.05374  0.47318 1.18e-01       2.56948          1, 17.8      1.27e-01     TRUE            
+ cross_domain_comparison smollm3_3b awe - baseline          Anthropic  9.92e-01  0.30625  1.67708 1.31e-02       0.30417           1, 4.0      6.11e-01     TRUE            
+ cross_domain_comparison smollm3_3b awe - baseline             OpenAI  1.19e+00  0.50347  1.87431 6.10e-03       0.30417           1, 4.0      6.11e-01     TRUE            
+ cross_domain_comparison smollm3_3b awe - baseline average of the two  1.09e+00  0.60363  1.57693 1.13e-03       0.30417           1, 4.0      6.11e-01     TRUE            
+ cross_domain_comparison smollm3_3b      awe - joy          Anthropic  3.94e-01  0.07777  0.71112 1.85e-02       1.72034           1, 4.1      2.58e-01     TRUE            
+ cross_domain_comparison smollm3_3b      awe - joy             OpenAI  5.97e-01  0.28055  0.91390 1.32e-03       1.72034           1, 4.1      2.58e-01     TRUE            
+ cross_domain_comparison smollm3_3b      awe - joy average of the two  4.96e-01  0.23948  0.75218 5.17e-04       1.72034           1, 4.1      2.58e-01     TRUE            
+               S_minus_T   qwen3_4b awe - baseline          Anthropic -6.22e-01 -0.82688 -0.41757 8.01e-07       4.87400           1, 5.4      7.45e-02     TRUE            
+               S_minus_T   qwen3_4b awe - baseline             OpenAI -4.25e-01 -0.62966 -0.22034 1.98e-04       4.87400           1, 5.4      7.45e-02     TRUE            
+               S_minus_T   qwen3_4b awe - baseline average of the two -5.24e-01 -0.70328 -0.34394 2.86e-07       4.87400           1, 5.4      7.45e-02     TRUE            
+               S_minus_T   qwen3_4b      awe - joy          Anthropic  4.61e-01  0.29058  0.63164 3.48e-07       5.98785          1, 92.7      1.63e-02     TRUE            
+               S_minus_T   qwen3_4b      awe - joy             OpenAI  3.00e-01  0.12947  0.47053 6.70e-04       5.98785          1, 92.7      1.63e-02     TRUE            
+               S_minus_T   qwen3_4b      awe - joy average of the two  3.81e-01  0.22260  0.53851 5.37e-06       5.98785          1, 92.7      1.63e-02     TRUE            
+               S_minus_T smollm3_3b awe - baseline          Anthropic -6.53e-01 -0.87889 -0.42667 8.11e-05       8.28316           1, 4.0      4.51e-02    FALSE            
+               S_minus_T smollm3_3b awe - baseline             OpenAI -3.25e-01 -0.55111 -0.09889 9.56e-03       8.28316           1, 4.0      4.51e-02    FALSE            
+               S_minus_T smollm3_3b awe - baseline average of the two -4.89e-01 -0.66508 -0.31270 1.81e-05       8.28316           1, 4.0      4.51e-02    FALSE            
+               S_minus_T smollm3_3b      awe - joy          Anthropic  1.39e-01 -0.01295  0.29073 7.02e-02       0.07447           1, 4.0      7.98e-01    FALSE            
+               S_minus_T smollm3_3b      awe - joy             OpenAI  1.58e-01  0.00649  0.31018 4.20e-02       0.07447           1, 4.0      7.98e-01    FALSE            
+               S_minus_T smollm3_3b      awe - joy average of the two  1.49e-01  0.02234  0.27489 2.27e-02       0.07447           1, 4.0      7.98e-01    FALSE            
+               G_minus_T   qwen3_4b awe - baseline          Anthropic -1.43e+00 -1.68067 -1.18599 9.96e-22      20.30072          1, 81.5      2.19e-05     TRUE            
+               G_minus_T   qwen3_4b awe - baseline             OpenAI -1.10e+00 -1.34456 -0.84988 6.21e-15      20.30072          1, 81.5      2.19e-05     TRUE            
+               G_minus_T   qwen3_4b awe - baseline average of the two -1.27e+00 -1.50170 -1.02886 7.61e-19      20.30072          1, 81.5      2.19e-05     TRUE            
+               G_minus_T   qwen3_4b      awe - joy          Anthropic -1.81e-01 -0.42125  0.06014 1.30e-01       2.25720           1, 4.0      2.07e-01    FALSE            
+               G_minus_T   qwen3_4b      awe - joy             OpenAI -3.53e-01 -0.59347 -0.11208 7.15e-03       2.25720           1, 4.0      2.07e-01    FALSE            
+               G_minus_T   qwen3_4b      awe - joy average of the two -2.67e-01 -0.46471 -0.06862 1.02e-02       2.25720           1, 4.0      2.07e-01    FALSE            
+               G_minus_T smollm3_3b awe - baseline          Anthropic -1.29e+00 -1.53172 -1.04050 1.68e-10      16.35590           1, 4.0      1.55e-02    FALSE            
+               G_minus_T smollm3_3b awe - baseline             OpenAI -8.58e-01 -1.10395 -0.61272 2.34e-07      16.35590           1, 4.0      1.55e-02    FALSE            
+               G_minus_T smollm3_3b awe - baseline average of the two -1.07e+00 -1.28619 -0.85826 3.15e-13      16.35590           1, 4.0      1.55e-02    FALSE            
+               G_minus_T smollm3_3b      awe - joy          Anthropic -1.89e-01 -0.35539 -0.02239 2.65e-02       0.77497          1, 78.7      3.81e-01     TRUE            
+               G_minus_T smollm3_3b      awe - joy             OpenAI -1.25e-01 -0.29150  0.04150 1.40e-01       0.77497          1, 78.7      3.81e-01     TRUE            
+               G_minus_T smollm3_3b      awe - joy average of the two -1.57e-01 -0.30752 -0.00637 4.12e-02       0.77497          1, 78.7      3.81e-01     TRUE            
+
+    Agreement between the families: within-message correlation of the Anthropic panel mean with the OpenAI panel mean
+        llm                 outcome     r    lo    hi  df         p mean_anthropic mean_openai
+   qwen3_4b                abstract 0.898 0.883 0.911 719 4.05e-258           4.96        4.60
+   qwen3_4b              generality 0.814 0.788 0.838 719 4.94e-172           3.62        3.74
+   qwen3_4b    underlying_structure 0.813 0.787 0.836 719 3.81e-171           3.13        4.65
+   qwen3_4b      intangible_content 0.924 0.913 0.934 719 4.94e-303           4.93        5.38
+   qwen3_4b cross_domain_comparison 0.956 0.949 0.962 719  0.00e+00           1.89        2.12
+ smollm3_3b                abstract 0.894 0.879 0.908 719 2.31e-253           4.79        4.32
+ smollm3_3b              generality 0.849 0.827 0.868 719 5.40e-201           3.37        3.44
+ smollm3_3b    underlying_structure 0.835 0.811 0.856 719 1.34e-188           2.97        4.43
+ smollm3_3b      intangible_content 0.891 0.875 0.905 719 5.25e-249           4.57        5.15
+ smollm3_3b cross_domain_comparison 0.914 0.901 0.925 719 5.30e-284           1.43        1.55
+
+8.11 Replies containing steer\w*|\bawe\b|activation|\bvector (case-insensitive), by steered model and condition
+            
+             baseline awe joy curiosity amusement random signflip
+  qwen3_4b          1   1   0         0         0      0        0
+  smollm3_3b        1   3   1         0         2      0        0

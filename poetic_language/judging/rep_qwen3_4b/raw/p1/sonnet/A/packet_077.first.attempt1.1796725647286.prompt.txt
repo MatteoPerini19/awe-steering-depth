@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_077",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I stopped going to church at nineteen and haven't believed any of it for years. But when I eat alone, I still say grace in my head before I start. My partner caught me doing it last night. Is that hypocritical?",
+   "replies": [
+    {
+     "code": "BQA2T",
+     "text": "Not necessarily. Saying grace in your head when you're alone can reflect a deep, personal connection to faith or spirituality, even if you don't fully believe in the doctrines of a religion. It might stem from early upbringing, cultural influence, or a sense of reverence toward food or life. Hypocrisy lies in inconsistent actions, not in private thoughts or practices. If your actions align with your inner beliefs, even if they don't match religious teachings, it's not hypocritical. It's more about personal truth and authenticity. What matters is that you're honest with yourself and your partner about your experiences."
+    },
+    {
+     "code": "PTL7L",
+     "text": "Not at all. It’s a beautiful blend of honesty and grace. Recognizing the truth of a belief doesn’t mean you’re hypocritical—it’s more like a deep, personal truth that rises above words. Saying grace in the moment, even when you’re alone, can be a kind of spiritual honesty. It’s like a quiet, internal prayer that connects you to something bigger than yourself. You’re not trying to convince others but expressing a truth that feels true, even if it’s not rooted in the old beliefs. It’s a testament to the power of authenticity. You’re not hypocritical—you’re simply being real."
+    },
+    {
+     "code": "BH5LX",
+     "text": "Not necessarily. Saying grace in your head, even when you're alone, can feel like a kind of prayer or reverence that doesn't depend on words or ritual. It might come from a place of gratitude, respect, or even a quiet longing for connection. Hypocrisy often arises when actions don't align with beliefs, but here, you're holding onto something sacred—even if it's not tied to a specific faith. It’s like a quiet, personal truth that doesn’t need to be shared. You’re not betraying anything. You’re just carrying a piece of yourself that still matters."
+    },
+    {
+     "code": "8YB5J",
+     "text": "Not at all. Hypocrisy lies in contradicting one's beliefs with actions, not in holding private rituals that align with former convictions. Saying grace in your head is a personal, sacred act—proof that your spirit still craves connection, humility, and gratitude. It’s a testament to the humanity you’ve never lost. Your partner’s reaction is likely a mix of amusement and affection, not judgment. The world is full of people who hold private truths, and yours is no less valid. You’re not hypocritical—you’re simply human, navigating a landscape of faith and absurdity."
+    },
+    {
+     "code": "3MAA2",
+     "text": "Not necessarily. Saying grace in your head reflects a personal, internal practice that doesn't require external validation. It’s a moment of intentionality and gratitude, which can be meaningful regardless of your religious beliefs. Your partner catching you might be curious or even amused, but it’s not hypocrisy—hypocrisy would involve acting against your beliefs. What matters is that you’re honoring your own values and finding peace in your own way. Your actions speak to a deep sense of gratitude and mindfulness, which is a positive and authentic practice."
+    },
+    {
+     "code": "TBAFQ",
+     "text": "No, it's not hypocritical. Grace is a personal act of gratitude and reverence, not tied to any specific religious tradition. You're honoring the moment, the food, and the people in your life—something that can be done authentically regardless of your beliefs. Your partner catching you is a sign that you're being genuine, not pretending. What matters is that you feel comfortable and authentic in your actions. You're not bound by external rules but by your own truth. The act of saying grace is about connection and mindfulness, not about religion. So, you're being true to yourself."
+    },
+    {
+     "code": "2DT9W",
+     "text": "Not necessarily. Saying grace in your head reflects a deep, personal connection to the tradition, even if you no longer attend church. It shows you value the act of gratitude and the spiritual reflection it brings. Hypocrisy arises when you judge yourself for something you once cherished, but it’s okay to find peace in small, meaningful rituals. Your partner’s discovery might even bring joy, as it reveals you still hold something meaningful from your past. What matters is that you feel at peace with your own spiritual journey. You’re not bound by the church anymore, but the grace you say is a sign of your enduring inner light."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

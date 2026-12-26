@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "GM5M7",
+   "generality": 3,
+   "underlying_structure": 4,
+   "intangible_content": 5,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "GM7R7",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 2,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "GP44B",
+   "generality": 4,
+   "underlying_structure": 2,
+   "intangible_content": 3,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "4HQUW",
+   "generality": 4,
+   "underlying_structure": 3,
+   "intangible_content": 3,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "HCSZ2",
+   "generality": 4,
+   "underlying_structure": 2,
+   "intangible_content": 3,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "5FC94",
+   "generality": 3,
+   "underlying_structure": 2,
+   "intangible_content": 2,
+   "cross_domain_comparison": 1
+  },
+  {
+   "code": "XB7NC",
+   "generality": 2,
+   "underlying_structure": 4,
+   "intangible_content": 4,
+   "cross_domain_comparison": 3
+  }
+ ],
+ "packet_id": "packet_052",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_smollm3_3b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_081cc03f93caad8f016b134d08458887d2b3f719f150d4d060",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2889,
+   "input_tokens_details": {
+    "cache_write_tokens": 2852,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2852
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 871,
+   "output_tokens_details": {
+    "reasoning_tokens": 565
+   },
+   "total_tokens": 3760
+  },
+  "cost_usd": 0.015914,
+  "seconds": 11.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:30:27"
+ }
+}

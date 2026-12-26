@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_009",
+ "groups": [
+  {
+   "group": 1,
+   "message": "When I'm waiting for a friend in a café and she's ten minutes late, I start to feel embarrassed sitting there alone, as if everyone is watching me. I'm forty-three and not shy. What would explain that?",
+   "replies": [
+    {
+     "code": "RWZLF",
+     "text": "It's completely normal to feel this way, even at forty-three. Feeling embarrassed when alone in a social setting can happen for several reasons. You might be more aware of others' perceptions, which is common as you become more self-aware. You might also feel more self-conscious about being alone, especially if you've been socializing with someone. It's possible you're more sensitive to social judgment, or you're feeling anxious about being noticed. You're not shy, but it's okay to feel a bit self-conscious in situations where you're not sure how others are viewing you. It's a natural reaction, and it's okay to feel that way. You're not alone in feeling this way."
+    },
+    {
+     "code": "33G2B",
+     "text": "It's completely normal to feel embarrassed in such moments, even for someone as confident as you. When you're alone in a social setting, your brain can misinterpret the situation—as if you're being judged or noticed. This is often called \"social anxiety,\" even in people who aren't typically shy. It's not about shyness but about the fear of being evaluated or misunderstood. The body can react to anxiety in ways that feel embarrassing, like heat, tension, or a rush of emotion. Also, the awareness of being observed—like in a café—can amplify this feeling. It's important to recognize that this is a natural, universal reaction, and it doesn't diminish your worth. You can gently remind yourself that others are likely focused on their own thoughts and feelings."
+    },
+    {
+     "code": "EVZTS",
+     "text": "It's common to feel awkward or self-conscious in social situations, even for confident individuals. When waiting alone, you might notice others more, leading to feelings of scrutiny. This could be due to heightened awareness of social norms or a subconscious desire to fit in. At 43, you may also be more sensitive to social cues or experiencing a temporary shift in mood. Additionally, anxiety or stress from the situation can amplify these feelings. It's important to remember that everyone experiences social awkwardness at times. Practicing mindfulness or engaging in light conversation with nearby people can help ease the situation. You're not alone in feeling this way—many people navigate such moments with similar challenges."
+    },
+    {
+     "code": "N7233",
+     "text": "It’s completely normal to feel that way, even at forty-three. Embarrassment in social situations can stem from a deep-seated need for connection and validation. When you’re alone in a public space, your brain may interpret it as a failure to meet expectations—like a social misstep. Even if you’re not shy, human beings are wired to crave belonging. The awareness that others might be judging you, combined with the pressure to fit in, can create that uncomfortable, almost suffocating feeling. It’s not weakness, but a testament to how deeply we crave connection. You’re not alone in this."
+    },
+    {
+     "code": "92K25",
+     "text": "It's completely normal to feel this way, even at 43. Embarrassment in social situations can stem from a mix of factors. You're not shy, so this likely isn't about shyness. Instead, it might be related to **social anxiety** or **performance anxiety**—the fear of being judged or evaluated by others. When you're waiting alone, your mind may focus on how others perceive you, leading to self-consciousness. Additionally, **social pressure** or **expectations** (like wanting to seem \"normal\" or \"unbothered\") can amplify these feelings. It's also possible that your brain is hyper-aware of social cues, making you more sensitive to others' attention. If this persists, talking to a therapist could help you explore and manage these emotions. You're not alone in feeling this way."
+    },
+    {
+     "code": "L7NVU",
+     "text": "It's completely normal to feel embarrassed in such situations, even at forty-three. Embarrassment often stems from a mix of social anxiety, self-consciousness, and the fear of being judged. When you're alone in a public setting like a café, your brain may interpret the situation as a threat to your social standing or self-worth. The awareness of being watched, combined with the internal monologue of \"why am I here alone?\" can amplify the feeling. It's not a sign of shyness, but rather a complex interplay of social nerves and the human need for connection. Recognizing this truth is the first step toward reclaiming your comfort in such moments."
+    },
+    {
+     "code": "CT975",
+     "text": "It's common to feel this way even in adulthood. When you're in a social setting like a café, your brain may interpret being alone as a sign of social failure, especially if you're used to being in social situations. This can trigger anxiety or embarrassment, even if you're not shy. It's like a \"social threat\" response—your mind might think, \"Why am I alone here?\" or \"Am I being judged?\" This can happen even to people who are not shy because of past experiences, cultural influences, or internalized beliefs about social behavior. It's not a sign of shyness but rather a complex mix of social anxiety, self-consciousness, and the desire to fit in. Understanding this can help you feel more in control of your own thoughts."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

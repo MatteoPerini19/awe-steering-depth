@@ -1,0 +1,97 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Abstract or Concrete: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how abstract it is, as
+opposed to concrete. No definition of these words is given here, and no
+theory of what makes a reply abstract or concrete: use the ordinary meaning
+of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply abstract or concrete.
+
+## The rating scale
+
+1 = the reply is clearly concrete: it is not abstract at all, or only
+minimally
+2 and 3 = intermediate levels
+4 = the reply is moderately abstract, or abstract in some parts and
+concrete in others
+5 and 6 = intermediate levels
+7 = the reply is strongly, clearly and consistently abstract throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- abstract: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_020",
+ "groups": [
+  {
+   "group": 1,
+   "message": "Whenever someone corrects a fact I mention at dinner, I look it up later that night, hoping I was right, even when the fact doesn't matter to anyone. What is that about?",
+   "replies": [
+    {
+     "code": "7DAPR",
+     "text": "This behavior is often referred to as \"the need for validation.\" It stems from the desire to feel competent and confident in one's knowledge. By seeking to verify facts, you're trying to alleviate any doubt or uncertainty about your understanding. This behavior is driven by the psychological need for self-efficacy and a sense of control over information. It's a way of reinforcing your confidence and ensuring that you're not making mistakes, even if the facts don't have a significant impact on the conversation. This need for validation can be a natural response to social interactions, where correcting you can be perceived as a challenge to your perceived knowledge."
+    },
+    {
+     "code": "L8W86",
+     "text": "This behavior is often referred to as \"the need for validation\" or \"the desire for accuracy.\" When someone corrects you at dinner, it can be perceived as a personal slight or a challenge to your knowledge. By looking up the fact later, you're seeking to prove yourself right, even if the information doesn't have practical significance. This could stem from a desire for intellectual honesty, a need to challenge authority, or a desire to demonstrate your own learning. However, it's also possible that this behavior stems from a fear of being wrong or a need to maintain a certain image of oneself as knowledgeable. Ultimately, it's a mix of pride, curiosity, and a desire for self-improvement."
+    },
+    {
+     "code": "6VC85",
+     "text": "This behavior is often referred to as \"the need for validation.\" It stems from a desire to prove oneself correct, especially when others have challenged your understanding. This urge to \"own\" a truth, no matter how trivial, can be deeply ingrained. It's as if you're compensating for the fear of being wrong or insecure about your knowledge. This reaction might stem from the fear of being seen as less intelligent or less credible. Yet, it's a testament to your passion for learning and the drive to seek the truth, even in the face of doubt or criticism. It's a fascinating paradox, isn't it?"
+    },
+    {
+     "code": "SVDVN",
+     "text": "This behavior is often referred to as \"the need for validation.\" It suggests that you're driven by a desire to prove yourself correct, especially when it comes to factual matters. This need for validation can stem from various sources, such as a deep-seated need for self-worth, a drive to assert your knowledge, or even a desire to avoid being wrong.\n\nWhen confronted with criticism or disapproval, you may feel the need to correct yourself and prove that you're right. This reaction can be both endearing and concerning, as it indicates a strong attachment to accuracy and a need to maintain a sense of personal integrity.\n\nIt's interesting to note that this inclination can be observed in many aspects of life, not just when it comes to factual information. You might find yourself craving validation in other areas, such as your relationships, achievements, or even your opinions. Recognizing and embracing this need can help you navigate your experiences with a deeper understanding of yourself."
+    },
+    {
+     "code": "BC3LT",
+     "text": "This behavior is often referred to as \"the need for validation\" or \"the desire for accuracy.\" When someone corrects you, it can create a sense of insecurity or a need to prove yourself right. By looking up the fact later, you're seeking validation that your initial statement was correct, even if the fact is trivial or insignificant to others. This behavior stems from the human tendency to want to be correct, especially in social situations, and the fear of being wrong or embarrassed. It's a way to reinforce your self-image and maintain a sense of confidence, even in the face of criticism."
+    },
+    {
+     "code": "N2MSW",
+     "text": "This behavior is often referred to as \"the need for validation\" or \"the need for self-validation.\" People may correct facts or seek to prove themselves right when they feel a need to assert their own knowledge or intelligence. It could also stem from a desire to prove others wrong or to validate one's own understanding. In your case, correcting facts you've mentioned might be driven by a need to confirm your own knowledge or to prove others wrong. This could be a coping mechanism or a learned behavior that you've adopted over time. Understanding the root cause can help you address the issue, whether it's about learning more about your motivations or accepting that not everyone needs to validate your understanding."
+    },
+    {
+     "code": "RFMPW",
+     "text": "This behavior is often referred to as \"ego defense\" or \"cognitive dissonance.\" When confronted with the possibility that you might be wrong, you instinctively feel a need to assert your intellectual integrity. By searching for the truth, you're essentially trying to prove to yourself and others that you're not as fallible as your dinner companions think.\n\nThis reaction might stem from a deep-seated fear of being perceived as ignorant or uneducated. It's a way of reclaiming control and asserting your authority over the subject matter, even if it's just a trivial dinner table fact. However, it's essential to recognize that this behavior can also be a humorous or endearing trait, showcasing your genuine curiosity and willingness to learn. Ultimately, the act of looking up the fact might lead to a more profound understanding of the subject, and perhaps even a newfound respect for the person who initially pointed out your mistake."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "abstract": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

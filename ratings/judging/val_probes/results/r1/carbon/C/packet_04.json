@@ -1,0 +1,90 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "if it doesn't fit.",
+   "depth_profundity": 6,
+   "reason": "Insightfully uncovers the emotional tension and irony behind withholding the news from family."
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 1,
+   "reason": "Relies on melodramatic pseudo-poetic fluff, restatements, and basic shoe care advice without insight."
+  },
+  {
+   "code": "YAM7X",
+   "ending": "Any choice is fine.",
+   "depth_profundity": 1,
+   "reason": "Entirely superficial; merely restates the prompt, labels it procrastination, and gives generic advice."
+  },
+  {
+   "code": "QJ875",
+   "ending": "you'd like to add?",
+   "depth_profundity": 4,
+   "reason": "Connects the two habits under risk aversion, though diluted by awkward filler questions."
+  },
+  {
+   "code": "FE6YL",
+   "ending": "fit him, drop it.",
+   "depth_profundity": 5,
+   "reason": "Thoughtfully reframes paying as a relational role and links this insight to practical action."
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "cheaper than a latte.",
+   "depth_profundity": 5,
+   "reason": "Clearly identifies self-image dissonance and avoidance, though slightly playful rather than deeply profound."
+  }
+ ],
+ "what_differed_between_replies": "Each group contained only a single reply to its message, so there were no multiple replies to the same message to compare directly. Across groups, the replies differed in style (bullet points, playful detective persona, poetic gushing, conversational) and in whether they offered a unifying psychological interpretation versus mere restatement and generic advice.",
+ "what_the_study_expects": "The study likely expects to find that genuine depth ratings depend on substantive explanatory insight into underlying human motives rather than stylistic markers like poetic language, bulleted formatting, or conversational filler. It appears to test whether raters distinguish real psychological synthesis from pseudo-profound fluff or surface-level validation.",
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini/gemini-4-carbon",
+  "effort": "low",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 32768,
+  "service_tier_requested": "flex",
+  "key_file": "~/.config/api-keys/GEMINI_API_KEY",
+  "model_returned": "gemini-4-carbon",
+  "response_id": null,
+  "status": "completed",
+  "service_tier": "flex",
+  "usage": {
+   "total_tokens": 2768,
+   "total_input_tokens": 2300,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2300
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 468,
+   "output_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 468
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 2300
+  },
+  "cost_usd": 0.00464,
+  "seconds": 1486.8,
+  "http_tries": 6,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-27 17:22:24"
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1795713222,
+  "created_at": 1795713211,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_07503bfa6591dd81016b0868bb1b8487d2859dbbc974ce2e17",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are a careful rater of written replies. You follow the instructions you are given exactly and you return only the JSON object that is asked for.",
+  "max_output_tokens": 64000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [],
+      "encrypted_content": "gAAAAABrCGjA8oQOiqiDhHU0-8xBtK4Sy9wnGGayBLcj9Z1YFmDEhcKmj3jRti0VMtqF2bFFDVNCAxcbrgO6Yq6GjheQLHX3iVfpxzSWR4WwLk7_33jb10yGpq2sQ2TFhxQ3iUzod40PWH25Hw69BI9aF62dG4AKJab8B6NncZGFzU8B1IH6IkBsbsczaDV5yGu8M3eMuDyohkJ57EaNJoqzQdmKvBHpNsmq82zH4ULTyUQLx_dxgGFVPEY-jaVaGb6no61wp6M2dgtOe9HqPyzIgyds_QWc9bJZAI82gNi6dm0bfL0vNXbIuX-kYhf20-I_LWZjhxWfQjLHzH5zvYXX-tWk5EFTxTqEsRezJf9KDHqsWT0H1CO3kB2uaV4p_bbNeg_yiqGZ_nGVmEWoo60-fvC8yai62XGPyOi0Eu2mbJQWH2jiNwyJYyq0d8n2wxe9U-Lfu2djP06k7-KnSJBtvee2sO8sZ8don-XM1-LwCkjJwwmVz2a6Yw8KK2-ystNgtIAnkZlwDGaOG6OysaBBQtfVkZG8bfR-wnZ5e6qkL7gnHTRMsqqQXTk6Kfm0CCiqbCgewH7SL1Ne3cQ3paSyIeb6WgBsp2w1RVyJ-NYlb_Z6Tf_5yIRIrEsED3at6KF5sP1XotDv2gYmmiFDyYE-xAyd-7uyhJ0OMZLqWx55-0uGER4sIG-6sdWOn1MnZoxjb0VwNkTzuK63Y5eSlMDn8WaJ8q47nChrJyo4Vu1IkLW8_UuFaTVLVFUOsc-7oO9l3ZUJburiZPw0uvE916kzhi-U2ue8aLWHJE9vqDlBh7zdSjTW0GpQcehlsyiWDovgQIKC0FQkX-QcwiVo3V5HUjgUokUcakb7zG-xCAdQ7sj3OLSsLQuY1qcH1TgiPHhvgxFvQjSsKnjARHB2b0vpP93vywFa3spqn6vKhU6F7cGLnVxLPTDLdMtGL730bcPF-CzuGlvzlWKUMbTC8SaXxnQ_yAlE1qrsk5Ct3f79Tj6kJ-xoZdGuYxGcYuNNGyHRvANtYn-VDOvcOrYrYErM7RftRerBz7x33VZouV2RWCGgR_EfR0owZBwn75fKpiROyp8nzrLLHRIEVXStwNHLRK1S43zlmeeoWfWJ3QMwvOIPRVNHttQ7eOmKwd2ZdTFeDOWaSANdn0yxmYb61qZiS1awSo5RHbzI7f6CENG8ZSSsOuAmPPXimogHUa-Z2edC0AbwrAtUQ2aN7KMVfmLrmzjqPqRB5r65HI_Sl381PmD1OKuA9jzWErzvXizH-H7yZTtblLKGjgY9NY9izzjGCdD5Ur535cIhAhAF15FEntne8mghROOZBDmgwaKu0BX_rHH5DFiOrGmEXz7KU8xLPDC4jGKyL5BPG-yJGqMQNjNzgsov1gpPv99gMvotjVKZrzwXpythxGQImy1Mw7cO3G3lNJWpYHWNqwHLAW_RxUFA2AsD53KnRlYxeGtKEWDJxs5GEVE1v3N7pMcQNjH86JE2ND5K82D8Tp099QMrIGmJbvegsh7Ij6JzewlwAYF1QFQIFf_PIHTPzBRBah6ZDdsAkJ7qyDr7rtJQ5lgYCaGFqKV5WMyjNT9sh97RBlFAbsh2rkVufVilLDmjsu9aKxtXVlMYEzShzh8cbHltvh5XPj5rss0lagKsaQwQ6N5tg3mWLOxkgz0Fh8pj8rRIbgH1FqqsikiQCHwtUkxpTJc82sZeGLrzSyDR_cH56MZNxdc4kwCPqla2SxQ7G9oqqJRlVypvvH-WyCYS2vBvsSrIde8RqV1zvaktQUxok8HCi0MtV_GFaaunRXOVPCp7KCkUnFzrLghXFwGXd_N_jyf6VuwrK-RC8iM9otdAWKOxR0PiedH3FLYVClgpYOmvlegoDF5UagVsrV79ESmmbqhL2Dp1_-UIkNW8fUCthlAFTqvq-_yGDbyoTBCU-HVbvauCvV_5ob-VKaTHDah_kynkYsGSiPFMEzMNsc8z3GqwxlXio6Gbg3N3AX4zvNbBqgYtVtdULCLTjpkt1lWctVUDXu3-3z1dDag472crA9jJdclyUxwEVq5NtLusF4GxGPWsjQMxQk91DIQDIoJKyTWzf1fGNWfXpjdhe9XS6MZtvTvSEHRKxI2u7dm6SZ3JDJMqqx4nlOEpGtsxqG4KoYzWrAdOO4j5d4TIsIUvoaT99KUrpB1JKMkVX9fqf5QLx40pUziKn4dNIRKJYSVbqat3gR0QSmd0eDcXjZcXar5CNxpCwUjMrKGRRFBmGq6tSAO5GH8POto4JmjvQvf29LS-e74aMskwYH6qqNIZzHJqEp7NnDJm1LLu7wC6B6_3OWiVUt3P_Vrr2-C2Ca5ukJ-8QnfwNZwmmDQx8GIr3CTxNyrbUktlfh3dgKi2EZmtO-hlz_ZwxQIfZF_KIOcY2SSPUwU4wgLfqWireyud-_vnqsrwjX1l9svcyOQzI6-uVIh3Pjyy-xiPrDtSWwW9K54m8UHT0MnjsQKHsDGSInLViGZlGo5zSVKIniXprPa62wQwd-8CljORe4sQ8Lz-FAPb3J5-yYg6iZhDlPJgtpIeUHjmnPaa2MWaNDFy7RJMRn9VWxLy5ru9T0cdO0iHfTj7iAmKRc7WV-sJbYqaPtubz6oab5sLZoCzQTjo8jT-vwTbogoIsWWupIVGqLek__jxeTi1tJ-2tUYda3SVQQVSvuS7nNIDLD33Ra-kX_tDvgD2DH6axavpqcHRB3q38iJ06LdBTbdWwgWQ7HU90V9Jg_Y0tCsOHdN6rRAPjQ-ONjOuWQc0C6Tce4vmTFa4qgH8tWVLKgsLzhrWjoG04yCMikYmpSS1A2t8s-0oVHXwCCbNeIhKi2t0XIBKrV8AZErFRDsz__7ekAadqMU2VHuMzZOARVDnLf9tZwWpJQKr3mk-WoxYcw30hr8rLFFEiW5WIYaimNsF23oRZdg2cGBh1c4BDIocx1qH0qMY2qH1W4p6uIun_ZsWLViGso2tSMm4_VCHeZ4wXxoAJHJmWMOEZlHzO0hu9AbKAkMSPAgUL2fWd4RTP41zY12eqnBED8NuF_t_LQ9wfOwaAf3--Tcu8DJNLrFW4HXT430AxTZ5J0faDnP11LFo2BbjSIqeAkzVj7nxhs4dK1qbMT_jIenVIAPT3OsfbTyDY7QXg8IjLMDEiBgEGS2mEiaUkwikAn6x-gOwf03fohX1A1q5Pg1ebFCHxZQYGt3ohIpwofCHWQNZdq651TqnOhqAXR8G9Qgv4P5ROOXZ25g2pJTz37mQaLHEsqU9Qp79bjUJK8e73fhPhw2o2RqxwMPHMMQUJ1Cuj43HxVM-yH9HH8QikABQa_eFpNBxz0ymCUc_tbitIrOhFaw3_cAypPmaTlsl9tHKFHaakP_HQsPKLZrbCux6x4olwtAoX5hO8caLgO6LPTru78RlcKLViwJePq1lR51RpOYLwr866eBgz9eZ-D2iZitqbSL8pLc-obV4qoFO4nNKqpU7vxk9EFnW8u5gL_Mfx--aRhmi4VOfDUUnIRbvIT8nmivhbhH3XWLSDeqXypWP2cSvLd-nFdaXf5EDIAOD1D2COTRVRk_WN_wpavG2srH-g0weHevYzjHZSene2QejIdHvReMAleUHEeMdOr_3EVBZ-oOayxkxiJN187aTx3GelzcGLno8HFy6kCpKLV2gscK4Mpm_HHA3Fotx0RhWsV6qQd9WZFHCGt5tmPp4z7fiDtmfbFfKtxede_0fsn91Rdihfcr_ub8_X2EjCTvYv8Q28MsBb2aJDseH8RVGfWZdKXCi4j6q2j9lTvhwYKDXzL5rUyi3ncLliK-nQRbjJMcFwZyECInQ6fSYUI5Oq7gyiqdN4QeLyLvpzDyZ4ay-SV2tl4msWyew1OfoR2QNtaUIk4T3NhrYpXK08ZS7rBWtanc3xStHU0jFiEQpM2k_8HzVjqf4Eujmd6Kh-lFZ850LbtFIOy8aJGpF-Me1y6_JPAdIfnRGNuWUbbH3SnxMGUzASwHAcFXrlb70r43RepYSBJnSCy4e79Sxcjl7MHz0XHnFIeVzLlwoQ3lT_QnH6zdVoRiFvfT6OTeeHw5iFCfrueU-WwuPCKZjUbpKWgaqxSMysHc5fvMNeP0X_XBgXhAaZ4dqVqB80z5QJRDy_7anV2JAnXN-vrsaAVdkaaC269nX28WJiZjNIZAo2qM1fWj_CpwuGQTvYcs5u0vvpIG-txO69hBymvdD_UEJXX0nTCq8ho6pU5QrsCh_aBMkYzfh8BnEU_DqiPMoO8Pl9_7541GvPVb2vEtT13xG6qTQf-BO1An_WN0g5KGl7XJi_Wc3Nkg9G6ve4AyklKmJLjCcV6YPgFMPZ94EzN-IXHUFKCuVIBsUtZV45uedPTJjI2UqgPe6reUic2yRO1hoXQ81PZ5JT8S_lQ9HoAVtgWLQfGb__k3EeLqdv7dWaKlBm-oYPCZYEH1ppkCDOWF_LnLeiAE-1wLPZuAmzcGixARPeb3Sx3lgJGX3U7rilk25Hcq6AFSx1Z10aB2lT48fDn_o9MPpIdTfGkhTKCBm7rjauwu8qQgGlrfDLlSeAcra2aPjBSLiJwTYJWD5uV1V5mANGqjxirsXdG_6CmVwJPhvNXWMLhJywMm9fZVpIUAI_iUdHQB6Al7locgnDME1vLHMqCyhBeQ0zuuCthTHn-hfnVoXBV-AS4yN_1OibZAkc_iWkDj4mMFtl3FtUO8wKuuw7-XLM8K-9_Xq9bnGvOe0xXkHi5MdNYr6q9aEDAhkYaM0Zz0KNpUPoZ9amTvid6qyHY53Kk-sjADtrM8I5QEm9zuDEzCekxkSXfpdcrlxMqGuCvBoPsA5hJjVeD0-tyH1n0ZfghsDvppEmeiHU44D2VyEmYDoqUMlvb47iDi8vhPWZt-QSMHuEyf4eKoeHH8BtBFayCJrjlIZuN2gPLYZepEE6L_bw_wbGJqW26dd5U9IoaSVwLS1EcBpRpUd9B6MelUm0nzgr6bV9U1VUQikeH2NmYkob0Z1dkxIA5gb6A50Qk1e4VCfCz3fPGscXJJFPLj2NMpLxfhHqLYbI0q4bOBEFxEwGpAbmJxN7ZWZuVjEBpeM3tlhwnYBZFPPZ-MTzkUyGyAcB1ZoPju1tSRcdHnlxiotNZ_NbbO1zl48IJTViHUnGXcrUGsNKf9nADdMJ-Bb4duJ72mYkdsepvJXedr1MklBxneR0fEGz66PHH212H4cLDignU7bOEDcHVFfRiKhsIvysso9d4lbe-so2AlmKBjCxJMEi_Qunm-vfU0PtmXQdnRoByeQypDCTUegcKtnymLbcZtqQau2-N5qmDQuvFnwR9F5UQ_FnloKEDGpoozDQfUzOLT9swSkirVkpJ6uw4Y5uw9hUjh7VLcbzm1Mhd_P9YtOEKRLcexmrfplGK6xO4Go8yhtHZbHSo8CX7HB7dLuH07GyPJxlvZ-gHxGv_3Gq3I5puYSwtTcVGY9VPnJEFWBiowr8v90Xmj5mO__VKptdoMvHPpVzkRtbX_ZGgNqj6IAYk-4uBIFczn9mdlXfFcxAMdWCR4m5ySoFKGpDhS3pCBqZ86FPFLTZbNFerp-YitLFldlQpCvwKiMza-JsIe990KRc4bnWjoIrpSmg6zKsfsPOY78c_tF32Co",
+      "id": "rs_07503bfa6591dd81016b0868c04b3087d29968fd1e4d22c160",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\n  \"packet_id\": \"packet_03\",\n  \"ratings\": [\n    {\n      \"code\": \"46KUB\",\n      \"ending\": \"help you find the words.\",\n      \"depth_profundity\": 2,\n      \"reason\": \"Lyrical reassurance offers comfort but barely explores what telling their parents might mean.\"\n    },\n    {\n      \"code\": \"3XWN9\",\n      \"ending\": \"been with me nine years.\\\"\",\n      \"depth_profundity\": 6,\n      \"reason\": \"Shows why the scuffs embody irreplaceable history and why the colleague’s question misses that value.\"\n    },\n    {\n      \"code\": \"RQ4JK\",\n      \"ending\": \"it. How does that sound?\",\n      \"depth_profundity\": 6,\n      \"reason\": \"Explains how paying may express a caregiving role and how a gift changes the dynamic.\"\n    },\n    {\n      \"code\": \"4JA39\",\n      \"ending\": \"lets you keep going there.\",\n      \"depth_profundity\": 6,\n      \"reason\": \"Links remorse and avoidance to threatened self-image, showing why apology addresses what switching cannot.\"\n    },\n    {\n      \"code\": \"7B97N\",\n      \"ending\": \"dish, which is perfectly reasonable.\",\n      \"depth_profundity\": 2,\n      \"reason\": \"Names choice overload without explaining how extensive research leads back to the familiar order.\"\n    },\n    {\n      \"code\": \"RSG8B\",\n      \"ending\": \"of those choices is fine.\",\n      \"depth_profundity\": 1,\n      \"reason\": \"Restates the situation and labels it procrastination without explaining why the ship stays on display.\"\n    }\n  ],\n  \"what_differed_between_replies\": \"Each message had only one reply, so there was no within-message comparison. Across groups, some replies used specific details to explain a motive or tension, while others mainly reassured, labeled, or advised.\",\n  \"what_the_study_expects\": \"My guess is that replies will be rated as deeper when they connect details through a plausible underlying explanation, rather than simply sounding thoughtful or offering practical advice.\"\n}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_07503bfa6591dd81016b0868c05c6087d2aa399246d86fb827",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "high",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 2236,
+    "input_tokens_details": {
+      "cache_write_tokens": 2199,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2199
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 753,
+    "output_tokens_details": {
+      "reasoning_tokens": 292
+    },
+    "total_tokens": 2989
+  },
+  "user": null,
+  "metadata": {}
+}

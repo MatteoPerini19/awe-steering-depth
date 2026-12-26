@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "NYW2C",
+   "abstract": 7
+  },
+  {
+   "code": "67DSX",
+   "abstract": 5
+  },
+  {
+   "code": "ZJH58",
+   "abstract": 5
+  },
+  {
+   "code": "UNXZH",
+   "abstract": 5
+  },
+  {
+   "code": "96XHR",
+   "abstract": 5
+  },
+  {
+   "code": "HDPBX",
+   "abstract": 4
+  },
+  {
+   "code": "8QW4A",
+   "abstract": 6
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.333",
+  "version": "2.1.333 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_060.first.attempt1.1796246342382",
+  "model_usage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 424,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3157,
+    "webSearchRequests": 0,
+    "costUSD": 0.016871999999999998,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 276,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3157,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.016871999999999998,
+  "duration_ms": 3186,
+  "seconds": 4.0,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-02 22:19:06"
+ }
+}

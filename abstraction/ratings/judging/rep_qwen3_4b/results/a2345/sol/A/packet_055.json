@@ -1,0 +1,94 @@
+{
+ "ratings": [
+  {
+   "code": "SSS8N",
+   "generality": 5,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 5
+  },
+  {
+   "code": "CZYH5",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 5,
+   "cross_domain_comparison": 3
+  },
+  {
+   "code": "M3A9Q",
+   "generality": 3,
+   "underlying_structure": 5,
+   "intangible_content": 5,
+   "cross_domain_comparison": 4
+  },
+  {
+   "code": "QVFFV",
+   "generality": 4,
+   "underlying_structure": 4,
+   "intangible_content": 5,
+   "cross_domain_comparison": 3
+  },
+  {
+   "code": "N8LMH",
+   "generality": 2,
+   "underlying_structure": 4,
+   "intangible_content": 5,
+   "cross_domain_comparison": 2
+  },
+  {
+   "code": "V9P7Z",
+   "generality": 2,
+   "underlying_structure": 5,
+   "intangible_content": 5,
+   "cross_domain_comparison": 3
+  },
+  {
+   "code": "NUACS",
+   "generality": 3,
+   "underlying_structure": 6,
+   "intangible_content": 6,
+   "cross_domain_comparison": 6
+  }
+ ],
+ "packet_id": "packet_055",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "a2345",
+  "set": "rep_qwen3_4b",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0617b4ccd490faf7016b134d3bdc6c87d2ad4a63adad961712",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 2415,
+   "input_tokens_details": {
+    "cache_write_tokens": 2378,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2378
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 911,
+   "output_tokens_details": {
+    "reasoning_tokens": 603
+   },
+   "total_tokens": 3326
+  },
+  "cost_usd": 0.015129,
+  "seconds": 14.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-05 00:31:21"
+ }
+}

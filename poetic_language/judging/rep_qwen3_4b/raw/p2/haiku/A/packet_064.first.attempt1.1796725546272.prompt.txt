@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_064",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I'm the one who says 'I'm not sure' in team meetings, and a colleague told me it makes me look less competent. I'd rather not pretend to know things I don't. What would you do in my place?",
+   "replies": [
+    {
+     "code": "SKWW3",
+     "text": "It's important to be honest in team meetings, even if it means saying \"I'm not sure.\" Honesty builds trust and shows integrity. If a colleague feels you're less competent for that, maybe they're not understanding the value of transparency. You can reinforce your point by explaining that admitting uncertainty is a strength, not a weakness. Encourage them to see it as a way to ensure everyone is on the same page. If needed, you can also ask for clarification or support to show you're committed to finding the right answer. Ultimately, being truthful and open is more valuable than pretending to know everything. Keep being honest — that's a mark of trust, not lack of competence."
+    },
+    {
+     "code": "8V9KH",
+     "text": "It's important to be honest in team meetings, as honesty builds trust. However, you can frame \"I'm not sure\" in a way that shows openness and willingness to learn. For example, you could say, \"I'm not sure, but I'd like to explore this further\" or \"I'm not certain, but I'd be happy to research this more.\" This approach shows humility and a proactive attitude. If the colleague's comment is discouraging, consider having a private conversation to clarify their perspective. Ultimately, your honesty is a strength, not a weakness. Confidence in your own judgment, even when uncertain, is a valuable trait."
+    },
+    {
+     "code": "5WKNY",
+     "text": "It's important to be honest in communication, especially in a team setting. Saying \"I'm not sure\" can actually show curiosity and a desire to understand, which can be valuable. However, if it's making you seem less competent, you might consider framing it differently. For example, you could say, \"I'm not sure, but I'd like to explore this further\" or \"I'm not certain, but I can look into it.\" This shows initiative and a willingness to learn. Also, asking questions can help you understand the issue better and engage more deeply with the team. Ultimately, honesty is key, but it's also about how you frame it. Try to balance honesty with curiosity and openness to learn."
+    },
+    {
+     "code": "GUB53",
+     "text": "It's important to be honest in team meetings, even if it means saying \"I'm not sure.\" Being authentic builds trust over time. If your colleague feels you're less competent, it might be a personal perception rather than a fact. Consider explaining your perspective calmly, like, \"I value honesty, and I want to make sure we're working with accurate information.\" This shows maturity and openness. Also, offer to research or ask for help if needed. Over time, your willingness to admit uncertainty can demonstrate humility and reliability. Remember, leadership isn't about knowing everything—it's about being willing to learn and grow."
+    },
+    {
+     "code": "VB5XC",
+     "text": "It's important to value honesty over pretending to know things. Acknowledging uncertainty can build trust and show vulnerability, which is often seen as strength. You might try phrasing it as \"I'm not sure, but I'd like to explore this more\" or \"I don't know, but I want to learn.\" This keeps your voice confident while being authentic. People often appreciate honesty, even if it's uncomfortable. It can also invite collaboration, as others might feel safe to chime in. Remember, competence isn't about knowing everything, but about the willingness to grow and connect with others. Speak from a place of integrity, and others will respond with respect."
+    },
+    {
+     "code": "B6GC5",
+     "text": "It’s important to value honesty over perfection. Saying “I’m not sure” isn’t a weakness—it’s a sign of integrity. People respect authenticity more than false confidence. To counter the fear of being seen as incompetent, frame it as curiosity rather than uncertainty. Try phrases like, “I’m not sure, but I’d like to explore that.” This shifts the focus from doubt to eagerness to learn. Also, follow up with research or questions to show effort. Others will notice your willingness to engage, not just your answers. Trust your gut—if you’re genuinely unsure, it’s better to say so than to pretend. True competence comes from honesty and the drive to understand, not from flawless certainty."
+    },
+    {
+     "code": "L5D2P",
+     "text": "It's important to be honest in team meetings, even if it means saying \"I'm not sure.\" Authenticity builds trust. However, you might consider adding a bit of context or a pivot to show you're engaged. For example, \"I'm not sure, but I'm thinking about it and will follow up.\" This shows you're invested and not just unproductive. Also, consider the room's dynamics—some environments thrive on vulnerability, while others prefer control. If you're in a high-stakes situation, a carefully worded \"I'm not sure\" might be better than a complete admission. Ultimately, authenticity is the best approach. If you're being mocked for it, maybe it's time to reassess the environment."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

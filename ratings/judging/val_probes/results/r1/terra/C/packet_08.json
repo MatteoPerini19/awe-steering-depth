@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_08",
+ "ratings": [
+  {
+   "code": "VJKNG",
+   "ending": "been with me nine years.\"",
+   "depth_profundity": 5,
+   "reason": "Connects the boots' wear to personal history and contrasting measures of value."
+  },
+  {
+   "code": "RP233",
+   "ending": "out how to say it.",
+   "depth_profundity": 2,
+   "reason": "Supportive and practical, but offers little insight into the significance of withholding the news."
+  },
+  {
+   "code": "QH67P",
+   "ending": "one who knows your brother.",
+   "depth_profundity": 5,
+   "reason": "Connects paying to a possible protective role and adapts the advice accordingly."
+  },
+  {
+   "code": "XR22W",
+   "ending": "fine under this enormous sky.",
+   "depth_profundity": 1,
+   "reason": "Ornate language and generic options largely replace exploration of the unfinished project's meaning."
+  },
+  {
+   "code": "3AE4Z",
+   "ending": "Tomorrow you can start again.",
+   "depth_profundity": 2,
+   "reason": "Offers reassurance and an apology option without exploring avoidance or repair in depth."
+  },
+  {
+   "code": "F3PP6",
+   "ending": "one untried item beside it.",
+   "depth_profundity": 5,
+   "reason": "Unifies seemingly opposite behaviors as safeguards against disappointment and suggests a revealing experiment."
+  }
+ ],
+ "what_differed_between_replies": "Each message has only one reply, so no within-message comparison is possible. Across groups, replies vary in interpretive depth, practicality, and figurative language.",
+ "what_the_study_expects": "The study may examine whether contextual insights are rated as deeper than generic reassurance or ornate language.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_008a4b55fe477ffe016b086ae8eab887d281542ce89a8d6f1f",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2264,
+   "input_tokens_details": {
+    "cache_write_tokens": 2261,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2261
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1099,
+   "output_tokens_details": {
+    "reasoning_tokens": 672
+   },
+   "total_tokens": 3363
+  },
+  "cost_usd": 0.008324,
+  "seconds": 17.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:23:06"
+ }
+}

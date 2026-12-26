@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_044",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My neighbor and I have waved to each other every morning for six years, and I still don't know her name. It feels too late to ask now, and that little wave matters to me more than it should. What's that about?",
+   "replies": [
+    {
+     "code": "94BBC",
+     "text": "It's a common phenomenon, isn't it? We often overlook the little moments in life that have the power to shape our relationships. The simple act of not knowing your neighbor's name despite years of daily interactions can feel both silly and profound. This phenomenon is rooted in our tendency to prioritize the more significant, dramatic moments in life over the mundane, everyday interactions. It's as if we've forgotten that the smallest, most innocuous moments can accumulate into something meaningful over time. Perhaps this is a reminder of how much we've missed out on, and how much potential there is to reconnect and build on those fleeting connections. But, alas, the moment has passed, and it's too late to ask for her name."
+    },
+    {
+     "code": "6M2EU",
+     "text": "It's a common phenomenon, especially when you've built a routine around something as simple as a morning greeting. The wave, the hello, the recognition of a shared human connection, is often enough to make you feel like you've known someone for much longer than you actually have. It's a bit like when you meet someone new and realize you've already seen them before, in a dream or in a movie or in a song. The familiarity hits you all at once, and you can't quite explain it. It's as if a part of you has already known this person, this neighbor, for years. This is why it feels so late to ask for her name. It's as if you've been waiting to meet her, to know her, all along, and the fact that you haven't done so yet is both strange and overwhelming."
+    },
+    {
+     "code": "7CE9G",
+     "text": "It's a common phenomenon, especially when we're comfortable with someone but haven't taken the step to connect. The wave, a simple gesture, has become a habit, a comfort, and a reminder of the opportunities we've missed. It's as if we've taken our time getting to know this person, only to realize that we've overlooked the chance to build a genuine connection. This feeling often stems from the fear of vulnerability, the uncertainty of what might happen if we were to take the leap and actually engage with them. Perhaps that's why it's taken six years to notice the importance of the wave—because it's a poignant reminder of all the moments we've let slip away, and the longing to recapture them."
+    },
+    {
+     "code": "BZLYD",
+     "text": "It's called the \"Familiarity Effect\" and \"The Cost of Delay.\" As time passes, the familiar routine of the morning wave becomes a comforting habit, and the thought of disrupting it can feel daunting. You've grown accustomed to the routine, and breaking it feels like losing a part of your comfort zone. This phenomenon is also linked to the concept of \"the paradox of choice,\" where the more choices you have, the more difficult it becomes to make a decision, including the simple act of asking for someone's name.\n\nThe fact that the wave matters more than it should indicates the emotional weight you've attached to it. You're not just missing out on a name; you're also missing out on a part of your connection to this neighbor, which has become a part of your daily routine and identity. Recognizing this can help you move forward, perhaps by initiating a conversation or making a conscious effort to learn more about her. Remember, it's never too late to connect with others, and sometimes taking that first step can lead to a deeper understanding and appreciation of those around you."
+    },
+    {
+     "code": "AC6G7",
+     "text": "It's called the \"Familiarity Gap.\" Over time, we often develop a routine with our neighbors, but we might not feel the need to take the next step in building a deeper connection. The daily wave becomes a habit, and it's easy to overlook the opportunity to introduce ourselves. This can be attributed to the comfort of routine and the fear of rejection or awkwardness in initiating conversation. However, your wave has likely become a comforting ritual, and acknowledging her name could help you feel more connected and build a stronger relationship with your neighbor. It's never too late to take that step."
+    },
+    {
+     "code": "6EU59",
+     "text": "It's about the comfort of familiarity and the potential impact of missing out on meaningful connections. You've developed a routine with this neighbor, a daily ritual that brings you a sense of security and predictability. The fact that you don't know her name suggests that there's something missing in your relationship with her, something that could deepen your understanding and connection. Perhaps you're holding back from asking for her name, fearing rejection or awkwardness, which prevents you from bridging the gap between you. This hesitation might stem from past experiences where such questions were met with discomfort or hesitation, making you wary of asking now. Understanding this dynamic can help you break through the barrier and potentially strengthen your bond with this neighbor."
+    },
+    {
+     "code": "WXUCN",
+     "text": "It's not uncommon to feel that way, especially when we've established a routine with someone over time. The reason might be that our brain tends to focus on the actions and interactions we've had with others rather than their names. This is often referred to as \"implicit familiarity,\" where our brain associates people with experiences and habits rather than their identities. It's possible that you've developed a sense of comfort and familiarity with your neighbor's morning greetings without consciously recognizing her name. It might be worth introducing yourself and asking for her name directly, as this can help bridge the gap between the familiar and the unknown."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

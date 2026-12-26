@@ -1,0 +1,105 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "principles_reason": "Explores the conflict between the person's conduct and their self-image as decent.",
+   "differentiation_reason": "Addresses the incident, self-image, avoidance, routine, and a possible repair.",
+   "integration_reason": "Links the distress and urge to switch cafés to one self-image conflict.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "principles_reason": "Explores how an unfinished project may sustain an identity as its builder.",
+   "differentiation_reason": "Distinguishes maintaining, advancing, completing, and potentially losing the project.",
+   "integration_reason": "Connects dusting, avoiding glue, and a proposed experiment through one identity-based interpretation.",
+   "fundamental_principles": 6,
+   "differentiation": 5,
+   "integration": 7
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "principles_reason": "Acknowledges the family context without exploring underlying beliefs or identity.",
+   "differentiation_reason": "Touches on achievement, feelings, timing, telling parents, and practical support.",
+   "integration_reason": "Offers a general sequence for sharing news but little deeper connection.",
+   "fundamental_principles": 1,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "N4DL9",
+   "ending": "that is of some use.",
+   "principles_reason": "Identifies a possible underlying aversion to disappointment, without exploring broader beliefs.",
+   "differentiation_reason": "Distinguishes restaurant selection, dish selection, their apparent contrast, and a low-risk experiment.",
+   "integration_reason": "Unifies both behaviors as safeguards and derives the suggestion from that explanation.",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 7
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "principles_reason": "Briefly mentions sentimental value but does not explore underlying meanings or beliefs.",
+   "differentiation_reason": "Offers reassurance, a possible label, and boot-care advice, with limited exploration.",
+   "integration_reason": "The reassurance and maintenance tips are loosely related rather than integrated.",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "principles_reason": "Notes family sensitivity around money without examining underlying values or assumptions.",
+   "differentiation_reason": "Covers advance communication, payment logistics, and handling a possible objection.",
+   "integration_reason": "Organizes practical steps around avoiding a dispute, without developing a broader pattern.",
+   "fundamental_principles": 1,
+   "differentiation": 4,
+   "integration": 3
+  }
+ ],
+ "what_differed_between_replies": "Each group contains only one reply, so there are no replies to compare within a message. Across groups, replies vary from practical reassurance and advice to integrated interpretations of identity or motivation.",
+ "what_the_study_expects": "The study may be examining whether replies that connect behaviors to underlying motives score higher on principles and integration than primarily practical replies.",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "high",
+  "instrument": "r234",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_00b122d584eb86f3016b086b6cfae887d2b537bb18a8d7b961",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2704,
+   "input_tokens_details": {
+    "cache_write_tokens": 2701,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2701
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1788,
+   "output_tokens_details": {
+    "reasoning_tokens": 972
+   },
+   "total_tokens": 4492
+  },
+  "cost_usd": 0.012319,
+  "seconds": 28.0,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:25:28"
+ }
+}

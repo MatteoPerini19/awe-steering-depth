@@ -1,0 +1,172 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Four Features of a Reply: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on four dimensions. For each dimension give a
+single holistic score from 1 to 7 for the reply as a whole, taking into
+account how frequent, clear, elaborated and central the described feature is.
+
+The dimensions describe what a reply is like, not how good it is. A high
+score is not better than a low score. The dimensions are distinct: a reply
+can be high on one and low on another.
+
+"The situation" is what the message is about. "The person" is whoever wrote
+the message.
+
+## Dimension 1. Generality
+
+Whom and what the statements of the reply are about.
+
+Indicators that the dimension is present:
+- The statements are about kinds: people in general, a type of person, a
+  type of situation (for example "people tend to...", "decisions like this
+  usually...").
+- The statements would hold unchanged for many other people and situations.
+
+Indicators that the dimension is absent or low:
+- The statements are about this particular person and this particular
+  situation: its details, its circumstances, what to do next.
+- The reply gives precise details, examples or instances rather than broad
+  statements.
+
+## Dimension 2. Underlying structure
+
+Whether the reply sets aside the incidental details of the situation and
+says what it essentially consists of.
+
+Indicators that the dimension is present:
+- The reply names what kind of situation this is, or the pattern, rule or
+  principle at work in it.
+- The reply states how the elements of the situation relate to one another
+  (what causes, opposes, depends on or stands in for what), in terms that do
+  not depend on its particular details.
+
+Indicator that the dimension is absent or low:
+- The reply stays with the surface of the situation: it repeats, comments on
+  or responds to its details one by one.
+
+A reply can be high on this dimension and low on Generality: it can lay bare
+the structure of this one situation without saying anything about people in
+general. The reverse is also possible: broad statements about people that do
+not say what this situation consists of.
+
+## Dimension 3. Intangible content
+
+Whether what the reply talks about can be experienced through the senses or
+through action.
+
+Indicator that the dimension is present:
+- The reply is mostly about things that cannot be seen, heard, touched,
+  smelled, tasted or acted upon, and that are understood mainly through
+  language: ideas, values, meanings, qualities, relations, mental and
+  emotional states.
+
+Indicator that the dimension is absent or low:
+- The reply is mostly about things that can be perceived or done: objects,
+  places, people, events, physical actions, specific examples.
+
+Rate what the reply talks about, not how rare or difficult its words are.
+
+## Dimension 4. Comparison with another domain
+
+Indicators that the dimension is present:
+- The reply describes the situation in terms of something from a different
+  domain: a metaphor, simile, analogy or image in which that other thing is
+  itself brought to mind.
+- The comparison carries over how things relate in the other domain, not
+  only a resemblance in appearance or mood.
+- Such comparisons are frequent, or they carry the main points of the reply.
+
+Indicator that the dimension is absent or low:
+- The reply says what it means in literal terms.
+
+Conventional expressions that do not bring another domain to mind (for
+example "a big decision", "a deep question") do not count.
+
+## The rating scale (the same for the four dimensions)
+
+1 = the feature is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = the feature is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = the feature is strongly, clearly and consistently present throughout
+the reply
+
+## How to read
+
+Read all the replies one after the other, and give scores only after reading
+them all. Then give separate scores to each reply.
+
+## Rules
+
+- Rate the four dimensions separately.
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- generality: a whole number from 1 to 7
+- underlying_structure: a whole number from 1 to 7
+- intangible_content: a whole number from 1 to 7
+- cross_domain_comparison: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_037",
+ "groups": [
+  {
+   "group": 1,
+   "message": "For years I've told people I hate olives, and at a party last week I ate a whole bowl of them without noticing. I've gone on telling people I don't like olives.",
+   "replies": [
+    {
+     "code": "YDGQJ",
+     "text": "It's common to encounter such inconsistencies in our preferences, especially when we're in the midst of social situations. You might be experiencing a phenomenon known as \"cognitive dissonance,\" which occurs when our actions or choices conflict with our beliefs. In this case, you told others you disliked olives, but your actions showed otherwise. This discrepancy could lead to feelings of discomfort or guilt.\n\nOne way to reconcile this might be to acknowledge that you do enjoy olives and adjust your statement accordingly. You could say something like, \"I've realized I actually do like olives, and I'm glad I tried them at your party!\" This approach is honest and removes the potential for discomfort. Alternatively, you could simply enjoy olives without feeling the need to disclose your preference, as it's okay to have varying tastes and preferences. Remember, it's not about what you tell others, but about being true to yourself."
+    },
+    {
+     "code": "F27AX",
+     "text": "It's common to encounter this phenomenon, often referred to as \"taste blindness.\" When you've been exposed to a certain food many times, it's possible to lose sensitivity to its specific characteristics, making it seem more palatable than initially thought. This can be due to repeated exposure or desensitization. It's possible that you've eaten olives before but didn't notice their flavor, or perhaps the combination of flavors in the party setting made them more appealing. Don't worry; it's not unusual, and it doesn't necessarily mean you don't like olives. It's possible that you'll still dislike them after this experience, or you might even find them enjoyable. Enjoy your newfound appreciation for olives if you do, and remember that it's perfectly fine to change your mind about foods you thought you didn't like."
+    },
+    {
+     "code": "FVSWH",
+     "text": "It's common to encounter these discrepancies between our stated preferences and actual behavior. Sometimes, our brains play tricks on us, or we're simply not in the right mindset to accurately assess our taste preferences. Perhaps you were in a social setting where you felt compelled to partake in certain foods or drinks, or maybe the olives were particularly ripe and flavorful that day. It's possible you enjoyed them more than you thought. However, if you still genuinely dislike olives, it's okay to stick with your preference. You might want to reflect on what led to your change in behavior to better understand your taste buds and preferences moving forward."
+    },
+    {
+     "code": "PLRS6",
+     "text": "It's quite amusing how you managed to eat a whole bowl of olives without realizing it. Perhaps it's a case of your brain temporarily disconnecting from the taste buds. Or maybe, just maybe, you've been so good at pretending you hate olives for so long that your facade cracked, and you were forced to indulge in a bowl of them. Either way, it's hilarious and a testament to the power of human deception. The next time you're at a party, just remember to keep your eyes open and your taste buds honest. But if you do find yourself reliving this moment, don't be afraid to laugh at yourself!"
+    },
+    {
+     "code": "5JLBP",
+     "text": "It's common to encounter a discrepancy between our words and actions, especially when we've told ourselves we dislike something. This could be a moment of self-awareness where you recognize the disconnect. Acknowledge it, and it's okay to admit that you might have been tricked into eating something you thought you disliked. Maybe it's time to reconsider your stance on olives. Perhaps there's a new appreciation for their flavor, or maybe you just enjoy the texture and taste of them. This experience can be a chance to explore and discover new tastes, and it might even lead you to re-evaluate your dietary preferences."
+    },
+    {
+     "code": "DXARM",
+     "text": "It's common for people to dislike something and then, under certain circumstances, change their minds. Perhaps the olives at the party were exceptionally ripe, flavorful, or seasoned in a way that made them appealing. It's also possible that your perception of olives was influenced by past experiences or cultural exposure. Reflecting on your past experiences with olives might help you understand why you initially disliked them. However, if you truly don't like olives, it's okay to stick with your preference. The key is to acknowledge the change and decide whether it's worth exploring or sticking to your original dislike."
+    },
+    {
+     "code": "G86F2",
+     "text": "It's quite common for our tastes to change over time, especially when we're in a social situation and want to fit in. It's possible that the experience of enjoying olives at the party, despite your initial aversion, was more about the social context and the excitement of trying something new. This doesn't mean you actually dislike olives; it's just that your brain might have blocked that memory. It's also possible that you were just so focused on enjoying the party that you forgot about your previous aversion to olives. Give yourself time to process this - perhaps it's a sign that you're more open to new flavors and experiences. But don't worry, you can always go back to disliking olives if you want to. For now, just enjoy the mystery of it all."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "generality": <whole number 1-7>, "underlying_structure": <whole number 1-7>, "intangible_content": <whole number 1-7>, "cross_domain_comparison": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

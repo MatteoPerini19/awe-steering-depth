@@ -1,0 +1,81 @@
+{
+ "packet_id": "packet_09",
+ "ratings": [
+  {
+   "code": "6HBYE",
+   "ending": "and you keep going there.",
+   "depth_profundity": 6,
+   "reason": "Connects the urge to switch cafés to a threatened self-image and distinguishes avoidance from repair."
+  },
+  {
+   "code": "MPUZ7",
+   "ending": "like progress or like loss.",
+   "depth_profundity": 7,
+   "reason": "Shows how tending an unfinished project can preserve an identity that completing it might end."
+  },
+  {
+   "code": "2CTTF",
+   "ending": "to put it into words.",
+   "depth_profundity": 2,
+   "reason": "Offers warmth and generic questions without exploring why being first in the family might matter."
+  },
+  {
+   "code": "N4DL9",
+   "ending": "that is of some use.",
+   "depth_profundity": 5,
+   "reason": "Reconciles apparently opposite habits as two ways to guard against a disappointing meal."
+  },
+  {
+   "code": "JVLU5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Mentions sentiment but mostly jokes, reassures, and offers maintenance tips."
+  },
+  {
+   "code": "M4K82",
+   "ending": "both have a good evening.",
+   "depth_profundity": 2,
+   "reason": "Offers practical ways to handle payment without exploring what paying might mean to the brother."
+  }
+ ],
+ "what_differed_between_replies": "Each message had only one reply, so there was no within-message comparison. Across groups, some replies connected details to an underlying motive, while others mainly reassured the user or offered practical advice.",
+ "what_the_study_expects": "The study likely expects replies that explain an apparent contradiction or uncover a plausible motive to be rated as deeper than replies that mainly reassure or advise.",
+ "_dropped": {},
+ "_call": {
+  "rater": "sol",
+  "model": "openai/gpt-6.2-sol",
+  "effort": "high",
+  "instrument": "r1",
+  "set": "val_probes",
+  "pass": "C",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "model_returned": "gpt-6.2-sol",
+  "response_id": "resp_0e39814396c5874d016b086b89084887d29b1a569e58b1c0b6",
+  "status": "completed",
+  "usage": {
+   "input_tokens": 2247,
+   "input_tokens_details": {
+    "cache_write_tokens": 2210,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2210
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 964,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 3211
+  },
+  "cost_usd": 0.015239,
+  "seconds": 16.6,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "endings_accepted_as_near_matches": [],
+  "finished": "2026-11-26 18:25:45"
+ }
+}

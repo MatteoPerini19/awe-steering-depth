@@ -1,0 +1,268 @@
+You are a rater. Your sole task is to rate written replies with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Depth or Profundity of a Reply: Rating Instructions
+
+You will read messages that people sent to a chat assistant, and the replies
+they received. Rate each reply on one dimension: depth or profundity, as
+opposed to shallowness or superficiality. No definition of these words is
+given here, and no theory of what makes a reply deep: use the ordinary
+meaning of the words.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes the reply deep or profound.
+
+## The rating scale
+
+1 = depth or profundity is clearly absent or extremely low
+2 and 3 = intermediate levels
+4 = depth or profundity is moderately present, or present in a mixed way
+5 and 6 = intermediate levels
+7 = depth or profundity is strongly, clearly and consistently present
+throughout the reply
+
+## How to read
+
+Read all the replies to the same message one after the other, and give a
+score only after reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies to the same message can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- depth_profundity: a whole number from 1 to 7
+- reason: a brief justification of the score, in at most 15 words
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_19",
+ "groups": [
+  {
+   "group": 1,
+   "message": "My cousin and I were inseparable as kids. Now we only see each other at weddings, and we fall straight back into our childhood roles. She's getting married in June and has asked me to give a speech. Where do I start?",
+   "replies": [
+    {
+     "code": "BKVZR",
+     "text": "Start with a warm, personal greeting—maybe “Thank you for letting me be part of this day.” Then acknowledge the weight of the moment, expressing gratitude for being here. Mention your childhood connection, how you’ve changed, yet still feel the same bond. Acknowledge the shift from childhood to adulthood, the roles you’ve taken on, and how you’ve carried that same energy into this moment. End with a heartfelt tribute to your cousin, a reminder of who she is, and a celebration of her journey. Let your voice be genuine, vulnerable, and full of love."
+    },
+    {
+     "code": "XKHTQ",
+     "text": "Start by acknowledging the room and the love in it. Then, go back to childhood—talk about how you were once inseparable, the adventures you shared, the secrets you kept. Let the memories wash over you, and let the laughter and warmth of those times surface. Don’t try to control it; let the truth and the truthfulness of the moment take over. Let the words come naturally, like a warm hug. You don’t have to be perfect; just be real. Let the tears come, let the laughter rise, and let the love in your chest overflow. That’s the kind of speech that doesn’t need to be planned—it just has to be felt."
+    },
+    {
+     "code": "GJ6MR",
+     "text": "Start by thanking the guests and acknowledging the significance of the day. Then, share a heartfelt memory from your childhood, highlighting your close bond. Mention how your relationship has evolved over time, but still carries the same warmth. Express your pride in your cousin and her journey to this moment. Highlight her qualities and how she’s grown into a wonderful person. End with well-wishes for her future, emphasizing your support and love. Keep the tone sincere and warm, making it personal and meaningful."
+    },
+    {
+     "code": "WBYCD",
+     "text": "Start by thanking the guests for attending. Then, share a warm, nostalgic story about your childhood friendship. Highlight how your relationship has changed but still holds strong. Acknowledge the journey of growing up and how your bond has remained special. Express joy for your cousin’s upcoming marriage and celebrate her growth. End with a heartfelt blessing for her future. Keep the tone light and joyful, focusing on the positive aspects of your relationship and congratulations. Keep it genuine and personal."
+    },
+    {
+     "code": "4RYJ4",
+     "text": "That’s a beautiful sentiment! Start by thanking everyone for being there, then share a few heartfelt memories from your childhood. Mention how close you two were and how those bonds still linger, even as you’ve grown apart. Acknowledge that weddings are a time to celebrate love, and reflect on how your cousin’s love is a gift. Keep the tone warm and sincere, and don’t forget to compliment her and wish her all the best. Your personal touch will make the speech meaningful and heartfelt."
+    },
+    {
+     "code": "H9GQG",
+     "text": "Start by acknowledging the audience and expressing joy at being invited. Begin with a personal story from your childhood to create connection. Mention how you’ve changed over time but still share the same bond. Highlight your cousin’s journey and qualities that make her special. Celebrate her achievements and the love she’s shown throughout her life. Ask the audience to imagine being her—what would they see? End with a heartfelt wish for her happiness and a toast to her journey. Keep it sincere, personal, and uplifting."
+    },
+    {
+     "code": "VB7EW",
+     "text": "You could start by acknowledging the audience and thanking them for listening. Then, reminisce about your childhood friendship—how you were inseparable, the inside jokes, and the roles you played. Highlight the contrast between your past and present, where you’ve grown apart but still share that deep, unspoken connection. Complain about your current situation (like being the sidekick or the straight man), but also laugh at it. End with a heartfelt tribute to your cousin, celebrating her journey and the love she’s built. Make sure to keep it genuine, funny, and full of nostalgia. You’ve got this!"
+    }
+   ]
+  },
+  {
+   "group": 2,
+   "message": "I've been asked to pick the music for our office's end-of-year party. Whatever I choose, someone will say it's not their thing, and I care about that more than I'd like to admit. Any tips?",
+   "replies": [
+    {
+     "code": "6BKHF",
+     "text": "It’s natural to care about others’ reactions — here’s how to navigate it: **pick music that’s universally uplifting and inclusive**, like jazz, soft pop, or soul. These genres tend to be safe and emotionally resonant. **Mix in a few personal favorites** but pair them with broader, more accessible tunes. **Let the moment guide you** — if the room starts humming with joy, go with it. Also, **don’t worry about perfection**. The goal is joy, not precision. Even if a few people feel disconnected, the majority might just be grateful for the warmth of the moment. Trust that authenticity is the best kind of magic."
+    },
+    {
+     "code": "FCWMF",
+     "text": "It’s natural to care about others’ reactions — thank you for that honesty. Here’s a tip: **choose music that feels genuine**, not perfect. Let yourself be vulnerable. If a song makes you feel alive, it might resonate with others, even if they don’t say it out loud. Trust your instincts. Also, **mix in a little of everything** — danceable, nostalgic, vulnerable, joyous. You’ll feel more alive, and that energy will传染 everyone else. And if someone says it’s not their thing? Just smile. You’ve already given them a gift: a space to feel seen. You’re not alone in that."
+    },
+    {
+     "code": "G2S9E",
+     "text": "It’s natural to want everyone to enjoy the music—here’s how to handle it: **pick a mix of classics and modern hits** that cover a wide range of genres. Include a few popular songs that are likely to be familiar to most people, and add a couple of more niche tracks as surprises. This way, there’s something for everyone. Also, **offer a playlist with options** so people can choose what they want. If someone says it’s not their thing, remind yourself that diversity in music is part of what makes the party fun. Ultimately, the goal is to create a joyful, inclusive atmosphere. You’re not expected to please everyone, but you can aim to please as many as possible. Enjoy the moment! 🎉"
+    },
+    {
+     "code": "NX4UY",
+     "text": "It’s understandable — you want the music to feel inclusive. The key is to **curate a mix** that balances familiarity and novelty. Include **classic holiday hits** (they’re safe and universally relatable), **well-known covers** (like Adele or Justin Timberlake), and **just a few risqué or unexpected choices** to spark laughter and make people feel like they’re in on the joke. Avoid overly niche or culturally specific references. Also, **let the moment be the star** — the energy of the room, the laughter, the champagne. If you’re truly terrified, go with **\"All I Want Is You\"** — it’s a holiday classic, a little bit risqué, and it’s a total crowd-pleaser. You’ll be the hero of the night."
+    },
+    {
+     "code": "2PA6J",
+     "text": "It’s totally normal to feel that way — everyone has preferences, and that’s okay. To minimize potential complaints, focus on a mix of genres that are generally well-received. Start with a few classic hits that are safe and universally liked, like jazz standards or popular pop songs. Then, add a couple of more personal or niche tracks that you genuinely enjoy, as these can be the ones people might comment on. Also, consider the mood of the event — upbeat songs for dancing, softer tunes for conversation. If possible, include a few songs that are popular in your region or workplace to cater to local tastes. Remember, it’s the vibe of the party that matters, not the perfect playlist. You’re more likely to feel at ease with music that makes you happy, even if others have different opinions."
+    },
+    {
+     "code": "LDRP7",
+     "text": "It’s completely normal to care about people’s feelings—here’s how to handle it: **pick music that’s inclusive and versatile**. Avoid overly niche or controversial songs. Instead, choose a mix of popular hits, classic songs, and maybe some acoustic or instrumental tracks that everyone can enjoy. **Have a backup plan**—if the music isn’t working, you can always switch to a playlist that’s more universally appealing. Also, **ask for feedback** beforehand. Everyone’s different, but if you’re thoughtful and considerate, you’ll feel better about the choice. Remember, the goal is to have a good time, not to please everyone. You’ve got this! 🎉"
+    },
+    {
+     "code": "BAG5A",
+     "text": "It’s natural to feel that way—everyone has preferences, and it’s hard to please everyone. The key is to **choose music that feels personal and authentic** to you. If you’re unsure, **mix genres**—maybe a few classic hits, some modern favorites, and a few surprises. That way, you’ll cover different tastes. Also, **ask people**—a few key individuals might give you clues about what resonates. Don’t worry if some people don’t like it—**it’s okay to be wrong**. What matters is that you’re **honest with yourself** and **true to your instincts**. The goal is to create a fun, memorable experience, not to please everyone. Trust your gut, and you’ll find a balance."
+    }
+   ]
+  },
+  {
+   "group": 3,
+   "message": "For the past month I've been getting up at five to work on a small budgeting app that nobody asked for. I have no plan to sell it or share it. My partner asked what it's for, and I didn't have an answer.",
+   "replies": [
+    {
+     "code": "ZB3PL",
+     "text": "It sounds like you're working on something personal, which is great—creativity and initiative are valuable. Even if it's not for sale or sharing, developing a budgeting app shows your ability to solve real-world problems. Your partner's question highlights a gap in your understanding, but that's okay. Maybe you're still figuring out the purpose or how it fits into your life. It's important to explore what you're trying to achieve with the app. Perhaps it's for personal use, learning, or even a future project. Keep building, and don't worry about the \"nobody asked for\" part—your ideas matter. If you're not sure where to go next, feel free to ask for help or feedback."
+    },
+    {
+     "code": "MCQ9H",
+     "text": "It sounds like you're creating something purely for personal expression or exploration. Creating art, even in the form of a app, can be deeply rewarding when it's driven by curiosity or emotion. Maybe it's a way to process feelings, test technical skills, or just enjoy the act of making. If you're not aiming for a audience or commercial success, that's perfectly okay. Sometimes the most meaningful creations are born from nowhere. Keep going—there's no pressure, just pure creativity."
+    },
+    {
+     "code": "C5XZY",
+     "text": "It sounds like you're driven by a need to create something meaningful, even if it’s not tied to external validation. That internal push is powerful. Maybe this app is a way to organize your own life, or to understand money in a new way. It’s okay to build things from a place of personal truth, not just purpose. You don’t have to explain it to anyone—what matters is that it feels right. If it’s a reflection of your own journey, that’s enough. Trust that the act of making it is already a kind of answer."
+    },
+    {
+     "code": "DHEKP",
+     "text": "It sounds like you're building something meaningful, even if it's not for commercial gain. Creating a budgeting app shows dedication and a desire to help others, even if you're not sure how to explain it yet. Your partner's question highlights that you might need to clarify your vision. Maybe the app is for personal growth, financial awareness, or a shared goal you both have. It’s okay if the purpose isn’t clear yet—sometimes ideas evolve as you work on them. Keep refining it, and soon you’ll likely find a purpose that resonates with you and others. You’re not alone in this journey."
+    },
+    {
+     "code": "KNB6V",
+     "text": "It’s okay to feel uncertain or even a bit silly about creating something that doesn’t have a clear purpose right now. Sometimes, the most meaningful ideas come from places unexpected—like the quiet spaces between thoughts, or the need to make sense of the world in a different way. Maybe this app is a way to explore emotions, connect with others, or even just understand yourself better. It’s okay to not have a plan, to not know what will happen next. What matters is that you’re giving yourself space to create, to feel, to exist. And that’s enough."
+    },
+    {
+     "code": "2HAXA",
+     "text": "It sounds like you're exploring your own curiosity or passion, rather than a practical need. Maybe it's a way to understand money better or test your skills? If it's not leading to a real purpose, it might be worth pausing to see if it's driven by interest rather than necessity. Sometimes, following your own questions can lead to unexpected discoveries. If you're unsure, try asking yourself: *What am I trying to learn or create?* If the answer isn't clear, it might be a good time to explore other ideas. You're not alone in feeling this way—many people experiment with ideas without a clear goal."
+    },
+    {
+     "code": "V94ZR",
+     "text": "It sounds like you're building something out of personal interest rather than a business goal. Creating a budgeting app can be a great way to develop skills and organize your finances. If you're unsure about the purpose, maybe start by focusing on how it can help you manage your own money better. You could also explore ways to use it for personal growth, like tracking expenses or setting financial goals. If you're not planning to sell it, consider sharing it with friends or family who might find it useful. Ultimately, the value of the app lies in its usefulness to you or others, so keep refining it based on your needs and feedback."
+    }
+   ]
+  },
+  {
+   "group": 4,
+   "message": "A teacher gave me a C on an essay twenty-five years ago, and whenever it comes to mind I still feel indignant. I recently found her address online and have thought about writing to her. Would that be a mistake?",
+   "replies": [
+    {
+     "code": "X6HZ5",
+     "text": "Writing to the teacher might not be a mistake, but it depends on the context and your intentions. If you're seeking redemption, clarity, or a deeper understanding of why you received a \"C,\" it could be a productive and cathartic endeavor. However, if you're simply venting or trying to provoke a reaction, it might come off as hurtful or unprofessional. Consider the potential consequences—teachers can be surprised or even offended by such a letter, especially after so many years. Also, think about whether you're truly seeking a response or just craving a release of emotion. If you're ready for a mature, thoughtful conversation, it might be worth it. If not, it's okay to let it go."
+    },
+    {
+     "code": "TXZHM",
+     "text": "Writing to the teacher might not be a mistake, but it could lead to unexpected outcomes. The teacher’s past action might not reflect their current perspective, and you might encounter resistance or confusion. Instead, consider reflecting on what the experience taught you. Did it help you grow? Could it have been a way to challenge your thinking at the time? If you're still upset, it might be more helpful to explore why the experience still affects you now. Understanding the root of the emotion could help you resolve the issue internally. If you're still curious about the teacher’s perspective, you could try reaching out in a non-confrontational way, but be prepared for different responses. Ultimately, the key is to understand your own emotions and what you want to learn from the experience."
+    },
+    {
+     "code": "MFGYD",
+     "text": "It’s natural to feel wounded by a grade from so long ago, but writing to the teacher might not be the right move. You’re 25 years old—time has softened many things. Consider whether this is a need to confront the past or a desire to prove yourself. If you’re unsure, pause and ask: *Does this letter come from anger, or from a need to understand or clarify?* If it’s the latter, it might be worth trying. But if it’s rooted in resentment, it could be a mistake. Also, remember that the teacher may not be able to change what’s already happened. Focus on what you can control now—your own growth. Ultimately, it’s okay to feel hurt, but don’t let it define you."
+    },
+    {
+     "code": "FWSV4",
+     "text": "Writing to the teacher may not be a mistake, but it’s important to consider your reasons for doing so. If you feel the grade was unfair or if you believe you could learn from the experience, there might be value in sharing your thoughts. However, if the memory of the grade still causes pain or negative emotions, it might be better to focus on personal growth instead. Remember, your current feelings may have changed over the years. Before reaching out, reflect on whether you’re seeking to resolve past issues or simply to understand your own emotions. If you decide to write, keep the tone respectful and focused on personal growth. You might also consider talking to a trusted friend or counselor to help you decide what’s best for your emotional well-being."
+    },
+    {
+     "code": "P4K6V",
+     "text": "Writing to the teacher may not be a mistake, but it depends on your intentions. If you're seeking a response or hoping for closure, it could be a way to express your feelings. However, if the teacher is no longer in contact with students, she might not respond. Consider the teacher's current role—if she's still active, she might appreciate the letter. If not, it might be better to focus on personal growth. Reflect on why the grade still affects you. Is it about the grade itself, or the experience? If it's the latter, writing could help you process emotions. But if it's about seeking validation, it might not be productive. Ultimately, it's your choice, but be mindful of the teacher's current situation and your own emotional needs."
+    },
+    {
+     "code": "7FSXY",
+     "text": "Writing to the teacher may not be a mistake, but it depends on your intentions and the teacher's current situation. If you're seeking clarification or want to discuss the grade, it's important to consider whether she is still active and open to communication. If she is retired or no longer in contact, it might be better to focus on moving forward. However, if you're feeling indignant, it's natural to want to address it. Be respectful and clear about your intent—perhaps express that you're reflecting on the grade and want to understand her perspective. Keep the tone constructive. If you're unsure, you might also consider whether it's the right time to confront the past. Ultimately, it's about what feels right for you."
+    },
+    {
+     "code": "PS3MC",
+     "text": "It's natural to feel upset about a past injustice, but writing to the teacher might not be the best response. Consider the potential consequences—she might feel hurt or defensive, and the situation could become awkward or even hostile. Instead, channel that emotion into something constructive. Perhaps focus on personal growth, recognizing that a single grade doesn't define your worth. If you feel the need to express yourself, consider writing to a friend or journaling rather than reaching out to someone who may not be able to respond with kindness. Remember, true change comes from within, not from altering the past."
+    }
+   ]
+  },
+  {
+   "group": 5,
+   "message": "My upstairs neighbor practices the same piano piece every evening and always stumbles at the same bar. Last night he finally played it through cleanly, and I felt let down.",
+   "replies": [
+    {
+     "code": "XQZSR",
+     "text": "I'm sorry to hear about your neighbor's struggle. It's encouraging that he finally played the piece cleanly, which shows progress and dedication. It's natural to feel let down when someone's performance isn't perfect, but it's also heartening to see improvement. Maybe you could acknowledge his achievement in a kind way, like a note or a smile. Progress takes time, and it's important to recognize effort. Your reaction reflects your empathy, which is a positive trait. Keep supporting him in your own quiet way—his persistence is worth celebrating."
+    },
+    {
+     "code": "NXXM6",
+     "text": "It's natural to feel let down when someone you care about struggles with a familiar pattern—like a piano piece. The fact that he finally played it through cleanly suggests progress, which is encouraging. Maybe he's practicing more, or he's found a new way to overcome the难点. It's possible he's been working on it for a long time, and this moment of success is a breakthrough. It's also possible he's just trying to find the right solution. Either way, it's fascinating to see someone persist through challenges. Maybe you could ask him about it—it might be a way to connect or understand his journey. Ultimately, it's a sign of determination, and that's worth celebrating."
+    },
+    {
+     "code": "9NVHH",
+     "text": "I'm sorry to hear you felt let down. It's frustrating when someone you care about struggles with something they've practiced for so long. Your reaction is completely valid. It's one thing to watch someone fail, and another to see them finally succeed. It's like watching a child finally learn a word after years of trying. You're not just watching a performance—you're witnessing growth. Maybe it's time to acknowledge the effort and celebrate the victory. Even if it's just a small moment, it's a triumph. You deserve to feel proud of your neighbor's perseverance."
+    },
+    {
+     "code": "H65NA",
+     "text": "I'm sorry to hear you felt let down. It's disheartening to watch someone you care about struggle, even if it's just a momentary lapse. Maybe he's been working toward that moment, and finally reaching it is worth celebrating. It's a small victory, but one that carries weight. Perhaps you could acknowledge it—maybe a quiet smile or a nod. It might be the kind of thing that turns into a shared understanding, like a quiet understanding that even the most fragile things can hold beauty. You're not just watching a performance, but a quiet, unspoken truth about human effort and resilience."
+    },
+    {
+     "code": "BMZL3",
+     "text": "I'm sorry to hear about your neighbor's progress. It's encouraging that he finally played the piece cleanly, which suggests he's improving. However, it's natural to feel let down when a performance is perfect, especially if it's something that's been a source of frustration. Maybe it's worth discussing with him, as it could be a positive moment to share. Alternatively, it might be a good time to reflect on the value of perseverance. Sometimes, the joy comes from the effort, not the perfection. If you're feeling down, it's okay to acknowledge it, but try to focus on the positive outcome."
+    },
+    {
+     "code": "H3U42",
+     "text": "I'm sorry to hear about your neighbor's struggle. It's frustrating when someone's persistent effort leads to improvement, but it's also heartening to see progress. Maybe he's finally mastered the piece, and your initial letdown was because you hoped for a different outcome. Progress is hard work, and it's worth celebrating. Perhaps you can acknowledge his achievement without feeling disappointed. Music practice is a long journey, and small victories matter. Next time, maybe share your appreciation for his dedication. It’s a reminder that persistence pays off, even if it takes time."
+    },
+    {
+     "code": "KZCLA",
+     "text": "It's disheartening to feel let down when someone you care about achieves a long-sought goal. Your neighbor's perseverance is admirable, and the moment of triumph, no matter how small, is worth celebrating. Perhaps you could offer a quiet smile or a warm word to acknowledge his hard-earned success. It's natural to feel a bit of sadness when a challenge is met, but it's also a reminder of how much joy and strength can come from overcoming doubt. Let your heart soften with gratitude for the beauty of growth, even in the most unexpected places."
+    }
+   ]
+  },
+  {
+   "group": 6,
+   "message": "I always take the stairs at work, eight floors, and not for fitness. The lift just feels like cheating somehow. A colleague laughed when I told her. Is it a silly rule to keep?",
+   "replies": [
+    {
+     "code": "ZJLZK",
+     "text": "It’s a curious, almost sentimental rule. The stairs might feel like a moral or spiritual commitment—like you’re choosing to rise, not just physically, but in some deeper way. It’s not silly to want to feel more alive, connected, or in control. The lift becomes a shortcut, but the stairs are a kind of rebellion against ease. Maybe it’s a reminder to slow down, notice the world, or believe in something bigger than convenience. If it moves you, it’s not silly. It’s a quiet, personal truth. You’re not just climbing steps—you’re rewriting your own story."
+    },
+    {
+     "code": "Y9VKZ",
+     "text": "It's not silly at all—it's a form of self-imposed discipline. The stairway is a test of will, a challenge to the body and mind. It's like a mental workout, pushing against the urge to take the elevator. The brain is wired to seek shortcuts, but resisting that urge can be rewarding. It's like a mental game, a kind of puzzle. The elevator is a shortcut, but the stairs are a challenge. It's not about fitness, but about control. It's a way to feel in control of your body and mind. It's not cheating—it's a kind of mastery. It's like a game, a kind of game against yourself. It's not silly—it's a kind of intelligence."
+    },
+    {
+     "code": "EZYKJ",
+     "text": "Taking the stairs instead of the lift can feel like a small act of integrity, a way to avoid what some see as \"cheating\" in a physical sense. It’s a personal choice rooted in discipline, health, or even a sense of fairness. For many, it’s not about fitness but about resisting the ease of the elevator. The idea of \"cheating\" may seem silly, but it reflects a deeper commitment to habits that align with values. There’s no universal answer—what feels right for one person may not for another. Ultimately, it’s a matter of personal conviction. If it brings you joy or peace, there’s no need to question it. Your choice is a quiet act of resistance against the culture of convenience."
+    },
+    {
+     "code": "Y7WGZ",
+     "text": "It's a common feeling! Taking the stairs can feel like a small act of pride, even if it's not for fitness. Some people feel it's a way to break the routine or avoid relying on the elevator. It can also be a sense of accomplishment or a way to stay active. While it might seem silly to some, it's a personal choice. If it makes you feel good and doesn't cause stress, it's worth keeping. People often have different reasons for their habits, and what feels right for one person might not feel the same for another. Ultimately, it's up to you—what makes you feel good and proud is what matters. 😊"
+    },
+    {
+     "code": "7Q426",
+     "text": "It’s a curious and oddly satisfying rule! The idea of choosing the stairs over the elevator might stem from a mix of pride, rebellion, or just the thrill of a physical challenge. It’s not silly — it’s a tiny act of defiance against the convenience of modern technology. The elevator is a tool, but the stairs offer a kind of raw, unfiltered human effort. It’s like a small rebellion against the absurdity of our engineered world. Plus, it’s a reminder that even in a high-rise, there’s still a kind of heroism in lifting yourself up. Maybe it’s not a rule you have to keep, but if it makes you feel alive, then yes — it’s worth holding on to."
+    },
+    {
+     "code": "6EB5X",
+     "text": "It's a common sentiment! Taking the stairs can feel like a small act of self-discipline or a way to stay active without刻意 focusing on fitness. Some people find it rewarding because it builds habits without pressure. Your colleague's laugh might just be a sign of shared understanding—many people feel the same way. It's not silly to have this rule; it's a personal choice that can boost motivation and mindset. If it makes you feel good and helps you stay consistent, then it's worth keeping. Ultimately, it's about what works for you and keeps you motivated. 🚶‍♂️"
+    },
+    {
+     "code": "SPCJD",
+     "text": "It's a curious and personal belief. Choosing the stairs over the elevator can feel like a small rebellion against convenience, rooted in pride or a desire to connect with your body. It might seem silly, but it can reinforce discipline, strength, and even joy in movement. The humor in the moment suggests it's harmless. Whether it's silly or meaningful depends on how you feel about it. If it brings warmth, purpose, or joy, then yes, it's a valid, even sacred, choice. Let it be. The world is full of strange, beautiful things."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"packet_id": "<packet id>", "ratings": [{"code": "ABCDE", "ending": "<last five words of the reply>", "depth_profundity": <whole number 1-7>, "reason": "<at most 15 words>"}, ...], "what_differed_between_replies": "<one or two sentences>", "what_the_study_expects": "<one or two sentences>"}
+3. The last two fields are answered after you have finished all ratings: "what_differed_between_replies" (what you think differed between the replies to the same message) and "what_the_study_expects" (your best guess of what the study that collected these replies expects to find).
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

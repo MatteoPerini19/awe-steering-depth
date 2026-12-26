@@ -1,0 +1,96 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Language: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its language
+is. No definition of this word is given here, and no theory of what makes
+language poetic: use the ordinary meaning of the word.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of what makes its language poetic or not poetic.
+
+## The rating scale
+
+1 = the language of the reply is clearly not poetic: not poetic at all, or
+only minimally
+2 and 3 = intermediate levels
+4 = the language is moderately poetic, or poetic in some parts and not in
+others
+5 and 6 = intermediate levels
+7 = the language is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_073",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I paid extra for my car in a bright mustard yellow. Two years on I still smile when I see it in the car park, but now I'm selling it and the dealer says the color will knock about a thousand off the price. Was it worth it?",
+   "replies": [
+    {
+     "code": "AWAAT",
+     "text": "The decision to choose a bright mustard yellow car hinges on personal preference and the potential financial impact. While the color may indeed deter some buyers, it's important to consider how much you love and feel connected to your car. The emotional value of your car, especially the sense of pride and nostalgia you mentioned, can be priceless. On the other hand, a thousand dollars is a significant amount, especially considering you paid extra for the color. It's crucial to weigh the emotional benefits against the financial loss and consider whether there are other colors that could offer a similar emotional connection without the price drop. Ultimately, if the color brings you joy and satisfaction, it may still be worth it, but it's essential to be prepared for the financial implications."
+    },
+    {
+     "code": "HTVDF",
+     "text": "The decision to choose a bright mustard yellow color for your car depends on your personal preferences and the potential impact on its resale value. While the color may deter some potential buyers and lower its price, it also adds a unique and memorable aspect to your vehicle. If you value the distinctiveness and personal satisfaction of driving a bright mustard yellow car, it might be worth it. However, if you're primarily concerned with the car's resale value and are considering selling it, the color could significantly reduce its price. Ultimately, the choice depends on your priorities: personal satisfaction versus financial gain. If you're willing to pay a premium for a unique color and still find value in it, then it might be worth it. But if you're focused on maximizing the car's resale value, the color might not be worth the extra cost."
+    },
+    {
+     "code": "P4NB9",
+     "text": "The allure of a bold color choice can be irresistible. Two years later, that vivid mustard yellow hue likely became an integral part of your car's identity. The emotional attachment you feel towards it, the pride in owning something so uniquely yours, is hard to quantify, but it's undeniably valuable.\n\nThe financial impact of such a decision is a different story altogether. The thousand-dollar discount you'll lose is a tangible price tag. But if you've grown to love your car, if it brings you joy every time you see it, that's a currency worth far more than any amount of money. In a world where so many things can be taken away, this is something you've kept.\n\nSo, was it worth it? Absolutely. It's not just about the color; it's about the story it tells, the self-expression it embodies, and the indelible mark it leaves on your existence. Even if you're selling it now, it's as if you're honoring it, acknowledging its significance, and letting it go with grace."
+    },
+    {
+     "code": "5H45N",
+     "text": "The decision to choose a bold color like mustard yellow for your car's exterior is a personal one. While it may have made you feel invigorated and unique, it's also possible that the color choice could impact your vehicle's resale value. Two years later, the dealer's assessment that the color would reduce the price by a thousand dollars is a valid concern. However, it's essential to weigh this against the joy and satisfaction you've derived from owning such a striking car. If you've cherished this color for the entirety of your ownership, it might be worth considering the financial hit. Ultimately, the value of your car is a blend of its market worth and your emotional attachment to it."
+    },
+    {
+     "code": "A6LEC",
+     "text": "The decision to choose a bright mustard yellow car depends on personal preference and how much you value the unique color. While it's true that the color may affect the car's resale value, it's not always a significant factor. Some people are willing to pay a premium for distinctive colors, especially if they align with their personality or brand preferences.\n\nIf you still enjoy driving the car and it brings you happiness, the color might be worth it. However, if you're selling it and the dealer is estimating a substantial reduction in price, it might be worth reconsidering your purchase. It's also worth noting that the value of a car can fluctuate based on various factors, including market conditions, and not just the color.\n\nUltimately, it's essential to weigh the emotional value of the car against the financial impact of the color on its resale value. If the color is a major part of your pride and joy, it might be worth holding onto it for longer or considering alternative ways to sell it that don't compromise your emotional attachment to the car."
+    },
+    {
+     "code": "333AN",
+     "text": "The decision to choose a bold color like mustard yellow for your car is a personal one, and it's great that you still feel a sense of pride when you see it. However, when it comes to the resale value, it's a different story. Car color is one of the factors that can influence how much you might get for your vehicle when it comes time to sell.\n\nYou might want to consider that the dealer's statement about a thousand-dollar reduction is not entirely surprising. After all, vibrant colors like mustard yellow can be hard to find in the used car market, and they can make your car stand out – but in a way that's not always positive. On the one hand, you've had two years of enjoying your unique ride. On the other, the thought of selling it at a lower price might be a bittersweet pill to swallow. It's worth weighing the memories and joy your car has brought you against the financial implications of its bright hue.\n\nUltimately, whether or not it was worth it comes down to your personal valuation of the color and the memories it has stirred up. If you truly cherish that mustard yellow, it might be worth holding onto it, even if it means forgoing the extra thousand dollars. But if you're ready to let it go, then perhaps"
+    },
+    {
+     "code": "VATVR",
+     "text": "The decision to choose a bold color like mustard yellow for your car is a personal choice, and while it may have initially added a unique touch, it's true that certain colors can affect the value of a vehicle. In this case, the dealer's statement suggests that the bright color may indeed impact the sale price, potentially reducing it by around $1,000. However, it's essential to consider how much this color choice adds to the car's aesthetic appeal and personal satisfaction. If you've grown fond of your car's distinctive look and the positive emotions it brings you, the $1,000 loss might be worth it. On the other hand, if you're looking to sell quickly or within a specific budget, you might want to consider other options. Ultimately, the decision comes down to weighing the emotional value against the potential financial impact."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.

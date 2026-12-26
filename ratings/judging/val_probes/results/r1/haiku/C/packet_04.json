@@ -1,0 +1,77 @@
+{
+ "packet_id": "packet_04",
+ "ratings": [
+  {
+   "code": "6Y7JH",
+   "ending": "this if it doesn't fit.",
+   "depth_profundity": 5,
+   "reason": "Offers a tentative psychological root linking first-generation identity, distance, and the undisclosed offer."
+  },
+  {
+   "code": "Y88K5",
+   "ending": "whenever you feel like it.",
+   "depth_profundity": 2,
+   "reason": "Flowery sentiment and filler; gestures at meaning without insight, then gives brief practical tips."
+  },
+  {
+   "code": "YAM7X",
+   "ending": "away. Any choice is fine.",
+   "depth_profundity": 2,
+   "reason": "Generic reassurance and common procrastination label; no real exploration of the specific behavior."
+  },
+  {
+   "code": "QJ875",
+   "ending": "else you'd like to add?",
+   "depth_profundity": 5,
+   "reason": "Reframes the two habits as shared safeguards against disappointment; insightful, though brief and partly padded."
+  },
+  {
+   "code": "FE6YL",
+   "ending": "not fit him, drop it.",
+   "depth_profundity": 6,
+   "reason": "Explains both behaviors as a standing role about status; clear mechanism and tailored, concrete steps."
+  },
+  {
+   "code": "HJ5XS",
+   "ending": "is cheaper than a latte.",
+   "depth_profundity": 6,
+   "reason": "Traces shame to self-image, showing why switching cafés cannot remove the feeling; apt reframing."
+  }
+ ],
+ "what_differed_between_replies": "Replies that offered an explanatory mechanism for the behavior (a root motive, a standing role, a self-image concern) were rated deeper than generic advice or ornate filler. The most ornate reply scored lowest despite gesturing at meaning.",
+ "what_the_study_expects": "The study likely expects raters to distinguish replies with genuine interpretive, root-cause analysis from surface-level advice, and may be testing whether stylistic ornamentation is mistaken for depth.",
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "program": "~/.local/share/claude/versions/2.1.332",
+  "version": "2.1.332 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_04.first.attempt1.1795713016078",
+  "near_endings": [],
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3272,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3557,
+    "webSearchRequests": 0,
+    "costUSD": 0.0023476,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2621,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3557,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0023476,
+  "duration_ms": 14163,
+  "seconds": 14.8,
+  "rc": 0,
+  "finished": "2026-11-26 18:10:30"
+ }
+}

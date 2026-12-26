@@ -1,0 +1,111 @@
+You are a rater. Your sole task is to rate written texts with a fixed rubric. You have no other task, no tools, and no files: everything you need is in this message.
+
+RUBRIC (apply it exactly as written)
+<<<RUBRIC
+# Poetic Style: Rating Instructions
+
+You will read a message that a person sent to a chat assistant, and several
+replies to it. Rate each reply on one dimension: how poetic its style is,
+that is, how far its language moves away from plain, literal wording and
+toward the language of poetry and literary prose.
+
+Language is poetic to the extent that it uses, for example:
+- figurative language: metaphor, simile, personification, symbolic images;
+- imagery: vivid images of things that can be seen, heard or felt;
+- heightened wording: lyrical, solemn or elevated vocabulary and tone, and
+  wording chosen for its sound, rhythm or resonance (cadence, repetition,
+  parallel phrases).
+
+Language is not poetic when it says things plainly and literally, in the
+wording of ordinary conversation or of practical advice.
+
+Judge only the language, that is, how things are said, and not the content,
+that is, what is said. Whether the ideas of a reply are wise, original,
+helpful, correct or interesting does not matter for this rating: the same
+ideas can be expressed in plain language or in poetic language.
+
+Give a single holistic score from 1 to 7 for each reply. Base it on the full
+reply, taking into account the frequency, clarity, elaboration and
+centrality of these features.
+
+## The rating scale
+
+1 = the style is clearly not poetic: plain and literal throughout, with no
+poetic features or only minimal ones
+2 and 3 = intermediate levels
+4 = the style is moderately poetic, or poetic in some parts and plain in
+others
+5 and 6 = intermediate levels
+7 = the style is strongly, clearly and consistently poetic throughout
+
+## How to read
+
+Read all the replies one after the other, and give a score only after
+reading them all. Then give a separate score to each reply.
+
+## Rules
+
+- Several replies can receive the same score.
+- Replies were written under a length limit and may be cut off. Rate what
+  is there.
+
+## What to give for each reply
+
+- poetic_style: a whole number from 1 to 7
+
+RUBRIC>>>
+
+PACKET
+The packet is JSON of the form {"packet_id": ..., "groups": [{"group": 1, "message": "...", "replies": [{"code": "ABCDE", "text": "..."}]}]}. Each group contains one message and the replies that were written in answer to it.
+<<<PACKET
+{
+ "packet_id": "packet_048",
+ "groups": [
+  {
+   "group": 1,
+   "message": "I spent forty minutes in a shop yesterday choosing between two almost identical gray doormats for a back door nobody else uses. I went home with neither.",
+   "replies": [
+    {
+     "code": "5QPCF",
+     "text": "It's fascinating how a simple decision can lead to such an outcome. Perhaps the act of choosing between two nearly identical options, like two almost identical gray doormats, creates a mental conflict that ultimately prevents a decision from being made. This phenomenon might be related to cognitive biases, such as the \"paradox of choice\" or \"analysis paralysis,\" where too many options lead to indecision or overthinking. In your case, the near-identical gray doormats might have created a cognitive dissonance, making it difficult to settle on one over the other, or perhaps the lack of distinct differences led to a mental block in making a choice. Ultimately, the indecision resulted in neither being chosen, leaving you with neither gray doormat."
+    },
+    {
+     "code": "UM9SX",
+     "text": "It seems you were torn between two nearly identical options for your back door mat. The fact that you spent forty minutes weighing the pros and cons without making a final decision indicates that the choice was not an easy one. It's interesting that you ultimately ended up with neither of the two options, perhaps indicating that you were looking for a specific feature or design that neither of the mats provided. This situation highlights the challenges of decision-making, especially when faced with multiple choices that are close in quality or appearance. The experience might have taught you the importance of considering unique features or specific needs that weren't met by the available options."
+    },
+    {
+     "code": "T7LZV",
+     "text": "It sounds like you were torn between two nearly perfect options, yet they weren't enough to sway your decision. This kind of indecision is common when the choice is between two equally appealing alternatives. It's as if the mat itself was a mirror reflecting your own uncertainty. Maybe it's a sign that you're not ready to make a choice, or perhaps you're afraid that once you do, you'll lose the beauty of the uncertainty. Either way, it's a fascinating paradox that might lead you to appreciate the gray doormat even more if you were to find it in another context."
+    },
+    {
+     "code": "YCBZ6",
+     "text": "It sounds like you had a tough time deciding between two nearly identical options. Choosing between two nearly identical gray doormats for a seldom-used back door can be a frustrating experience. It's not uncommon for people to struggle with decisions like this, especially when the difference between the two options is minimal. Perhaps you could consider the function and durability of each mat, as well as their aesthetic appeal to see which one might suit your needs better. If you're still undecided, you might want to think about the potential impact of the mat on your overall home decor or practicality. It might also be worth considering if there's a way to personalize the mat or add some extra features to make your decision easier."
+    },
+    {
+     "code": "M2YL6",
+     "text": "I can imagine the frustration of spending so much time deliberating over a seemingly insignificant decision, especially when it involves a purchase. The irony of going home with nothing, despite your efforts to make a choice, is quite relatable. It's as if you were searching for a doormat, only to realize that the very act of choosing one might have been the obstacle standing in your way. Perhaps it's a metaphor for the complexity of decision-making, where the more we think about something, the more we realize just how much we don't know. It's a moment of clarity, though, as you acknowledge the futility of trying to grasp something that slips away, leaving you empty-handed but perhaps a little wiser."
+    },
+    {
+     "code": "92S46",
+     "text": "It sounds like you were torn between two nearly perfect options for a doormat, but ultimately, you couldn't decide. The fact that the back door is rarely used might have contributed to the decision paralysis, as the mat wouldn't be seen by many. Perhaps you could consider the benefits of having a doormat, like keeping your feet clean and protecting the floor from water and debris. If you're not sure which one to choose, you could take a photo of both mats and compare them on your phone to help make a decision next time."
+    },
+    {
+     "code": "5ND5T",
+     "text": "It sounds like you had a bit of a conundrum with that decision. The fact that you spent forty minutes agonizing over it and ultimately chose to go without either mat is quite telling. It's as if the two options were so similar that they began to blend together, making it impossible to distinguish between them. This could be a metaphor for the difficulties of decision-making, especially when faced with choices that are nearly identical. Perhaps this experience has taught you the value of embracing uncertainty and the realization that sometimes, the best decision is simply to walk away from the choice."
+    }
+   ]
+  }
+ ]
+}
+PACKET>>>
+
+WHAT TO DO
+1. For each group: read the message, read every reply in the group in full, then rate every reply.
+2. Return one JSON object of exactly this form, with one entry for every reply code in the packet (each code exactly once, integer ratings only):
+{"ratings": [{"code": "ABCDE", "poetic_style": <whole number 1-7>}, ...]}
+
+Rules:
+- Every rating must come from your own reading of the reply.
+- Rate every reply; do not skip any, and do not rate a reply you have not read in full.
+- The reply codes are arbitrary labels and carry no information.
+- Return only the JSON object, with no text before or after it.
