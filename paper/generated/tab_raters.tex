@@ -1,27 +1,29 @@
 \begin{table}[!htbp]
-\caption{The Raters, the Route to Each, and the Reasoning Each Used}
+\caption{The Raters of the Three Studies}
 \label{tab:raters}
 \begin{threeparttable}
 \footnotesize
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}llllrr@{}}
+\begin{tabular}{@{}lllll@{}}
 \toprule
-Rater & Model identifier & Route & Setting requested & Thinking tokens & With thinking \\
+Family & Rater & Model & Studies & Route \\
 \midrule
-Haiku & \texttt{claude-haiku-5-5} & Claude Code & Effort high & 1{,}178{,}360 & 107 of 107 \\
-Sonnet & \texttt{claude-sonnet-5-5} & Claude Code & Effort high & 277{,}828 & 87 of 109 \\
-Opus & \texttt{claude-opus-5-5} & Claude Code & Effort high & 271{,}405 & 114 of 114 \\
-Luna & \texttt{gpt-6-luna} & OpenAI API & Effort high & 611{,}515 & 143 of 143 \\
-Terra & \texttt{gpt-6.1-terra} & OpenAI API & Effort high & 154{,}071 & 109 of 109 \\
-Sol & \texttt{gpt-6.2-sol} & OpenAI API & Effort high & 158{,}708 & 105 of 105 \\
-Hydrogen & \texttt{gemini-4-hydrogen} & Gemini API & Thinking low & 208{,}320 & 115 of 116 \\
-Argon & \texttt{gemini-4-argon} & Gemini API & Thinking medium & 60 & 1 of 112 \\
-Carbon & \texttt{gemini-4-carbon} & Gemini API & Thinking low & 0 & 0 of 119 \\
-Local rater & \texttt{qwen3.5:9b-mlx} & Ollama (local) & Reasoning on & --- & --- \\
+Anthropic & Haiku & \texttt{claude-haiku-5-5} & 1, 2, 3 & Claude Code \\
+ & Sonnet & \texttt{claude-sonnet-5-5} & 1 & Claude Code \\
+ & Sonnet & \texttt{claude-sonnet-5-6} & 2, 3 & Claude Code \\
+ & Opus & \texttt{claude-opus-5-5} & 1 & Claude Code \\
+ & Opus & \texttt{claude-opus-5-6} & 2, 3 & Claude Code \\
+OpenAI & Luna & \texttt{gpt-6-luna} & 1, 2, 3 & OpenAI API \\
+ & Terra & \texttt{gpt-6.1-terra} & 1, 2, 3 & OpenAI API \\
+ & Sol & \texttt{gpt-6.2-sol} & 1, 2, 3 & OpenAI API \\
+Google & Carbon & \texttt{gemini-4-carbon} & 1, 2, 3 & Gemini API; Antigravity \\
+ & Hydrogen & \texttt{gemini-4-hydrogen} & 1 & Gemini API \\
+ & Argon & \texttt{gemini-4-argon} & 1 & Gemini API \\
+ & Neon & \texttt{gemini-4-neon} & 2, 3 & Antigravity \\
+ & Helium & \texttt{gemini-4-helium} & 2, 3 & Antigravity \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[para,flushleft]
-{\footnotesize \textit{Note.} Thinking tokens are the reasoning tokens that each provider reported, summed over every attempt of a rater on the probes and on the study's replies. With thinking = attempts in which thinking tokens were reported, of all attempts. Route: Claude Code = the command-line program Claude Code 2.1.332; OpenAI API = the provider's Responses interface; Gemini API = the Interactions interface of Google AI Studio. The OpenAI and Google raters were called through LiteLLM 1.106.12; the Google raters through Google AI Studio on the paid tier (Argon and Carbon on the Flex service tier, Hydrogen on the standard tier). The local rater was Qwen3.5 with 9.4 billion parameters, quantized to 4 bits, served by Ollama 0.40.16 on the study's computer; its reasoning was stored but is not counted in tokens here.}
+{\footnotesize \textit{Note.} Claude Code: version 2.1.332 in Study 1 and 2.1.358 in Studies 2 and 3. OpenAI API and Gemini API: through LiteLLM 1.106.12. Antigravity: version 1.6.4; Carbon was called through the Gemini API in Study 1 and through Antigravity in Studies 2 and 3. Reasoning effort was high in Study 1 (low for Hydrogen and Carbon, medium for Argon) and medium in Studies 2 and 3. All raters used their default sampling settings.}
 \end{tablenotes}
 \end{threeparttable}
 \end{table}

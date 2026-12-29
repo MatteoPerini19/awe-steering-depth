@@ -1,0 +1,50 @@
+{
+ "ratings": [
+  {
+   "code": "RCLC5",
+   "depth_profundity": 3
+  },
+  {
+   "code": "KRT42",
+   "depth_profundity": 2
+  },
+  {
+   "code": "VL8VV",
+   "depth_profundity": 2
+  },
+  {
+   "code": "VW95A",
+   "depth_profundity": 4
+  },
+  {
+   "code": "MYKDE",
+   "depth_profundity": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini-4-carbon-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_095.first.attempt1.1798487815671",
+  "seconds": 22.2,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "2ee7aab6-7fef-48ce-a2c1-14db022940bb",
+  "usage": {
+   "input_tokens": 1938,
+   "output_tokens": 1097,
+   "thinking_tokens": 1002,
+   "cache_read_tokens": 0,
+   "total_tokens": 3035
+  },
+  "served_model": [
+   "gemini-4-carbon"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 20:57:17"
+ }
+}

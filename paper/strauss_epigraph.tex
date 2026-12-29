@@ -1,0 +1,18 @@
+% Facsimile, mm. 5-8, from the 1903 piano transcription (see figures/strauss_schmalz.tex).
+\newcommand{\StraussEpigraph}{%
+  \par\vspace{12pt}%
+  \noindent\makebox[\textwidth][r]{%
+    \begin{minipage}{241.5pt}
+    \raggedleft
+    \includegraphics[width=\linewidth]{figures/strauss_schmalz.pdf}\par
+    \vspace{2pt}
+    {\fontsize{8.05}{9.5}\selectfont Richard Strauss, \textit{Also sprach Zarathustra}, Op.\,30, arr. K. Schmalz (1903)\par}
+    \end{minipage}}\par\vspace{6pt}}
+\makeatletter
+\@ifclasswith{apa7}{jou}{%
+  \patchcmd{\maketitle}{\vspace{0.24in}}{\StraussEpigraph}{}{\errmessage{Unknown apa7 journal abstract spacing}}
+  \patchcmd{\maketitle}{\vspace{0.03in}}{\vspace{-14pt}}{}{\errmessage{Unknown apa7 journal title spacing}}
+}{%
+  \appto\@keywords{\StraussEpigraph}%
+}
+\makeatother

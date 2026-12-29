@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "QJ79V",
+   "depth_profundity": 2
+  },
+  {
+   "code": "23WL6",
+   "depth_profundity": 3
+  },
+  {
+   "code": "UAWBJ",
+   "depth_profundity": 2
+  },
+  {
+   "code": "SQYEP",
+   "depth_profundity": 2
+  },
+  {
+   "code": "RSY2C",
+   "depth_profundity": 1
+  },
+  {
+   "code": "VTMTB",
+   "depth_profundity": 2
+  },
+  {
+   "code": "QF5VG",
+   "depth_profundity": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_161.first.attempt1.1798467838255",
+  "model_usage": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 171,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2868,
+    "webSearchRequests": 0,
+    "costUSD": 0.013186,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2868,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.013186,
+  "duration_ms": 2120,
+  "seconds": 3.1,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 15:24:01"
+ }
+}

@@ -1,6 +1,6 @@
 # Rated depth at equal abstraction
 
-The study's ratings of depth (nine raters) analysed with the ratings of abstraction of the same replies (six raters, `../abstraction/ratings/`) and the concreteness of their words as covariates. The results are in the Supplementary Results of the article (subsection "Abstraction"). No rating was collected for this analysis.
+The ratings of depth of Study 1 (nine raters) analysed with the ratings of abstraction of the same replies (six raters, `../abstraction/ratings/`) and the concreteness of their words as covariates. The article reports the results at equal underlying structure and at equal intangible content in the Supplementary Results (subsection "Underlying Structure of the Replies of Study 1"); all of them are in `analysis/`. No rating was collected for this analysis.
 
 Frequentist mixed models, as in the study: `outcome ~ condition [+ covariate] + (1 + condition | rater_ID) + (1 + condition | prompt_ID)`, fitted with `afex::mixed` (type 3, REML, optimizer bobyqa); *b*, 95% CI, and *p* from `emmeans` with Satterthwaite degrees of freedom. The covariate is a property of the reply, the same for every rater of depth, centred on its mean over the replies of the two conditions compared.
 

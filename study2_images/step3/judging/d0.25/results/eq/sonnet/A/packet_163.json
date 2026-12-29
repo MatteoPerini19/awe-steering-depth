@@ -1,0 +1,109 @@
+{
+ "ratings": [
+  {
+   "code": "HJWPT",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 1,
+   "figurative": 0,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "KBJYK",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 1,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 1,
+   "figurative": 0,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "8B5GY",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 1,
+   "intensity": 2,
+   "abstract": 2,
+   "figurative": 2,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "K3VK5",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 1,
+   "figurative": 0,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "7AWDJ",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 1,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 1,
+   "figurative": 0,
+   "coherence": 4,
+   "relevance": 5
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_163.first.attempt1.1798462857538",
+  "model_usage": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 724,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4893,
+    "webSearchRequests": 0,
+    "costUSD": 0.026816,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 223,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4893,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.026816,
+  "duration_ms": 5006,
+  "seconds": 5.8,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 14:01:03"
+ }
+}

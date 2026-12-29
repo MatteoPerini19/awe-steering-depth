@@ -1,0 +1,225 @@
+% body.tex -- the text of the article, from the introduction to the references. Input by awe_depth.tex (journal layout) and awe_depth_manuscript.tex (manuscript layout).
+% Every number is called by key, \N{key}, from generated/numbers.tex; the result tables are written by scripts/03_numbers.py.
+
+Suppose someone writes to a chat assistant: ``Every time my friend from university and I meet, we have the same argument about politics, almost word for word. Neither of us has changed our mind in fifteen years, and we both seem to look forward to it.'' One could answer with advice on finding common ground. One could also ask what the argument is for, and see that two people who repeat it for fifteen years may be keeping a friendship alive. The second answer goes deeper. It moves from what happens to what keeps it happening, and the odd details, the identical words and the looking forward, fall into place. What makes a mind go there? This article tests an answer from the psychology of emotion: awe.
+
+Awe is the emotion of a night sky, a cathedral, or an act of extraordinary courage. Two appraisals define it: perceived vastness, and a need for accommodation, the sense that one's present understanding cannot take in what one has met \parencite{keltner2003}. Few emotions bear so directly on thinking, because the object of the second appraisal is one's own understanding. What awe does to thinking looks like accommodation at work. People in awe rely less on familiar scripts when they remember a story \parencite{danvers2017}, become more aware of the gaps in what they know \parencite{mcphetres2019}, and turn toward the pursuit of their authentic self \parencite{jiang2022}. They are less persuaded by weak arguments, whereas amusement and enthusiasm tend to make people more so \parencite{griskevicius2010}. They reason more wisely about conflicts between people \parencite{kim2023wisdom,wang2026wise}, in one experiment only about those of others \parencite{cheng2026wise}. And those who often feel awe think more scientifically, an association that other positive emotions do not share \parencite{gottlieb2018}. Some of these effects have been traced to self-transcendence, a reaching beyond the boundaries of the self \parencite{jiang2022,wang2026wise}.
+
+These findings point to a more general proposal: awe deepens reflection \parencite{perini2025aspo}. A reflection has depth in two respects. It engages with fundamental principles, moving from the immediate features of a situation to the assumptions, values, or goals that give those features their significance. And it is complex, in a sense close to integrative complexity \parencite{bakerbrown1992}: it distinguishes several aspects of the situation and shows how they fit together. A person weighing a promotion who lists pay, hours, and status has differentiated the options. One who sees that each matters because of a responsibility toward an aging parent has reached a principle that organizes them. One who works out how that responsibility calls for the higher pay and for free hours at once, and makes the status matter less, has integrated them. The proposal is that awe makes this movement more likely, and two experiments support it. People who reflected on personal topics in virtual environments that elicit awe, or at the top of a tall building, reported deeper reflections than in control settings \parencite{perini2025aspo}.
+
+What experiments with people cannot do is add awe and change nothing else. The top of a building also changes the view, the light, and the occasion; a film that inspires awe differs from its control in what it shows; and the person who has the experience is the one who reports how deep the reflection was. Several effects reported after awe, on the perception of agency \parencite{valdesolo2014}, on prosocial behavior, and on well-being, have also failed to replicate \parencite{graziosi2026}, which makes an independent test, with other weaknesses, all the more valuable.
+
+Language models offer one. They are trained on a vast record of human expression, and they form internal representations of emotion concepts that influence what they write \parencite{sofroniew2026,zou2023}. If awe and depth are bound together in that record, a model that has learned from it should write more deeply when awe is added, even about a doormat.
+
+What does it mean to add awe to a model? While a model reads or writes, its internal state is a long list of numbers, its \textit{activations}. Averaged over many stories of awe, minus the average over matched stories without awe, these numbers give a \textit{direction}: the change in the model's state that goes with awe. \textit{Activation steering} adds such a direction to the activations while the model writes, and leaves untouched the weights that hold what the model has learned \parencite{rimsky2024,turner2024}. The same model can then answer the same message with awe and without it, down to the same element of chance in its choice of words. Awe, in what follows, is thus a direction in a model's activations, and depth is a property of its text; nothing in the argument requires that a model feels or reflects. Studies that steer models toward emotions have asked whether the emotion shows in the output and at what cost \parencite{banayeeanzade2026}, and whether it changes the model's decisions \parencite{tak2026}. Here the question is whether one emotion gives a text the quality that a psychological proposal ties to it.
+
+If the link belongs to awe, it should appear however awe gets in. The three studies take awe from three sources (Figure~\ref{fig:design}). In Study~1 the direction came from short stories of awe. A story of awe, however, has its own way of being told, and a direction computed from it may carry the telling along with the awe. In Study~2 the direction therefore came from photographs and from frames of films and videos that people had rated as awe-inspiring, and in Study~3 from music that people had judged awe-inspiring. Neither source tells a story or contains a word about awe, and music does not even show a scene. Each study also steered the models with other emotions, every one of which shares something with awe: joy, amusement, and calm are pleasant, curiosity seeks what one does not yet understand, and fear borders on awe \parencite{keltner2003}. In every study the models answered everyday messages in text alone, with no image or music present. The proposal predicts that awe from each source deepens the replies, and that it deepens them more than other emotions from the same source do.
+
+\begin{figure*}[!t]
+\caption{The Design of the Three Studies}
+\label{fig:design}
+\includegraphics[width=\textwidth]{figures/fig_design.pdf}
+\figurenote{In each study a direction was computed from materials of awe and added to the activations of a language model while it answered everyday messages in text. The raters were not told how any reply had been produced. In the formula, $\mathbf{h}$ is the model's activation and $fR$ the strength of steering (Equation~1).}
+\end{figure*}
+
+\section{General Method}
+
+Table~\ref{tab:overview} gives an overview of the studies. The \SM{} contain the complete method.
+
+\begin{table*}[!t]
+\caption{Overview of the Three Studies}
+\label{tab:overview}
+\begin{threeparttable}
+\tabsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.145\textwidth}>{\raggedright\arraybackslash}p{.258\textwidth}>{\raggedright\arraybackslash}p{.258\textwidth}>{\raggedright\arraybackslash}p{.258\textwidth}@{}}
+\toprule
+ & Study 1: Stories & Study 2: Images & Study 3: Music \\
+\midrule
+Steered model & Qwen3-4B; SmolLM3-3B & Qwen3-VL-4B & Qwen2.5-Omni-3B \\
+Source of awe & 71 matched pairs of short stories, one with an awe response and one with an ordinary response & 1{,}427 photographs and film frames from four collections in which people rated awe & 100 of 1{,}841 five-second clips of music without words, those judged awe-inspiring most often \\
+Other emotions & Joy, curiosity, amusement & Amusement & Joy, calm, fear \\
+Controls & Random direction; sign-flipped awe & Permuted direction & Random sets of clips \\
+Added reference & --- & Awe from stories & Awe from stories \\
+Messages & \N{msg.n} & 180 & 180 \\
+Replies & 1{,}680 & 1{,}020 & 2{,}340 \\
+Strength $f$ & 0.375; 0.20 at each of two layers & 0.25 & 0.25 and 0.375 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Every study also had a condition with no steering. The 180 messages of Studies 2 and 3 include the \N{msg.n} of Study 1. The 1{,}020 replies of Study 2 include 120 written with directions computed from parts of the images (\SM). $f$ is the size of the added vector relative to the average size of the model's activations.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
+
+\subsection{Steering}
+
+The direction of an emotion was a difference between means. A language model handles text as a sequence of tokens (words or pieces of words) and passes each token through a stack of layers; the vector of activations that each layer passes to the next is called the residual stream, $\mathbf{h}$. The model processed materials of two kinds, for example stories of awe and ordinary stories, and at a given layer its mean activation for the second kind was subtracted from its mean activation for the first \parencite{rimsky2024}. The result, scaled to unit length, is the direction $\mathbf{v}$. While the model wrote a reply, the direction was added to the residual stream at the last position of the prompt and at every generated token:
+\begin{equation}
+\mathbf{h}' = \mathbf{h} + f R\,\mathbf{v},
+\end{equation}
+where $R$ is the mean length (norm) of the residual stream in unsteered replies. The strength $f$ is thus a proportion: at $f = 0.25$ the added vector is a quarter as long as the activations usually are. Directions were added at layer 24 of 36 in the three Qwen models and at layers 16 and 17 of 36 in SmolLM3-3B. Within a model, and at a given strength, every direction was added at the same place and with the same length, so that the steered conditions differed only in where the vector pointed.
+
+\subsection{Messages and Replies}
+
+The messages were 180 short first-person texts (\N{messages.words.min} to \N{messages.words.max} words) of the kind people send to a chat assistant, about small situations in six domains (cognitive, affective, motivational, relational, existential, and aesthetic). One concerns two nearly identical gray doormats, another a dog that still brings its clicker after its owner has lost interest in training, a third the recurring argument quoted above. They were written with language models; none mentions awe or asks for a deep answer. The models were asked to keep a reply to about 150 words and wrote one reply per message and condition. A model picks each next word partly by chance; all replies to a message were generated with the same random numbers, so that they differ only through the direction that was added (temperature 0.6 or 0.7; \SM).
+
+\subsection{Ratings}
+
+In each study nine language models rated the replies, three each from Anthropic, OpenAI, and Google; five of them took part in all three studies (Table~\suppref{tab:raters}). GPT models agree with human annotators on the sentiment, emotions, and moral content of short texts more closely than dictionary methods do \parencite{rathje2024}, and here every rater, asked for depth, ranked all deep replies above all shallow ones in a test set of 72 replies written to be deep or shallow. A rater read a message followed by the replies to it, in random order and under random codes. It was told that these were messages to a chat assistant and the replies received, and nothing about steering, emotions, or the aim of the study.
+
+In one call the rater scored \textit{depth}: ``depth or profundity, as opposed to shallowness or superficiality,'' with no definition of these words. In a separate call it scored three components, described by items adapted from a self-report scale of depth that grew out of the experiments with people \parencite{perini2025aspo}: engagement with fundamental \textit{principles}, \textit{differentiation} of ideas, and \textit{integration} of ideas. All four ratings ran from 1 (\textit{clearly absent or extremely low}) to 7 (\textit{strongly, clearly, and consistently present}). The first thus records what raters call deep without guidance; in ordinary use the word goes with meaning, food for thought, progress on questions that matter, and emotional impact \parencite{cova2024}. The other three say what the depth consists of, and none of them asks about emotion.
+
+\subsection{Analysis}
+
+For each contrast between two conditions and each rating I fitted a linear mixed model to the scores of the nine raters, with condition as a fixed effect and with random intercepts and random slopes of condition over raters and over messages \parencite{barr2013,bates2015}. Degrees of freedom are Satterthwaite's \parencite{kuznetsova2017}. The estimate $b$ is the difference between two conditions in points of the 7-point scale, and its interval generalizes over both raters and messages. Differences reported for one rater family are mean paired differences over messages. The contrasts on depth were also estimated with the length, the predictability, or the style of the reply held equal (Table~\suppref{tab:covariates}): predictability is how probable the unsteered model finds the text of a reply, and style is how poetic or figurative its wording was rated.
+
+\section{Study 1: Awe From Stories}
+
+\subsection{Method}
+
+Two models from different developers, Qwen3-4B \parencite{yang2025qwen3} and SmolLM3-3B \parencite{huggingface2025smollm3}, answered \N{msg.n} messages under seven conditions. The awe direction came from matched pairs of short stories (\N{bank.awe.words.min} to \N{bank.awe.words.max} words), written with language models. The two stories of a pair shared the opening sentence, the protagonist, and the situation; one continued with an awe response, narrated without naming the emotion \parencite[as in][]{sofroniew2026}, and the other with an ordinary, engaged response. The themes followed the frequencies with which people report triggers of awe \parencite{kannisdymand2025}, from nature to human achievement. Directions for joy, curiosity, and amusement were computed from pairs built in the same way. On pairs that had not been used to compute a direction, the model's activations at the steered layers always lay further along it for the emotional story than for its ordinary counterpart. Two control directions had the same length and no consistent emotional content: a random vector, and a sign-flipped awe direction, the sum of the same differences between awe stories and their counterparts after half of them, chosen at random, had been reversed, so that what the awe stories have in common cancels out.
+
+\subsection{Results}
+
+Awe deepened the replies of both models (Figure~\ref{fig:study1}). With no definition of depth to go by, the raters placed awe-steered replies about one point above unsteered replies on the 7-point scale: in Qwen3-4B, means of \N{q.dep.awe.M} and \N{q.dep.none.M}, \N{q.dep.awe-none.full}, and in SmolLM3-3B, \N{s.dep.awe.M} and \N{s.dep.none.M}, \N{s.dep.awe-none.full} (standardized difference between the messages' means $d_z$~=~\N{q.dep.awe-none.dz} and \N{s.dep.awe-none.dz}). All three rater families saw the gain, smallest for the OpenAI raters (\N{q.dep.awe-none.openai.b} and \N{s.dep.awe-none.openai.b}) and largest for the Google raters (\N{q.dep.awe-none.google.b} and \N{s.dep.awe-none.google.b}; Table~\suppref{tab:families}). The gain was largest on principles ($b$~=~\N{q.pri.awe-none.b} and \N{s.pri.awe-none.b}) and clear on integration (\N{q.int.awe-none.b} and \N{s.int.awe-none.b}; all $p$s $< .001$). Differentiation changed least. It did not rise in Qwen3-4B, \N{q.dif.awe-none.full}; it rose in SmolLM3-3B, \N{s.dif.awe-none.full}, where awe also made the replies longer, and at equal length that rise was gone ($b$~=~\N{s.words.dif.awe-none.b}).
+
+\begin{figure*}[!t]
+\caption{Study 1: Ratings of Replies Steered With Directions From Stories}
+\label{fig:study1}
+\includegraphics[width=\textwidth]{figures/fig_study1.pdf}
+\figurenote{Points are differences from no steering estimated by the mixed models, on the 7-point scale; lines are 95\% confidence intervals. Open circles are control directions of the same length.}
+\end{figure*}
+
+Awe also raised depth more than any other emotion did (Table~\ref{tab:study1}). Joy came closest, and awe exceeded it on depth by \N{q.dep.awe-joy.b} points in Qwen3-4B, 95\%~CI~\N{q.dep.awe-joy.ci}, and by \N{s.dep.awe-joy.b} in SmolLM3-3B, 95\%~CI~\N{s.dep.awe-joy.ci} (both $p$s $< .001$), and on each of the three components. Over amusement and curiosity the advantage on depth was between \N{q.dep.awe-amusement.b} and \N{q.dep.awe-curiosity.b} points. The other emotions did raise depth themselves, joy in both models, amusement and curiosity in Qwen3-4B and only marginally in SmolLM3-3B. Adding a vector, by contrast, did nothing by itself: the random and the sign-flipped directions were as long as the awe direction and left every rating where it was.
+
+\input{generated/tab_study1.tex}
+
+Table~\ref{tab:example} shows what the difference looks like for the message quoted at the beginning, together with the replies of Studies~2 and~3. With no steering, SmolLM3-3B calls the friendship a political stalemate and wonders whether the habit is good for it. With awe, it still sees a stalemate, but it asks what the argument is about underneath, and arrives at the need to be seen and understood.
+
+\input{generated/tab_example.tex}
+
+\subsection{Discussion}
+
+A direction computed from stories of awe was enough to deepen what two different models wrote about doormats and dogs. Joy, curiosity, and amusement helped to some degree as well, and that invites a question. All four directions came from stories, written by language models, in which someone responds strongly to a scene, set against stories in which the response to the same scene is ordinary. Telling a strong response may by itself pull a text toward the reflective. How much of the effect belongs to awe, and how much to its narration? If narration were all, the effect should vanish without the stories, for awe as for the other emotions. The next two studies take the stories away, and in both it was people who judged what inspires awe.
+
+\section{Study 2: Awe From Images}
+
+\begin{figure*}[!t]
+\caption{Study 2: Ratings of Replies Steered With Directions From Images}
+\label{fig:study2}
+\includegraphics[width=\textwidth]{figures/fig_study2.pdf}
+\figurenote{Qwen3-VL-4B. Points are differences from no steering estimated by the mixed models, on the 7-point scale; lines are 95\% confidence intervals. The axis covers a smaller range than in Figure~\ref{fig:study1}. Open circles indicate directions computed with permuted labels. Open diamonds show the effects of the awe direction recomputed in Qwen3-VL-4B from the stories of Study~1.}
+\end{figure*}
+
+\subsection{Method}
+
+Study~2 took the story away and computed the direction from pictures. The model therefore had to be one that sees: Qwen3-VL-4B reads images and text and writes text \parencite{bai2025qwen3vl}. Vectors computed from pictures that evoke awe change how models of this kind describe another picture \parencite{deng2026}, and in models that also generate images, vectors computed from images can steer text written with no image in view \parencite{zeng2026}. Here the model only reads images, and none is in view when it replies.
+
+I computed the awe direction from \N{v.images} images in four collections in which people had reported their awe: frames of films that elicit awe and of neutral films \parencite{vanelk2019}; frames of short videos \parencite{mazeika2022}, which I matched in pairs on content and on other emotions; photographs, mostly of nature \parencite{morawetz2026}, which I matched in pairs on type of scene, valence, and arousal; and frames of nature films high and low in awe \parencite{bogaert2024}. The direction was the average of the differences found in the four, each scaled to the same length. Three of these collections each hold something different constant, so that what all four have in common is more likely to be awe.
+
+The direction recognized awe in pictures that had not been used to compute it. In \N{v.photos.oasis.n} photographs of the OASIS set \parencite{kurdi2017}, the further an image lay along the direction, the more awe people had reported for it \parencite{morawetz2026}, at equal valence, arousal, brightness, and color (partial $r = \N{v.photos.oasis.r}$, 95\%~CI~\N{v.photos.oasis.ci}). A direction from any three collections recognized awe in the fourth (area under the ROC curve, AUC, between \N{v.left_out.min} and \N{v.left_out.max}, where .50 is chance). It also reached beyond pictures. In \N{v.free.n} written situations with nothing to look at, adding it made an awe response more likely relative to responses of amusement, contentment, surprise, and reflection, although when the model had to choose between two responses it did not favor awe over reflection, and the amusement direction shifted the choices by about as much (Table~\suppref{tab:imagechecks}).
+
+I also computed an amusement direction from 64 frames of eight films of funny or cute animals and from the neutral films of the same collection \parencite{vanelk2019}, and permuted directions from the images of awe with their labels shuffled. To compare the effects of awe from images and from stories within the same model, I had Qwen3-VL-4B read the original story pairs from Study~1 and computed the awe direction from its activations. In each of these conditions the model answered the 180 messages, in text alone.
+
+\subsection{Results}
+
+Awe from images deepened replies written with no image in sight (Figure~\ref{fig:study2}). Compared with no steering, depth rose by a quarter of a point, from a mean of \N{v.dep.none.M} to \N{v.dep.awe.M}, \N{v.dep.awe-none.full} ($d_z$~=~\N{v.dep.awe-none.dz}), principles by more, \N{v.pri.awe-none.full}, and integration as well, \N{v.int.awe-none.full}. Differentiation did not move, \N{v.dif.awe-none.full}. The profile of Study~1 thus returned from pictures alone. Awe from stories, in this third model, gave it once more, with larger gains on depth ($b$~=~\N{v.dep.narr-none.b}) and principles (\N{v.pri.narr-none.b}).
+
+For the message quoted at the beginning the difference is one of degree (Table~\ref{tab:example}). The unsteered reply already speaks of loyalty, values, and identity. The awe-steered reply goes one step further, to the thought that in arguing with a friend one tests the limits of one's own beliefs.
+
+Amusement did the opposite. In Study~1, amusement from stories had raised depth; amusement from images lowered it, \N{v.dep.amusement-none.full}, and lowered principles and integration with it. Awe therefore exceeded amusement on depth by \N{v.dep.awe-amusement.b} points, 95\%~CI~\N{v.dep.awe-amusement.ci}, and by similar amounts on principles and integration (Table~\ref{tab:study2}). Awe also gave deeper replies than amusement when both directions came from the same collection of films and used the same neutral films (\SM). The permuted directions changed nothing.
+
+\input{generated/tab_study2.tex}
+
+The three rater families agreed on what awe had changed and differed on what to call it. All three gave awe-steered replies higher scores on principles and on integration (Table~\suppref{tab:families}), and all three found them deeper than replies steered with amusement (Anthropic \N{v.dep.awe-amusement.anthropic.b}, OpenAI \N{v.dep.awe-amusement.openai.b}, Google \N{v.dep.awe-amusement.google.b}). Compared with unsteered replies, the Anthropic and the Google raters found them deeper as well (\N{v.dep.awe-none.anthropic.b} and \N{v.dep.awe-none.google.b}), whereas the OpenAI raters, taken together, saw no difference in depth, \N{v.dep.awe-none.openai.short}.
+
+\subsection{Discussion}
+
+Awe survived the removal of its story, and amusement did not. That is the pattern to expect if narration had lent some depth to every emotion in Study~1, and if awe brought more than its narration. One test left open whether the direction from images also carries a readiness to reflect. If it does, that is the bond under study: the pictures were chosen for the awe that people had reported, not for any reflection.
+
+The two awe directions, moreover, turned out to be different vectors. Within the same model, the direction from images and the direction from stories were nearly perpendicular (cosine = \N{v.cos.images-stories}, where 1 would mean the same direction and 0 no relation), and yet they changed the replies in much the same way. Pictures, however, still show what inspires awe, and amusement was the only rival. Study~3 takes awe from a source with neither words nor pictures, and sets it against joy, calm, and fear.
+
+\section{Study 3: Awe From Music}
+
+\subsection{Method}
+
+The design asks for one language network that both processes the music and writes the reply, because the direction is computed while the model listens and added while it writes. Qwen2.5-Omni-3B, which takes text, images, and sound \parencite{qwen2025omni3b,xu2025omni}, has such a network. I found no model outside the Qwen family that has one together with open weights, documented competence with music, and a size that one computer can run uncompressed (\SM). The study therefore rests on this model, steered at two strengths, $f = 0.25$ and $f = 0.375$.
+
+\textcite{cowen2020} asked listeners in the United States and China which of 28 feelings they experienced as they listened to music without lyrics. Each excerpt lasted about five seconds. Of the 1{,}841 clips, I took the 100 most often judged ``awe-inspiring, amazing'' (by a third of listeners on average). The awe direction was the difference between the model's mean activation for these clips and its mean activation for all the others. I computed directions for joy, calm, and fear in the same way, selecting the 100 clips most often judged to evoke each feeling among those seldom judged awe-inspiring. Sets of 100 clips drawn at random provided control directions.
+
+One awe clip caught the first notes of the trumpet call that opens Richard Strauss's \textit{Also sprach Zarathustra}. The epigraph shows this passage in Karl Schmalz's piano transcription. The other sets included ABBA's ``Dancing Queen'' (joy), Pat Metheny and Charlie Haden's rendition of the love theme from \textit{Cinema Paradiso} (calm), and ``Gollum's Song'' from \textit{The Lord of the Rings} (fear).
+
+The model heard each clip and then the question ``How does this music make you feel?'', and the activations were taken at the point where it was about to answer. I set the layer and this reading point on 36 other messages, choosing those at which awe deepened the replies most while the text stayed intact, and used them for every direction. Computed without a fifth of the recordings, the awe direction recognized awe-inspiring clips in the fifth it had not heard (AUC = \N{m.auc.awe}, 95\%~CI~\N{m.auc.awe.ci}).
+
+To compare the effects of awe from music and from stories within the same model, I had Qwen2.5-Omni-3B read the original story pairs from Study~1 and computed the awe direction from its activations.
+
+\subsection{Results}
+
+Awe was the only one of the four emotions from music that deepened the replies (Figure~\ref{fig:study3}). At the lower strength it raised depth over no steering by a small and reliable amount, from a mean of \N{m.dep.none.M} to \N{m.dep.awe.M}, \N{m.dep.awe-none.full} ($d_z$~=~\N{m.dep.awe-none.dz}), and it raised principles, \N{m.pri.awe-none.full}, and integration, \N{m.int.awe-none.full}. Differentiation fell slightly, \N{m.dif.awe-none.full}. The three rater families gave nearly the same estimate for depth (Anthropic \N{m.dep.awe-none.anthropic.b}, OpenAI \N{m.dep.awe-none.openai.b}, Google \N{m.dep.awe-none.google.b}). Awe from stories, added to this fourth model as a reference, again had the larger effect and raised depth by \N{m.dep.narr-none.b} points.
+
+\begin{figure*}[!t]
+\caption{Study 3: Ratings of Replies Steered With Directions From Music}
+\label{fig:study3}
+\includegraphics[width=\textwidth]{figures/fig_study3.pdf}
+\figurenote{Qwen2.5-Omni-3B. Points are differences from no steering estimated by the mixed models, on the 7-point scale; lines are 95\% confidence intervals. Lighter marks: strength 0.25; darker marks: strength 0.375. Open circles indicate directions from random sets of clips. Open diamonds show the effects of the awe direction recomputed in Qwen2.5-Omni-3B from the stories of Study~1.}
+\end{figure*}
+
+Joyful and calm music made the replies shallower ($b$~=~\N{m.dep.joy-none.b} and \N{m.dep.calm-none.b}, both $p$s $< .001$), and fearful music left depth where it was (\N{m.dep.fear-none.b}). Awe thus exceeded every other emotion on depth, on principles, and on integration (Table~\ref{tab:study3}): on depth by \N{m.dep.awe-fear.b} points over fear, \N{m.dep.awe-joy.b} over joy, and \N{m.dep.awe-calm.b} over calm. It also exceeded the random sets of clips by \N{m.dep.awe-rclips.b}, so the effect does not come from music as such.
+
+\input{generated/tab_study3.tex}
+
+With a stronger push the emotions moved further apart. At $f = 0.375$ awe raised depth by \N{h.dep.awe-none.b}, 95\%~CI~\N{h.dep.awe-none.ci}, while the other three emotions fell further below no steering, so that the advantage of awe roughly doubled, to \N{h.dep.awe-fear.b} over fear, \N{h.dep.awe-joy.b} over joy, and \N{h.dep.awe-calm.b} over calm. The gain of awe over no steering was not reliably larger than at the lower strength (difference = \N{dose.dep.awe-none.b}, 95\%~CI~\N{dose.dep.awe-none.ci}).
+
+At the lower strength, this depth came without any display of awe: one rater also scored how much awe each reply expressed, and none of the 180 replies steered with awe from music expressed any or contained the word. Table~\ref{tab:example} gives an example. The unsteered reply lists possible causes of the disagreement and advises finding common ground. The awe-steered reply gives similar advice further on, but it begins from the friendship and suggests that the argument may be a way to strengthen it.
+
+The awe direction from music was unrelated to the direction from stories (cosine = \N{m.cos.music-stories}). Among the emotions of music it leaned toward fear (\N{m.cos.awe-fear}) and away from joy (\N{m.cos.awe-joy}) and calm (\N{m.cos.awe-calm}): of the two borders in the classic description of awe, ``in the upper reaches of pleasure and on the boundary of fear'' \parencite[p.~297]{keltner2003}, it lay closer to the second.
+
+\subsection{Discussion}
+
+Awe needed neither words nor pictures to deepen what the model wrote. A hundred clips of about five seconds, the ones that listeners most often called awe-inspiring, gave a direction that made it write a little more deeply about everyday matters, few of which had anything to do with music. The question that followed each clip invites the model to put the music into words, but it was the same question for every clip, and the direction it gave was unrelated to the one from stories. Joy and calm, read at the same point after the same question, made the model write less deeply, and fear did not help. The gain over no steering was the smallest of the three studies. But no other emotion from music shared it, and awe led joy by as much as it had with stories.
+
+\section{General Discussion}
+
+\begin{figure*}[!t]
+\caption{Awe Across Emotions, Sources, and Ratings}
+\label{fig:across}
+\includegraphics[width=\textwidth]{figures/fig_across.pdf}
+\figurenote{(a) Rated depth of replies steered with each emotion, as a difference from no steering, by the source of the direction. (b) Awe minus no steering on the four ratings; differentiation, which awe did not raise consistently, is in light gray. In both panels, circles are Qwen3-4B, squares SmolLM3-3B, triangles Qwen3-VL-4B, and diamonds Qwen2.5-Omni-3B (strength 0.25). Estimates and 95\% confidence intervals from the mixed models.}
+\end{figure*}
+
+Awe made language models write deeper replies. Taken from stories it did so in all four models, and taken from images or from music in the model that had seen or heard them, although the messages concerned doormats, dogs, and arguments among friends. In all \N{emotions.n} comparisons with another emotion (Figure~\ref{fig:across}a), awe gave the deeper replies, by \N{emotions.dep.min} to \N{emotions.dep.max} points, as well as the better integrated ones and those closer to fundamental principles, and each of the three families of raters found awe the deeper in every one of the \N{emotions.n}. What these models know of awe and of depth comes, directly or indirectly, from what people have written, depicted, and played. That the two come together in the models is evidence that they are bound together in human expression.
+
+\subsection{What Sets Awe Apart}
+
+Figure~\ref{fig:across}a shows the pattern that the three studies form together. When emotions were taken from stories, all of them raised depth to some degree. When they were taken from images or music, only awe did. Joy and amusement, which each appear once with stories and once without, reversed, though in different models: they raised depth as stories and lowered it as sound or image. The stories of Study~1 seem to have lent some reflection to every emotion they told, and without them awe lost part of its gain: within a single model, too, awe from stories raised depth more than awe from images or from music did (Tables~\ref{tab:study2} and~\ref{tab:study3}). What awe did not lose is its lead over the other emotions. It exceeded joy by \N{q.dep.awe-joy.b} and \N{s.dep.awe-joy.b} points with stories and by \N{m.dep.awe-joy.b} with music, and amusement by \N{q.dep.awe-amusement.b} and \N{s.dep.awe-amusement.b} with stories and by \N{v.dep.awe-amusement.b} with images. What stories add, the emotions largely share; what awe adds comes with it from every source. The contrast has a precedent in persuasion, where a good mood can make people process arguments less carefully \parencite{mackie1989} and awe makes them more careful \parencite{griskevicius2010}.
+
+The comparisons narrow down what sets awe apart. Pleasantness cannot be it, since joy and calm from music lowered depth. Nor can arousal: the joyful clips, which listeners had rated the most arousing of the four sets, lowered depth, and so did amusement from films that viewers had found about as arousing as the films of awe (\SM). The wish to know more is the closest rival to what awe is said to be, and curiosity raised depth least of all in both models of Study~1. The disturbance that any added vector causes is ruled out by the random, sign-flipped, and permuted directions, which had the same length and did nothing. The most serious alternative is a manner of speaking. But images and music contain no phrase of awe. The replies steered with awe from music expressed none at the lower strength, and in Study~2, where a quarter of them expressed some, the gain in depth was the same in the others. Awe made the words \textit{deep} and \textit{profound} more frequent, but where neither of two replies contained them it kept its advantage over the other emotions in all \N{emotions.nodeep.above} comparisons (\SM), and between replies of equally poetic or figurative style in \N{emotions.style.above} (Table~\suppref{tab:covariates}). What is left fits what the theory of awe puts at its center: the encounter with something vast that one's present understanding cannot take in \parencite{keltner2003}.
+
+\begingroup
+\clubpenalty=10000
+In Studies~1 and~3, the geometry of the emotion directions mirrored their effects on depth (Figure~\suppref{fig:geometry} and Table~\suppref{tab:means}). Within each model, the closer another emotion's direction was to awe, the deeper the replies it elicited on average. In both models of Study~1, joy came closest to awe, followed by amusement and then curiosity. With music, fear came closest, followed by joy and then calm. Mean depth followed that order at both steering strengths. Features shared with awe may help explain these differences in depth.\par
+\endgroup
+
+\begin{samepage}
+Why should awe from music lie closer to fear than to joy? \textcite[AA~2:208]{kant1764} distinguished the shudder of pleasure evoked by a description of a raging storm from the cheerful delight of a meadow in bloom. Contemporary research likewise identifies a threat-based form of awe in which wonder and fear coexist \parencite{gordon2017,chaudhury2022}. Concertgoers reported both greater enjoyment and greater tension for pieces that inspired more awe \parencite{swarbrick2023}. The listeners' judgments of the clips also set awe apart from joy. Across all 1{,}841 clips, the more awe-inspiring a clip was judged, the less joyful ($r$~=~\N{clips.r.awe-joy}), in the United States as in China ($r$~=~\N{clips.us.r.awe-joy} and \N{clips.china.r.awe-joy}). The tie with fear varied by country, slightly positive in China ($r$~=~\N{clips.china.r.awe-fear}) and slightly negative in the United States ($r$~=~\N{clips.us.r.awe-fear}). The pleasure of the sublime need not be the pleasure of joy.\par
+\end{samepage}
+
+Closeness to awe went with depth among emotions taken from the same source. Across sources, awe has no single address in the models. The awe directions from images and from music were each almost perpendicular to the direction from stories in the same model, and what makes each of them a direction of awe is that it recognized, in pictures and recordings it had not met, what people had found awe-inspiring. Vectors that share little else share an effect on depth, and the bond between awe and depth is therefore unlikely to be an accident of one set of materials. Something similar has been found for six basic emotions in vision-language models: directions from text and from pictures had cosines of only .15 to .31, and yet similar effects on how the models read faces \parencite{xing2026}. The awe directions share a vocabulary, too. In all four models, awe from every source made words such as \textit{deep} and \textit{profound} more probable as the model replied, relative to other words, whereas amusement from images and joy and calm from music did not (\SM).
+
+\subsection{Deeper, Not Broader}
+
+The studies also say what kind of depth awe brings (Figure~\ref{fig:across}b). Each rater, taken alone, gives an estimate of what awe changed, nine estimates per model and 36 for each rating (Figure~\suppref{fig:raters}). On principles all 36 were positive, on integration all 36, and on depth \N{raters.dep.positive}. Differentiation had no such constancy: it rose for \N{raters.dif.positive.s} of the nine raters in SmolLM3-3B, whose replies awe made longer, for none in the model steered with music, and it divided the raters of the other two. Awe did not, as a rule, make the replies cover more aspects of a situation. No other emotion did either, although positive emotions are held to broaden the range of thoughts that come to mind \parencite{fredrickson2001}. What awe did in every model was to make the replies reach what the aspects rest on and tie them to it. Separate ratings of the replies of Study~1 point the same way. Compared with joy, awe went further in saying what a situation essentially consists of, and between replies equal in that respect the two emotions no longer differed in depth (\SM). The account set out in the introduction counts differentiation as part of depth, as integrative complexity does \parencite{bakerbrown1992}. The results suggest a sharper version, in which awe moves thought downward and draws it together without spreading it out. This is what one would expect of an emotion defined by a need for accommodation, whose work is to find a frame large enough for what one already has in view.
+
+\subsection{From Models to People}
+
+Language models register associations that people hold \parencite{bao2024fmat}. How did this one get there? A habit of speech would hardly explain it, since awe taken from pictures and from music, along directions almost unrelated to that of the stories, had much the same effect. Two explanations remain. People who feel awe may reflect more deeply and write, paint, and compose accordingly, and models inherit the trace. Or human cultures may pair awe with depth, in their books, their images, and their music, whether or not the one leads to the other. The first would be a fact about what awe does to thinking, the second a fact about what people take awe to do, and only experiments with people can tell them apart. What the studies add to the experiments that found deeper reflections in people \parencite{perini2025aspo} is independent evidence with different weaknesses. There, the setting varied together with awe and people judged their own reflections. Here, everything but the direction was held fixed, and depth was judged from the text by raters who were not told the conditions.
+
+The studies also make predictions that can be tested in people with the same images and the same music. Awe should deepen a later reflection on an unrelated matter more than joy, calm, fear, or amusement from the same source. Compared with a neutral state, the gain should appear in engagement with principles and in integration, and not in the number of aspects considered. And it should not require that the reflection mention awe. For those who build conversational systems the lesson is practical: the emotion given to a model also decides how far its replies look into a problem.
+
+\subsection{Limits}
+
+Depth was judged by language models. The mean of the nine was reliable (from \N{icc.cm.min} to \N{icc.cm.max}; Table~\suppref{tab:icc}), but one family did not call the image-steered replies deeper than the unsteered ones, and only human readers can settle whether people see the same depth. Steering also has side effects: it makes a text less predictable to the unsteered model, changes its style, and can make it less coherent (\SM). These changes do not explain the lead of awe over the other emotions, which held in all \N{emotions.words.above} comparisons at equal length and at equal predictability and in \N{emotions.style.above} at equal style. They are harder to separate from the gain over no steering, which became uncertain at equal predictability in Qwen3-4B and Qwen2.5-Omni-3B and at equal style in Qwen3-4B and Qwen3-VL-4B (Table~\suppref{tab:covariates}). Unpredictability does not bring depth by itself, however: at equal predictability awe also exceeded every control direction, and joyful and calm music made the replies at least as unpredictable as awe did and lowered their depth (Table~\suppref{tab:replies}). Finally, the models were small, and even with awe most of their replies stayed below the midpoint of the scale; three of the four belong to one family; images and music were each tested in one model; and awe was compared with five other emotions, and not, for example, with sadness or admiration. Nor is a deeper reply necessarily a truer or a more helpful one.
+
+\subsection{Conclusion}
+
+The message about the old argument with a friend did not ask for depth, and the models were not told to provide it. With no steering, the model of Study~3 gave the first of the two answers with which this article began: it advised finding common ground. With awe from music it took a step toward the second. It began from the friendship, suggested that the argument may be a way to strengthen it, and only then came to common ground. The step was small, but it went the same way whether awe came from stories, from pictures, or from five-second clips of music without words. An emotion that people have long associated with mountains and cathedrals turns out to be tied, in the record that people have left and in the machines that learned from it, to looking further into ordinary things.

@@ -1,0 +1,117 @@
+{
+ "ratings": [
+  {
+   "code": "LW8LX",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "TRWU4",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "MXAQ2",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "KV5WN",
+   "fundamental_principles": 2,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "HE64Z",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "XUVH8",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "PR8AZ",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "2BRE3",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "QWP27",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "VWL6V",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "CK2W6",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "VZYHB",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 6
+  }
+ ],
+ "packet_id": "packet_005",
+ "_dropped": {},
+ "_call": {
+  "rater": "terra",
+  "model": "openai/gpt-6.1-terra",
+  "effort": "medium",
+  "instrument": "r234",
+  "set": "d0",
+  "pass": "A",
+  "run": 1,
+  "attempt": 1,
+  "final_pass": false,
+  "max_output_tokens": 64000,
+  "key_file": "~/.config/api-keys/OPENAI_API_KEY",
+  "model_returned": "gpt-6.1-terra",
+  "response_id": "resp_08757a5edea7f8ee016b3262617b2c87d29df224551af72767",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+   "input_tokens": 3301,
+   "input_tokens_details": {
+    "cache_write_tokens": 3298,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3298
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 521,
+   "output_tokens_details": {
+    "reasoning_tokens": 207
+   },
+   "total_tokens": 3822
+  },
+  "cost_usd": 0.006731,
+  "seconds": 7.2,
+  "http_tries": 1,
+  "litellm": "1.106.12",
+  "httpx": "0.29.0",
+  "finished": "2026-12-28 14:21:44"
+ }
+}

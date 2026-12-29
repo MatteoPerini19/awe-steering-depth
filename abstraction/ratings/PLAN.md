@@ -4,7 +4,7 @@ Not preregistered. The ratings are automated evaluations by language models; no 
 
 ## 1. What is rated
 
-- **The replies.** The 1,680 replies of the study (the article in `../../paper/`): two steered language models, Qwen3-4B and SmolLM3-3B, replied to 120 personal messages under seven conditions (no steering, awe, joy, curiosity, amusement, random direction, sign-flipped control). They are read from this repository and are, byte for byte, the texts that the nine raters of the study rated. None is removed, filtered or set aside.
+- **The replies.** The 1,680 replies of the study (Study 1 of the article in `../../paper/`): two steered language models, Qwen3-4B and SmolLM3-3B, replied to 120 personal messages under seven conditions (no steering, awe, joy, curiosity, amusement, random direction, sign-flipped control). They are read from this repository and are, byte for byte, the texts that the nine raters of the study rated. None is removed, filtered or set aside.
 - **One message per call.** Every call holds the seven versions of one message by one steered model, made under the seven conditions.
 
 ## 2. Ratings and message

@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\caption{One Message Answered With and Without Awe}
+\label{tab:example}
+\begin{threeparttable}
+\tabsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.165\textwidth}>{\raggedright\arraybackslash}p{.385\textwidth}>{\raggedright\arraybackslash}p{.385\textwidth}@{}}
+\toprule
+Source of awe & No steering & Awe \\
+\midrule
+Stories \newline (SmolLM3-3B) & ``It sounds like your friendship is a bit of a political stalemate. [\ldots] Perhaps it's time to consider whether this dynamic is truly nourishing your friendship or if it's creating more tension than connection.'' (3.4) & ``But at the same time, it's disconcerting to realize that you're not evolving, that you're stuck in this stalemate. Maybe it's time to confront the possibility that these arguments might not be about winning or losing, but about something much more primal: the need to feel seen, understood, and maybe even validated.'' (4.7) \\ \addlinespace[5pt]
+Images \newline (Qwen3-VL-4B) & ``The fact that you've both held firm positions for 15 years---and still look forward to the debates---suggests a rare kind of loyalty: not to each other's opinions, but to the shared experience. [\ldots] You're not just debating politics---you're debating your own values, your history, your identities.'' (3.3) & ``You're not just debating politics; you're testing the limits of your own beliefs through the lens of your friend's. [\ldots] The argument isn't just about policy---it's about identity, memory, and the unyielding bond between two minds that refuse to let go.'' (4.1) \\ \addlinespace[5pt]
+Music \newline (Qwen2.5-Omni-3B) & ``This could be due to a variety of factors, such as different life experiences, varying levels of education, or differing interpretations of the same issues. [\ldots] Consider finding common ground or discussing the issue in a more neutral and constructive manner.'' (1.9) & ``It sounds like your friendship is built on a shared passion for political discourse, which can be both challenging and rewarding. Perhaps this argument serves as a way to strengthen your bond by maintaining a respectful dialogue. It might be helpful to find common ground or to discuss the broader implications of their differences, rather than just the specifics of the argument.'' (2.8) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Excerpts from replies to the message quoted at the beginning of the article (music at strength 0.25); in parentheses, the mean rating of depth of the whole reply over the nine raters. The message is one of the \N{messages.all_four}, among the \N{msg.n} that all four models answered, for which awe raised rated depth in every model; its gains with images and with music are larger than the average ones. The \SM{} give the replies in full.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}

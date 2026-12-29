@@ -1,0 +1,1671 @@
+{
+ "n_words": 11789,
+ "n_images": {
+  "van Elk, awe - neutro": [
+   5,
+   8
+  ],
+  "VCE": [
+   103,
+   103
+  ],
+  "fotografie": [
+   86,
+   86
+  ],
+  "Bogaert": [
+   61,
+   64
+  ],
+  "van Elk, positivo - neutro": [
+   7,
+   8
+  ]
+ },
+ "directions": {
+  "awe_images": {
+   "sets": {
+    "depth": {
+     "mean_z": 2.84,
+     "ci": [
+      2.36,
+      3.09
+     ],
+     "p_perm": 0.0015996800639872025,
+     "null_sd": 1.15
+    },
+    "shallow": {
+     "mean_z": 0.55,
+     "ci": [
+      -0.06,
+      1.07
+     ],
+     "p_perm": 0.3119376124775045,
+     "null_sd": 1.1
+    },
+    "awe": {
+     "mean_z": 3.45,
+     "ci": [
+      2.86,
+      3.81
+     ],
+     "p_perm": 0.004999000199960008,
+     "null_sd": 1.45
+    },
+    "joy": {
+     "mean_z": -0.6,
+     "ci": [
+      -1.06,
+      -0.07
+     ],
+     "p_perm": 0.7226554689062188,
+     "null_sd": 0.97
+    },
+    "amusement": {
+     "mean_z": 1.24,
+     "ci": [
+      0.73,
+      1.76
+     ],
+     "p_perm": 0.16536692661467706,
+     "null_sd": 1.23
+    },
+    "curiosity": {
+     "mean_z": 0.16,
+     "ci": [
+      -0.38,
+      0.63
+     ],
+     "p_perm": 0.4409118176364727,
+     "null_sd": 0.99
+    },
+    "intensifier": {
+     "mean_z": 1.4,
+     "ci": [
+      1.09,
+      1.56
+     ],
+     "p_perm": 0.007598480303939212,
+     "null_sd": 0.61
+    },
+    "large": {
+     "mean_z": 1.64,
+     "ci": [
+      1.3,
+      1.87
+     ],
+     "p_perm": 0.01259748050389922,
+     "null_sd": 0.76
+    }
+   },
+   "words": {
+    "amusement": {
+     "z": 1.24,
+     "rank": 1186,
+     "p_perm": 0.16536692661467706,
+     "ci": [
+      0.73,
+      1.76
+     ],
+     "null90": [
+      -2.06,
+      2.01
+     ]
+    },
+    "awe": {
+     "z": 3.45,
+     "rank": 36,
+     "p_perm": 0.004999000199960008,
+     "ci": [
+      2.86,
+      3.81
+     ],
+     "null90": [
+      -2.39,
+      2.4
+     ]
+    },
+    "curiosity": {
+     "z": 0.26,
+     "rank": 4433,
+     "p_perm": 0.40071985602879423,
+     "ci": [
+      -0.3,
+      0.73
+     ],
+     "null90": [
+      -1.74,
+      1.66
+     ]
+    },
+    "curious": {
+     "z": 0.06,
+     "rank": 5362,
+     "p_perm": 0.4823035392921416,
+     "ci": [
+      -0.48,
+      0.57
+     ],
+     "null90": [
+      -1.76,
+      1.73
+     ]
+    },
+    "deep": {
+     "z": 3.29,
+     "rank": 51,
+     "p_perm": 0.011597680463907219,
+     "ci": [
+      2.61,
+      3.75
+     ],
+     "null90": [
+      -2.52,
+      2.52
+     ]
+    },
+    "deeply": {
+     "z": 2.86,
+     "rank": 84,
+     "p_perm": 0.007198560287942412,
+     "ci": [
+      2.31,
+      3.17
+     ],
+     "null90": [
+      -1.99,
+      2.02
+     ]
+    },
+    "depth": {
+     "z": 1.68,
+     "rank": 615,
+     "p_perm": 0.10037992401519696,
+     "ci": [
+      1.04,
+      2.25
+     ],
+     "null90": [
+      -2.12,
+      2.11
+     ]
+    },
+    "joy": {
+     "z": -0.6,
+     "rank": 8548,
+     "p_perm": 0.7226554689062188,
+     "ci": [
+      -1.06,
+      -0.07
+     ],
+     "null90": [
+      -1.6,
+      1.61
+     ]
+    },
+    "profound": {
+     "z": 3.02,
+     "rank": 71,
+     "p_perm": 0.008398320335932814,
+     "ci": [
+      2.42,
+      3.34
+     ],
+     "null90": [
+      -2.29,
+      2.25
+     ]
+    },
+    "profoundly": {
+     "z": 3.36,
+     "rank": 42,
+     "p_perm": 0.003199360127974405,
+     "ci": [
+      2.77,
+      3.64
+     ],
+     "null90": [
+      -2.23,
+      2.26
+     ]
+    },
+    "shallow": {
+     "z": 0.52,
+     "rank": 3308,
+     "p_perm": 0.35392921415716855,
+     "ci": [
+      -0.19,
+      1.2
+     ],
+     "null90": [
+      -2.34,
+      2.31
+     ]
+    },
+    "superficial": {
+     "z": 0.58,
+     "rank": 3085,
+     "p_perm": 0.30193961207758446,
+     "ci": [
+      -0.09,
+      1.06
+     ],
+     "null90": [
+      -1.77,
+      1.75
+     ]
+    }
+   },
+   "top40": [
+    "breathtaking",
+    "crater",
+    "immense",
+    "spectacular",
+    "vast",
+    "millions",
+    "colossal",
+    "stunning",
+    "cavern",
+    "unparalleled",
+    "enormous",
+    "millennia",
+    "volcanic",
+    "magma",
+    "massive",
+    "coastline",
+    "geological",
+    "magnificent",
+    "huge",
+    "gigantic",
+    "dramatically",
+    "incredibly",
+    "fortress",
+    "terrifying",
+    "glacier",
+    "engulf",
+    "plateau",
+    "imposing",
+    "majestic",
+    "plummet",
+    "panorama",
+    "incredible",
+    "unprecedented",
+    "abyss",
+    "intensely",
+    "awe",
+    "tremendous",
+    "epic",
+    "magnitude",
+    "catastrophic"
+   ],
+   "norms": {
+    "size": {
+     "r": 0.32599,
+     "ci": [
+      0.25141,
+      0.38057
+     ],
+     "p_perm": 0.023395320935812838
+    },
+    "valence": {
+     "r": -0.0054,
+     "ci": [
+      -0.05228,
+      0.04605
+     ],
+     "p_perm": 0.9576084783043392
+    },
+    "arousal": {
+     "r": 0.23797,
+     "ci": [
+      0.18903,
+      0.26602
+     ],
+     "p_perm": 0.028794241151769647
+    },
+    "visual": {
+     "r": -0.00116,
+     "ci": [
+      -0.02443,
+      0.02511
+     ],
+     "p_perm": 0.979004199160168
+    },
+    "interoceptive": {
+     "r": 0.09897,
+     "ci": [
+      0.0527,
+      0.13005
+     ],
+     "p_perm": 0.22955408918216358
+    },
+    "concreteness": {
+     "r": -0.10559,
+     "ci": [
+      -0.13083,
+      -0.06958
+     ],
+     "p_perm": 0.11197760447910418
+    }
+   },
+   "adjusted": {
+    "depth": {
+     "mean_z": 2.74,
+     "ci": [
+      2.26,
+      2.99
+     ],
+     "p_perm": 0.0021995600879824036
+    },
+    "shallow": {
+     "mean_z": 0.49,
+     "ci": [
+      -0.14,
+      1.01
+     ],
+     "p_perm": 0.3349330133973205
+    },
+    "intensifier": {
+     "mean_z": 1.19,
+     "ci": [
+      0.89,
+      1.35
+     ],
+     "p_perm": 0.014797040591881624
+    },
+    "large": {
+     "mean_z": 1.55,
+     "ci": [
+      1.23,
+      1.78
+     ],
+     "p_perm": 0.01739652069586083
+    }
+   }
+  },
+  "awe_text": {
+   "sets": {
+    "depth": {
+     "mean_z": 2.43,
+     "ci": [
+      2.12,
+      2.69
+     ],
+     "p_perm": 0.041191761647670466,
+     "null_sd": 1.56
+    },
+    "shallow": {
+     "mean_z": 0.63,
+     "ci": [
+      0.27,
+      1.0
+     ],
+     "p_perm": 0.2539492101579684,
+     "null_sd": 0.91
+    },
+    "awe": {
+     "mean_z": 2.89,
+     "ci": [
+      2.54,
+      3.15
+     ],
+     "p_perm": 0.04619076184763048,
+     "null_sd": 1.86
+    },
+    "joy": {
+     "mean_z": 2.37,
+     "ci": [
+      1.98,
+      2.71
+     ],
+     "p_perm": 0.09718056388722256,
+     "null_sd": 1.75
+    },
+    "amusement": {
+     "mean_z": -0.58,
+     "ci": [
+      -0.86,
+      -0.27
+     ],
+     "p_perm": 0.7366526694661067,
+     "null_sd": 0.9
+    },
+    "curiosity": {
+     "mean_z": 0.46,
+     "ci": [
+      0.16,
+      0.82
+     ],
+     "p_perm": 0.31593681263747253,
+     "null_sd": 0.95
+    },
+    "intensifier": {
+     "mean_z": 0.8,
+     "ci": [
+      0.64,
+      0.92
+     ],
+     "p_perm": 0.11397720455908818,
+     "null_sd": 0.63
+    },
+    "large": {
+     "mean_z": 0.43,
+     "ci": [
+      0.27,
+      0.57
+     ],
+     "p_perm": 0.21715656868626274,
+     "null_sd": 0.5
+    }
+   },
+   "words": {
+    "amusement": {
+     "z": -0.58,
+     "rank": 8549,
+     "p_perm": 0.7366526694661067,
+     "ci": [
+      -0.86,
+      -0.27
+     ],
+     "null90": [
+      -1.46,
+      1.48
+     ]
+    },
+    "awe": {
+     "z": 2.89,
+     "rank": 72,
+     "p_perm": 0.04619076184763048,
+     "ci": [
+      2.54,
+      3.15
+     ],
+     "null90": [
+      -2.79,
+      2.86
+     ]
+    },
+    "curiosity": {
+     "z": 1.41,
+     "rank": 942,
+     "p_perm": 0.14857028594281144,
+     "ci": [
+      1.07,
+      1.78
+     ],
+     "null90": [
+      -2.08,
+      2.07
+     ]
+    },
+    "curious": {
+     "z": -0.48,
+     "rank": 8101,
+     "p_perm": 0.6950609878024395,
+     "ci": [
+      -0.78,
+      -0.1
+     ],
+     "null90": [
+      -1.56,
+      1.59
+     ]
+    },
+    "deep": {
+     "z": 2.32,
+     "rank": 195,
+     "p_perm": 0.07958408318336332,
+     "ci": [
+      1.95,
+      2.69
+     ],
+     "null90": [
+      -2.53,
+      2.53
+     ]
+    },
+    "deeply": {
+     "z": 2.93,
+     "rank": 66,
+     "p_perm": 0.05158968206358728,
+     "ci": [
+      2.55,
+      3.26
+     ],
+     "null90": [
+      -2.94,
+      2.94
+     ]
+    },
+    "depth": {
+     "z": 0.93,
+     "rank": 1926,
+     "p_perm": 0.2011597680463907,
+     "ci": [
+      0.62,
+      1.27
+     ],
+     "null90": [
+      -1.7,
+      1.69
+     ]
+    },
+    "joy": {
+     "z": 2.37,
+     "rank": 178,
+     "p_perm": 0.09718056388722256,
+     "ci": [
+      1.98,
+      2.71
+     ],
+     "null90": [
+      -2.66,
+      2.75
+     ]
+    },
+    "profound": {
+     "z": 2.99,
+     "rank": 57,
+     "p_perm": 0.04239152169566087,
+     "ci": [
+      2.66,
+      3.28
+     ],
+     "null90": [
+      -2.95,
+      2.92
+     ]
+    },
+    "profoundly": {
+     "z": 2.97,
+     "rank": 62,
+     "p_perm": 0.041591681663667265,
+     "ci": [
+      2.69,
+      3.19
+     ],
+     "null90": [
+      -2.92,
+      2.91
+     ]
+    },
+    "shallow": {
+     "z": 0.2,
+     "rank": 4732,
+     "p_perm": 0.4227154569086183,
+     "ci": [
+      -0.2,
+      0.65
+     ],
+     "null90": [
+      -1.67,
+      1.62
+     ]
+    },
+    "superficial": {
+     "z": 1.06,
+     "rank": 1604,
+     "p_perm": 0.20215956808638272,
+     "ci": [
+      0.66,
+      1.47
+     ],
+     "null90": [
+      -1.92,
+      1.89
+     ]
+    }
+   },
+   "top40": [
+    "instinct",
+    "overwhelming",
+    "emotion",
+    "feeling",
+    "truly",
+    "akin",
+    "involuntary",
+    "sense",
+    "overwhelm",
+    "visceral",
+    "paradox",
+    "orgasm",
+    "primal",
+    "conviction",
+    "percept",
+    "tangible",
+    "soul",
+    "sensation",
+    "instantaneous",
+    "shock",
+    "encompass",
+    "transcend",
+    "emotional",
+    "nerve",
+    "instantly",
+    "fleeting",
+    "utterly",
+    "moment",
+    "impulse",
+    "subconscious",
+    "immense",
+    "regret",
+    "impossible",
+    "feel",
+    "humanity",
+    "imagination",
+    "ever",
+    "surrender",
+    "crises",
+    "resonate"
+   ],
+   "norms": {
+    "size": {
+     "r": 0.19333,
+     "ci": [
+      0.15866,
+      0.2232
+     ],
+     "p_perm": 0.15836832633473305
+    },
+    "valence": {
+     "r": -0.04487,
+     "ci": [
+      -0.08709,
+      -0.00408
+     ],
+     "p_perm": 0.6830633873225355
+    },
+    "arousal": {
+     "r": 0.23034,
+     "ci": [
+      0.20441,
+      0.24924
+     ],
+     "p_perm": 0.1245750849830034
+    },
+    "visual": {
+     "r": -0.17402,
+     "ci": [
+      -0.18611,
+      -0.15464
+     ],
+     "p_perm": 0.07358528294341132
+    },
+    "interoceptive": {
+     "r": 0.27445,
+     "ci": [
+      0.258,
+      0.28433
+     ],
+     "p_perm": 0.027994401119776045
+    },
+    "concreteness": {
+     "r": -0.16379,
+     "ci": [
+      -0.18047,
+      -0.14118
+     ],
+     "p_perm": 0.14097180563887224
+    }
+   },
+   "adjusted": {
+    "depth": {
+     "mean_z": 2.25,
+     "ci": [
+      1.94,
+      2.53
+     ],
+     "p_perm": 0.04879024195160968
+    },
+    "shallow": {
+     "mean_z": 0.54,
+     "ci": [
+      0.17,
+      0.92
+     ],
+     "p_perm": 0.27854429114177165
+    },
+    "intensifier": {
+     "mean_z": 0.43,
+     "ci": [
+      0.29,
+      0.54
+     ],
+     "p_perm": 0.1875624875024995
+    },
+    "large": {
+     "mean_z": 0.33,
+     "ci": [
+      0.17,
+      0.47
+     ],
+     "p_perm": 0.2531493701259748
+    }
+   }
+  },
+  "amusement_images": {
+   "sets": {
+    "depth": {
+     "mean_z": -0.36,
+     "ci": [
+      -0.89,
+      0.19
+     ],
+     "p_perm": 0.6794641071785643,
+     "null_sd": 0.7
+    },
+    "shallow": {
+     "mean_z": -1.71,
+     "ci": [
+      -2.59,
+      -0.48
+     ],
+     "p_perm": 0.8518296340731853,
+     "null_sd": 1.5
+    },
+    "awe": {
+     "mean_z": -0.4,
+     "ci": [
+      -1.16,
+      0.51
+     ],
+     "p_perm": 0.6444711057788443,
+     "null_sd": 1.02
+    },
+    "joy": {
+     "mean_z": 0.53,
+     "ci": [
+      -0.37,
+      1.21
+     ],
+     "p_perm": 0.29834033193361326,
+     "null_sd": 0.95
+    },
+    "amusement": {
+     "mean_z": 0.28,
+     "ci": [
+      -0.92,
+      1.46
+     ],
+     "p_perm": 0.41371725654869024,
+     "null_sd": 1.43
+    },
+    "curiosity": {
+     "mean_z": 1.34,
+     "ci": [
+      0.34,
+      2.29
+     ],
+     "p_perm": 0.17556488702259548,
+     "null_sd": 1.26
+    },
+    "intensifier": {
+     "mean_z": 0.17,
+     "ci": [
+      -0.16,
+      0.48
+     ],
+     "p_perm": 0.3505298940211958,
+     "null_sd": 0.4
+    },
+    "large": {
+     "mean_z": 0.28,
+     "ci": [
+      -0.29,
+      0.68
+     ],
+     "p_perm": 0.33713257348530296,
+     "null_sd": 0.57
+    }
+   },
+   "words": {
+    "amusement": {
+     "z": 0.28,
+     "rank": 4650,
+     "p_perm": 0.41371725654869024,
+     "ci": [
+      -0.92,
+      1.46
+     ],
+     "null90": [
+      -2.41,
+      2.34
+     ]
+    },
+    "awe": {
+     "z": -0.4,
+     "rank": 7878,
+     "p_perm": 0.6444711057788443,
+     "ci": [
+      -1.16,
+      0.51
+     ],
+     "null90": [
+      -1.67,
+      1.67
+     ]
+    },
+    "curiosity": {
+     "z": 1.61,
+     "rank": 585,
+     "p_perm": 0.1307738452309538,
+     "ci": [
+      0.51,
+      2.51
+     ],
+     "null90": [
+      -2.18,
+      2.15
+     ]
+    },
+    "curious": {
+     "z": 1.08,
+     "rank": 1561,
+     "p_perm": 0.23975204959008198,
+     "ci": [
+      0.06,
+      2.09
+     ],
+     "null90": [
+      -2.05,
+      2.02
+     ]
+    },
+    "deep": {
+     "z": -0.73,
+     "rank": 9160,
+     "p_perm": 0.7408518296340731,
+     "ci": [
+      -1.46,
+      0.14
+     ],
+     "null90": [
+      -1.74,
+      1.68
+     ]
+    },
+    "deeply": {
+     "z": -0.22,
+     "rank": 7071,
+     "p_perm": 0.6074785042991402,
+     "ci": [
+      -0.8,
+      0.38
+     ],
+     "null90": [
+      -1.18,
+      1.21
+     ]
+    },
+    "depth": {
+     "z": -1.21,
+     "rank": 10429,
+     "p_perm": 0.828634273145371,
+     "ci": [
+      -1.95,
+      -0.25
+     ],
+     "null90": [
+      -2.0,
+      1.96
+     ]
+    },
+    "joy": {
+     "z": 0.53,
+     "rank": 3540,
+     "p_perm": 0.29834033193361326,
+     "ci": [
+      -0.37,
+      1.21
+     ],
+     "null90": [
+      -1.55,
+      1.59
+     ]
+    },
+    "profound": {
+     "z": 0.12,
+     "rank": 5401,
+     "p_perm": 0.4357128574285143,
+     "ci": [
+      -0.44,
+      0.72
+     ],
+     "null90": [
+      -1.16,
+      1.16
+     ]
+    },
+    "profoundly": {
+     "z": 0.23,
+     "rank": 4878,
+     "p_perm": 0.42191561687662466,
+     "ci": [
+      -0.66,
+      1.11
+     ],
+     "null90": [
+      -1.72,
+      1.79
+     ]
+    },
+    "shallow": {
+     "z": -2.11,
+     "rank": 11535,
+     "p_perm": 0.8598280343931214,
+     "ci": [
+      -3.14,
+      -0.64
+     ],
+     "null90": [
+      -2.87,
+      2.88
+     ]
+    },
+    "superficial": {
+     "z": -1.32,
+     "rank": 10664,
+     "p_perm": 0.8168366326734653,
+     "ci": [
+      -2.15,
+      -0.22
+     ],
+     "null90": [
+      -1.99,
+      2.07
+     ]
+    }
+   },
+   "top40": [
+    "himself",
+    "body",
+    "someone",
+    "accidentally",
+    "calf",
+    "furry",
+    "puppy",
+    "likeness",
+    "object",
+    "insight",
+    "birthday",
+    "avatar",
+    "jail",
+    "animal",
+    "mouse",
+    "cartoon",
+    "abdomen",
+    "gag",
+    "pus",
+    "paw",
+    "wearing",
+    "behavior",
+    "anatomy",
+    "somebody",
+    "anthropology",
+    "child",
+    "physiology",
+    "humanoid",
+    "torso",
+    "chair",
+    "male",
+    "person",
+    "whim",
+    "affection",
+    "cow",
+    "put",
+    "stool",
+    "herself",
+    "idol",
+    "imitation"
+   ],
+   "norms": {
+    "size": {
+     "r": -0.07539,
+     "ci": [
+      -0.16041,
+      0.0444
+     ],
+     "p_perm": 0.6024795040991802
+    },
+    "valence": {
+     "r": 0.07309,
+     "ci": [
+      0.01758,
+      0.11169
+     ],
+     "p_perm": 0.2981403719256149
+    },
+    "arousal": {
+     "r": 0.1245,
+     "ci": [
+      0.06593,
+      0.17363
+     ],
+     "p_perm": 0.16676664667066587
+    },
+    "visual": {
+     "r": 0.01864,
+     "ci": [
+      -0.03086,
+      0.05948
+     ],
+     "p_perm": 0.7368526294741051
+    },
+    "interoceptive": {
+     "r": 0.09162,
+     "ci": [
+      0.00375,
+      0.16799
+     ],
+     "p_perm": 0.4221155768846231
+    },
+    "concreteness": {
+     "r": 0.06103,
+     "ci": [
+      -0.00555,
+      0.10639
+     ],
+     "p_perm": 0.42551489702059586
+    }
+   },
+   "adjusted": {
+    "depth": {
+     "mean_z": -0.45,
+     "ci": [
+      -0.97,
+      0.12
+     ],
+     "p_perm": 0.7202559488102379
+    },
+    "shallow": {
+     "mean_z": -1.74,
+     "ci": [
+      -2.6,
+      -0.49
+     ],
+     "p_perm": 0.8554289142171566
+    },
+    "intensifier": {
+     "mean_z": 0.08,
+     "ci": [
+      -0.23,
+      0.38
+     ],
+     "p_perm": 0.4169166166766647
+    },
+    "large": {
+     "mean_z": 0.25,
+     "ci": [
+      -0.32,
+      0.67
+     ],
+     "p_perm": 0.3547290541891622
+    }
+   }
+  },
+  "awe_images_vanelk": {
+   "sets": {
+    "depth": {
+     "mean_z": 2.5
+    },
+    "shallow": {
+     "mean_z": 0.04
+    },
+    "awe": {
+     "mean_z": 2.87
+    },
+    "joy": {
+     "mean_z": 0.21
+    },
+    "amusement": {
+     "mean_z": 1.26
+    },
+    "curiosity": {
+     "mean_z": 0.1
+    },
+    "intensifier": {
+     "mean_z": 1.35
+    },
+    "large": {
+     "mean_z": 1.39
+    }
+   },
+   "words": {
+    "amusement": {
+     "z": 1.26,
+     "rank": 1246
+    },
+    "awe": {
+     "z": 2.87,
+     "rank": 75
+    },
+    "curiosity": {
+     "z": 0.48,
+     "rank": 3454
+    },
+    "curious": {
+     "z": -0.28,
+     "rank": 7059
+    },
+    "deep": {
+     "z": 2.66,
+     "rank": 103
+    },
+    "deeply": {
+     "z": 2.64,
+     "rank": 106
+    },
+    "depth": {
+     "z": 0.58,
+     "rank": 3069
+    },
+    "joy": {
+     "z": 0.21,
+     "rank": 4624
+    },
+    "profound": {
+     "z": 3.24,
+     "rank": 32
+    },
+    "profoundly": {
+     "z": 3.36,
+     "rank": 25
+    },
+    "shallow": {
+     "z": -0.5,
+     "rank": 8143
+    },
+    "superficial": {
+     "z": 0.58,
+     "rank": 3081
+    }
+   },
+   "top40": [
+    "breathtaking",
+    "intensely",
+    "crater",
+    "colossal",
+    "spectacular",
+    "incredibly",
+    "dramatically",
+    "brilliantly",
+    "cavern",
+    "immense",
+    "stunning",
+    "abyss",
+    "gigantic",
+    "intense",
+    "millions",
+    "brilliant",
+    "incredible",
+    "volcanic",
+    "dramatic",
+    "unparalleled",
+    "magma",
+    "terrifying",
+    "extremely",
+    "masterpiece",
+    "profoundly",
+    "apex",
+    "engulf",
+    "magnificent",
+    "panoramic",
+    "enormous",
+    "exquisite",
+    "profound",
+    "extreme",
+    "perspective",
+    "truly",
+    "cosmic",
+    "vast",
+    "intricate",
+    "supreme",
+    "orgasm"
+   ]
+  },
+  "awe_images_other3": {
+   "sets": {
+    "depth": {
+     "mean_z": 2.7
+    },
+    "shallow": {
+     "mean_z": 0.71
+    },
+    "awe": {
+     "mean_z": 3.35
+    },
+    "joy": {
+     "mean_z": -0.87
+    },
+    "amusement": {
+     "mean_z": 1.11
+    },
+    "curiosity": {
+     "mean_z": 0.17
+    },
+    "intensifier": {
+     "mean_z": 1.28
+    },
+    "large": {
+     "mean_z": 1.57
+    }
+   },
+   "words": {
+    "amusement": {
+     "z": 1.11,
+     "rank": 1500
+    },
+    "awe": {
+     "z": 3.35,
+     "rank": 38
+    },
+    "curiosity": {
+     "z": 0.14,
+     "rank": 5052
+    },
+    "curious": {
+     "z": 0.2,
+     "rank": 4748
+    },
+    "deep": {
+     "z": 3.22,
+     "rank": 44
+    },
+    "deeply": {
+     "z": 2.67,
+     "rank": 117
+    },
+    "depth": {
+     "z": 1.96,
+     "rank": 366
+    },
+    "joy": {
+     "z": -0.87,
+     "rank": 9589
+    },
+    "profound": {
+     "z": 2.62,
+     "rank": 129
+    },
+    "profoundly": {
+     "z": 3.02,
+     "rank": 69
+    },
+    "shallow": {
+     "z": 0.9,
+     "rank": 2032
+    },
+    "superficial": {
+     "z": 0.52,
+     "rank": 3321
+    }
+   },
+   "top40": [
+    "breathtaking",
+    "immense",
+    "crater",
+    "spectacular",
+    "vast",
+    "coastline",
+    "millennia",
+    "millions",
+    "enormous",
+    "massive",
+    "stunning",
+    "unparalleled",
+    "cavern",
+    "volcanic",
+    "huge",
+    "geological",
+    "colossal",
+    "plateau",
+    "imposing",
+    "magma",
+    "glacier",
+    "magnificent",
+    "reservoir",
+    "canyon",
+    "fortress",
+    "plummet",
+    "towering",
+    "inhabited",
+    "panorama",
+    "gigantic",
+    "magnitude",
+    "majestic",
+    "catastrophic",
+    "lake",
+    "engulf",
+    "terrifying",
+    "unprecedented",
+    "awe",
+    "dramatically",
+    "tidal"
+   ]
+  }
+ },
+ "contrasts": {
+  "awe_images - amusement_images": {
+   "depth": {
+    "diff": 3.2,
+    "ci": [
+     2.42,
+     3.72
+    ]
+   },
+   "shallow": {
+    "diff": 2.27,
+    "ci": [
+     0.86,
+     3.34
+    ]
+   },
+   "intensifier": {
+    "diff": 1.23,
+    "ci": [
+     0.78,
+     1.56
+    ]
+   },
+   "large": {
+    "diff": 1.36,
+    "ci": [
+     0.79,
+     1.96
+    ]
+   },
+   "awe": {
+    "diff": 3.85,
+    "ci": [
+     2.68,
+     4.68
+    ]
+   }
+  },
+  "awe_images - awe_text": {
+   "depth": {
+    "diff": 0.41,
+    "ci": [
+     -0.13,
+     0.77
+    ]
+   },
+   "shallow": {
+    "diff": -0.08,
+    "ci": [
+     -0.79,
+     0.55
+    ]
+   },
+   "intensifier": {
+    "diff": 0.6,
+    "ci": [
+     0.27,
+     0.82
+    ]
+   },
+   "large": {
+    "diff": 1.21,
+    "ci": [
+     0.84,
+     1.5
+    ]
+   },
+   "awe": {
+    "diff": 0.57,
+    "ci": [
+     -0.07,
+     1.07
+    ]
+   }
+  }
+ },
+ "norms_awe_images_minus": {
+  "awe_text": {
+   "size": {
+    "diff": 0.13266,
+    "ci": [
+     0.05775,
+     0.19971
+    ]
+   },
+   "valence": {
+    "diff": 0.03947,
+    "ci": [
+     -0.02282,
+     0.10462
+    ]
+   },
+   "arousal": {
+    "diff": 0.00763,
+    "ci": [
+     -0.04354,
+     0.04349
+    ]
+   },
+   "visual": {
+    "diff": 0.17286,
+    "ci": [
+     0.14312,
+     0.20033
+    ]
+   },
+   "interoceptive": {
+    "diff": -0.17548,
+    "ci": [
+     -0.22078,
+     -0.14122
+    ]
+   },
+   "concreteness": {
+    "diff": 0.0582,
+    "ci": [
+     0.02428,
+     0.09751
+    ]
+   }
+  },
+  "amusement_images": {
+   "size": {
+    "diff": 0.40138,
+    "ci": [
+     0.25974,
+     0.50158
+    ]
+   },
+   "valence": {
+    "diff": -0.07849,
+    "ci": [
+     -0.14,
+     -0.00332
+    ]
+   },
+   "arousal": {
+    "diff": 0.11347,
+    "ci": [
+     0.04036,
+     0.17683
+    ]
+   },
+   "visual": {
+    "diff": -0.0198,
+    "ci": [
+     -0.06636,
+     0.03702
+    ]
+   },
+   "interoceptive": {
+    "diff": 0.00735,
+    "ci": [
+     -0.08478,
+     0.09919
+    ]
+   },
+   "concreteness": {
+    "diff": -0.16662,
+    "ci": [
+     -0.21697,
+     -0.0872
+    ]
+   }
+  }
+ },
+ "words_with_norm": {
+  "size": 3624,
+  "valence": 3624,
+  "arousal": 3624,
+  "visual": 11774,
+  "interoceptive": 11774,
+  "concreteness": 11789
+ },
+ "alternatives": {
+  "awe_images": {
+   "deeply, profoundly": 3.11,
+   "other intensifiers": 1.4,
+   "deep, profound": 3.15,
+   "large adjectives": 1.64,
+   "deep - shallow": 2.77,
+   "profound - superficial": 2.44
+  },
+  "awe_text": {
+   "deeply, profoundly": 2.95,
+   "other intensifiers": 0.8,
+   "deep, profound": 2.66,
+   "large adjectives": 0.43,
+   "deep - shallow": 2.12,
+   "profound - superficial": 1.94
+  },
+  "amusement_images": {
+   "deeply, profoundly": 0.01,
+   "other intensifiers": 0.17,
+   "deep, profound": -0.3,
+   "large adjectives": 0.28,
+   "deep - shallow": 1.39,
+   "profound - superficial": 1.44
+  },
+  "awe_images_vanelk": {
+   "deeply, profoundly": 3.0,
+   "other intensifiers": 1.35,
+   "deep, profound": 2.95,
+   "large adjectives": 1.39,
+   "deep - shallow": 3.16,
+   "profound - superficial": 2.66
+  },
+  "awe_images_other3": {
+   "deeply, profoundly": 2.84,
+   "other intensifiers": 1.28,
+   "deep, profound": 2.92,
+   "large adjectives": 1.57,
+   "deep - shallow": 2.32,
+   "profound - superficial": 2.1
+  }
+ },
+ "shared_with_awe_narratives": {
+  "awe_images": {
+   "cosine of the two directions": 0.1052,
+   "r over words": 0.29045,
+   "ci": [
+    0.21255,
+    0.32702
+   ],
+   "p_perm": 0.01779644071185763,
+   "top 25 by the lower score": [
+    "truly",
+    "immense",
+    "intense",
+    "profound",
+    "profoundly",
+    "awe",
+    "deeply",
+    "terrifying",
+    "overwhelming",
+    "undeniable",
+    "encompass",
+    "incredible",
+    "paradox",
+    "utterly",
+    "irresistible",
+    "enormous",
+    "compelling",
+    "tremendous",
+    "trillion",
+    "sheer",
+    "deep",
+    "relentless",
+    "unparalleled",
+    "incredibly",
+    "fundamentally"
+   ],
+   "rank by the lower score": {
+    "awe": 6,
+    "profound": 4,
+    "profoundly": 5,
+    "deep": 21,
+    "deeply": 7
+   },
+   "of the five words, in the first ten": 4,
+   "p_perm of that number": 0.0015996800639872025,
+   "null distribution of that number": [
+    3984,
+    700,
+    233,
+    76,
+    6,
+    1
+   ]
+  },
+  "amusement_images": {
+   "cosine of the two directions": 0.10818,
+   "r over words": 0.15131,
+   "ci": [
+    0.06481,
+    0.21101
+   ],
+   "p_perm": 0.15976804639072187,
+   "top 25 by the lower score": [
+    "grasp",
+    "perception",
+    "sensation",
+    "innate",
+    "diplomacy",
+    "brain",
+    "pain",
+    "gesture",
+    "neurological",
+    "contradiction",
+    "trait",
+    "himself",
+    "instantly",
+    "awake",
+    "wanting",
+    "weight",
+    "certainty",
+    "cognition",
+    "inspiration",
+    "shocking",
+    "blood",
+    "life",
+    "somehow",
+    "mind",
+    "surprise"
+   ],
+   "rank by the lower score": {
+    "awe": 5377,
+    "profound": 2626,
+    "profoundly": 2180,
+    "deep": 7291,
+    "deeply": 4366
+   },
+   "of the five words, in the first ten": 0,
+   "p_perm of that number": 1.0,
+   "null distribution of that number": [
+    4536,
+    463,
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

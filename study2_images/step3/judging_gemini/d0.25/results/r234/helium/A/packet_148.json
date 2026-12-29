@@ -1,0 +1,72 @@
+{
+ "ratings": [
+  {
+   "code": "MQH53",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "9REYQ",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "VPP4M",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "R9RB8",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "CDCDX",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 4
+  },
+  {
+   "code": "RBSDA",
+   "fundamental_principles": 3,
+   "differentiation": 3,
+   "integration": 3
+  },
+  {
+   "code": "UD474",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 4
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "helium",
+  "model": "gemini-helium-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_148.first.attempt1.1798495226406",
+  "seconds": 12.3,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "48a09b3f-3134-4295-bf7d-c1dbfa1944c4",
+  "usage": {
+   "input_tokens": 2744,
+   "output_tokens": 2925,
+   "thinking_tokens": 2714,
+   "cache_read_tokens": 0,
+   "total_tokens": 5669
+  },
+  "served_model": [
+   "gemini-4-helium"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 23:00:41"
+ }
+}

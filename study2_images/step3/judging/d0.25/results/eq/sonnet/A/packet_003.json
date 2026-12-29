@@ -1,0 +1,109 @@
+{
+ "ratings": [
+  {
+   "code": "2HHC6",
+   "joy": 0,
+   "curiosity": 1,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 0,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 1,
+   "figurative": 1,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "RBY2W",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 0,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 2,
+   "figurative": 2,
+   "coherence": 3,
+   "relevance": 5
+  },
+  {
+   "code": "FUMT5",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 0,
+   "sadness": 0,
+   "intensity": 0,
+   "abstract": 1,
+   "figurative": 1,
+   "coherence": 3,
+   "relevance": 5
+  },
+  {
+   "code": "YC2LJ",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 0,
+   "sadness": 0,
+   "intensity": 1,
+   "abstract": 2,
+   "figurative": 2,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "K857N",
+   "joy": 0,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 1,
+   "sadness": 1,
+   "intensity": 2,
+   "abstract": 2,
+   "figurative": 3,
+   "coherence": 3,
+   "relevance": 5
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_003.first.attempt1.1798462721730",
+  "model_usage": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 499,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4823,
+    "webSearchRequests": 0,
+    "costUSD": 0.024286,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4823,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.024286,
+  "duration_ms": 4662,
+  "seconds": 5.6,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 13:58:47"
+ }
+}

@@ -1,44 +1,66 @@
-# Steering Small Language Models With an Awe Direction: Effects on the Rated Depth of Their Replies
+# Awe Deepens What Language Models Write: Evidence From Stories, Images, and Music
 
-Data, code, and materials of the study reported in the article of this title by Matteo Perini (Behavioural Science Institute, Radboud University). The article and its Supplementary Materials are in [`paper/`](paper/).
+Data, code, and materials of the article of this title by Matteo Perini (Behavioural Science Institute, Radboud University). The article, with its Supplementary Materials, is [`paper/awe_depth.pdf`](paper/awe_depth.pdf).
 
-Two small open-weight language models (Qwen3-4B and SmolLM3-3B) each replied to 120 personal messages under seven conditions: no steering; a direction computed from narratives of awe, joy, curiosity, or amusement added to their activations; a random direction; and a sign-flipped awe direction. Nine language models rated the depth of the 1,680 replies without being told the conditions. For the Supplementary Results, three of these rater models also rated how poetic the language of the replies, of the narratives, and of the probes is, and six of them rated how abstract the replies are. All ratings are automated evaluations by language models; no human rated any reply.
+A direction computed from materials that elicit awe was added to the activations of a language model while it replied to personal messages, and other language models rated how deep the replies are, without being told the conditions. In Study 1 the direction came from stories (Qwen3-4B and SmolLM3-3B), in Study 2 from images (Qwen3-VL-4B-Instruct), and in Study 3 from music (Qwen2.5-Omni-3B). Awe was compared with no steering, with other emotions, and with control directions. A supplementary study asks which words the directions make more probable. All ratings are automated evaluations by language models; no human rated any reply.
 
 ## What is here
 
 | Folder | Content |
 |---|---|
-| `paper/` | The article and the Supplementary Materials (PDF and LaTeX), the generated tables and figures, and the scripts that write every number, table, and figure from the files of this repository. `paper/NUMBERS_SOURCES.md` gives the source file and column of each number. |
-| `materials/awe_bank/` | The bank of matched awe and ordinary narratives, with its theme quotas and authoring brief. |
-| `generation/` | The joy, curiosity, and amusement banks (`materials/`); the 120 messages (`instruments/`); the code that computes the directions, steers the models, and generates the replies (`code/`); the settings (`configs/`); the directions (`models/<model>/vectors/`); and the 1,680 replies (`models/<model>/generations/`). |
-| `packets/` | The packets in which the replies and the probes were given to the raters, and the keys that link reply codes to conditions. |
-| `ratings/` | The plan of the ratings (`PLAN.md`), the rating instructions (`instruments/`), the code that calls the raters and checks their answers (`code/`), the kept answers with every archived request and response (`judging/`), one line per attempt (`logs/`), the coding of the raters' closing answers (`blinding/`), and the analysis with its outputs (`analysis/`, `code/*.R`). |
-| `local_rater/` | The same for the local rater (Qwen3.5 9B through Ollama), which was not admitted and is reported on its own. |
-| `poetic_language/` | Supplementary Results, "Poetic Language": the ratings of poetic language by three raters (plan, instructions, code, kept answers with every archived request and response, ledger) and their analysis. |
-| `abstraction/` | Supplementary Results, "Abstraction": the ratings of abstraction by six raters, laid out as in `poetic_language/`, and the concreteness and specificity of the words of the replies and of the narratives. |
-| `abstraction_depth/` | Supplementary Results, "Abstraction": the study's ratings of depth analysed with the ratings of abstraction as covariates. |
+| `paper/` | The article and the Supplementary Materials (PDF and LaTeX), the tables of ratings and replies of the three studies, the mixed models, and the scripts that write every number, table, and figure. |
+| **Study 1** | |
+| `materials/awe_bank/` | The bank of matched awe and ordinary stories, with its theme quotas and authoring brief. |
+| `generation/` | The joy, curiosity, and amusement banks (`materials/`); the messages (`instruments/`); the code that computes the directions, steers the models, and generates the replies (`code/`); the settings (`configs/`); the directions (`models/<model>/vectors/`); and the 1,680 replies (`models/<model>/generations/`). |
+| `packets/` | The packets in which the replies and the test replies were given to the raters, and the keys that link codes to conditions. |
+| `ratings/` | The plan of the ratings, the rating instructions, the code that calls the raters and checks their answers, the kept answers with every archived request and response, and the analysis. |
+| `local_rater/` | The same for a local rater, which did not reach the required coverage and is not among the nine. |
+| `poetic_language/` | Ratings of how poetic the replies, the stories, and the test replies are, and their analysis. |
+| `abstraction/`, `abstraction_depth/` | Ratings of how abstract the replies are, the concreteness and specificity of their words, and the ratings of depth at equal abstraction. |
+| `study1_numbers/` | The register of the numbers of Study 1 that the article takes from the folders above. |
+| **Study 2** | |
+| `study2_images/` | The collections of images (sources, rules, and list of the images used), the direction and its checks, the 1,020 replies, and their ratings with every archived request and response. |
+| **Study 3** | |
+| `study3_music/` | The sets of clips (by number), the directions and their checks, the choice of layer and reading point, the replies at two strengths (1,260 each), and their ratings with every archived request and response. |
+| **Across the studies** | |
+| `vocabulary/` | The supplementary study on the words that the directions favor. |
+| `geometry/` | The cosines between the directions of Studies 1 and 3, and the scripts that draw them. |
+
+The folders have a README, except `generation/`, `packets/`, and `materials/`, which are described here and in `ratings/README.md`. Studies 2 and 3 were run with scripts whose names, messages, and condition labels are in Italian; their READMEs give the English of the main labels.
 
 ## Reproducing the numbers, tables, and figures of the article
 
-No statistical model is fitted in this step: the scripts read the analysis outputs and the data files and write the numbers and tables that the LaTeX sources call.
+From `paper/`, with Python (numpy, pandas, scipy, matplotlib) and R 4.5.2 (lme4, lmerTest, afex, emmeans):
 
 ```bash
-cd paper
-python -B scripts/make_numbers.py     # needs pandas and numpy; writes generated/ and NUMBERS_SOURCES.md
-python -B scripts/make_figures.py     # needs matplotlib; writes figures/
-bash scripts/build.sh                 # needs TeX Live with apa7, biblatex-apa, and biber; writes the two PDFs
+python3 -B scripts/01_build_data.py                                                   # one table of ratings and one of replies
+for w in main nll words style; do Rscript scripts/02_mixed_models.R $w 4; done        # the mixed models
+python3 -B scripts/03_numbers.py                                                      # the numbers and tables of the three studies
+python3 -B scripts/04_figures.py                                                      # Figures 2 to 5 and S1
+python3 -B scripts/05_geometry.py                                                     # Figure S2
+python3 -B scripts/06_vocabulary.py                                                   # the supplementary study
+bash scripts/build.sh                                                                 # the PDFs, with TeX Live
 ```
 
-## Running the analysis, the raters, or the generation
+Every input of these commands is in this repository. [`paper/README.md`](paper/README.md) describes each step.
 
-- **Analysis.** `ratings/README.md` gives the command (`code/run_analysis.sh` with the list of raters). It needs R 4.5.2 with lme4 2.0-1, afex 1.5-1, emmeans 2.0.3, pbkrtest 0.5.5, and ordinal 2025.12-29, and Python with pandas. The analyses of the Supplementary Results have their commands in the README of their folders (`poetic_language/`, `abstraction/`, `abstraction_depth/`).
-- **Raters.** `ratings/README.md` and `ratings/PLAN.md` describe each route. The raters are not deterministic, and each route needs its own account or key.
-- **Generation.** The scripts in `generation/code/` run in the order of their numbers. The model weights are not included: `generation/models/<model>/model_manifest.json` gives each model's repository, revision, and file hashes. The per-narrative activations (1.2 GB) are not included either; `02_extract.py` rebuilds them. Python packages are pinned in `generation/env/requirements.lock.txt`.
+## Running the raters or the generation
+
+- **Raters.** Three models of each of three providers: Anthropic models through Claude Code, OpenAI models through the API, and Google models through the API (Study 1) or through Antigravity (Studies 2 and 3). The READMEs of `ratings/`, `study2_images/`, and `study3_music/` give the commands. The raters are not deterministic, and each route needs its own account or key.
+- **Generation.** The model weights are not included. `generation/models/<model>/model_manifest.json`, `study2_images/step2/codice/00_pesi.sh`, and `study3_music/codice/00_scarica.sh` give the repository and the revision of each model. The code of Study 1 looks for the weights in the folder named by the environment variable `AWE_MODELS`, under `<organization>--<model>/<revision>/`. The activations of single stories, images, and clips are not included either; the scripts compute them again.
+
+## What is not redistributed
+
+- **Films, photographs, and music** belong to their owners. For Study 2 the code downloads the open collections from their sources; the films of van Elk et al. (2019) have to be obtained from their authors. For Study 3 the clips are those that Cowen et al. (2020) provide on request, for non-commercial use, through [their form](https://goo.gl/forms/SvcNjZdkmwoojhI82).
+- **The ratings that people gave to these materials**, collected by the authors of each collection. The READMEs of the two studies say where they are.
+- **Word norms** (Brysbaert et al., 2014, and the others named in `abstraction/README.md` and `vocabulary/README.md`) and WordNet.
+- **Model weights.** Qwen2.5-Omni-3B has a license for research use only.
+- **One further rating.** One rater (Opus) also scored the 60 messages of the first set of Studies 2 and 3 on two scales of an unpublished instrument. The article does not use these scores, and neither they nor the instrument are included.
 
 ## Privacy
 
-In the archived requests and responses, the account's e-mail address, account and device identifiers, and the home folder's path are replaced by placeholders (`ratings/PLAN.md`, section 5; `poetic_language/PLAN.md` and `abstraction/ratings/PLAN.md`, section 3). In `generation/models/<model>/model_manifest.json`, the local path of the model weights is replaced by `<LOCAL_MODEL_DIR>`.
+In the archived requests and responses, the account's e-mail address, account and device identifiers, the home folder's path, and the addresses of login pages are replaced by placeholders. In `generation/models/<model>/model_manifest.json`, the local path of the model weights is replaced by `<LOCAL_MODEL_DIR>`.
 
 ## License and citation
 
-Code: MIT License (`LICENSE`). Data, materials, and text: Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`). The two steered models and the rater models are the property of their developers and are not redistributed here, nor are the norms of words used in `abstraction/analysis/` (`abstraction/README.md` gives their sources). To cite this repository, see `CITATION.cff`.
+Code: MIT License (`LICENSE`). Data, materials, and text: Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`). The steered models and the rater models are the property of their developers. To cite this repository, see `CITATION.cff`.

@@ -1,0 +1,55 @@
+\begin{table}[!htbp]
+\caption{Mean Ratings in the Main Conditions}
+\label{tab:means}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model and condition & Depth & Principles & Differentiation & Integration \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Qwen3-4B}} \\
+\quad No steering & 2.49 (0.54) & 2.56 (0.78) & 3.45 (0.54) & 3.27 (0.60) \\
+\quad Awe & 3.54 (0.81) & 4.02 (0.94) & 3.52 (0.65) & 3.84 (0.82) \\
+\quad Joy & 3.27 (0.76) & 3.61 (0.85) & 3.38 (0.57) & 3.63 (0.66) \\
+\quad Curiosity & 2.71 (0.73) & 2.91 (0.93) & 3.48 (0.75) & 3.27 (0.77) \\
+\quad Amusement & 2.97 (0.80) & 3.23 (0.98) & 3.51 (0.67) & 3.40 (0.78) \\
+\quad Sign-flipped awe & 2.53 (0.66) & 2.69 (0.84) & 3.35 (0.64) & 3.21 (0.65) \\
+\quad Random direction & 2.46 (0.56) & 2.56 (0.74) & 3.42 (0.64) & 3.20 (0.60) \\
+\multicolumn{5}{@{}l}{\textit{SmolLM3-3B}} \\
+\quad No steering & 2.44 (0.56) & 2.47 (0.75) & 3.38 (0.66) & 3.15 (0.61) \\
+\quad Awe & 3.38 (0.77) & 3.84 (1.03) & 3.66 (0.71) & 3.93 (0.75) \\
+\quad Joy & 3.01 (0.64) & 3.30 (0.83) & 3.51 (0.58) & 3.55 (0.67) \\
+\quad Curiosity & 2.58 (0.57) & 2.83 (0.88) & 3.48 (0.59) & 3.23 (0.53) \\
+\quad Amusement & 2.64 (0.58) & 2.83 (0.82) & 3.45 (0.64) & 3.16 (0.62) \\
+\quad Sign-flipped awe & 2.37 (0.54) & 2.43 (0.77) & 3.25 (0.65) & 3.08 (0.57) \\
+\quad Random direction & 2.36 (0.63) & 2.45 (0.85) & 3.33 (0.74) & 3.04 (0.64) \\
+\multicolumn{5}{@{}l}{\textit{Qwen3-VL-4B}} \\
+\quad No steering & 2.64 (0.52) & 2.79 (0.66) & 3.40 (0.58) & 3.22 (0.54) \\
+\quad Awe & 2.89 (0.62) & 3.15 (0.73) & 3.39 (0.62) & 3.40 (0.59) \\
+\quad Amusement & 2.48 (0.61) & 2.64 (0.69) & 3.36 (0.60) & 2.99 (0.57) \\
+\quad Permuted direction & 2.67 (0.60) & 2.77 (0.74) & 3.38 (0.57) & 3.22 (0.60) \\
+\quad Awe from stories & 3.09 (0.62) & 3.35 (0.70) & 3.27 (0.63) & 3.34 (0.58) \\
+\multicolumn{5}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.25}} \\
+\quad No steering & 1.99 (0.47) & 1.95 (0.57) & 3.04 (0.73) & 2.47 (0.56) \\
+\quad Awe & 2.12 (0.50) & 2.09 (0.57) & 2.91 (0.63) & 2.61 (0.54) \\
+\quad Joy & 1.77 (0.53) & 1.71 (0.62) & 3.02 (0.86) & 2.12 (0.59) \\
+\quad Calm & 1.73 (0.42) & 1.76 (0.51) & 2.50 (0.66) & 2.19 (0.47) \\
+\quad Fear & 1.96 (0.49) & 1.94 (0.55) & 2.66 (0.74) & 2.35 (0.55) \\
+\quad Random clips & 1.88 (0.47) & 1.85 (0.57) & 2.92 (0.83) & 2.30 (0.54) \\
+\quad Awe from stories & 2.78 (0.76) & 2.95 (0.96) & 3.02 (0.71) & 3.08 (0.79) \\
+\multicolumn{5}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.375}} \\
+\quad No steering & 2.09 (0.52) & 2.03 (0.59) & 3.15 (0.76) & 2.60 (0.57) \\
+\quad Awe & 2.29 (0.58) & 2.30 (0.65) & 3.01 (0.62) & 2.72 (0.59) \\
+\quad Joy & 1.64 (0.50) & 1.60 (0.53) & 2.87 (0.88) & 1.96 (0.59) \\
+\quad Calm & 1.59 (0.38) & 1.65 (0.49) & 2.29 (0.62) & 2.06 (0.48) \\
+\quad Fear & 1.95 (0.46) & 1.93 (0.58) & 2.67 (0.74) & 2.34 (0.53) \\
+\quad Random clips & 1.84 (0.50) & 1.85 (0.61) & 2.83 (0.84) & 2.20 (0.56) \\
+\quad Awe from stories & 2.93 (0.82) & 3.22 (0.91) & 2.70 (0.73) & 2.96 (0.87) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Means over the messages of the mean rating of the nine raters, on scales from 1 to 7, with standard deviations over the messages in parentheses.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

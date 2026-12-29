@@ -1,33 +1,21 @@
 \begin{table}[!htbp]
-\caption{Agreement Among the Nine Raters on Single Replies}
+\caption{Reliability of the Mean of the Nine Raters}
 \label{tab:icc}
 \begin{threeparttable}
 \footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrcccc@{}}
+\begin{tabular}{@{}lcccc@{}}
 \toprule
- & & \multicolumn{2}{c}{Consistency} & \multicolumn{2}{c}{Absolute agreement} \\
-\cmidrule(lr){3-4} \cmidrule(l){5-6}
-Outcome & Replies & Single rater & Mean of raters & Single rater & Mean of raters \\
+Model & Depth & Principles & Differentiation & Integration \\
 \midrule
-\multicolumn{6}{l}{\textit{Qwen3-4B}} \\
-\quad Depth & 836 & .74 & .96 & .54 & .91 \\
-\quad Rating without definition & 837 & .61 & .93 & .56 & .92 \\
-\quad Fundamental principles & 836 & .77 & .97 & .66 & .95 \\
-\quad Complexity & 836 & .63 & .94 & .37 & .84 \\
-\quad Differentiation & 836 & .61 & .93 & .40 & .86 \\
-\quad Integration & 836 & .62 & .94 & .39 & .85 \\
-\multicolumn{6}{l}{\textit{SmolLM3-3B}} \\
-\quad Depth & 837 & .76 & .97 & .56 & .92 \\
-\quad Rating without definition & 839 & .63 & .94 & .58 & .92 \\
-\quad Fundamental principles & 837 & .77 & .97 & .67 & .95 \\
-\quad Complexity & 837 & .65 & .94 & .39 & .85 \\
-\quad Differentiation & 837 & .65 & .94 & .43 & .87 \\
-\quad Integration & 837 & .61 & .93 & .38 & .85 \\
+Qwen3-4B & .93 (.92) & .97 (.95) & .93 (.86) & .94 (.85) \\
+SmolLM3-3B & .94 (.92) & .97 (.95) & .94 (.87) & .93 (.85) \\
+Qwen3-VL-4B & .93 (.86) & .95 (.89) & .94 (.82) & .92 (.75) \\
+Qwen2.5-Omni-3B, strength 0.25 & .95 (.90) & .96 (.93) & .96 (.90) & .94 (.85) \\
+Qwen2.5-Omni-3B, strength 0.375 & .96 (.92) & .97 (.94) & .97 (.91) & .95 (.87) \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[para,flushleft]
-{\footnotesize \textit{Note.} Intraclass correlations from a two-way analysis of variance (replies $\times$ raters) on the replies that every one of the nine raters rated, of 840 per steered model. Consistency ignores differences between raters in mean level; absolute agreement counts them as disagreement.}
+{\footnotesize \textit{Note.} Intraclass correlations of the mean of nine raters over the replies: consistency, and in parentheses absolute agreement.}
 \end{tablenotes}
 \end{threeparttable}
 \end{table}

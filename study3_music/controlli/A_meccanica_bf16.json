@@ -1,0 +1,72 @@
+{
+ "precisione": "torch.bfloat16",
+ "pesi controllati, diversi dal file": [
+  924,
+  0
+ ],
+ "pesi del file non usati (parte che legge e scrive, senza visione)": 0,
+ "secondi per 3 brani e 2 testi": 2.8,
+ "coseno minimo con CPU a 32 bit": {
+  "V": {
+   "livello 10": 0.99995,
+   "livello 18": 0.99996,
+   "livello 24": 0.99995,
+   "livello 36": 0.99932
+  },
+  "U": {
+   "livello 10": 0.99987,
+   "livello 18": 0.99992,
+   "livello 24": 0.99985,
+   "livello 36": 0.99972
+  },
+  "T": {
+   "livello 10": 0.99998,
+   "livello 18": 0.99998,
+   "livello 24": 0.99997,
+   "livello 36": 0.99956
+  }
+ },
+ "coseno della differenza fra due brani": {
+  "V": {
+   "10": 0.99978,
+   "18": 0.99973,
+   "24": 0.99952
+  },
+  "U": {
+   "10": 0.99884,
+   "18": 0.99847,
+   "24": 0.9976
+  }
+ },
+ "logit: correlazione con CPU, prima parola uguale": [
+  [
+   0.99991,
+   true
+  ],
+  [
+   0.99992,
+   true
+  ]
+ ],
+ "intensità zero, scarto massimo": 0.0,
+ "dopo la rimozione, scarto massimo": 0.0,
+ "livelli prima del 18, e posizioni precedenti: scarto massimo": [
+  0.0,
+  0.0
+ ],
+ "livello 18, ultima posizione: spostamento chiesto e ottenuto lungo il vettore": [
+  40.0,
+  40.001
+ ],
+ "generazione: intensità zero uguale a nessun intervento": true,
+ "generazione: con intervento cambia": true,
+ "secondi per 6 risposte": 32.2,
+ "esempio": {
+  "testo": "A typical weekday morning in a small town begins with a soft hum of activity as the sun rises just above the horizon. Many residents wake early, perhaps around 6:00 or 7:00 AM, to the sound of birds chirping and the distant hum of machinery. People head out for breakfast, often stopping at local cafes or diners for a hearty breakfast, which might include pancakes, eggs, and bacon. \n\nAs the day progresses, the town comes alive with the sounds of activity. Farmers start their day with early morning chores, while others head to work at small local businesses, such as the bakery, the general store, or the mechanic shop. School buses arrive at the local elementary school, and students begin their day with classes that cover everything from reading and math to science and history.\n\nThroughout the morning, residents may visit the local community center for a morning meeting or a group activity, or they might take a stroll along the town square to enjoy the fresh air and the sights of other people going about their day. By mid-morning, many businesses have opened, and the town is buzzing with activity.\n\nAs the day winds down, the town gradually calms, and residents return home, perhaps for a late lunch or a quick visit to the local library. The",
+  "finita": false,
+  "nll": 0.8607746958732605,
+  "parole": 218,
+  "ripetizioni": 0.0
+ },
+ "GPU GiB": 7.7
+}

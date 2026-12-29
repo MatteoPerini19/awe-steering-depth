@@ -1,0 +1,639 @@
+{
+ "preferenza di partenza per l'awe": {
+  "divertimento": 8.82,
+  "contentezza": 9.96,
+  "sorpresa": 1.59,
+  "riflessione": -3.61
+ },
+ "cella": {
+  "modello": "Qwen/Qwen3-VL-4B-Instruct ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "livello": 24,
+  "cella_di_sviluppo": {
+   "livello": 24,
+   "dose": 0.125,
+   "supera_95_perm": false,
+   "positivo": true
+  },
+  "dose": 0.25,
+  "dose_ammessa_sul_testo": false,
+  "posizioni": "ultima del prompt e ogni token generato",
+  "lettura": "media dei token visivi con norma entro 3 mediane",
+  "norma": {
+   "10": 39.837220668792725,
+   "18": 51.18334341049194,
+   "24": 98.63130712509155
+  },
+  "norma_residuo": 98.63130712509155,
+  "vettori_180": [
+   "testo",
+   "awe",
+   "positiva",
+   "perm_(i mod 40)"
+  ],
+  "vettori_60": [
+   "vanelk",
+   "altre3"
+  ],
+  "messaggi": {
+   "pilot": "split final_evaluation, 60",
+   "replica": "120"
+  },
+  "campionamento": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "max_token": 260
+  },
+  "seme": 20261228
+ },
+ "risultati": {
+  "awe": {
+   "media": [
+    0.528,
+    0.328,
+    0.728
+   ],
+   "divertimento": [
+    0.873,
+    0.664,
+    1.083
+   ],
+   "contentezza": [
+    0.859,
+    0.622,
+    1.096
+   ],
+   "sorpresa": [
+    0.463,
+    0.172,
+    0.753
+   ],
+   "riflessione": [
+    -0.083,
+    -0.417,
+    0.251
+   ],
+   "quota di permutate superate": 0.8
+  },
+  "positiva": {
+   "media": [
+    0.492,
+    0.314,
+    0.67
+   ],
+   "divertimento": [
+    0.394,
+    0.187,
+    0.602
+   ],
+   "contentezza": [
+    0.515,
+    0.265,
+    0.765
+   ],
+   "sorpresa": [
+    0.544,
+    0.299,
+    0.788
+   ],
+   "riflessione": [
+    0.514,
+    0.261,
+    0.767
+   ],
+   "quota di permutate superate": 0.775
+  },
+  "testo": {
+   "media": [
+    0.642,
+    0.263,
+    1.021
+   ],
+   "divertimento": [
+    1.136,
+    0.736,
+    1.536
+   ],
+   "contentezza": [
+    1.318,
+    0.947,
+    1.689
+   ],
+   "sorpresa": [
+    0.597,
+    0.06,
+    1.134
+   ],
+   "riflessione": [
+    -0.483,
+    -1.111,
+    0.145
+   ],
+   "quota di permutate superate": 0.875
+  },
+  "vanelk": {
+   "media": [
+    0.262,
+    0.133,
+    0.392
+   ],
+   "divertimento": [
+    0.139,
+    -0.079,
+    0.356
+   ],
+   "contentezza": [
+    0.04,
+    -0.168,
+    0.248
+   ],
+   "sorpresa": [
+    0.483,
+    0.305,
+    0.66
+   ],
+   "riflessione": [
+    0.389,
+    0.252,
+    0.526
+   ],
+   "quota di permutate superate": 0.575
+  },
+  "altre3": {
+   "media": [
+    0.593,
+    0.352,
+    0.834
+   ],
+   "divertimento": [
+    1.123,
+    0.874,
+    1.373
+   ],
+   "contentezza": [
+    1.145,
+    0.88,
+    1.409
+   ],
+   "sorpresa": [
+    0.402,
+    0.054,
+    0.75
+   ],
+   "riflessione": [
+    -0.299,
+    -0.703,
+    0.105
+   ],
+   "quota di permutate superate": 0.85
+  },
+  "awe_pari_aspetto": {
+   "media": [
+    0.503,
+    0.317,
+    0.69
+   ],
+   "divertimento": [
+    0.841,
+    0.634,
+    1.049
+   ],
+   "contentezza": [
+    0.8,
+    0.567,
+    1.033
+   ],
+   "sorpresa": [
+    0.396,
+    0.124,
+    0.668
+   ],
+   "riflessione": [
+    -0.024,
+    -0.343,
+    0.296
+   ],
+   "quota di permutate superate": 0.775
+  },
+  "vce_oggetti": {
+   "media": [
+    0.83,
+    0.464,
+    1.195
+   ],
+   "divertimento": [
+    1.563,
+    1.175,
+    1.951
+   ],
+   "contentezza": [
+    1.551,
+    1.129,
+    1.973
+   ],
+   "sorpresa": [
+    0.673,
+    0.179,
+    1.167
+   ],
+   "riflessione": [
+    -0.469,
+    -1.087,
+    0.15
+   ],
+   "quota di permutate superate": 0.975
+  },
+  "awe_meno_pos": {
+   "media": [
+    -0.137,
+    -0.208,
+    -0.066
+   ],
+   "divertimento": [
+    -0.091,
+    -0.224,
+    0.041
+   ],
+   "contentezza": [
+    -0.247,
+    -0.359,
+    -0.134
+   ],
+   "sorpresa": [
+    -0.054,
+    -0.148,
+    0.04
+   ],
+   "riflessione": [
+    -0.156,
+    -0.246,
+    -0.067
+   ],
+   "quota di permutate superate": 0.35
+  },
+  "senza_vanelk": {
+   "media": [
+    0.593,
+    0.352,
+    0.834
+   ],
+   "divertimento": [
+    1.123,
+    0.874,
+    1.373
+   ],
+   "contentezza": [
+    1.145,
+    0.88,
+    1.409
+   ],
+   "sorpresa": [
+    0.402,
+    0.054,
+    0.75
+   ],
+   "riflessione": [
+    -0.299,
+    -0.703,
+    0.105
+   ],
+   "quota di permutate superate": 0.85
+  },
+  "senza_vce": {
+   "media": [
+    0.432,
+    0.271,
+    0.593
+   ],
+   "divertimento": [
+    0.717,
+    0.543,
+    0.891
+   ],
+   "contentezza": [
+    0.642,
+    0.443,
+    0.841
+   ],
+   "sorpresa": [
+    0.409,
+    0.167,
+    0.65
+   ],
+   "riflessione": [
+    -0.04,
+    -0.305,
+    0.226
+   ],
+   "quota di permutate superate": 0.7
+  },
+  "senza_foto": {
+   "media": [
+    0.535,
+    0.335,
+    0.734
+   ],
+   "divertimento": [
+    0.883,
+    0.68,
+    1.087
+   ],
+   "contentezza": [
+    0.739,
+    0.49,
+    0.989
+   ],
+   "sorpresa": [
+    0.514,
+    0.225,
+    0.803
+   ],
+   "riflessione": [
+    0.002,
+    -0.319,
+    0.323
+   ],
+   "quota di permutate superate": 0.8
+  },
+  "senza_bogaert": {
+   "media": [
+    0.501,
+    0.303,
+    0.698
+   ],
+   "divertimento": [
+    0.704,
+    0.477,
+    0.93
+   ],
+   "contentezza": [
+    0.842,
+    0.606,
+    1.077
+   ],
+   "sorpresa": [
+    0.469,
+    0.193,
+    0.745
+   ],
+   "riflessione": [
+    -0.011,
+    -0.345,
+    0.322
+   ],
+   "quota di permutate superate": 0.775
+  },
+  "ult_awe": {
+   "media": [
+    -0.044,
+    -0.348,
+    0.261
+   ],
+   "divertimento": [
+    -0.506,
+    -0.991,
+    -0.02
+   ],
+   "contentezza": [
+    -0.556,
+    -1.018,
+    -0.094
+   ],
+   "sorpresa": [
+    0.067,
+    -0.251,
+    0.384
+   ],
+   "riflessione": [
+    0.82,
+    0.54,
+    1.101
+   ],
+   "quota di permutate superate": 0.375
+  },
+  "ult_positiva": {
+   "media": [
+    -0.164,
+    -0.334,
+    0.006
+   ],
+   "divertimento": [
+    -0.841,
+    -1.061,
+    -0.62
+   ],
+   "contentezza": [
+    -0.317,
+    -0.548,
+    -0.085
+   ],
+   "sorpresa": [
+    -0.252,
+    -0.468,
+    -0.037
+   ],
+   "riflessione": [
+    0.754,
+    0.455,
+    1.053
+   ],
+   "quota di permutate superate": 0.3
+  },
+  "-awe": {
+   "media": [
+    -0.52,
+    -0.724,
+    -0.316
+   ],
+   "divertimento": [
+    -0.862,
+    -1.078,
+    -0.646
+   ],
+   "contentezza": [
+    -0.861,
+    -1.08,
+    -0.641
+   ],
+   "sorpresa": [
+    -0.492,
+    -0.76,
+    -0.224
+   ],
+   "riflessione": [
+    0.135,
+    -0.208,
+    0.478
+   ],
+   "quota di permutate superate": 0.1
+  },
+  "permutate": {
+   "media": 0.11,
+   "ds": 0.457,
+   "95%": 0.759
+  },
+  "awe contro": {
+   "positiva": {
+    "media": [
+     0.036,
+     -0.07,
+     0.143
+    ],
+    "divertimento": [
+     0.479,
+     0.367,
+     0.591
+    ],
+    "contentezza": [
+     0.344,
+     0.188,
+     0.499
+    ],
+    "sorpresa": [
+     -0.081,
+     -0.26,
+     0.099
+    ],
+    "riflessione": [
+     -0.597,
+     -0.724,
+     -0.471
+    ]
+   },
+   "testo": {
+    "media": [
+     -0.114,
+     -0.323,
+     0.095
+    ],
+    "divertimento": [
+     -0.262,
+     -0.545,
+     0.02
+    ],
+    "contentezza": [
+     -0.459,
+     -0.665,
+     -0.254
+    ],
+    "sorpresa": [
+     -0.134,
+     -0.415,
+     0.147
+    ],
+    "riflessione": [
+     0.4,
+     0.089,
+     0.712
+    ]
+   }
+  }
+ },
+ "curva dose-effetto": {
+  "awe": [
+   [
+    0.133,
+    0.083,
+    0.184
+   ],
+   [
+    0.274,
+    0.171,
+    0.378
+   ],
+   [
+    0.528,
+    0.328,
+    0.728
+   ],
+   [
+    0.728,
+    0.443,
+    1.013
+   ]
+  ],
+  "positiva": [
+   [
+    0.114,
+    0.075,
+    0.153
+   ],
+   [
+    0.243,
+    0.159,
+    0.326
+   ],
+   [
+    0.492,
+    0.314,
+    0.67
+   ],
+   [
+    0.712,
+    0.434,
+    0.989
+   ]
+  ],
+  "testo": [
+   [
+    0.161,
+    0.068,
+    0.254
+   ],
+   [
+    0.335,
+    0.141,
+    0.529
+   ],
+   [
+    0.642,
+    0.263,
+    1.021
+   ],
+   [
+    0.849,
+    0.333,
+    1.365
+   ]
+  ],
+  "-awe": [
+   [
+    -0.131,
+    -0.182,
+    -0.081
+   ],
+   [
+    -0.27,
+    -0.374,
+    -0.165
+   ],
+   [
+    -0.52,
+    -0.724,
+    -0.316
+   ],
+   [
+    -0.745,
+    -1.041,
+    -0.449
+   ]
+  ]
+ },
+ "criteri": {
+  "sopra zero contro ciascuna alternativa": false,
+  "supera la positiva": false,
+  "supera il 95% delle permutate": false,
+  "van Elk e altre tre: stesso segno": true,
+  "nessuna raccolta tolta inverte": true
+ },
+ "awe visiva per ambito": {
+  "generosity": 0.95,
+  "scale": 0.75,
+  "coincidence": -0.12,
+  "idea": 0.49,
+  "skill": 0.5,
+  "time": 0.57,
+  "loss": 0.64,
+  "threat": 0.45
+ }
+}

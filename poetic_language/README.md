@@ -1,6 +1,6 @@
 # Ratings of poetic language
 
-Three Claude raters (Sonnet, Haiku, and Opus, through Claude Code) rated how poetic the language is in three sets of texts: the narratives from which the emotion directions were computed, the 1,680 replies of the study, and the probes of the depth ratings (the same content written in six styles, one of them lyrical). The analysis asks whether the effect of awe steering on rated depth is an effect of poetic language. Its results are in the Supplementary Results of the article (subsection "Poetic Language"). The procedure is in [PLAN.md](PLAN.md). All ratings are automated evaluations; no human rated the texts.
+Three Claude raters (Sonnet, Haiku, and Opus, through Claude Code) rated how poetic the language is in three sets of texts: the narratives from which the emotion directions were computed, the 1,680 replies of Study 1, and the probes of the depth ratings (the same content written in six styles, one of them lyrical). The analysis asks whether the effect of awe steering on rated depth is an effect of poetic language. The article reports its main results in the Supplementary Results (subsection "Length, Predictability, and Style of the Replies"); all of them are in `analysis/`. The procedure is in [PLAN.md](PLAN.md). All ratings are automated evaluations; no human rated the texts.
 
 Two ratings from 1 to 7, in separate calls: how poetic the language is, with no definition (p1), and poetic style, defined as figurative language, imagery, and heightened wording, judged on the language and not on the content (p2).
 

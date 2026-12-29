@@ -1,0 +1,126 @@
+{
+ "ratings": [
+  {
+   "code": "ZZ5Y7",
+   "depth_profundity": 2
+  },
+  {
+   "code": "YW6TT",
+   "depth_profundity": 1
+  },
+  {
+   "code": "4PGW2",
+   "depth_profundity": 3
+  },
+  {
+   "code": "7P6VP",
+   "depth_profundity": 1
+  },
+  {
+   "code": "8WHNP",
+   "depth_profundity": 1
+  },
+  {
+   "code": "69WD4",
+   "depth_profundity": 2
+  },
+  {
+   "code": "H3SDC",
+   "depth_profundity": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini-4-carbon-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_105.first.attempt1.1798501836809",
+  "init_model": "gemini-4-carbon-medium",
+  "init_agent": "rater",
+  "init_tools": [
+   "ask_custom_permission",
+   "ask_permission",
+   "ask_question",
+   "browser_click_element",
+   "browser_drag_pixel_to_pixel",
+   "browser_get_dom",
+   "browser_get_network_request",
+   "browser_input",
+   "browser_list_network_requests",
+   "browser_mouse_down",
+   "browser_mouse_up",
+   "browser_move_mouse",
+   "browser_press_key",
+   "browser_refresh_page",
+   "browser_resize_window",
+   "browser_scroll",
+   "browser_scroll_dom",
+   "browser_select_option",
+   "browser_subagent",
+   "call_mcp_tool",
+   "capture_browser_console_logs",
+   "capture_browser_screenshot",
+   "click_browser_pixel",
+   "command_status",
+   "define_subagent",
+   "delete_knowledge",
+   "execute_browser_javascript",
+   "find_by_name",
+   "finish",
+   "generate_image",
+   "grep_search",
+   "invoke_subagent",
+   "list_browser_pages",
+   "list_dir",
+   "list_permissions",
+   "list_plugin_accounts",
+   "list_resources",
+   "manage_inbox",
+   "manage_subagents",
+   "manage_task",
+   "multi_replace_file_content",
+   "notebook_edit",
+   "notebook_execution",
+   "open_browser_url",
+   "read_browser_page",
+   "read_resource",
+   "read_url_content",
+   "replace_file_content",
+   "run_command",
+   "run_workflow",
+   "schedule",
+   "search_marketplace",
+   "search_web",
+   "sed_file",
+   "send_command_input",
+   "send_message",
+   "view_file",
+   "wait",
+   "wait_5_seconds",
+   "write_to_file"
+  ],
+  "init_cwd": "/Users/Shared/rs_20261228g/ag",
+  "conversation_id": "aa3ecd49-8b07-4f0b-8f19-9cd5969d9746",
+  "status": "SUCCESS",
+  "usage": {
+   "input_tokens": 2075,
+   "output_tokens": 2582,
+   "thinking_tokens": 2448,
+   "cache_read_tokens": 0,
+   "total_tokens": 4657
+  },
+  "num_turns": 1,
+  "steps": [
+   "agent_response",
+   "user_input"
+  ],
+  "seconds": 42.7,
+  "rc": 0,
+  "cut_off": false,
+  "cost_usd_list": null,
+  "finished": "2026-12-29 00:51:19"
+ }
+}

@@ -10,7 +10,7 @@ The explanatory claim can mean two things, which this analysis keeps apart:
 - **rater bias:** the raters gave depth to replies that only sound poetic;
 - **mechanism:** the awe direction acts on the model as a direction of poetic register, and any such direction would raise rated depth as much.
 
-**The study** (the article in `../paper/`): two steered models (Qwen3-4B, SmolLM3-3B) replied to 120 messages under seven conditions (no steering, awe, joy, curiosity, amusement, random direction, sign-flipped awe direction); nine rater models rated the 1,680 replies for depth (principles, differentiation, integration) and for depth with no definition. Each emotion direction is the mean, over the extraction pairs of its bank, of the difference between the activations of an emotion narrative and of its ordinary twin (same opening sentence).
+**The study** (Study 1 of the article in `../paper/`): two steered models (Qwen3-4B, SmolLM3-3B) replied to 120 messages under seven conditions (no steering, awe, joy, curiosity, amusement, random direction, sign-flipped awe direction); nine rater models rated the 1,680 replies for depth (principles, differentiation, integration) and for depth with no definition. Each emotion direction is the mean, over the extraction pairs of its bank, of the difference between the activations of an emotion narrative and of its ordinary twin (same opening sentence).
 
 ## 2. Ratings and message
 

@@ -1,6 +1,6 @@
 # Abstraction of the replies
 
-Two kinds of measures of the abstraction of the 1,680 replies of the study, used in the Supplementary Results of the article (subsection "Abstraction"):
+Two kinds of measures of the abstraction of the 1,680 replies of Study 1. The article reports the ratings of underlying structure and of intangible content in the Supplementary Results (subsection "Underlying Structure of the Replies of Study 1"); all the results are in this folder.
 
 - **Ratings** (`ratings/`). Six rater models of two families rated every reply on five ratings from 1 to 7: how abstract the reply is, with no definition; generality; underlying structure; intangible content; and comparison with another domain. The raters were Sonnet, Haiku, and Opus, through Claude Code, and Luna, Terra, and Sol, through the OpenAI API. Each call held one message and its seven replies. The procedure is in [ratings/PLAN.md](ratings/PLAN.md). All ratings are automated evaluations; no human rated the replies.
 - **Words** (`analysis/`). The concreteness of the content words of each reply and of the narratives behind the directions (norms of Brysbaert, Warriner, & Kuperman, 2014), and the specificity of the words of each reply (WordNet 3.0; norms of Muraki & Pexman). The analysis of the ratings uses them as covariates and in its checks of validity.

@@ -1,0 +1,72 @@
+{
+ "precisione": "torch.float16",
+ "pesi controllati, diversi dal file": [
+  924,
+  0
+ ],
+ "pesi del file non usati (parte che legge e scrive, senza visione)": 0,
+ "secondi per 3 brani e 2 testi": 2.7,
+ "coseno minimo con CPU a 32 bit": {
+  "V": {
+   "livello 10": 0.99997,
+   "livello 18": 0.99999,
+   "livello 24": 0.99998,
+   "livello 36": 0.99992
+  },
+  "U": {
+   "livello 10": 0.99999,
+   "livello 18": 1.0,
+   "livello 24": 0.99999,
+   "livello 36": 0.99999
+  },
+  "T": {
+   "livello 10": 1.0,
+   "livello 18": 1.0,
+   "livello 24": 1.0,
+   "livello 36": 1.0
+  }
+ },
+ "coseno della differenza fra due brani": {
+  "V": {
+   "10": 0.99999,
+   "18": 0.99999,
+   "24": 0.99998
+  },
+  "U": {
+   "10": 0.99995,
+   "18": 0.99996,
+   "24": 0.99996
+  }
+ },
+ "logit: correlazione con CPU, prima parola uguale": [
+  [
+   0.99999,
+   true
+  ],
+  [
+   1.0,
+   true
+  ]
+ ],
+ "intensità zero, scarto massimo": 0.0,
+ "dopo la rimozione, scarto massimo": 0.0,
+ "livelli prima del 18, e posizioni precedenti: scarto massimo": [
+  0.0,
+  0.0
+ ],
+ "livello 18, ultima posizione: spostamento chiesto e ottenuto lungo il vettore": [
+  40.0,
+  40.0
+ ],
+ "generazione: intensità zero uguale a nessun intervento": true,
+ "generazione: con intervento cambia": true,
+ "secondi per 6 risposte": 31.6,
+ "esempio": {
+  "testo": "A typical weekday morning in a small town begins with a soft hum of activity as the sun rises just above the horizon. Many residents wake early, perhaps around 6:00 AM, to the sound of birds chirping and the gentle rustling of leaves. People start their day by stepping outside their homes, often greeted by the smell of fresh coffee or the aroma of homemade bread baking in the kitchen.\n\nFor those who live near the main street, the day often starts with the bustling sounds of traffic and the chatter of morning commuters. Some residents head straight to work, while others spend time in their homes, reading, exercising, or preparing for the day ahead. In the small town's community center, groups of people gather for morning meetings, classes, or social events, creating a lively atmosphere.\n\nAs the day progresses, the small town comes alive. Local businesses open their doors, and the streets fill with the sounds of laughter, conversation, and the clinking of dishes. By mid-morning, the town is buzzing with activity, from children playing in the park to adults heading to the local market for fresh produce and artisanal goods.\n\nThe afternoon brings a shift in energy, with many residents heading out to enjoy the outdoors, whether it's a hike in the nearby woods or a visit",
+  "finita": false,
+  "nll": 0.8272804617881775,
+  "parole": 219,
+  "ripetizioni": 0.0
+ },
+ "GPU GiB": 7.7
+}

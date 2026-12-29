@@ -1,0 +1,41 @@
+\begin{table}[!htbp]
+\caption{Awe Minus No Steering in the Three Rater Families}
+\label{tab:families}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Rating and model & Anthropic & OpenAI & Google \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Depth}} \\
+\quad Qwen3-4B & 0.81*** [0.67,~0.95] & 0.50*** [0.35,~0.65] & 1.86*** [1.67,~2.04] \\
+\quad SmolLM3-3B & 0.84*** [0.69,~1.00] & 0.54*** [0.38,~0.69] & 1.42*** [1.24,~1.60] \\
+\quad Qwen3-VL-4B & 0.46*** [0.36,~0.55] & 0.04 [$-$0.08,~0.16] & 0.26*** [0.15,~0.37] \\
+\quad Qwen2.5-Omni-3B, strength 0.25 & 0.14** [0.04,~0.23] & 0.14** [0.03,~0.24] & 0.12** [0.03,~0.20] \\
+\quad Qwen2.5-Omni-3B, strength 0.375 & 0.28*** [0.17,~0.39] & 0.13* [0.02,~0.24] & 0.17*** [0.07,~0.27] \\
+\multicolumn{4}{@{}l}{\textit{Principles}} \\
+\quad Qwen3-4B & 1.31*** [1.16,~1.47] & 1.27*** [1.08,~1.45] & 1.78*** [1.59,~1.98] \\
+\quad SmolLM3-3B & 1.22*** [1.04,~1.39] & 1.24*** [1.03,~1.44] & 1.64*** [1.45,~1.84] \\
+\quad Qwen3-VL-4B & 0.47*** [0.38,~0.57] & 0.31*** [0.20,~0.42] & 0.29*** [0.19,~0.40] \\
+\quad Qwen2.5-Omni-3B, strength 0.25 & 0.17*** [0.07,~0.27] & 0.16** [0.04,~0.27] & 0.11* [0.02,~0.19] \\
+\quad Qwen2.5-Omni-3B, strength 0.375 & 0.32*** [0.21,~0.43] & 0.27*** [0.14,~0.39] & 0.21*** [0.12,~0.29] \\
+\multicolumn{4}{@{}l}{\textit{Differentiation}} \\
+\quad Qwen3-4B & $-$0.06 [$-$0.20,~0.07] & $-$0.13 [$-$0.27,~0.02] & 0.40*** [0.25,~0.55] \\
+\quad SmolLM3-3B & 0.17* [0.02,~0.33] & 0.15 [$-$0.01,~0.31] & 0.53*** [0.37,~0.70] \\
+\quad Qwen3-VL-4B & 0.01 [$-$0.08,~0.11] & $-$0.06 [$-$0.18,~0.05] & 0.01 [$-$0.10,~0.11] \\
+\quad Qwen2.5-Omni-3B, strength 0.25 & $-$0.14* [$-$0.26,~$-$0.01] & $-$0.13 [$-$0.26,~0.00] & $-$0.11 [$-$0.23,~0.01] \\
+\quad Qwen2.5-Omni-3B, strength 0.375 & $-$0.18* [$-$0.32,~$-$0.04] & $-$0.17* [$-$0.32,~$-$0.02] & $-$0.09 [$-$0.21,~0.04] \\
+\multicolumn{4}{@{}l}{\textit{Integration}} \\
+\quad Qwen3-4B & 0.43*** [0.29,~0.57] & 0.29*** [0.13,~0.46] & 0.98*** [0.80,~1.15] \\
+\quad SmolLM3-3B & 0.66*** [0.51,~0.80] & 0.57*** [0.39,~0.75] & 1.12*** [0.95,~1.30] \\
+\quad Qwen3-VL-4B & 0.22*** [0.13,~0.31] & 0.15** [0.04,~0.26] & 0.17** [0.06,~0.28] \\
+\quad Qwen2.5-Omni-3B, strength 0.25 & 0.15** [0.05,~0.25] & 0.14* [0.02,~0.26] & 0.14** [0.05,~0.24] \\
+\quad Qwen2.5-Omni-3B, strength 0.375 & 0.14** [0.04,~0.24] & 0.11 [$-$0.03,~0.24] & 0.12* [0.02,~0.22] \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Mean paired differences over messages of the mean rating of the three raters of a family, with 95\% confidence intervals.\\ *$p < .05$. **$p < .01$. ***$p < .001$.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

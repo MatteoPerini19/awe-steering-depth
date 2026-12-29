@@ -1,0 +1,57 @@
+{
+ "coseno minimo con CPU a 32 bit": {
+  "V": {
+   "livello 10": 1.0,
+   "livello 18": 0.99999,
+   "livello 24": 0.99998,
+   "livello 36": 0.99964
+  },
+  "U": {
+   "livello 10": 1.0,
+   "livello 18": 1.0,
+   "livello 24": 0.99998,
+   "livello 36": 0.99945
+  },
+  "T": {
+   "livello 10": 1.0,
+   "livello 18": 1.0,
+   "livello 24": 1.0,
+   "livello 36": 1.0
+  }
+ },
+ "coseno minimo con CPU, livelli 4-36, token visivi": 0.99964,
+ "coseno della differenza fra le due immagini": {
+  "10": 0.99997,
+  "18": 0.99986,
+  "24": 0.99947
+ },
+ "logit: correlazione con CPU, prima parola uguale": [
+  [
+   1.0,
+   true
+  ],
+  [
+   1.0,
+   true
+  ]
+ ],
+ "intensità zero, scarto massimo": 0.0,
+ "dopo la rimozione, scarto massimo": 0.0,
+ "livelli prima del 18 e posizioni precedenti, scarto massimo": [
+  0.0,
+  0.0
+ ],
+ "al livello 18, ultima posizione: spostamento chiesto 20, ottenuto lungo il vettore": 20.000099182128906,
+ "al livello 18, altre posizioni: scarto massimo": 0.0,
+ "testo dopo un'immagine, scarto massimo": 0.0,
+ "percorso rapido contro completo: scarto massimo dei logit, e quanto pesa l'intervento": [
+  0.039132118225097656,
+  4.453125
+ ],
+ "generazione: intensità zero uguale a nessun intervento": true,
+ "generazione: con intervento cambia": true,
+ "esempio": "A typical weekday morning in a small town begins with the soft hum of coffee brewing and birdsong echoing through quiet streets. Residents wake up slowly, some to the sound of a neighbor’s dog barking or the clink of a kettle. School buses roll past, kids chatting excitedly as they head to class. Th",
+ "secondi": 12.0,
+ "precisione": "torch.float16",
+ "GPU GiB": 10.2
+}

@@ -1,0 +1,60 @@
+{
+ "seme": 20261227,
+ "fotogrammi_per_filmato": 8,
+ "margine_inizio_fine_s": 1.0,
+ "margine_attorno_ai_tratti_esclusi_s": 0.5,
+ "finestra": {
+  "y0": 0.18,
+  "y1": 0.96,
+  "x1": 0.81,
+  "rapporto": 1.8,
+  "motivo": "La finestra più grande con rapporto 1,8 che lascia fuori ogni logo e scritta sovrapposta di tutti i filmati. Uguale per tutti."
+ },
+ "uscita_filmati": [
+  576,
+  320
+ ],
+ "uscita_oasis": [
+  480,
+  384
+ ],
+ "token_visivi_attesi": 180,
+ "regole_tecniche": {
+  "piatto_o_buio": "nella finestra: deviazione standard della luminanza sotto 10, media sotto 12 (scala 0-255), o meno dell'1% di pixel con un bordo anche debole (gradiente oltre 8): schermo nero, bianco o sola nebbia",
+  "barre_nere": "bande nere simmetriche sopra e sotto, ciascuna oltre il 5% dell'altezza",
+  "dissolvenza": "il fotogramma è una miscela di uno precedente e di uno successivo appartenenti a scene diverse. Si controlla sull'immagine intera (12 fotogrammi per lato) e sul solo dettaglio fine (6-30 fotogrammi per lato), perché scene con la stessa disposizione di cielo e terra si somigliano nell'immagine intera"
+ },
+ "soglie": {
+  "sd_min": 10,
+  "media_min": 12,
+  "barre_min": 0.05,
+  "dissolvenza_passo": 12,
+  "dissolvenza_diff": 12,
+  "dissolvenza_ncc": 0.6,
+  "dissolvenza_residuo": 0.06,
+  "dissolvenza_peso": [
+   0.08,
+   0.92
+  ],
+  "dettaglio": {
+   "passi": [
+    6,
+    10,
+    15,
+    22,
+    30
+   ],
+   "sigma": 3,
+   "energia": 3,
+   "ncc": 0.5,
+   "peso": [
+    0.12,
+    0.88
+   ],
+   "residuo": 0.15,
+   "minimo_in_15_fotogrammi": 4
+  },
+  "bordo_debole": 8,
+  "bordi_min": 0.01
+ }
+}

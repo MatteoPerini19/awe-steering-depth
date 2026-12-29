@@ -1,0 +1,65 @@
+{
+ "modello": "Qwen/Qwen2.5-Omni-3B f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+ "precisione": "float16",
+ "lettura": "U",
+ "livello": 24,
+ "dose": 0.25,
+ "scelta_sviluppo": {
+  "lettura": "U",
+  "livello": 24,
+  "dose": 0.25,
+  "profondita": 0.25,
+  "ic": [
+   0.072,
+   0.428
+  ]
+ },
+ "norma_residuo": 75.63682794570923,
+ "integrita": {
+  "0.25": {
+   "U_awe": [
+    0.097,
+    0.005,
+    12.875
+   ],
+   "U_gioia": [
+    0.209,
+    0.003,
+    3.625
+   ],
+   "U_calma": [
+    0.122,
+    0.001,
+    -0.5
+   ],
+   "U_paura": [
+    0.15,
+    0.001,
+    -5.688
+   ],
+   "caso": [
+    0.178,
+    0.004,
+    15.5
+   ],
+   "testo": [
+    0.38,
+    0.0,
+    -0.375
+   ]
+  }
+ },
+ "colonne_integrita": [
+  "nll per token",
+  "ripetizioni",
+  "parole"
+ ],
+ "posizioni": "ultima del prompt e ogni token generato",
+ "campionamento": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "max_token": 260
+ },
+ "seme": 20261228
+}

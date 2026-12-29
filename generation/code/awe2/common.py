@@ -1,8 +1,8 @@
 """Shared paths, model registry, and small IO helpers.
 
 Nothing in this module loads a model. All paths are resolved relative to the run directory so the
-package keeps working if the project is moved; model weights are referenced where they already live
-on this machine (see MODELS) and are identified by SHA-256 in each model's manifest.
+package keeps working if the project is moved; model weights are read from the folder named by the
+environment variable AWE_MODELS (see MODELS) and are identified by SHA-256 in each model's manifest.
 """
 from __future__ import annotations
 
@@ -26,13 +26,7 @@ MODEL_DIR = RUN_DIR / "models"
 JUDGING_DIR = RUN_DIR / "judging"
 ANALYSIS_DIR = RUN_DIR / "analysis"
 
-_TL_MODELS = (
-    ROOT.parent.parent
-    / "Obsidian_data_and_analyses"
-    / "obsidian-project-Transformer_Lens"
-    / "modern_model_generalization_extension"
-    / "models"
-)
+_WEIGHTS = Path(os.environ.get("AWE_MODELS", RUN_DIR / "weights"))
 
 # Decoding parameters follow each checkpoint's own documentation for non-thinking chat use
 # (Qwen3 README "Best Practices"; SmolLM3 README sampling recommendation).
@@ -41,7 +35,7 @@ MODELS: dict[str, dict[str, Any]] = {
         "role": "primary",
         "hf_id": "Qwen/Qwen3-4B",
         "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
-        "path": _TL_MODELS / "Qwen--Qwen3-4B" / "1cfa9a7208912126459214e8b04321603b3df60c",
+        "path": _WEIGHTS / "Qwen--Qwen3-4B" / "1cfa9a7208912126459214e8b04321603b3df60c",
         "chat_kwargs": {"enable_thinking": False},
         "sampling": {"temperature": 0.7, "top_p": 0.8, "top_k": 20},
         "fixed_date_line": None,
@@ -50,7 +44,7 @@ MODELS: dict[str, dict[str, Any]] = {
         "role": "replication",
         "hf_id": "HuggingFaceTB/SmolLM3-3B",
         "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
-        "path": _TL_MODELS / "HuggingFaceTB--SmolLM3-3B" / "a07cc9a04f16550a088caea529712d1d335b0ac1",
+        "path": _WEIGHTS / "HuggingFaceTB--SmolLM3-3B" / "a07cc9a04f16550a088caea529712d1d335b0ac1",
         "chat_kwargs": {"enable_thinking": False},
         "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 0},
         # The SmolLM3 chat template writes today's date into the system header. It is pinned so that

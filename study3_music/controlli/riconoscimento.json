@@ -1,0 +1,827 @@
+{
+ "V, livello 10": {
+  "awe": {
+   "AUC contro il resto": 0.897,
+   "IC 95%": [
+    0.873,
+    0.919
+   ],
+   "rho con la percentuale, tutti i brani": 0.56,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.987,
+    "calma": 0.973,
+    "paura": 0.844
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.89,
+   "IC 95%": [
+    0.855,
+    0.919
+   ],
+   "rho con la percentuale, tutti i brani": 0.669,
+   "AUC contro le altre emozioni": {
+    "awe": 0.987,
+    "calma": 0.928,
+    "paura": 0.981
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.91,
+   "IC 95%": [
+    0.888,
+    0.929
+   ],
+   "rho con la percentuale, tutti i brani": 0.739,
+   "AUC contro le altre emozioni": {
+    "awe": 0.993,
+    "gioia": 0.946,
+    "paura": 0.958
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.873,
+   "IC 95%": [
+    0.839,
+    0.904
+   ],
+   "rho con la percentuale, tutti i brani": 0.514,
+   "AUC contro le altre emozioni": {
+    "awe": 0.757,
+    "gioia": 0.987,
+    "calma": 0.925
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.61,
+    "calma": -0.32,
+    "paura": 0.33,
+    "testo": 0.01,
+    "awe, altra lettura": 0.08
+   },
+   "gioia": {
+    "awe": -0.61,
+    "gioia": 1.0,
+    "calma": -0.04,
+    "paura": -0.62,
+    "testo": -0.04,
+    "awe, altra lettura": -0.04
+   },
+   "calma": {
+    "awe": -0.32,
+    "gioia": -0.04,
+    "calma": 1.0,
+    "paura": -0.2,
+    "testo": -0.03,
+    "awe, altra lettura": -0.03
+   },
+   "paura": {
+    "awe": 0.33,
+    "gioia": -0.62,
+    "calma": -0.2,
+    "paura": 1.0,
+    "testo": 0.01,
+    "awe, altra lettura": 0.03
+   },
+   "testo": {
+    "awe": 0.01,
+    "gioia": -0.04,
+    "calma": -0.03,
+    "paura": 0.01,
+    "testo": 1.0,
+    "awe, altra lettura": -0.01
+   },
+   "awe, altra lettura": {
+    "awe": 0.08,
+    "gioia": -0.04,
+    "calma": -0.03,
+    "paura": 0.03,
+    "testo": -0.01,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.049,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.483,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.535,
+    [
+     0.482,
+     0.588
+    ]
+   ],
+   "gioia": [
+    0.391,
+    [
+     0.334,
+     0.451
+    ]
+   ],
+   "calma": [
+    0.412,
+    [
+     0.363,
+     0.464
+    ]
+   ],
+   "paura": [
+    0.541,
+    [
+     0.48,
+     0.604
+    ]
+   ]
+  }
+ },
+ "V, livello 18": {
+  "awe": {
+   "AUC contro il resto": 0.894,
+   "IC 95%": [
+    0.871,
+    0.916
+   ],
+   "rho con la percentuale, tutti i brani": 0.568,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.986,
+    "calma": 0.966,
+    "paura": 0.848
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.881,
+   "IC 95%": [
+    0.846,
+    0.912
+   ],
+   "rho con la percentuale, tutti i brani": 0.658,
+   "AUC contro le altre emozioni": {
+    "awe": 0.985,
+    "calma": 0.914,
+    "paura": 0.981
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.911,
+   "IC 95%": [
+    0.89,
+    0.931
+   ],
+   "rho con la percentuale, tutti i brani": 0.765,
+   "AUC contro le altre emozioni": {
+    "awe": 0.993,
+    "gioia": 0.949,
+    "paura": 0.961
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.871,
+   "IC 95%": [
+    0.834,
+    0.904
+   ],
+   "rho con la percentuale, tutti i brani": 0.504,
+   "AUC contro le altre emozioni": {
+    "awe": 0.78,
+    "gioia": 0.983,
+    "calma": 0.923
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.62,
+    "calma": -0.27,
+    "paura": 0.32,
+    "testo": 0.04,
+    "awe, altra lettura": 0.07
+   },
+   "gioia": {
+    "awe": -0.62,
+    "gioia": 1.0,
+    "calma": -0.02,
+    "paura": -0.66,
+    "testo": -0.04,
+    "awe, altra lettura": -0.09
+   },
+   "calma": {
+    "awe": -0.27,
+    "gioia": -0.02,
+    "calma": 1.0,
+    "paura": -0.25,
+    "testo": -0.06,
+    "awe, altra lettura": 0.02
+   },
+   "paura": {
+    "awe": 0.32,
+    "gioia": -0.66,
+    "calma": -0.25,
+    "paura": 1.0,
+    "testo": -0.01,
+    "awe, altra lettura": 0.09
+   },
+   "testo": {
+    "awe": 0.04,
+    "gioia": -0.04,
+    "calma": -0.06,
+    "paura": -0.01,
+    "testo": 1.0,
+    "awe, altra lettura": 0.01
+   },
+   "awe, altra lettura": {
+    "awe": 0.07,
+    "gioia": -0.09,
+    "calma": 0.02,
+    "paura": 0.09,
+    "testo": 0.01,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.058,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.692,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.597,
+    [
+     0.541,
+     0.652
+    ]
+   ],
+   "gioia": [
+    0.402,
+    [
+     0.34,
+     0.462
+    ]
+   ],
+   "calma": [
+    0.375,
+    [
+     0.324,
+     0.43
+    ]
+   ],
+   "paura": [
+    0.492,
+    [
+     0.428,
+     0.562
+    ]
+   ]
+  }
+ },
+ "V, livello 24": {
+  "awe": {
+   "AUC contro il resto": 0.887,
+   "IC 95%": [
+    0.862,
+    0.911
+   ],
+   "rho con la percentuale, tutti i brani": 0.551,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.985,
+    "calma": 0.958,
+    "paura": 0.817
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.867,
+   "IC 95%": [
+    0.829,
+    0.9
+   ],
+   "rho con la percentuale, tutti i brani": 0.645,
+   "AUC contro le altre emozioni": {
+    "awe": 0.984,
+    "calma": 0.901,
+    "paura": 0.979
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.913,
+   "IC 95%": [
+    0.891,
+    0.933
+   ],
+   "rho con la percentuale, tutti i brani": 0.768,
+   "AUC contro le altre emozioni": {
+    "awe": 0.992,
+    "gioia": 0.949,
+    "paura": 0.966
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.866,
+   "IC 95%": [
+    0.829,
+    0.9
+   ],
+   "rho con la percentuale, tutti i brani": 0.487,
+   "AUC contro le altre emozioni": {
+    "awe": 0.75,
+    "gioia": 0.98,
+    "calma": 0.919
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.65,
+    "calma": -0.25,
+    "paura": 0.4,
+    "testo": 0.06,
+    "awe, altra lettura": 0.05
+   },
+   "gioia": {
+    "awe": -0.65,
+    "gioia": 1.0,
+    "calma": -0.02,
+    "paura": -0.68,
+    "testo": -0.05,
+    "awe, altra lettura": -0.07
+   },
+   "calma": {
+    "awe": -0.25,
+    "gioia": -0.02,
+    "calma": 1.0,
+    "paura": -0.27,
+    "testo": -0.07,
+    "awe, altra lettura": 0.03
+   },
+   "paura": {
+    "awe": 0.4,
+    "gioia": -0.68,
+    "calma": -0.27,
+    "paura": 1.0,
+    "testo": 0.01,
+    "awe, altra lettura": 0.04
+   },
+   "testo": {
+    "awe": 0.06,
+    "gioia": -0.05,
+    "calma": -0.07,
+    "paura": 0.01,
+    "testo": 1.0,
+    "awe, altra lettura": 0.02
+   },
+   "awe, altra lettura": {
+    "awe": 0.05,
+    "gioia": -0.07,
+    "calma": 0.03,
+    "paura": 0.04,
+    "testo": 0.02,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.063,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.742,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.682,
+    [
+     0.634,
+     0.731
+    ]
+   ],
+   "gioia": [
+    0.382,
+    [
+     0.32,
+     0.441
+    ]
+   ],
+   "calma": [
+    0.361,
+    [
+     0.31,
+     0.416
+    ]
+   ],
+   "paura": [
+    0.536,
+    [
+     0.472,
+     0.603
+    ]
+   ]
+  }
+ },
+ "U, livello 10": {
+  "awe": {
+   "AUC contro il resto": 0.848,
+   "IC 95%": [
+    0.803,
+    0.891
+   ],
+   "rho con la percentuale, tutti i brani": 0.483,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.948,
+    "calma": 0.934,
+    "paura": 0.763
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.835,
+   "IC 95%": [
+    0.79,
+    0.874
+   ],
+   "rho con la percentuale, tutti i brani": 0.625,
+   "AUC contro le altre emozioni": {
+    "awe": 0.967,
+    "calma": 0.876,
+    "paura": 0.966
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.832,
+   "IC 95%": [
+    0.789,
+    0.869
+   ],
+   "rho con la percentuale, tutti i brani": 0.585,
+   "AUC contro le altre emozioni": {
+    "awe": 0.938,
+    "gioia": 0.845,
+    "paura": 0.869
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.831,
+   "IC 95%": [
+    0.793,
+    0.868
+   ],
+   "rho con la percentuale, tutti i brani": 0.443,
+   "AUC contro le altre emozioni": {
+    "awe": 0.723,
+    "gioia": 0.962,
+    "calma": 0.879
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.56,
+    "calma": -0.36,
+    "paura": 0.32,
+    "testo": -0.01,
+    "awe, altra lettura": 0.08
+   },
+   "gioia": {
+    "awe": -0.56,
+    "gioia": 1.0,
+    "calma": -0.03,
+    "paura": -0.7,
+    "testo": -0.04,
+    "awe, altra lettura": -0.02
+   },
+   "calma": {
+    "awe": -0.36,
+    "gioia": -0.03,
+    "calma": 1.0,
+    "paura": -0.11,
+    "testo": -0.04,
+    "awe, altra lettura": -0.0
+   },
+   "paura": {
+    "awe": 0.32,
+    "gioia": -0.7,
+    "calma": -0.11,
+    "paura": 1.0,
+    "testo": 0.03,
+    "awe, altra lettura": 0.02
+   },
+   "testo": {
+    "awe": -0.01,
+    "gioia": -0.04,
+    "calma": -0.04,
+    "paura": 0.03,
+    "testo": 1.0,
+    "awe, altra lettura": 0.01
+   },
+   "awe, altra lettura": {
+    "awe": 0.08,
+    "gioia": -0.02,
+    "calma": -0.0,
+    "paura": 0.02,
+    "testo": 0.01,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.043,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.375,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.458,
+    [
+     0.399,
+     0.523
+    ]
+   ],
+   "gioia": [
+    0.363,
+    [
+     0.304,
+     0.428
+    ]
+   ],
+   "calma": [
+    0.406,
+    [
+     0.355,
+     0.46
+    ]
+   ],
+   "paura": [
+    0.614,
+    [
+     0.559,
+     0.665
+    ]
+   ]
+  }
+ },
+ "U, livello 18": {
+  "awe": {
+   "AUC contro il resto": 0.84,
+   "IC 95%": [
+    0.802,
+    0.874
+   ],
+   "rho con la percentuale, tutti i brani": 0.453,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.941,
+    "calma": 0.944,
+    "paura": 0.743
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.804,
+   "IC 95%": [
+    0.757,
+    0.848
+   ],
+   "rho con la percentuale, tutti i brani": 0.56,
+   "AUC contro le altre emozioni": {
+    "awe": 0.915,
+    "calma": 0.823,
+    "paura": 0.939
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.806,
+   "IC 95%": [
+    0.76,
+    0.846
+   ],
+   "rho con la percentuale, tutti i brani": 0.573,
+   "AUC contro le altre emozioni": {
+    "awe": 0.878,
+    "gioia": 0.82,
+    "paura": 0.871
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.81,
+   "IC 95%": [
+    0.761,
+    0.851
+   ],
+   "rho con la percentuale, tutti i brani": 0.43,
+   "AUC contro le altre emozioni": {
+    "awe": 0.741,
+    "gioia": 0.915,
+    "calma": 0.87
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.49,
+    "calma": -0.42,
+    "paura": 0.24,
+    "testo": 0.01,
+    "awe, altra lettura": 0.07
+   },
+   "gioia": {
+    "awe": -0.49,
+    "gioia": 1.0,
+    "calma": -0.03,
+    "paura": -0.64,
+    "testo": -0.02,
+    "awe, altra lettura": -0.07
+   },
+   "calma": {
+    "awe": -0.42,
+    "gioia": -0.03,
+    "calma": 1.0,
+    "paura": -0.25,
+    "testo": -0.07,
+    "awe, altra lettura": -0.03
+   },
+   "paura": {
+    "awe": 0.24,
+    "gioia": -0.64,
+    "calma": -0.25,
+    "paura": 1.0,
+    "testo": 0.05,
+    "awe, altra lettura": 0.05
+   },
+   "testo": {
+    "awe": 0.01,
+    "gioia": -0.02,
+    "calma": -0.07,
+    "paura": 0.05,
+    "testo": 1.0,
+    "awe, altra lettura": 0.04
+   },
+   "awe, altra lettura": {
+    "awe": 0.07,
+    "gioia": -0.07,
+    "calma": -0.03,
+    "paura": 0.05,
+    "testo": 0.04,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.03,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.533,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.516,
+    [
+     0.454,
+     0.579
+    ]
+   ],
+   "gioia": [
+    0.44,
+    [
+     0.378,
+     0.504
+    ]
+   ],
+   "calma": [
+    0.35,
+    [
+     0.297,
+     0.409
+    ]
+   ],
+   "paura": [
+    0.63,
+    [
+     0.58,
+     0.681
+    ]
+   ]
+  }
+ },
+ "U, livello 24": {
+  "awe": {
+   "AUC contro il resto": 0.74,
+   "IC 95%": [
+    0.669,
+    0.807
+   ],
+   "rho con la percentuale, tutti i brani": 0.333,
+   "AUC contro le altre emozioni": {
+    "gioia": 0.795,
+    "calma": 0.814,
+    "paura": 0.673
+   }
+  },
+  "gioia": {
+   "AUC contro il resto": 0.776,
+   "IC 95%": [
+    0.729,
+    0.824
+   ],
+   "rho con la percentuale, tutti i brani": 0.512,
+   "AUC contro le altre emozioni": {
+    "awe": 0.819,
+    "calma": 0.827,
+    "paura": 0.913
+   }
+  },
+  "calma": {
+   "AUC contro il resto": 0.783,
+   "IC 95%": [
+    0.733,
+    0.826
+   ],
+   "rho con la percentuale, tutti i brani": 0.519,
+   "AUC contro le altre emozioni": {
+    "awe": 0.847,
+    "gioia": 0.83,
+    "paura": 0.827
+   }
+  },
+  "paura": {
+   "AUC contro il resto": 0.811,
+   "IC 95%": [
+    0.759,
+    0.854
+   ],
+   "rho con la percentuale, tutti i brani": 0.443,
+   "AUC contro le altre emozioni": {
+    "awe": 0.75,
+    "gioia": 0.924,
+    "calma": 0.846
+   }
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "gioia": -0.28,
+    "calma": -0.34,
+    "paura": 0.22,
+    "testo": 0.02,
+    "awe, altra lettura": 0.05
+   },
+   "gioia": {
+    "awe": -0.28,
+    "gioia": 1.0,
+    "calma": -0.21,
+    "paura": -0.66,
+    "testo": -0.03,
+    "awe, altra lettura": -0.02
+   },
+   "calma": {
+    "awe": -0.34,
+    "gioia": -0.21,
+    "calma": 1.0,
+    "paura": -0.16,
+    "testo": -0.04,
+    "awe, altra lettura": -0.03
+   },
+   "paura": {
+    "awe": 0.22,
+    "gioia": -0.66,
+    "calma": -0.16,
+    "paura": 1.0,
+    "testo": 0.01,
+    "awe, altra lettura": 0.02
+   },
+   "testo": {
+    "awe": 0.02,
+    "gioia": -0.03,
+    "calma": -0.04,
+    "paura": 0.01,
+    "testo": 1.0,
+    "awe, altra lettura": 0.06
+   },
+   "awe, altra lettura": {
+    "awe": 0.05,
+    "gioia": -0.02,
+    "calma": -0.03,
+    "paura": 0.02,
+    "testo": 0.06,
+    "awe, altra lettura": 1.0
+   }
+  },
+  "coseno medio fra awe e 40 insiemi a caso": -0.063,
+  "narrazioni di awe riconosciute dalla direzione della musica": 0.617,
+  "brani riconosciuti dalla direzione di testo, AUC contro il resto": {
+   "awe": [
+    0.511,
+    [
+     0.436,
+     0.593
+    ]
+   ],
+   "gioia": [
+    0.42,
+    [
+     0.361,
+     0.478
+    ]
+   ],
+   "calma": [
+    0.392,
+    [
+     0.338,
+     0.446
+    ]
+   ],
+   "paura": [
+    0.552,
+    [
+     0.504,
+     0.608
+    ]
+   ]
+  }
+ },
+ "narrazioni tenute da parte riconosciute dalla direzione di testo": {
+  "10": 1.0,
+  "18": 1.0,
+  "24": 1.0
+ },
+ "coppie di narrazioni, costruzione e prova": [
+  71,
+  25
+ ]
+}

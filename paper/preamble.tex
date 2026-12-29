@@ -1,0 +1,48 @@
+% preamble.tex -- shared by the two layouts of the article.
+\usepackage{xr}
+\externaldocument{generated/awe_depth_supplement}[awe_depth_supplement.pdf]
+\newcommand{\suppref}[1]{\ref{#1}}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,sortcites=true]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\AtBeginBibliography{\raggedright}
+% biblatex-apa otherwise prints the same pair twice for this translated chapter.
+\AtEveryBibitem{%
+  \iffieldequalstr{entrykey}{kant1764}{%
+    \clearname{translator}%
+    \renewbibmacro*{apaeditorstrg}[1]{\bibcpstring{editors}\addspace\&\addspace\bibcpstring{translator}}%
+  }{}%
+}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\setlist{nosep}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tablenotes}{\vspace{4pt}}
+\appto\biburlsetup{\def\UrlBigBreaks{\do\-}\def\UrlNoBreaks{\do\:\do\(\do\[\do\{\do\<}}  % no address breaks after the colon
+\hypersetup{hidelinks, pdftitle={Awe Deepens What Language Models Write: Evidence From Stories, Images, and Music}, pdfauthor={Matteo Perini}}
+\input{generated/numbers.tex}
+\newcommand{\SM}{Supplementary Materials}
+
+\title{Awe Deepens What Language Models Write: Evidence From Stories, Images, and Music}
+\shorttitle{Awe Deepens What Language Models Write}
+\leftheader{Perini}
+
+\authorsnames{Matteo Perini}
+\authorsaffiliations{{Behavioural Science Institute, Radboud University}}
+
+\authornote{%
+Matteo Perini \url{https://orcid.org/0009-0003-2229-8979}
+
+This research received no funding. The author declares no conflict of interest. The data, the code, and the materials of the three studies are available at \url{https://github.com/MatteoPerini19/awe-steering-depth}. The films, photographs, and music belong to their owners and are not redistributed. Correspondence concerning this article should be addressed to Matteo Perini, Behavioural Science Institute, Radboud University, Thomas van Aquinostraat 4, 6525 GD Nijmegen, the Netherlands. Email: matteo.perini@ru.nl}
+
+\abstract{Awe has been proposed to deepen reflection, moving it from the surface of a situation toward the principles beneath. In people this is hard to test cleanly, because whatever elicits awe changes much else. I tested it in language models, where one can add awe and change nothing else. In three studies, four small open-weight models answered everyday messages while an awe direction, the average change that awe materials produce in a model's activity, was added to it. In each study nine other language models, unaware of the conditions, rated the replies from 1 to 7. The direction came from stories of awe (Study~1), or from images (Study~2) or music (Study~3) that people had judged awe-inspiring. Awe from each source made the replies deeper than no steering, $b$~=~\N{q.dep.awe-none.b} and \N{s.dep.awe-none.b} (Study~1, two models), \N{v.dep.awe-none.b} (Study~2), and \N{m.dep.awe-none.b} (Study~3). It brought them closer to fundamental principles and integrated them better, with little change in how many aspects they covered. In all \N{emotions.n} comparisons with another emotion (joy, curiosity, amusement, calm, or fear), awe gave the deeper replies. Taken from images or music, awe alone raised depth; joy, calm, and amusement lowered it. The directions from images and music were nearly unrelated to the one from stories, yet changed the replies in much the same way. The bond between awe and depth is thus present in models that learned from human expression, and does not depend on the words in which awe is told.}
+\keywords{awe, depth of reflection, emotion, activation steering, language models}

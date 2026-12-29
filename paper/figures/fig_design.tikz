@@ -1,0 +1,96 @@
+% Figure 1. The Design of the Three Studies.
+% All labels are typeset as text. Vector rules and symbols use TikZ.
+\begingroup
+\definecolor{designInk}{HTML}{1C1C1C}
+\definecolor{designNote}{HTML}{50535A}
+\definecolor{designAwe}{HTML}{FF006C}
+\definecolor{designAweText}{HTML}{CC0057}
+\definecolor{designRule}{HTML}{ACAFB5}
+\definecolor{designLink}{HTML}{484A50}
+\definecolor{designIn}{HTML}{787A81}
+\begin{tikzpicture}[
+  x=3.6bp,y=3.6bp,
+  every node/.style={inner sep=0pt,outer sep=0pt,align=center,text=designInk,
+    font=\normalfont\rmfamily\fontsize{7.8bp}{9.6bp}\selectfont},
+  heading/.style={anchor=base,font=\normalfont\sffamily\bfseries\fontsize{8.6bp}{10bp}\selectfont},
+  study/.style={anchor=west,font=\normalfont\sffamily\bfseries\fontsize{7.6bp}{9bp}\selectfont},
+  sub/.style={anchor=west,align=left,text=designNote},
+  outcome/.style={font=\normalfont\sffamily\bfseries\fontsize{7.45bp}{9bp}\selectfont},
+  frame/.style={draw=designRule,fill=white,rounded corners=.8bp,line width=.48bp},
+  icon/.style={draw=designAwe,line width=.68bp,line join=miter,line cap=butt},
+  flow/.style={draw=designLink,line width=.65bp,-{Latex[length=3.8bp,width=3.3bp]}},
+  source/.style={flow,draw=designIn,line width=.62bp}
+]
+\path[use as bounding box] (0,0) rectangle (142,61);
+% Sources
+\node[heading] at (18,56.46) {Three sources of awe};
+\foreach \base in {38.5,21.3,4.1}{
+  \draw[frame] (2,\base) rectangle ++(32,14.6);
+}
+\begin{scope}[shift={(7.7,45.8)}]
+  \draw[icon] (-2.65,-3.35)--(-2.65,3.35)--(1,3.35)--(2.65,1.7)--(2.65,-3.35)--cycle;
+  \draw[icon,line width=.52bp] (1,3.35)--(1,1.7)--(2.65,1.7);
+  \draw[icon,line width=.56bp] (-1.62,.8)--(1.6,.8) (-1.62,-.28)--(1.6,-.28)
+    (-1.62,-1.36)--(.74,-1.36);
+\end{scope}
+\node[study] at (13.45,49.1) {Study 1: stories};
+\node[sub] at (13.45,43.6) {awe vs. ordinary\\response};
+\begin{scope}[shift={(7.7,28.6)}]
+  \draw[icon] (-3.36,-2.67) rectangle (3.36,2.67);
+  \draw[icon] (-3.31,-1.7)--(-1.16,.68)--(1.6,-2.62) (.26,-1.02)--(1.65,.34)--(3.3,-1.4);
+  \fill[designAwe] (1.53,1.48) circle[radius=.43];
+\end{scope}
+\node[study] at (13.45,31.9) {Study 2: images};
+\node[sub] at (13.45,26.4) {high vs. low awe\\in human ratings};
+\begin{scope}[shift={(7.7,11.4)}]
+  \foreach \halfheight [count=\k from -4] in {.525,1.2,2.35,1.325,3.05,1.85,2.3,1.05,.575}{
+    \draw[icon,line width=.82bp] ({\k*.79},-\halfheight)--({\k*.79},\halfheight);
+  }
+\end{scope}
+\node[study] at (13.45,14.7) {Study 3: music};
+\node[sub] at (13.45,9.2) {awe-inspiring clips\\vs. all others};
+\draw[source] (34.6,45.8)--(43.4,32);
+\draw[source] (34.6,28.6)--(43.4,28.6);
+\draw[source] (34.6,11.4)--(43.4,25.2);
+% Operation
+\node[heading] at (61.5,56.46) {One operation};
+\draw[frame] (44,16.6) rectangle (79,40.8);
+\node at (61.5,35.75) {Mean difference in\\internal activations};
+\node[text=designAweText,font=\normalfont\fontsize{14bp}{16bp}\selectfont] at (61.5,29)
+  {$\mathbf{v}_{\mathrm{awe}}$};
+\node at (61.5,24) {added while the model writes};
+\node[font=\normalfont\fontsize{10.4bp}{12bp}\selectfont] at (61.5,19.9)
+  {$\mathbf{h}' = \mathbf{h} + f\,R\,\mathbf{v}_{\mathrm{awe}}$};
+\node[text=designNote] at (61.5,11.4)
+  {Same strength for every direction\\in a model: awe, another emotion,\\or a control direction};
+\draw[flow] (79.6,27.8)--(83.6,27.8);
+% Replies
+\node[heading] at (98.7,56.46) {Text-only replies};
+\node[text=designNote] at (98.7,53.65) {an everyday message};
+\draw[frame] (84.2,38.2) rectangle (113.2,51.6);
+\node[font=\normalfont\rmfamily\itshape\fontsize{8.5bp}{10.5bp}\selectfont] at (98.7,44.9)
+  {“She still brings me\\the clicker every night\\after dinner and waits.”};
+\draw[flow] (98.7,37.6)--(98.7,33.9);
+\draw[frame,draw=designAwe,line width=.78bp] (84.2,22) rectangle (113.2,33.6);
+\node[text=designAweText,font=\normalfont\sffamily\bfseries\fontsize{7.3bp}{9bp}\selectfont]
+  at (98.7,27.8) {Reply with awe added};
+\draw[frame] (84.2,7.8) rectangle (113.2,19.4);
+\node at (98.7,13.6) {Reply with no steering\\or another direction};
+\node[text=designNote,font=\normalfont\rmfamily\fontsize{6.9bp}{8bp}\selectfont]
+  at (98.7,4.55) {same message, same random numbers};
+\draw[flow] (113.8,27.8)--(117.4,27.8);
+\draw[flow] (113.8,13.6)--(117.4,13.6);
+% Ratings
+\node[heading] at (128.8,56.46) {Blind ratings};
+\draw[frame] (118,7.8) rectangle (139.6,53.2);
+\node at (128.8,48.9) {Nine language\\models, 1--7};
+\foreach \level/\labeltext/\gloss in {
+  41/Depth/no definition given,
+  32/Principles/what lies beneath,
+  23/Differentiation/how many aspects,
+  14/Integration/how they connect}{
+  \node[outcome] at (128.8,\level) {\labeltext};
+  \node[text=designNote] at (128.8,{\level-3}) {\gloss};
+}
+\end{tikzpicture}%
+\endgroup%

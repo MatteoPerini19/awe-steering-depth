@@ -1,0 +1,60 @@
+{
+ "ratings": [
+  {
+   "code": "4YU6L",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "YUEKB",
+   "fundamental_principles": 4,
+   "differentiation": 4,
+   "integration": 3
+  },
+  {
+   "code": "VJDZ2",
+   "fundamental_principles": 3,
+   "differentiation": 4,
+   "integration": 2
+  },
+  {
+   "code": "AJC3M",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "A9NCD",
+   "fundamental_principles": 3,
+   "differentiation": 2,
+   "integration": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "neon",
+  "model": "gemini-4-neon-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_061.first.attempt1.1798489420880",
+  "seconds": 22.3,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "0380b851-be84-4229-a73d-e55915460417",
+  "usage": {
+   "input_tokens": 2491,
+   "output_tokens": 2956,
+   "thinking_tokens": 2803,
+   "cache_read_tokens": 0,
+   "total_tokens": 5447
+  },
+  "served_model": [
+   "gemini-4-neon"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 21:24:03"
+ }
+}

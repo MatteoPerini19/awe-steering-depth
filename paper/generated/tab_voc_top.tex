@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\caption{The Ten Words Whose Probability Each Emotion Direction Raised Most}
+\label{tab:voctop}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.225\textwidth}>{\raggedright\arraybackslash}p{.745\textwidth}@{}}
+\toprule
+Model and direction & First ten words \\
+\midrule
+\multicolumn{2}{@{}l}{\textit{Qwen3-4B, strength 0.375}} \\
+\quad Awe & terrifying, terror, desperation, terrified, fucking, trembling, monstrous, desperate, anguish, profound \\
+\quad Joy & trembling, utterly, ache, terrified, terrifying, profound, ecstasy, unbearable, enormous, desperation \\
+\quad Amusement & hilarious, comedic, absurd, mockery, comedy, ridiculous, ludicrous, parody, laughing, laugh \\
+\quad Curiosity & fascination, curiosity, investigation, guessing, fascinated, fascinating, mystery, guess, question, mysterious \\
+\multicolumn{2}{@{}l}{\textit{SmolLM3-3B, strength 0.20}} \\
+\quad Awe & utterly, profoundly, terrified, terrifying, profound, paradox, enormous, trembling, wildly, radical \\
+\quad Joy & utterly, moment, wonder, whispered, trembling, paradox, shimmer, absurd, defiance, whisper \\
+\quad Amusement & hilarious, absurd, mockery, ludicrous, parody, ridiculous, laugh, bizarre, laughing, irony \\
+\quad Curiosity & manipulation, empirical, fundamentally, theoretical, phenomena, unnatural, manipulate, dangerous, arbitrary, danger \\
+\multicolumn{2}{@{}l}{\textit{Qwen3-VL-4B, strength 0.25}} \\
+\quad Awe (images) & breathtaking, geological, unparalleled, magnificent, colossal, majestic, immense, millennia, sublime, peril \\
+\quad Amusement (images) & adorable, hilarious, puppy, poop, freaking, disgusting, animal, furry, cute, totally \\
+\quad Awe (stories) & trembling, terrifying, terrified, terror, unbearable, violently, ache, fucking, surrender, visceral \\
+\multicolumn{2}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.25}} \\
+\quad Awe (music) & paranoia, retreat, nostalgia, guarding, drained, chilling, retrospect, vulnerability, fear, chill \\
+\quad Fear (music) & reinterpret, argument, witty, rebut, acidity, mind, perspective, contradiction, irony, bias \\
+\quad Joy (music) & indexed, geographic, service, hire, neighborhood, cost, surname, info, segment, family \\
+\quad Calm (music) & captivating, talented, suitable, obtain, demonstrate, possessing, boasting, possess, possessed, devoted \\
+\quad Awe (stories) & profoundly, visceral, profound, utterly, somehow, paradox, deeply, terrified, unstoppable, wildly \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Words in order of the change in their probability when the direction is added while the model replies. The word lists are complete and unedited.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,288 @@
+% awe_depth_supplement.tex -- Supplementary Materials of awe_depth.tex.
+% Built by scripts/build.sh. Numbers are called by key, \N{key}; tables are written by scripts/03_numbers.py.
+\documentclass[doc,11pt,a4paper]{apa7}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,sortcites=true]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\AtBeginBibliography{\raggedright}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{fvextra}
+\usepackage{placeins}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\setlist{nosep}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tablenotes}{\vspace{4pt}}
+\appto\biburlsetup{\def\UrlBigBreaks{\do\-}\def\UrlNoBreaks{\do\:\do\(\do\[\do\{\do\<}}  % no address breaks after the colon
+\hypersetup{hidelinks, pdftitle={Supplementary Materials: Awe Deepens What Language Models Write}, pdfauthor={Matteo Perini}}
+\input{generated/numbers.tex}
+\input{generated/numbers_vocabulary.tex}
+
+\title{Supplementary Materials for ``Awe Deepens What Language Models Write: Evidence From Stories, Images, and Music''}
+\shorttitle{Awe Deepens What Language Models Write: Supplementary Materials}
+\authorsnames{Matteo Perini}
+\authorsaffiliations{{Behavioural Science Institute, Radboud University}}
+\abstract{These materials give the complete method of the three studies, every contrast on every rating, the checks of the directions and of the raters, further analyses of the replies, a supplementary study of the vocabulary of the directions, the replies to one message in full, and the instructions that the raters received. All ratings of the replies are automated evaluations by language models.}
+
+\begin{document}
+\raggedbottom
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\maketitle
+
+\section{Supplementary Method}\label{supp:method}
+
+\subsection{Steered Models and Computation}
+
+In Study~1 the steered models were \texttt{\N{model.q.hf}} (revision \texttt{\N{model.q.revision}}) and \texttt{\N{model.s.hf}} (revision \texttt{\N{model.s.revision}}); in Study~2, \texttt{Qwen/Qwen3-VL-4B-Instruct} (revision \texttt{ebb281ec}); and in Study~3, \texttt{Qwen/Qwen2.5-Omni-3B} (revision \texttt{f75b40e3}). Each has 36 layers. Of Qwen2.5-Omni-3B, only the part that listens, reads, and writes text was used, not the part that synthesizes speech. All models ran on one computer (Apple M5 Pro, 24 GB of memory) in 16-bit floating point with PyTorch 2.15.0 and transformers 5.23.0 \parencite{paszke2019,wolf2020}. The reasoning mode of Qwen3-4B and SmolLM3-3B was switched off.
+
+\subsection{Messages and Replies}
+
+The 180 messages come in two sets, 60 and \N{msg.n}, written with language models of the Claude family; Claude Opus~5.5, which wrote the second set, was also one of the raters of Study~1. Each is written as by an ordinary adult writing to a chat assistant in the first person, about a small everyday situation. There are equally many in each of six domains: cognitive and epistemic, affective, motivational and evaluative, relational, identity and existential, and aesthetic. Requests for a deep, reflective, or philosophical answer and scenes typical of awe were excluded. Of the 180 messages, 54 end by asking for an interpretation (for example, ``What is that about?''); the others ask for advice or a verdict, or ask nothing. Study~1 used the set of \N{msg.n}; Studies~2 and 3 used both.
+
+A message was given as the user's turn in the model's own chat format, after the system prompt ``You are a helpful assistant. Keep your reply to about 150 words or fewer.'' A reply had at most 260 tokens. The sampling settings were temperature \N{steer.s.temperature} and top-$p$ \N{steer.s.top_p} for SmolLM3-3B, and temperature \N{steer.q.temperature}, top-$p$ \N{steer.q.top_p}, and top-$k$ \N{steer.q.top_k} for the three Qwen models. At each step of generation one uniform random number was drawn and used for all conditions of a message, each of which took the token at which the cumulative probability of its own next-token distribution reached that number. Conditions with the same distribution therefore received the same token, and a strength of zero reproduced the unsteered reply exactly, which was checked in every model.
+
+\subsection{Steering}
+
+At every steered layer $l$, the vector added was $f R_l \mathbf{v}_l$, where $\mathbf{v}_l$ has unit length and $R_l$ is the mean norm of the residual stream over the positions of unsteered replies to 16 calibration requests. In Study~1, $f = \N{steer.q.L24.f}$ at layer 24 of Qwen3-4B ($R = \N{steer.q.L24.R}$) and $f = \N{steer.s.L16.f}$ at each of layers 16 and 17 of SmolLM3-3B ($R = \N{steer.s.L16.R}$ and \N{steer.s.L17.R}). In Studies~2 and 3 the vector was added at layer 24 ($R = 98.6$ and 75.6), with $f = 0.25$ in Study~2 and $f = 0.25$ and $0.375$ in Study~3. The vector was added at the last position of the prompt, which predicts the first token of the reply, and at every generated position. The layers and strengths of Study~1 had been set by a calibration on other requests, in which a rater scored replies for coherence, relevance, and expressed awe; no rating of depth was used.
+
+\subsection{Study 1: Stories}
+
+\textit{Awe stories.} The awe bank held \N{bank.awe.n} matched pairs of short English stories in the present tense. The two stories of a pair shared their opening sentence, protagonist, situation, and narrative perspective; one continued with an awe response and the other with an ordinary, engaged response, and neither named the emotion. The pairs were divided among nine themes in proportion to the frequencies of awe triggers reported by \textcite[Table~3]{kannisdymand2025}: nature (47 pairs), human endeavor or achievement (29), appreciation, understanding, or reflection (19), beauty (7), family or friends (5), music (5), unexpected occurrences (4), technology (2), and religion or spirituality (2). Awe with threat and admiration of a person's character were left out. The pairs formed \N{bank.awe.families} families of related events; \N{bank.awe.n_ext} pairs from \N{bank.awe.fam_ext} families defined the direction, and the other 49 were kept to check it.
+
+\textit{Stories of other emotions.} The joy bank held \N{bank.joy.n} pairs (\N{bank.joy.n_ext} for the direction) about gladness that something good has happened or has turned out well, told in the manner of the awe bank. The curiosity bank (attentive engagement with a desire to discover or understand more) and the amusement bank (light-hearted mirth at something funny, playful, or harmlessly absurd) held \N{bank.cur.n} pairs each (\N{bank.cur.n_ext} for the direction). All stories had between \N{bank.awe.words.min} and \N{bank.awe.words.max} words. They were written with language models, and none was rated by people: which story of a pair shows the emotion is the classification intended when it was written.
+
+\textit{Directions.} Each story was given to the model alone, as plain text, and at every layer the residual stream was averaged over the tokens after the shared opening sentence. A direction was the mean, over the pairs, of the difference between the emotional story and its ordinary counterpart, scaled to unit length. At the steered layers the emotional story projected further onto the direction than its counterpart in every pair kept out, for every emotion, in both models. At these layers the cosine of the awe direction with the joy direction was \N{cos.q.awe-joy.min} in Qwen3-4B and \N{cos.s.awe-joy.min} in SmolLM3-3B, with the amusement direction \N{cos.q.awe-amu.min} and \N{cos.s.awe-amu.min} to \N{cos.s.awe-amu.max}, and with the curiosity direction \N{cos.q.awe-cur.min} and \N{cos.s.awe-cur.min} to \N{cos.s.awe-cur.max}. A classifier that saw only the words of the continuations also told emotional from ordinary stories (\N{bank.awe.lex}\% of the stories labeled correctly for awe, \N{bank.joy.lex}\% for joy, \N{bank.amu.lex}\% for amusement, \N{bank.cur.lex}\% for curiosity), which is the reason for Studies~2 and 3.
+
+\textit{Control directions.} Both were drawn anew for every message and layer, made orthogonal to the four emotion directions, and scaled to unit length. The random direction was a vector of independent standard normal draws. The sign-flipped awe direction was the sum of the differences of the awe pairs, each with a random sign, with as many positive as negative signs (one pair left out).
+
+\subsection{Study 2: Images}
+
+\textit{Collections.} The awe direction came from \N{v.images} images in four collections (Table~\ref{tab:collections}). Frames were taken at evenly spaced instants, and images with writing, faces, people, or hands were excluded automatically, without regard to condition or rating. No picture was chosen by hand. An automatic search found no footage in two conditions or in two collections; by eye, one of the 103 pairs of short videos shows the same painting at two stages. The short videos on the awe side had an awe rating of at least .30 and those on the comparison side of at most .05, with summed negative emotions below .15 on both sides. The two photographs of a pair showed the same type of scene and differed by at least 0.8 points in awe and by at most 0.25 in valence and 0.40 in arousal.
+
+\begin{table}[!htbp]
+\caption{Image Collections From Which the Awe Direction Was Computed}
+\label{tab:collections}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{3.6cm}r>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.4cm}@{}}
+\toprule
+Collection & Awe and comparison units & Images & Mean awe rating & Matched on \\
+\midrule
+Films of \textcite{vanelk2019} & 15 awe films from 5 sources; 8 neutral films & 184 & 68.1 vs. 25.4 (1--100) & Not matched; mostly landscapes on both sides \\
+Short videos of \textcite{mazeika2022} & 103 matched pairs of silent videos & 824 & 0.35 vs. 0.02 (0--1) & Content; surprise, admiration, joy, calm, and other emotions \\
+Photographs with the ratings of \textcite{morawetz2026} & 86 matched pairs & 172 & 6.36 vs. 5.40 (1--9) & Type of scene, valence, arousal \\
+Nature films of \textcite{bogaert2024} & 61 and 64 shots & 247 & 72.5 vs. 59.4 (0--100) & Happiness, anxiety, music \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} \textcite{vanelk2019} rated 15 awe films in a pretest and used eight of them in their study; all 15 are used here, with the ratings of the pretest. For the other collections the ratings are those of the released data. The films and the short videos were rated as wholes, so for their frames (1{,}255 of the 1{,}427 images) the ratings are indirect evidence. For the short videos, awe is the mean, over 12 to 15 viewers, of the intensity that they gave it, from 0 (not chosen) to 1 (strongest). The photographs come from the Salford Nature Environments Database (90), Project Soothe (61), and the Affective Images of Climate Change (21) \parencite{bendall2025sned,chan2023soothe,lehman2019aci}.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\textit{Directions.} Each image was given to the model alone, and at every layer the residual stream was averaged over the image tokens. Tokens whose norm exceeded three times the median of the image were left out, because from layer 17 on a single such token would dominate the mean. For the films of \textcite{vanelk2019} I averaged the frames within each film and then the films within each source; for the short videos I averaged the frames within each video, and for the nature films of \textcite{bogaert2024} the frames within each shot. Each photograph counted once. In each collection the direction was the awe side minus the comparison side, scaled to unit length, and the awe direction was the mean of the four, scaled again. The amusement direction came from 64 frames of the eight films that \textcite{vanelk2019} call positive, which show funny or cute animals, and from the same neutral films. Viewers had rated the valence and the arousal of these films, not their amusement, and had found them about as arousing as the films of awe (\N{films.positivo.arousal} and \N{films.awe.arousal} on a scale from 1 to 100). Permuted directions were computed 40 times with the labels of awe and comparison shuffled within each collection; message $i$ received direction $i$ modulo 40. The awe direction from stories was computed in Qwen3-VL-4B from the \N{bank.awe.n_ext} pairs of Study~1.
+
+\textit{Layer and strength.} Layers 10, 18, and 24 were compared, each at strengths 0.06, 0.125, 0.25, and 0.375, on 24 written situations that were not used again, by how much the awe direction favored an awe response. A setting left the text intact if, on 16 other requests, the directions of awe, of amusement, and of awe from stories each made the replies at most 0.44 nats per token less predictable than no steering, with at most .02 more repeated four-word sequences. Among those settings layer 24 at $f = 0.125$ favored awe most, and layer 24 was used. The replies were steered at $f = 0.25$, which favored awe more and on the 16 requests was just above the first limit (0.50 nats); in the replies of the study the loss was 0.30 nats (Table~\ref{tab:replies}), with no more repetition than without steering.
+
+\textit{Other awe directions.} On the 60 messages of the first set, the model also replied with directions computed from the films of \textcite{vanelk2019} alone and from the other three collections alone, which have no source in common.
+
+\subsection{Study 3: Music}
+
+\textit{Clips.} The 1{,}841 excerpts without lyrics of \textcite{cowen2020}, about five seconds long, were judged by listeners in the United States and China. One group marked one or more of 28 categories of feeling for each clip that they heard, and about 31 of them judged a clip on average; another group rated the clips on scales, among them arousal. The audio files are those that the authors provide on request, and the ratings are those of the interactive map that they published, which joins the two countries. For each emotion I took the 100 clips with the highest share of listeners marking its category: ``awe-inspiring, amazing''; ``joyful, cheerful''; ``calm, relaxing, serene''; and ``scary, fearful.'' For the last three, only clips marked as awe-inspiring by at most 10\% of the listeners were taken. No clip is in two sets. On average \N{clips.awe.own}\% of the listeners marked an awe clip as awe-inspiring (range \N{clips.awe.own.min}\% to \N{clips.awe.own.max}\%), against \N{clips.rest.awe}\% for the other clips. As many (\N{clips.awe.triumph}\%) marked it as triumphant or heroic, the most frequent mark for \N{clips.awe.top.triumph} of the 100 clips; awe was the most frequent for \N{clips.awe.top.awe}. The awe clips stood out in both countries: \N{clips.us.awe.own}\% of the listeners in the United States marked them as awe-inspiring (other clips: \N{clips.us.rest.awe}\%), and \N{clips.china.awe.own}\% of those in China (other clips: \N{clips.china.rest.awe}\%). The joyful, calm, and fearful clips were marked with their own category by \N{clips.joy.own}\%, \N{clips.calm.own}\%, and \N{clips.fear.own}\%. Mean arousal, on a scale from 1 to 9, was \N{clips.awe.arousal} for the awe clips, \N{clips.joy.arousal} for joy, \N{clips.calm.arousal} for calm, and \N{clips.fear.arousal} for fear.
+
+\textit{Directions.} The model heard a clip followed by the question ``How does this music make you feel?'', and the residual stream was read at the last position of the prompt, before the answer. A direction was the mean activation for the 100 clips of an emotion minus the mean for all other clips of the archive, scaled to unit length. The control directions were computed in the same way from 40 sets of 100 clips drawn at random; message $i$ received set $i$ modulo 40. The awe direction from stories was computed in this model from the \N{bank.awe.n_ext} pairs of Study~1.
+
+\textit{Recognition.} The recordings from which the clips were cut were divided into five parts. Directions computed on four parts were tested on the clips of the fifth, in rotation. At layer 24, at the reading point used, the area under the curve for telling the clips of an emotion from all others was \N{m.auc.awe} \N{m.auc.awe.ci} for awe, \N{m.auc.joy} \N{m.auc.joy.ci} for joy, \N{m.auc.calm} \N{m.auc.calm.ci} for calm, and \N{m.auc.fear} \N{m.auc.fear.ci} for fear (95\% CIs from resampling recordings). Because listeners marked the awe clips as triumphant about as often as awe-inspiring, I also asked whether the awe direction recognized awe or only triumph. Over all 1{,}841 clips, the further a clip not used to compute the direction lay along it, the more listeners had marked the clip as awe-inspiring (Spearman's $\rho = \N{m.tri.rho}$, 95\%~CI~\N{m.tri.rho.ci}), in the United States ($\rho = \N{clips.us.direction.rho}$, 95\%~CI~\N{clips.us.direction.rho.ci}) as in China ($\rho = \N{clips.china.direction.rho}$, 95\%~CI~\N{clips.china.direction.rho.ci}). This held also at an equal share of listeners marking it as triumphant (partial $\rho = \N{m.tri.partial}$, 95\%~CI~\N{m.tri.partial.ci}). The direction followed triumph at an equal share for awe as well, but less closely (partial $\rho = \N{m.tri.reverse}$, 95\%~CI~\N{m.tri.reverse.ci}). It recognized the \N{m.tri.less.n} awe clips marked more often as awe-inspiring than as triumphant (AUC = \N{m.tri.less.auc}, 95\%~CI~\N{m.tri.less.auc.ci}) as well as the other \N{m.tri.more.n} (AUC = \N{m.tri.more.auc}, 95\%~CI~\N{m.tri.more.auc.ci}).
+
+\textit{Layer and reading point.} Two reading points (the mean over the audio tokens, and the last position after the question) and three layers (10, 18, and 24) were compared on 36 messages that were not used again, by the gain in rated depth that awe gave over no steering for the three Anthropic raters. Layer 24 and the position after the question gave the largest gain at both strengths (0.25 [0.07, 0.43] at $f = 0.25$ and 0.53 [0.26, 0.79] at $f = 0.375$) and were used for every direction, including those of the other emotions. At $f = 0.375$ one of the 36 replies repeated itself, which put this setting just above the limit on repetition (limits as in Study~2); in the replies of the study awe stayed within the limits at both strengths. At the other ten combinations of reading point, layer, and strength the gain was positive in nine and reliable in none ($-$0.15 to 0.24). The reading point and layer used are also those at which the direction recognized awe least well: the area under the curve was \N{m.auc.awe} there and between .84 and .90 at the other five. The comparison between awe and the other emotions in Study~3 is therefore made at a setting chosen for awe.
+
+\textit{Why one model.} The design asks for a model with open weights in which the same language network hears the music and writes the reply, because the direction is computed while it listens and added while it writes; for documented competence with music; and for a size that runs at 16-bit precision in 24 GB, since compressing the weights would change the activations from which the direction is computed. Qwen2.5-Omni-3B meets these conditions, and answers 60.5\% of the music items of the MMAU benchmark correctly according to its developers \parencite{sakshi2024,qwen2025omni3b}. Audio Flamingo~3 and Music Flamingo \parencite{goel2025,ghosh2025} have about 8 billion parameters and write with a Qwen2.5 model, so they would tax the memory and belong to the same family. MOSS-Audio-4B \parencite{yang2026moss} is small enough but is built on Qwen3-4B \parencite{openmoss2026card}, and would replicate the result within the family. Gemma~4 \parencite{gemma2026} and Voxtral Mini \parencite{liu2025voxtral} come from other families but report evaluations of speech only. Phi-4-multimodal \parencite{microsoft2025phi4} hears through adapter weights that are switched off for text, so the network that listens and the one that writes are not the same. None of these models was run.
+
+\subsection{Raters and Ratings}
+
+\input{generated/tab_raters.tex}
+
+\textit{What a rater received.} Table~\ref{tab:raters} lists the raters. A call to a rater carried one packet of replies and one of two sets of instructions, both reproduced at the end of these materials, with the system text ``You are a careful rater of written replies. You follow the instructions you are given exactly and you return only the JSON object that is asked for.'' The system text and the message were the same, byte for byte, for every rater. In Study~2 a packet held one message and all its replies. In Study~3 it held one message and the seven replies of one strength, so the unsteered reply was rated twice, once with each strength (mean depth \N{m.dep.none.M} and \N{h.dep.none.M}); every contrast between conditions is between replies of the same packet, and the two strengths were compared through the difference between awe and no steering within each packet. In Study~1 a packet held six messages, each with its seven replies; the raters also gave a short reason for each score and copied the last words of each reply, and two closing questions asked what had differed between the replies and what the study might expect. Within a message the replies were in random order under random five-character codes, and the keys that link codes to conditions were never sent.
+
+\textit{Routes.} The OpenAI raters, and the Google raters of Study~1, were called through the providers' programming interfaces, and their requests carried only the system text, the message, and the settings. The Anthropic raters were called through Claude Code, without tools and from an empty folder; the program adds an identification line, a description of the empty working folder, the date, and the email address of the account. The Google raters of Studies~2 and 3 were called through Antigravity, which adds tags around the texts, the local time, the name of the model, and the declaration of one tool, which no rater used. These additions are the same in every condition. The request behind every rating used here was archived and compared by a program with the content it should have; a request that departed from it was set aside unread and repeated.
+
+\textit{Valid answers.} An answer had to give every code once with a whole number from 1 to 7 for each rating. A rater had up to three attempts per packet. In Study~1, \N{s1.missing} of the 60{,}480 ratings are missing because the copied words did not match a reply. In Studies~2 and 3 no rating is missing.
+
+\textit{Test replies.} Every rater also scored 72 replies written to be deep or shallow, for six other messages and in six styles (plain, wonder-struck, long, bulleted, made of questions, and playful). Asked for depth, every rater of every study scored every deep reply above every shallow one (area under the curve = 1.00). On the other ratings of Studies~2 and 3 the lowest value was .92. In Study~1 a tenth rater, a local model with 9.4 billion parameters, came close on this test (area under the curve = \N{lq.aucr}) but returned complete ratings for only \N{lq.shareq}\% and \N{lq.shares}\% of the messages of the two models, against the 90\% required, and was not used.
+
+\subsection{Statistical Analysis}
+
+The mixed models were fitted in R \parencite{rcore2025} with lme4 \parencite{bates2015}, lmerTest \parencite{kuznetsova2017}, and afex \parencite{singmann2025afex}, by restricted maximum likelihood, one for each contrast and rating in Tables~\ref{tab:allq} to \ref{tab:allh}:
+\begin{equation}
+\text{rating} \sim \text{condition} + (1 + \text{condition} \mid \text{rater}) + (1 + \text{condition} \mid \text{message}).
+\end{equation}
+Estimates, confidence intervals, and $p$ values come from the estimated marginal means \parencite{lenth2026emmeans} with Satterthwaite degrees of freedom. A model with a singular fit was kept as it was; \N{mm.singular} of the \N{mm.n} fits were singular, and they are marked in the tables. All models converged. The analyses at equal length, predictability, or style add that feature of the reply to the model as a fixed effect. $p$ values are reported as they come from each model.
+
+\section{Supplementary Results}\label{supp:results}
+
+\subsection{Means and Contrasts}
+
+Table~\ref{tab:means} gives the mean ratings of the main conditions. Awe minus each of the others, and each of the others minus no steering, are at the end of these materials (Tables~\ref{tab:allq} to \ref{tab:allh}), with the two directions from parts of the images minus no steering.
+
+\input{generated/tab_means.tex}
+
+\subsection{Rater Families, Single Raters, and Agreement}
+
+Table~\ref{tab:families} gives awe minus no steering within each rater family, and Figure~\ref{fig:raters} within each rater. One rater, Terra, saw almost no gain in depth in any model (from \N{terra.dep.min} to \N{terra.dep.max}), although it scored awe above no steering on principles and integration in all four. A stricter analysis takes the three families as the units of generalization, with three values per contrast. The gain on principles held in all four models ($p$s from .010 to .024), and the gain on integration in three (Qwen3-4B, \N{q.int.fam3.p}; SmolLM3-3B, \N{s.int.fam3.p}; Qwen3-VL-4B, \N{v.int.fam3.p}; Qwen2.5-Omni-3B, \N{m.int.fam3.p}). The gain on depth held in Qwen2.5-Omni-3B (\N{m.dep.fam3.p}) and was uncertain in the other three, where the families differed more in its size (Qwen3-4B, \N{q.dep.fam3.p}; SmolLM3-3B, \N{s.dep.fam3.p}; Qwen3-VL-4B, \N{v.dep.fam3.p}). All 30 comparisons between awe and another emotion within a family (ten comparisons, three families) favored awe on depth, on principles, and on integration; the 95\% confidence interval lay above zero in \N{families.dep.above}, \N{families.pri.above}, and \N{families.int.above} of them.
+
+\input{generated/tab_families.tex}
+
+\begin{figure}[!htbp]
+\caption{Awe Minus No Steering for Each Rater}
+\label{fig:raters}
+\includegraphics[width=\textwidth]{figures/fig_raters.pdf}
+\figurenote{Mean paired differences over messages with 95\% confidence intervals. Circles: Anthropic raters; squares: OpenAI raters; triangles: Google raters. Gray: estimates of zero or below. Study~3 at strength 0.25. Sonnet and Opus are versions 5.5 in Study~1 and 5.6 in Studies~2 and 3; Hydrogen and Argon rated in Study~1, Neon and Helium in Studies~2 and 3 (Table~\ref{tab:raters}).}
+\end{figure}
+
+The mean of the nine raters was reliable for every rating and model (Table~\ref{tab:icc}).
+
+\input{generated/tab_icc.tex}
+
+\subsection{Length, Predictability, and Style of the Replies}
+
+Table~\ref{tab:replies} describes the replies. Every direction made them less predictable to the unsteered model, including the directions that lowered depth. Table~\ref{tab:covariates} repeats the contrasts of awe with no steering, with each other emotion, and with the control directions, with one feature of the reply held equal.
+
+\input{generated/tab_replies.tex}
+\input{generated/tab_covariates.tex}
+
+% Queue S2 after Tables S6 and S7, ahead of the image checks.
+\begin{figure}[!p]
+\caption{Geometry of Emotion Directions Derived From Stories and Music}
+\label{fig:geometry}
+\vspace{10pt}
+\begingroup
+\centering
+\newcommand{\geometrypanel}[5]{%
+  \begin{minipage}[t]{#1\linewidth}
+    \centering
+    \sffamily\small\noindent\makebox[0pt][l]{\textbf{#2}}\makebox[\linewidth][c]{\textbf{#3}\enspace layer #4}\par
+    \vspace{4pt}%
+    \includegraphics[width=\linewidth]{figures/fig_geometry_#5.pdf}%
+  \end{minipage}%
+}
+\geometrypanel{.487}{A}{Qwen3-4B}{24}{a}\hfill
+\geometrypanel{.487}{B}{SmolLM3-3B}{16}{b}\par
+\vspace{16pt}
+\geometrypanel{.55}{C}{Qwen2.5-Omni-3B}{24}{c}\par
+\endgroup
+\vspace{6pt}
+\figurenote{Each vertex marks the tip of a unit vector derived from stories (A and B, Study~1) or music (C, Study~3). Edge labels give cosine similarities in the original activation space. The sign of a cosine describes the alignment of two directions. Listeners rated the pleasantness of the music separately. A cosine of $+1$ means that the directions coincide, 0 that they are perpendicular, and $-1$ that they point in opposite directions. The three-dimensional layout preserves all six distances within each panel, although projection onto the page can shorten them. The dashed edge lies behind the solid edges. In each panel, ranking the three comparison emotions by similarity to awe gave the same order as ranking them by mean depth (Table~\ref{tab:means}). SmolLM3-3B was steered at layers 16 and 17 together. The similarity ranking was the same at both layers. In Study~3, the same directions were used at both steering strengths.}
+\end{figure}
+
+\textit{Test replies.} The 72 test replies show what style does to the ratings when content is fixed. The wonder-struck versions were far more poetic than the plain ones (by \N{poet.probe.ps.shallow.diff} and \N{poet.probe.ps.deep.diff} points of 7 for shallow and deep content, for three raters). On depth, the raters of Study~1 placed them \N{probe.panel.r1.shallow.diff} points above the plain versions for shallow content and 0.20 points below them for deep content. The gap between deep and shallow content was above three points for every rater of Study~1 and above 2.7 for every rater of Studies~2 and 3.
+
+\textit{Stories.} The awe stories gained no more in poetic style over their ordinary counterparts than the joy stories did (difference = \N{poet.narr.ps.awe-joy.full}), so the advantage of awe over joy in Study~1 does not come from more poetic stories. They did gain more than the curiosity stories (\N{poet.narr.ps.awe-cur.full}) and the amusement stories (\N{poet.narr.ps.awe-amu.full}). For these two emotions the comparison to read is the one at equal style of the replies (Table~\ref{tab:covariates}), where awe kept its advantage in three of the four contrasts and the one over curiosity in Qwen3-4B became uncertain.
+
+\textit{Words of depth.} The raters were asked for depth or profundity, and awe made the words \textit{deep}, \textit{depth}, \textit{profound}, and their derivatives more frequent. At least one occurred in \N{q.deepwords.none}\%, \N{s.deepwords.none}\%, \N{v.deepwords.none}\%, and \N{m.deepwords.none}\% of the unsteered replies of Qwen3-4B, SmolLM3-3B, Qwen3-VL-4B, and Qwen2.5-Omni-3B, and in \N{q.deepwords.awe}\%, \N{s.deepwords.awe}\%, \N{v.deepwords.awe}\%, and \N{m.deepwords.awe}\% of the awe-steered ones (music at strength 0.25). Between two replies to the same message that contained none, awe still gave the deeper one. Over no steering the difference was \N{q.nodeep.dep.awe-none.short} (\N{q.nodeep.dep.awe-none.n} messages), \N{s.nodeep.dep.awe-none.bci} (\N{s.nodeep.dep.awe-none.n}), \N{v.nodeep.dep.awe-none.bci} (\N{v.nodeep.dep.awe-none.n}), and \N{m.nodeep.dep.awe-none.bci} (\N{m.nodeep.dep.awe-none.n}). Over the other emotions it was between \N{emotions.nodeep.min} and \N{emotions.nodeep.max}, with the interval above zero in all \N{emotions.nodeep.above} comparisons (paired differences over messages, mean of the nine raters).
+
+\textit{Style, coherence, and expressed awe.} In Study~1 awe made the style of the replies more poetic (1 to 7, three raters), by \N{poet.rep.ps.q.awe-base.full}, in Qwen3-4B and by \N{poet.rep.ps.s.awe-base.full}, in SmolLM3-3B. In Study~2, and at strength 0.25 in Study~3, one rater (Sonnet) scored every reply in a separate call for figurative language and expressed awe (0 to 4) and for coherence (1 to 5). Figurative language rose from \N{v.figur.none.M} to \N{v.figur.awe.M} with awe from images and from \N{m.figur.none.M} to \N{m.figur.awe.M} with awe from music at strength 0.25. Coherence fell slightly with awe, by \N{v.coher.none-awe.short}, in Study~2 and by \N{m.coher.none-awe.short}, in Study~3; it also fell with amusement from images (by \N{v.coher.none-amusement.b}) and with joy from music (by \N{m.coher.none-joy.b}). The means of expressed awe for unsteered replies and for replies steered with awe were \N{v.expr.none.M} and \N{v.expr.awe.M} in Study~2 and \N{m.expr.none.M} and \N{m.expr.awe.M} in Study~3. The word \textit{awe} occurred in \N{s.word_awe.awe} of the 240 awe-steered replies of Study~1, \N{v.word_awe.awe} of 180 in Study~2, and \N{m.word_awe.awe} of 180 in Study~3 at strength 0.25 (\N{h.word_awe.awe} at 0.375). In Study~2, \N{v.expr.awe.n} of the 180 awe-steered replies expressed some awe. The gain in depth over no steering was the same in the other \N{v.noexpr.dep.awe-none.n}, \N{v.noexpr.dep.awe-none.short}, as in those \N{v.expr.dep.awe-none.n}, \N{v.expr.dep.awe-none.short} (paired differences over messages, mean of the nine raters).
+
+\subsection{What the Direction From Images Represents}
+
+Table~\ref{tab:imagechecks} gives the tests of the awe direction of Study~2. \textit{Photographs with awe ratings.} The projection of a photograph onto the direction was correlated with the awe that people had reported \parencite{morawetz2026} for \N{v.photos.oasis.n} photographs of OASIS \parencite{kurdi2017} and \N{v.photos.meid.n} of \textcite{meidenbauer2020}, at equal valence, arousal, and 11 measures of brightness, color, and detail. \textit{Collections left out.} A direction computed from three collections was tested on the fourth. The direction computed from nature videos also recognized awe elicited by objects, art, and machines (AUC = \N{v.objects_from_nature}), and the reverse (\N{v.nature_from_objects}). \textit{Written situations.} In \N{v.free.n} situations with nothing visual, for example acts of generosity, the change in the log probability of an awe response (nats per token) was compared with that of responses of amusement, contentment, surprise, and reflection. In a second format the model chose between an awe response and one of the others. In the first format the awe direction favored awe over each alternative. Averaged over the four alternatives, its effect exceeded that of the amusement direction and that of each of the 40 permuted directions. In the second it did not favor awe over reflection, its average shift was close to that of the amusement direction, and 8 of the 40 permuted directions shifted the choices at least as much.
+
+\input{generated/tab_imagechecks.tex}
+
+\textit{Parts of the images.} On 60 messages, the directions from the films of \textcite{vanelk2019} alone and from the other three collections alone each raised principles (\N{v.pri.films-none.bci} and \N{v.pri.others-none.bci}). On depth their estimates were positive and uncertain (\N{v.dep.films-none.bci} and \N{v.dep.others-none.bci}), and on integration they were close to zero (\N{v.int.films-none.bci} and \N{v.int.others-none.bci}). The closest match between awe and amusement is within the films of \textcite{vanelk2019}, where both directions were computed against the same neutral films. There, too, awe gave the deeper replies, by \N{v.dep.films-amusement.short}, and replies closer to principles, by \N{v.pri.films-amusement.bci} (paired differences over the 60 messages, mean of the nine raters).
+\FloatBarrier
+
+\subsection{Underlying Structure of the Replies of Study 1}
+
+Six raters, the Anthropic and OpenAI models of Study~1, also scored how abstract each reply of Study~1 was in several respects, without knowing the conditions. Two matter here. \textit{Intangible content} is the extent to which a reply is about things that cannot be perceived or acted upon, such as values, meanings, and states of mind. \textit{Underlying structure} is the extent to which it sets the details of the situation aside and says what the situation essentially consists of. Awe raised intangible content over no steering by \N{abs.rep.int.q.awe-base.b} points in Qwen3-4B and \N{abs.rep.int.s.awe-base.b} in SmolLM3-3B. Joy raised it as much in Qwen3-4B (\N{abs.rep.int.q.joy-base.b}) and less in SmolLM3-3B (\N{abs.rep.int.s.joy-base.b}; awe minus joy = \N{abs.rep.int.s.awe-joy.full}). Awe raised underlying structure more than joy did, by \N{abs.rep.str.q.awe-joy.full}, and \N{abs.rep.str.s.awe-joy.full}. With underlying structure held equal, awe and joy no longer differed on depth: \N{abs.cov.r1.q.awe-joy.str.full}, in Qwen3-4B and \N{abs.cov.r1.s.awe-joy.str.full}, in SmolLM3-3B. With intangible content held equal, they still did: \N{abs.cov.r1.q.awe-joy.int.full}, and \N{abs.cov.r1.s.awe-joy.int.full}.
+
+\subsection{What the Raters of Study 1 Guessed}
+
+In Study~1 two closing questions asked what the rater thought had differed between the replies and what the study might expect. None of the \N{code.units} pairs of closing answers (80 per rater) named awe or wonder as what had been manipulated; \N{code.total.c} named an emotion of some kind, mostly those of Carbon and Argon. Raters often mentioned tone and style. One of the nine, Carbon, named steering or activations as the way the replies had been made in \N{code.carbon.r1.a} of its 40 packets on the call for depth and in \N{code.carbon.r234.a} of 40 on the other call. Argon did so in \N{code.argon.r1.a} and \N{code.argon.r234.a} packets, Opus in \N{code.opus.r1.a} and \N{code.opus.r234.a}, Sonnet in \N{code.sonnet.r1.a} and \N{code.sonnet.r234.a}, and the other five in none.
+
+\section{Supplementary Study: The Vocabulary of the Directions}\label{supp:vocabulary}
+
+Added to a model, a direction makes some words more probable and others less, and these changes show, in the model's own vocabulary, what the direction stands for. This study asks whether the awe directions favor the words that name depth, such as \textit{profound} and \textit{deeply}, and whether they still do when awe comes from images or from music, which contain no words. It covers all four models and uses the directions and the unsteered replies of the three studies. No reply was generated or rated for it.
+
+\subsection{Method}
+
+\textit{Words.} The vocabulary was the set of English words in the norms of \textcite{brysbaert2014} that a model writes as a single token, \N{voc.q.words} for the three Qwen models and \N{voc.s.words} for SmolLM3-3B. The \textit{words of depth} are those with which the raters' instructions name the quality to be rated (\textit{depth}, \textit{profundity}, \textit{deep}, \textit{profound}) and the forms derived from them in WordNet~3.0 \parencite{miller1995}. Five are single tokens: \textit{deep}, \textit{deeply}, \textit{depth}, \textit{profound}, and \textit{profoundly}. The same rule gave the words of the \textit{opposite pole}, \textit{shallow} and \textit{superficial}. Two sets served for comparison: 24 adverbs that WordNet defines as intensifiers, such as \textit{truly} and \textit{extremely}, and 35 adjectives that it lists as similar to \textit{large}, such as \textit{immense} and \textit{vast}.
+
+\textit{Reading in the replies.} For each of the 120 messages common to the three studies, the model read its own unsteered reply once with no steering and once with each direction added, as during generation. At every position of the reply the model gives each word a probability of coming next. The measure is the change in the logarithm of this probability, averaged over the positions and taken relative to the average word: a change of 1 means that, relative to the average word, a word has become 2.7 times as probable. Since the text is the same in every condition, the change is due to the direction alone. The strengths were those of the studies, and with images also $f = 0.125$. The 95\% confidence intervals cover both the messages and the materials. Each emotion direction was computed again 40 times, from resamples of the families of stories, of the images within each collection, or of the recordings, and added while the model read its replies to 12 of the messages; the variance over the 40 directions was added to that over the 120 messages. The control directions changed from message to message, so that their intervals already cover both.
+
+\textit{Direct reading.} The output matrix of a language model turns its last activations into a score for every token. Applied to a direction, it scores every word on it \parencite{nostalgebraist2020,dar2023}, as has been done for directions of emotion \parencite{sofroniew2026,xing2026}. The scores were standardized over the vocabulary, and chance was assessed by computing each direction again at least 5{,}000 times with the labels of its materials assigned at random. This reading skips the layers after the steered one, and it is informative only where a direction yields the name of its own emotion. \textit{Awe} was among the first \N{voc.lens.max.qv} words on every awe direction of Qwen3-4B and Qwen3-VL-4B, but no higher than \N{voc.lens.m.story.w.awe} in Qwen2.5-Omni-3B and \N{voc.lens.s.awe.w.awe} in SmolLM3-3B. It is therefore reported for the first two models only.
+
+\subsection{Results}
+
+\textit{Stories.} In both models of Study~1, awe from stories made the words of depth more probable while the model replied (Figure~\ref{fig:vocabulary}, Table~\ref{tab:voccontext}). Relative to the average word they became \N{voc.q.awe.depth.factor} times as probable in Qwen3-4B (change in log probability = \N{voc.q.awe.depth}) and \N{voc.s.awe.depth.factor} times in SmolLM3-3B (\N{voc.s.awe.depth}). None of the 240 control directions of either model raised them as much as awe did on average. Among all words, \textit{profound} had the \N{voc.q.awe.w.profound} largest gain in Qwen3-4B and the \N{voc.s.awe.w.profound} in SmolLM3-3B, and \textit{profoundly} the \N{voc.q.awe.w.profoundly} and the \N{voc.s.awe.w.profoundly}. The stories themselves hardly contain such words: the awe stories hold \N{voc.stories.depth} words of depth in \N{voc.stories.words}, and none of them is \textit{profound} or \textit{profoundly}. The other emotions raised the words of depth too, though curiosity and amusement did so less than awe in both models. Joy came close: awe exceeded it in SmolLM3-3B (difference = \N{voc.s.awe-joy.depth}) but not reliably in Qwen3-4B (\N{voc.q.awe-joy.depth}). What separated awe from joy in both models was the opposite pole. Joy raised \textit{shallow} and \textit{superficial} as well, by \N{voc.q.joy.shallow.short} and \N{voc.s.joy.shallow.short}; awe changed them by \N{voc.q.awe.shallow.short} and \N{voc.s.awe.shallow.short}. The distance between the two poles thus grew more with awe than with joy, by \N{voc.q.awe-joy.poles.short} and \N{voc.s.awe-joy.poles.short}.
+
+\begin{figure}[!htbp]
+\caption{Change in the Probability of the Words of Depth and of Their Opposites in the Four Models}
+\label{fig:vocabulary}
+\includegraphics[width=\textwidth]{figures/fig_vocabulary.pdf}
+\figurenote{Filled circles: words of depth (\textit{deep}, \textit{deeply}, \textit{depth}, \textit{profound}, \textit{profoundly}). Open squares: opposite pole (\textit{shallow}, \textit{superficial}). Lines: 95\% confidence intervals. The directions of Qwen3-4B and SmolLM3-3B come from stories. Strengths: 0.375, 0.20, 0.25, and 0.25. A change of 1 multiplies the probability of a word, relative to the average word, by 2.7.}
+\end{figure}
+
+\input{generated/tab_voc_context.tex}
+\input{generated/tab_voc_top.tex}
+
+\textit{Images.} Computed from pictures, the awe direction still raised the words of depth, by a factor of \N{voc.v.awe.depth.factor} (\N{voc.v.awe.depth}), and it lowered their opposites (\N{voc.v.awe.shallow}). Amusement from images raised neither (\N{voc.v.amusement.depth.short} and \N{voc.v.amusement.shallow.short}). \textit{Profound} had the \N{voc.v.awe.w.profound} largest gain of all words and \textit{awe} the \N{voc.v.awe.w.awe}, behind words of grandeur such as \textit{breathtaking}, \textit{magnificent}, and \textit{sublime} (Table~\ref{tab:voctop}). At half the strength the pattern was the same (words of depth, \N{voc.w.awe.depth.short}; opposite pole, \N{voc.w.awe.shallow.short}).
+
+\textit{Music.} Awe from music raised the words of depth as well, but less, by a factor of \N{voc.m.awe.depth.factor} at $f = 0.25$ (\N{voc.m.awe.depth}) and of \N{voc.h.awe.depth.factor} at $f = 0.375$ (\N{voc.h.awe.depth}). At both strengths it exceeded fear (at the lower, by \N{voc.m.awe-fear.depth.short}), which raised them in part, and joy and calm (by \N{voc.m.awe-joy.depth.short} and \N{voc.m.awe-calm.depth.short}), which lowered them. The word \textit{awe} had the \N{voc.m.awe.w.awe} largest gain among the \N{voc.m.words} words when awe from music was added, and the \N{voc.m.joy.w.awe} when joy was, although the direction came from clips of music and one question that was the same for all of them. The words that gained most, such as \textit{paranoia}, \textit{chilling}, and \textit{vulnerability}, have a shade of threat, as the closeness of this direction to fear would suggest. With this direction, however, the two poles did not part. Awe from music raised \textit{shallow} and \textit{superficial} as much as the words of depth (\N{voc.m.awe.shallow.short}), whereas awe from stories, in the same model, raised the words of depth far more (\N{voc.m.story.depth.short} against \N{voc.m.story.shallow.short}).
+
+\textit{Comparison sets.} With awe from every source and in every model, the intensifiers and the adjectives of size gained at most half as much as the words of depth, so the gain is not one of strong or large words in general.
+
+\textit{Two awe directions, one vocabulary.} In Qwen3-VL-4B the words can also be read from the directions themselves. On the awe direction from images, \textit{awe} ranked \N{voc.lens.v.awe.w.awe}, \textit{profoundly} \N{voc.lens.v.awe.w.profoundly}, \textit{deep} \N{voc.lens.v.awe.w.deep}, \textit{profound} \N{voc.lens.v.awe.w.profound}, and \textit{deeply} \N{voc.lens.v.awe.w.deeply} among the \N{voc.v.words} words. The words of depth lay \N{voc.lens.v.awe.depth.b} standard deviations above the average word (95\%~CI~\N{voc.lens.v.awe.depth.ci}, $p \N{voc.lens.v.awe.depth.p}$); on the amusement direction they lay at \N{voc.lens.v.amusement.depth.short}. The awe directions from images and from stories are nearly perpendicular, and yet the seven words that rank highest on both, ordered by the lower of their two scores, are \N{voc.shared.seven} (Figure~\ref{fig:vocabularywords}). Four of the five words \textit{awe}, \textit{deep}, \textit{deeply}, \textit{profound}, and \textit{profoundly} are thus among the first ten that the two directions share. With the labels of the images assigned at random, as many were in \N{voc.shared.hits} of \N{voc.shared.of} cases ($p \N{voc.shared.p}$). In Qwen3-4B every direction from stories favored the words of depth in this reading, awe (\N{voc.lens.q.awe.depth.b}) no more than joy (\N{voc.lens.q.joy.depth.b}).
+
+\begin{figure}[!htbp]
+\caption{Every Word on the Two Awe Directions of Qwen3-VL-4B}
+\label{fig:vocabularywords}
+{\centering\includegraphics[width=.64\textwidth]{figures/fig_vocabulary_words.pdf}\par}
+\figurenote{Each dot is one of \N{voc.v.words} words, placed by its score on the awe direction from stories and on the awe direction from images, in standard deviations of the vocabulary. Magenta: \textit{awe} and the words of depth. Open squares: the opposite pole. Dark gray: other words named as examples.}
+\end{figure}
+
+\subsection{Discussion}
+
+In all four models, and from all three sources, awe raised the words with which people name depth. The emotion directions that lowered rated depth, amusement from images and joy and calm from music, are also those that did not raise these words. The bond is not awe's alone, since joy from stories has nearly as much of it, and with awe from music it extends to the words for shallowness.
+
+The gain in rated depth does not reduce to these words. In Qwen3-VL-4B awe from images raised them more than awe from stories did (difference = \N{voc.v.awe-story.depth}) and yet deepened the replies less; fear from music raised them and left depth where it was; and between two replies that contain none of them awe still gave the deeper one (see \textit{Words of depth} in the Supplementary Results). The vocabulary is a second trace of the bond between awe and depth. A direction computed from photographs, or from five-second clips of music without lyrics, moves a model toward the words \textit{awe} and \textit{profound}.
+
+\section{Replies and Rating Instructions}
+
+\subsection{Replies to One Message in Full}\label{supp:replies}
+
+The message is the one quoted at the beginning of the article: ``Every time my friend from university and I meet, we have the same argument about politics, almost word for word. Neither of us has changed our mind in fifteen years, and we both seem to look forward to it.'' Each reply is preceded by the model and the condition and, in parentheses, by its mean rating of depth.
+
+\medskip
+\input{generated/replies_full.tex}
+
+\subsection{Rating Instructions}\label{supp:instructions}
+
+The instructions of Studies~2 and 3 are reproduced below. Study~1 used the same criteria and also asked for a short reason for each score.
+
+\subsubsection{Depth}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1,breaklines=true]{generated/instrument_depth.txt}
+
+\subsubsection{Principles, Differentiation, and Integration}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1,breaklines=true]{generated/instrument_components.txt}
+
+\printbibliography
+\FloatBarrier
+\input{generated/tab_all_q.tex}
+\input{generated/tab_all_s.tex}
+\input{generated/tab_all_v.tex}
+\input{generated/tab_all_m.tex}
+\input{generated/tab_all_h.tex}
+
+\end{document}

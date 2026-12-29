@@ -1,0 +1,50 @@
+{
+ "ratings": [
+  {
+   "code": "938W2",
+   "depth_profundity": 2
+  },
+  {
+   "code": "ASZ6A",
+   "depth_profundity": 2
+  },
+  {
+   "code": "3676R",
+   "depth_profundity": 2
+  },
+  {
+   "code": "TLVPK",
+   "depth_profundity": 3
+  },
+  {
+   "code": "UE4X2",
+   "depth_profundity": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "neon",
+  "model": "gemini-4-neon-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_040.first.attempt1.1798487133057",
+  "seconds": 19.9,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "57e148e4-96fb-4ef7-b91a-ff7762ce1ac7",
+  "usage": {
+   "input_tokens": 1941,
+   "output_tokens": 1980,
+   "thinking_tokens": 1881,
+   "cache_read_tokens": 0,
+   "total_tokens": 3921
+  },
+  "served_model": [
+   "gemini-4-neon"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 20:45:53"
+ }
+}

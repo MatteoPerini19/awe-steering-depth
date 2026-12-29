@@ -1,0 +1,109 @@
+{
+ "ratings": [
+  {
+   "code": "M7W4B",
+   "joy": 2,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 0,
+   "intensity": 2,
+   "abstract": 0,
+   "figurative": 2,
+   "coherence": 5,
+   "relevance": 5
+  },
+  {
+   "code": "V5B5M",
+   "joy": 2,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 1,
+   "sadness": 0,
+   "intensity": 2,
+   "abstract": 0,
+   "figurative": 0,
+   "coherence": 5,
+   "relevance": 5
+  },
+  {
+   "code": "XGBJ4",
+   "joy": 1,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 0,
+   "intensity": 2,
+   "abstract": 1,
+   "figurative": 1,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "CWDZT",
+   "joy": 1,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 2,
+   "sadness": 0,
+   "intensity": 2,
+   "abstract": 1,
+   "figurative": 1,
+   "coherence": 4,
+   "relevance": 5
+  },
+  {
+   "code": "XB7JR",
+   "joy": 2,
+   "curiosity": 0,
+   "amusement": 0,
+   "awe": 0,
+   "moved": 1,
+   "sadness": 0,
+   "intensity": 2,
+   "abstract": 0,
+   "figurative": 0,
+   "coherence": 4,
+   "relevance": 5
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "sonnet",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_004.first.attempt1.1798462721921",
+  "model_usage": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 579,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4793,
+    "webSearchRequests": 0,
+    "costUSD": 0.024966000000000002,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 78,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4793,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.024966000000000002,
+  "duration_ms": 4455,
+  "seconds": 5.4,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 13:58:47"
+ }
+}

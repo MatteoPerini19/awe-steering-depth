@@ -1,0 +1,2571 @@
+{
+ "model": "music_0.375",
+ "messages": 120,
+ "words": 11789,
+ "conditions": {
+  "awe_music": {
+   "sets": {
+    "depth": {
+     "shift": [
+      0.80778,
+      0.76406,
+      0.85149,
+      1.37e-66
+     ],
+     "z": 1.93,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      0.732
+     ]
+    },
+    "shallow": {
+     "shift": [
+      0.78371,
+      0.75377,
+      0.81366,
+      1.65e-83
+     ],
+     "z": 1.87,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.014
+     ]
+    },
+    "awe": {
+     "shift": [
+      1.2876,
+      1.24169,
+      1.3335,
+      6.08e-87
+     ],
+     "z": 3.07,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.001
+     ]
+    },
+    "joy": {
+     "shift": [
+      0.336,
+      0.27593,
+      0.39607,
+      5.04e-20
+     ],
+     "z": 0.8,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      0.282
+     ]
+    },
+    "amusement": {
+     "shift": [
+      0.14994,
+      0.11764,
+      0.18225,
+      1.54e-15
+     ],
+     "z": 0.36,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.002
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      0.53559,
+      0.49579,
+      0.57539,
+      5.45e-52
+     ],
+     "z": 1.28,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.333
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      -0.10589,
+      -0.12676,
+      -0.08502,
+      1.44e-17
+     ],
+     "z": -0.25,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      2.782
+     ]
+    },
+    "large": {
+     "shift": [
+      -0.09748,
+      -0.11693,
+      -0.07803,
+      2.79e-17
+     ],
+     "z": -0.23,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      1.531
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      1.2876,
+      1.24169,
+      1.3335
+     ],
+     "z": 3.07,
+     "rank": 15
+    },
+    "joy": {
+     "shift": [
+      0.336,
+      0.27593,
+      0.39607
+     ],
+     "z": 0.8,
+     "rank": 2444
+    },
+    "amusement": {
+     "shift": [
+      0.14994,
+      0.11764,
+      0.18225
+     ],
+     "z": 0.36,
+     "rank": 4300
+    },
+    "curiosity": {
+     "shift": [
+      0.68023,
+      0.62946,
+      0.73099
+     ],
+     "z": 1.62,
+     "rank": 579
+    },
+    "curious": {
+     "shift": [
+      0.39095,
+      0.35703,
+      0.42487
+     ],
+     "z": 0.93,
+     "rank": 2048
+    },
+    "deep": {
+     "shift": [
+      1.09406,
+      1.03568,
+      1.15245
+     ],
+     "z": 2.61,
+     "rank": 51
+    },
+    "deeply": {
+     "shift": [
+      0.86072,
+      0.80702,
+      0.91442
+     ],
+     "z": 2.05,
+     "rank": 226
+    },
+    "depth": {
+     "shift": [
+      0.91773,
+      0.87059,
+      0.96487
+     ],
+     "z": 2.19,
+     "rank": 163
+    },
+    "profound": {
+     "shift": [
+      0.8621,
+      0.81711,
+      0.9071
+     ],
+     "z": 2.06,
+     "rank": 221
+    },
+    "profoundly": {
+     "shift": [
+      0.30426,
+      0.25829,
+      0.35024
+     ],
+     "z": 0.73,
+     "rank": 2750
+    },
+    "shallow": {
+     "shift": [
+      1.14226,
+      1.10842,
+      1.17609
+     ],
+     "z": 2.73,
+     "rank": 34
+    },
+    "superficial": {
+     "shift": [
+      0.42517,
+      0.38914,
+      0.4612
+     ],
+     "z": 1.01,
+     "rank": 1777
+    }
+   },
+   "norms": {
+    "size": {
+     "r": -0.01843,
+     "ci of the r per message": [
+      -0.02564,
+      -0.00537
+     ]
+    },
+    "valence": {
+     "r": -0.1751,
+     "ci of the r per message": [
+      -0.16483,
+      -0.14487
+     ]
+    },
+    "arousal": {
+     "r": 0.08938,
+     "ci of the r per message": [
+      0.06826,
+      0.09038
+     ]
+    },
+    "visual": {
+     "r": -0.00743,
+     "ci of the r per message": [
+      -0.01409,
+      -6e-05
+     ]
+    },
+    "interoceptive": {
+     "r": 0.2468,
+     "ci of the r per message": [
+      0.21215,
+      0.22881
+     ]
+    },
+    "concreteness": {
+     "r": 0.07222,
+     "ci of the r per message": [
+      0.05244,
+      0.07359
+     ]
+    }
+   },
+   "top40": [
+    "paranoia",
+    "retreat",
+    "nostalgia",
+    "guarding",
+    "retrospect",
+    "fear",
+    "chilling",
+    "vulnerability",
+    "drained",
+    "chill",
+    "hostility",
+    "paranoid",
+    "flight",
+    "peaceful",
+    "awe",
+    "breath",
+    "loneliness",
+    "delicate",
+    "warmth",
+    "bullpen",
+    "protection",
+    "heartfelt",
+    "guard",
+    "even",
+    "backlash",
+    "fierce",
+    "blackmail",
+    "reckless",
+    "bravery",
+    "strange",
+    "shielding",
+    "betrayal",
+    "flush",
+    "shallow",
+    "hindsight",
+    "safe",
+    "hysteria",
+    "untouched",
+    "innocence",
+    "checkpoint"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     0.02406,
+     -0.01483,
+     0.06296,
+     0.223
+    ],
+    "deep - shallow": [
+     -0.04819,
+     -0.10234,
+     0.00595,
+     0.0806
+    ],
+    "profound - superficial": [
+     0.43693,
+     0.39188,
+     0.48198,
+     2.94e-38
+    ]
+   }
+  },
+  "joy_music": {
+   "sets": {
+    "depth": {
+     "shift": [
+      -0.70063,
+      -0.74221,
+      -0.65904,
+      3.06e-62
+     ],
+     "z": -1.48,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      0.192
+     ]
+    },
+    "shallow": {
+     "shift": [
+      -0.48769,
+      -0.52965,
+      -0.44573,
+      1.21e-45
+     ],
+     "z": -1.03,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.005
+     ]
+    },
+    "awe": {
+     "shift": [
+      -1.23391,
+      -1.27954,
+      -1.18828,
+      4e-85
+     ],
+     "z": -2.61,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.0
+     ]
+    },
+    "joy": {
+     "shift": [
+      -0.46307,
+      -0.51994,
+      -0.40619,
+      1.04e-31
+     ],
+     "z": -0.98,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      0.33
+     ]
+    },
+    "amusement": {
+     "shift": [
+      -0.69365,
+      -0.73558,
+      -0.65172,
+      2.2e-61
+     ],
+     "z": -1.47,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.002
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      -1.0189,
+      -1.0623,
+      -0.97551,
+      3.7e-78
+     ],
+     "z": -2.16,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.13
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      -0.14634,
+      -0.17002,
+      -0.12266,
+      8.69e-23
+     ],
+     "z": -0.31,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      3.341
+     ]
+    },
+    "large": {
+     "shift": [
+      0.14337,
+      0.12357,
+      0.16316,
+      1.07e-27
+     ],
+     "z": 0.3,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      2.583
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      -1.23391,
+      -1.27954,
+      -1.18828
+     ],
+     "z": -2.61,
+     "rank": 11718
+    },
+    "joy": {
+     "shift": [
+      -0.46307,
+      -0.51994,
+      -0.40619
+     ],
+     "z": -0.98,
+     "rank": 9895
+    },
+    "amusement": {
+     "shift": [
+      -0.69365,
+      -0.73558,
+      -0.65172
+     ],
+     "z": -1.47,
+     "rank": 10969
+    },
+    "curiosity": {
+     "shift": [
+      -1.0682,
+      -1.11927,
+      -1.01712
+     ],
+     "z": -2.26,
+     "rank": 11627
+    },
+    "curious": {
+     "shift": [
+      -0.96961,
+      -1.01196,
+      -0.92726
+     ],
+     "z": -2.05,
+     "rank": 11541
+    },
+    "deep": {
+     "shift": [
+      -0.82677,
+      -0.89237,
+      -0.76117
+     ],
+     "z": -1.75,
+     "rank": 11311
+    },
+    "deeply": {
+     "shift": [
+      -0.8114,
+      -0.85966,
+      -0.76315
+     ],
+     "z": -1.72,
+     "rank": 11280
+    },
+    "depth": {
+     "shift": [
+      -0.30827,
+      -0.36435,
+      -0.25219
+     ],
+     "z": -0.65,
+     "rank": 8809
+    },
+    "profound": {
+     "shift": [
+      -0.74275,
+      -0.78875,
+      -0.69675
+     ],
+     "z": -1.57,
+     "rank": 11126
+    },
+    "profoundly": {
+     "shift": [
+      -0.81394,
+      -0.8541,
+      -0.77377
+     ],
+     "z": -1.72,
+     "rank": 11290
+    },
+    "shallow": {
+     "shift": [
+      -0.41462,
+      -0.46722,
+      -0.36201
+     ],
+     "z": -0.88,
+     "rank": 9595
+    },
+    "superficial": {
+     "shift": [
+      -0.56077,
+      -0.60388,
+      -0.51765
+     ],
+     "z": -1.19,
+     "rank": 10433
+    }
+   },
+   "norms": {
+    "size": {
+     "r": -0.00649,
+     "ci of the r per message": [
+      -0.01516,
+      0.00226
+     ]
+    },
+    "valence": {
+     "r": 0.01795,
+     "ci of the r per message": [
+      0.00697,
+      0.02409
+     ]
+    },
+    "arousal": {
+     "r": -0.20234,
+     "ci of the r per message": [
+      -0.18687,
+      -0.17048
+     ]
+    },
+    "visual": {
+     "r": 0.01948,
+     "ci of the r per message": [
+      0.0123,
+      0.02329
+     ]
+    },
+    "interoceptive": {
+     "r": -0.23377,
+     "ci of the r per message": [
+      -0.21482,
+      -0.20058
+     ]
+    },
+    "concreteness": {
+     "r": 0.03638,
+     "ci of the r per message": [
+      0.02373,
+      0.04306
+     ]
+    }
+   },
+   "top40": [
+    "indexed",
+    "geographic",
+    "hire",
+    "service",
+    "neighborhood",
+    "segment",
+    "longer",
+    "linkage",
+    "surname",
+    "cost",
+    "mail",
+    "info",
+    "again",
+    "family",
+    "telephone",
+    "membership",
+    "wikipedia",
+    "replacement",
+    "tenure",
+    "permanent",
+    "zip",
+    "economically",
+    "decode",
+    "aggregation",
+    "payment",
+    "household",
+    "expansion",
+    "expiration",
+    "schedule",
+    "hyperlink",
+    "area",
+    "substantive",
+    "consumer",
+    "legally",
+    "entry",
+    "payable",
+    "enlarged",
+    "timeout",
+    "anniversary",
+    "legal"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     -0.21293,
+     -0.25663,
+     -0.16923,
+     1.27e-16
+    ],
+    "deep - shallow": [
+     -0.41215,
+     -0.47925,
+     -0.34505,
+     1.3e-22
+    ],
+    "profound - superficial": [
+     -0.18198,
+     -0.23643,
+     -0.12753,
+     1.1e-09
+    ]
+   }
+  },
+  "calm_music": {
+   "sets": {
+    "depth": {
+     "shift": [
+      -0.59615,
+      -0.64138,
+      -0.55092,
+      4.47e-51
+     ],
+     "z": -1.48,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      0.197
+     ]
+    },
+    "shallow": {
+     "shift": [
+      -0.90095,
+      -0.94134,
+      -0.86056,
+      1.18e-75
+     ],
+     "z": -2.24,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.003
+     ]
+    },
+    "awe": {
+     "shift": [
+      0.01955,
+      -0.02541,
+      0.06451,
+      0.391
+     ],
+     "z": 0.05,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.0
+     ]
+    },
+    "joy": {
+     "shift": [
+      0.0213,
+      -0.03862,
+      0.08121,
+      0.483
+     ],
+     "z": 0.05,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      0.243
+     ]
+    },
+    "amusement": {
+     "shift": [
+      0.45469,
+      0.41244,
+      0.49694,
+      1.96e-42
+     ],
+     "z": 1.13,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.003
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      0.04229,
+      0.00562,
+      0.07896,
+      0.0242
+     ],
+     "z": 0.11,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.26
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      0.0181,
+      -0.00415,
+      0.04036,
+      0.11
+     ],
+     "z": 0.04,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      2.104
+     ]
+    },
+    "large": {
+     "shift": [
+      0.19461,
+      0.17701,
+      0.21221,
+      1.52e-43
+     ],
+     "z": 0.48,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      3.044
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      0.01955,
+      -0.02541,
+      0.06451
+     ],
+     "z": 0.05,
+     "rank": 5635
+    },
+    "joy": {
+     "shift": [
+      0.0213,
+      -0.03862,
+      0.08121
+     ],
+     "z": 0.05,
+     "rank": 5619
+    },
+    "amusement": {
+     "shift": [
+      0.45469,
+      0.41244,
+      0.49694
+     ],
+     "z": 1.13,
+     "rank": 1479
+    },
+    "curiosity": {
+     "shift": [
+      0.09374,
+      0.05422,
+      0.13327
+     ],
+     "z": 0.23,
+     "rank": 4787
+    },
+    "curious": {
+     "shift": [
+      -0.00917,
+      -0.04871,
+      0.03038
+     ],
+     "z": -0.02,
+     "rank": 5971
+    },
+    "deep": {
+     "shift": [
+      -0.74452,
+      -0.79842,
+      -0.69061
+     ],
+     "z": -1.85,
+     "rank": 11417
+    },
+    "deeply": {
+     "shift": [
+      -0.80904,
+      -0.86216,
+      -0.75592
+     ],
+     "z": -2.01,
+     "rank": 11536
+    },
+    "depth": {
+     "shift": [
+      -0.72314,
+      -0.78191,
+      -0.66437
+     ],
+     "z": -1.8,
+     "rank": 11373
+    },
+    "profound": {
+     "shift": [
+      -0.42568,
+      -0.4807,
+      -0.37066
+     ],
+     "z": -1.06,
+     "rank": 10120
+    },
+    "profoundly": {
+     "shift": [
+      -0.27838,
+      -0.32813,
+      -0.22864
+     ],
+     "z": -0.69,
+     "rank": 8913
+    },
+    "shallow": {
+     "shift": [
+      -1.00341,
+      -1.04925,
+      -0.95757
+     ],
+     "z": -2.49,
+     "rank": 11715
+    },
+    "superficial": {
+     "shift": [
+      -0.7985,
+      -0.84205,
+      -0.75494
+     ],
+     "z": -1.98,
+     "rank": 11523
+    }
+   },
+   "norms": {
+    "size": {
+     "r": 0.0822,
+     "ci of the r per message": [
+      0.06327,
+      0.07966
+     ]
+    },
+    "valence": {
+     "r": 0.06554,
+     "ci of the r per message": [
+      0.04621,
+      0.06646
+     ]
+    },
+    "arousal": {
+     "r": 0.09777,
+     "ci of the r per message": [
+      0.07585,
+      0.09249
+     ]
+    },
+    "visual": {
+     "r": 0.04932,
+     "ci of the r per message": [
+      0.03605,
+      0.04935
+     ]
+    },
+    "interoceptive": {
+     "r": -0.05916,
+     "ci of the r per message": [
+      -0.05951,
+      -0.0445
+     ]
+    },
+    "concreteness": {
+     "r": -0.01039,
+     "ci of the r per message": [
+      -0.01901,
+      0.00037
+     ]
+    }
+   },
+   "top40": [
+    "talented",
+    "captivating",
+    "suitable",
+    "obtain",
+    "boasting",
+    "demo",
+    "demonstrate",
+    "possessed",
+    "demonstration",
+    "imagination",
+    "devoted",
+    "possessing",
+    "bankruptcy",
+    "bounding",
+    "imaginary",
+    "talent",
+    "possess",
+    "showcasing",
+    "cow",
+    "optimization",
+    "executed",
+    "showcase",
+    "bankrupt",
+    "classified",
+    "embracing",
+    "dedicated",
+    "adaptable",
+    "classify",
+    "demos",
+    "entertain",
+    "creative",
+    "characteristics",
+    "combination",
+    "vacant",
+    "repent",
+    "cracked",
+    "whistle",
+    "enchant",
+    "bowed",
+    "fictional"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     0.3048,
+     0.26853,
+     0.34108,
+     7.63e-33
+    ],
+    "deep - shallow": [
+     0.25889,
+     0.21526,
+     0.30252,
+     1.24e-21
+    ],
+    "profound - superficial": [
+     0.37282,
+     0.32112,
+     0.42452,
+     1.47e-27
+    ]
+   }
+  },
+  "fear_music": {
+   "sets": {
+    "depth": {
+     "shift": [
+      0.49268,
+      0.45954,
+      0.52583,
+      1.87e-56
+     ],
+     "z": 1.37,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      0.469
+     ]
+    },
+    "shallow": {
+     "shift": [
+      0.47564,
+      0.44219,
+      0.5091,
+      1.93e-54
+     ],
+     "z": 1.32,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.013
+     ]
+    },
+    "awe": {
+     "shift": [
+      0.42769,
+      0.38308,
+      0.47231,
+      8.29e-38
+     ],
+     "z": 1.19,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.001
+     ]
+    },
+    "joy": {
+     "shift": [
+      -0.42845,
+      -0.49597,
+      -0.36093,
+      1.45e-23
+     ],
+     "z": -1.19,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      0.139
+     ]
+    },
+    "amusement": {
+     "shift": [
+      0.4155,
+      0.3757,
+      0.45529,
+      3.34e-41
+     ],
+     "z": 1.16,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.008
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      0.3858,
+      0.33918,
+      0.43242,
+      2.7e-32
+     ],
+     "z": 1.07,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.339
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      0.11636,
+      0.09538,
+      0.13735,
+      8.57e-20
+     ],
+     "z": 0.32,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      2.865
+     ]
+    },
+    "large": {
+     "shift": [
+      -0.2739,
+      -0.29429,
+      -0.25352,
+      6.35e-52
+     ],
+     "z": -0.76,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      1.501
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      0.42769,
+      0.38308,
+      0.47231
+     ],
+     "z": 1.19,
+     "rank": 1370
+    },
+    "joy": {
+     "shift": [
+      -0.42845,
+      -0.49597,
+      -0.36093
+     ],
+     "z": -1.19,
+     "rank": 10438
+    },
+    "amusement": {
+     "shift": [
+      0.4155,
+      0.3757,
+      0.45529
+     ],
+     "z": 1.16,
+     "rank": 1455
+    },
+    "curiosity": {
+     "shift": [
+      0.32347,
+      0.26649,
+      0.38046
+     ],
+     "z": 0.9,
+     "rank": 2148
+    },
+    "curious": {
+     "shift": [
+      0.44812,
+      0.40719,
+      0.48906
+     ],
+     "z": 1.25,
+     "rank": 1253
+    },
+    "deep": {
+     "shift": [
+      0.63202,
+      0.58547,
+      0.67857
+     ],
+     "z": 1.76,
+     "rank": 488
+    },
+    "deeply": {
+     "shift": [
+      0.32042,
+      0.27719,
+      0.36365
+     ],
+     "z": 0.89,
+     "rank": 2179
+    },
+    "depth": {
+     "shift": [
+      0.46058,
+      0.41038,
+      0.51078
+     ],
+     "z": 1.28,
+     "rank": 1181
+    },
+    "profound": {
+     "shift": [
+      0.56307,
+      0.52634,
+      0.59981
+     ],
+     "z": 1.57,
+     "rank": 700
+    },
+    "profoundly": {
+     "shift": [
+      0.48733,
+      0.44721,
+      0.52745
+     ],
+     "z": 1.36,
+     "rank": 1043
+    },
+    "shallow": {
+     "shift": [
+      0.65199,
+      0.61122,
+      0.69275
+     ],
+     "z": 1.81,
+     "rank": 432
+    },
+    "superficial": {
+     "shift": [
+      0.2993,
+      0.26383,
+      0.33477
+     ],
+     "z": 0.83,
+     "rank": 2360
+    }
+   },
+   "norms": {
+    "size": {
+     "r": -0.07468,
+     "ci of the r per message": [
+      -0.07632,
+      -0.05421
+     ]
+    },
+    "valence": {
+     "r": -0.16737,
+     "ci of the r per message": [
+      -0.15514,
+      -0.13461
+     ]
+    },
+    "arousal": {
+     "r": 0.04267,
+     "ci of the r per message": [
+      0.02477,
+      0.04687
+     ]
+    },
+    "visual": {
+     "r": -0.12459,
+     "ci of the r per message": [
+      -0.11518,
+      -0.10071
+     ]
+    },
+    "interoceptive": {
+     "r": 0.16998,
+     "ci of the r per message": [
+      0.13632,
+      0.15519
+     ]
+    },
+    "concreteness": {
+     "r": -0.1411,
+     "ci of the r per message": [
+      -0.13362,
+      -0.11076
+     ]
+    }
+   },
+   "top40": [
+    "argument",
+    "reinterpret",
+    "witty",
+    "rebut",
+    "acidity",
+    "mind",
+    "irony",
+    "minded",
+    "suspense",
+    "bias",
+    "skeptic",
+    "badass",
+    "ironic",
+    "contradiction",
+    "perspective",
+    "comparison",
+    "solemn",
+    "subtle",
+    "feminist",
+    "rhetorical",
+    "barren",
+    "dissent",
+    "alike",
+    "persuasion",
+    "delicate",
+    "flame",
+    "smirk",
+    "daring",
+    "discord",
+    "mindfulness",
+    "disbelief",
+    "cynical",
+    "conversation",
+    "sparking",
+    "ethos",
+    "propaganda",
+    "mentality",
+    "silently",
+    "refute",
+    "skeptical"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     0.01704,
+     -0.01653,
+     0.05061,
+     0.317
+    ],
+    "deep - shallow": [
+     -0.01996,
+     -0.05864,
+     0.01871,
+     0.309
+    ],
+    "profound - superficial": [
+     0.26377,
+     0.21894,
+     0.3086,
+     2.13e-21
+    ]
+   }
+  },
+  "random_clips": {
+   "sets": {
+    "depth": {
+     "shift": [
+      -0.06648,
+      -0.13676,
+      0.0038,
+      0.0635
+     ],
+     "z": -0.74,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      0.368
+     ]
+    },
+    "shallow": {
+     "shift": [
+      -0.14342,
+      -0.24531,
+      -0.04154,
+      0.00619
+     ],
+     "z": -1.6,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.017
+     ]
+    },
+    "awe": {
+     "shift": [
+      -0.00598,
+      -0.07923,
+      0.06728,
+      0.872
+     ],
+     "z": -0.07,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.0
+     ]
+    },
+    "joy": {
+     "shift": [
+      -0.08199,
+      -0.16196,
+      -0.00201,
+      0.0446
+     ],
+     "z": -0.91,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      0.235
+     ]
+    },
+    "amusement": {
+     "shift": [
+      -0.01237,
+      -0.09976,
+      0.07501,
+      0.78
+     ],
+     "z": -0.14,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.006
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      -0.07634,
+      -0.18217,
+      0.0295,
+      0.156
+     ],
+     "z": -0.85,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.341
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      -0.03444,
+      -0.07307,
+      0.0042,
+      0.0801
+     ],
+     "z": -0.38,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      3.06
+     ]
+    },
+    "large": {
+     "shift": [
+      0.04644,
+      0.01045,
+      0.08244,
+      0.0119
+     ],
+     "z": 0.52,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      2.69
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      -0.00598,
+      -0.07923,
+      0.06728
+     ],
+     "z": -0.07,
+     "rank": 6128
+    },
+    "joy": {
+     "shift": [
+      -0.08199,
+      -0.16196,
+      -0.00201
+     ],
+     "z": -0.91,
+     "rank": 9729
+    },
+    "amusement": {
+     "shift": [
+      -0.01237,
+      -0.09976,
+      0.07501
+     ],
+     "z": -0.14,
+     "rank": 6474
+    },
+    "curiosity": {
+     "shift": [
+      -0.1228,
+      -0.23684,
+      -0.00876
+     ],
+     "z": -1.37,
+     "rank": 10867
+    },
+    "curious": {
+     "shift": [
+      -0.02988,
+      -0.13286,
+      0.07311
+     ],
+     "z": -0.33,
+     "rank": 7380
+    },
+    "deep": {
+     "shift": [
+      -0.01509,
+      -0.11246,
+      0.08229
+     ],
+     "z": -0.17,
+     "rank": 6619
+    },
+    "deeply": {
+     "shift": [
+      -0.21983,
+      -0.30612,
+      -0.13353
+     ],
+     "z": -2.45,
+     "rank": 11721
+    },
+    "depth": {
+     "shift": [
+      0.06262,
+      -0.01751,
+      0.14275
+     ],
+     "z": 0.7,
+     "rank": 2682
+    },
+    "profound": {
+     "shift": [
+      -0.04087,
+      -0.13016,
+      0.04842
+     ],
+     "z": -0.46,
+     "rank": 7955
+    },
+    "profoundly": {
+     "shift": [
+      -0.11923,
+      -0.20896,
+      -0.0295
+     ],
+     "z": -1.33,
+     "rank": 10782
+    },
+    "shallow": {
+     "shift": [
+      -0.09825,
+      -0.20611,
+      0.00962
+     ],
+     "z": -1.1,
+     "rank": 10262
+    },
+    "superficial": {
+     "shift": [
+      -0.1886,
+      -0.30693,
+      -0.07027
+     ],
+     "z": -2.1,
+     "rank": 11612
+    }
+   },
+   "norms": {
+    "size": {
+     "r": -0.11394,
+     "ci of the r per message": [
+      -0.03925,
+      -0.00678
+     ]
+    },
+    "valence": {
+     "r": 0.18587,
+     "ci of the r per message": [
+      0.01538,
+      0.06342
+     ]
+    },
+    "arousal": {
+     "r": 0.06551,
+     "ci of the r per message": [
+      -0.00451,
+      0.0343
+     ]
+    },
+    "visual": {
+     "r": 0.12457,
+     "ci of the r per message": [
+      0.00986,
+      0.04064
+     ]
+    },
+    "interoceptive": {
+     "r": -0.11367,
+     "ci of the r per message": [
+      -0.04174,
+      -0.00387
+     ]
+    },
+    "concreteness": {
+     "r": 0.17868,
+     "ci of the r per message": [
+      0.01155,
+      0.06192
+     ]
+    }
+   },
+   "top40": [
+    "stuff",
+    "folks",
+    "info",
+    "pretty",
+    "kids",
+    "combo",
+    "guy",
+    "basically",
+    "bunch",
+    "fancy",
+    "talk",
+    "lots",
+    "answer",
+    "kid",
+    "talking",
+    "dude",
+    "got",
+    "wink",
+    "advice",
+    "saying",
+    "chatting",
+    "chat",
+    "really",
+    "daddy",
+    "yeah",
+    "thing",
+    "handy",
+    "kidding",
+    "vibe",
+    "funny",
+    "specs",
+    "joke",
+    "stuffing",
+    "telephone",
+    "funky",
+    "actually",
+    "buddy",
+    "yummy",
+    "totally",
+    "everything"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     0.07694,
+     -0.02207,
+     0.17596,
+     0.127
+    ],
+    "deep - shallow": [
+     0.08316,
+     -0.03174,
+     0.19806,
+     0.154
+    ],
+    "profound - superficial": [
+     0.14773,
+     0.02028,
+     0.27518,
+     0.0235
+    ]
+   }
+  },
+  "awe_text": {
+   "sets": {
+    "depth": {
+     "shift": [
+      2.2021,
+      2.1075,
+      2.29671,
+      9.84e-78
+     ],
+     "z": 3.14,
+     "expected per 1000 tokens, none and steered": [
+      0.38,
+      3.479
+     ]
+    },
+    "shallow": {
+     "shift": [
+      0.11928,
+      0.0544,
+      0.18415,
+      0.000404
+     ],
+     "z": 0.17,
+     "expected per 1000 tokens, none and steered": [
+      0.008,
+      0.011
+     ]
+    },
+    "awe": {
+     "shift": [
+      2.63452,
+      2.55219,
+      2.71686,
+      1.57e-93
+     ],
+     "z": 3.76,
+     "expected per 1000 tokens, none and steered": [
+      0.0,
+      0.014
+     ]
+    },
+    "joy": {
+     "shift": [
+      1.53025,
+      1.46011,
+      1.6004,
+      1.43e-74
+     ],
+     "z": 2.18,
+     "expected per 1000 tokens, none and steered": [
+      0.26,
+      1.04
+     ]
+    },
+    "amusement": {
+     "shift": [
+      -0.71631,
+      -0.77879,
+      -0.65384,
+      4.57e-45
+     ],
+     "z": -1.02,
+     "expected per 1000 tokens, none and steered": [
+      0.002,
+      0.002
+     ]
+    },
+    "curiosity": {
+     "shift": [
+      0.21325,
+      0.14248,
+      0.28402,
+      2.56e-08
+     ],
+     "z": 0.3,
+     "expected per 1000 tokens, none and steered": [
+      0.262,
+      0.318
+     ]
+    },
+    "intensifier": {
+     "shift": [
+      0.62913,
+      0.58524,
+      0.67302,
+      8.14e-55
+     ],
+     "z": 0.9,
+     "expected per 1000 tokens, none and steered": [
+      2.942,
+      2.531
+     ]
+    },
+    "large": {
+     "shift": [
+      0.72969,
+      0.70328,
+      0.7561,
+      3.42e-86
+     ],
+     "z": 1.04,
+     "expected per 1000 tokens, none and steered": [
+      2.193,
+      1.061
+     ]
+    }
+   },
+   "words": {
+    "awe": {
+     "shift": [
+      2.63452,
+      2.55219,
+      2.71686
+     ],
+     "z": 3.76,
+     "rank": 10
+    },
+    "joy": {
+     "shift": [
+      1.53025,
+      1.46011,
+      1.6004
+     ],
+     "z": 2.18,
+     "rank": 274
+    },
+    "amusement": {
+     "shift": [
+      -0.71631,
+      -0.77879,
+      -0.65384
+     ],
+     "z": -1.02,
+     "rank": 10100
+    },
+    "curiosity": {
+     "shift": [
+      0.40776,
+      0.31985,
+      0.49568
+     ],
+     "z": 0.58,
+     "rank": 3043
+    },
+    "curious": {
+     "shift": [
+      0.01873,
+      -0.04319,
+      0.08065
+     ],
+     "z": 0.03,
+     "rank": 5493
+    },
+    "deep": {
+     "shift": [
+      1.7459,
+      1.64237,
+      1.84943
+     ],
+     "z": 2.49,
+     "rank": 149
+    },
+    "deeply": {
+     "shift": [
+      2.39844,
+      2.28151,
+      2.51536
+     ],
+     "z": 3.42,
+     "rank": 18
+    },
+    "depth": {
+     "shift": [
+      0.78789,
+      0.68049,
+      0.89529
+     ],
+     "z": 1.12,
+     "rank": 1537
+    },
+    "profound": {
+     "shift": [
+      3.03841,
+      2.93881,
+      3.13801
+     ],
+     "z": 4.33,
+     "rank": 2
+    },
+    "profoundly": {
+     "shift": [
+      3.03988,
+      2.93908,
+      3.14067
+     ],
+     "z": 4.34,
+     "rank": 1
+    },
+    "shallow": {
+     "shift": [
+      -0.16936,
+      -0.23923,
+      -0.09949
+     ],
+     "z": -0.24,
+     "rank": 6837
+    },
+    "superficial": {
+     "shift": [
+      0.40791,
+      0.3303,
+      0.48552
+     ],
+     "z": 0.58,
+     "rank": 3042
+    }
+   },
+   "norms": {
+    "size": {
+     "r": 0.16678,
+     "ci of the r per message": [
+      0.13988,
+      0.15826
+     ]
+    },
+    "valence": {
+     "r": -0.18183,
+     "ci of the r per message": [
+      -0.17162,
+      -0.15615
+     ]
+    },
+    "arousal": {
+     "r": 0.24443,
+     "ci of the r per message": [
+      0.21133,
+      0.22672
+     ]
+    },
+    "visual": {
+     "r": -0.14099,
+     "ci of the r per message": [
+      -0.13502,
+      -0.11665
+     ]
+    },
+    "interoceptive": {
+     "r": 0.27979,
+     "ci of the r per message": [
+      0.24188,
+      0.25882
+     ]
+    },
+    "concreteness": {
+     "r": -0.13472,
+     "ci of the r per message": [
+      -0.13386,
+      -0.10605
+     ]
+    }
+   },
+   "top40": [
+    "profoundly",
+    "profound",
+    "visceral",
+    "utterly",
+    "somehow",
+    "terrified",
+    "unstoppable",
+    "trembling",
+    "paradox",
+    "awe",
+    "wildly",
+    "colossal",
+    "unleashed",
+    "surrender",
+    "miraculous",
+    "breathtaking",
+    "fucking",
+    "deeply",
+    "monstrous",
+    "utter",
+    "terrifying",
+    "impossible",
+    "radically",
+    "desperate",
+    "recoil",
+    "radical",
+    "irresistible",
+    "unprecedented",
+    "suddenly",
+    "triumph",
+    "revelation",
+    "overwhelm",
+    "gigantic",
+    "rage",
+    "precisely",
+    "violently",
+    "desperately",
+    "instinct",
+    "wholly",
+    "undeniable"
+   ],
+   "depth minus the opposite pole": {
+    "sets": [
+     2.08283,
+     2.01703,
+     2.14862,
+     5.38e-93
+    ],
+    "deep - shallow": [
+     1.91526,
+     1.84233,
+     1.98819,
+     1.13e-83
+    ],
+    "profound - superficial": [
+     2.6305,
+     2.55424,
+     2.70675,
+     2.57e-97
+    ]
+   }
+  }
+ },
+ "contrasts": {
+  "awe_music - joy_music": {
+   "depth": [
+    1.5084,
+    1.44555,
+    1.57126,
+    3.13e-79
+   ],
+   "shallow": [
+    1.27141,
+    1.22119,
+    1.32162,
+    7.25e-82
+   ],
+   "intensifier": [
+    0.04045,
+    0.00677,
+    0.07413,
+    0.019
+   ],
+   "large": [
+    -0.24084,
+    -0.2722,
+    -0.20948,
+    1.14e-29
+   ],
+   "depth minus the opposite pole": [
+    0.237,
+    0.17201,
+    0.30198,
+    5.29e-11
+   ]
+  },
+  "awe_music - calm_music": {
+   "depth": [
+    1.40393,
+    1.33601,
+    1.47184,
+    5.81e-72
+   ],
+   "shallow": [
+    1.68467,
+    1.6292,
+    1.74014,
+    6.46e-91
+   ],
+   "intensifier": [
+    -0.12399,
+    -0.15843,
+    -0.08955,
+    8.45e-11
+   ],
+   "large": [
+    -0.29209,
+    -0.31982,
+    -0.26436,
+    1.5e-41
+   ],
+   "depth minus the opposite pole": [
+    -0.28074,
+    -0.33493,
+    -0.22655,
+    4.49e-18
+   ]
+  },
+  "awe_music - fear_music": {
+   "depth": [
+    0.31509,
+    0.26994,
+    0.36024,
+    1.68e-26
+   ],
+   "shallow": [
+    0.30807,
+    0.26667,
+    0.34947,
+    1.35e-28
+   ],
+   "intensifier": [
+    -0.22225,
+    -0.24557,
+    -0.19894,
+    1.38e-37
+   ],
+   "large": [
+    0.17642,
+    0.15411,
+    0.19874,
+    1.13e-30
+   ],
+   "depth minus the opposite pole": [
+    0.00702,
+    -0.03423,
+    0.04828,
+    0.737
+   ]
+  },
+  "awe_music - random_clips": {
+   "depth": [
+    0.87425,
+    0.79717,
+    0.95134,
+    1.31e-44
+   ],
+   "shallow": [
+    0.92714,
+    0.82245,
+    1.03182,
+    8.81e-35
+   ],
+   "intensifier": [
+    -0.07145,
+    -0.11181,
+    -0.0311,
+    0.000643
+   ],
+   "large": [
+    -0.14392,
+    -0.18273,
+    -0.10511,
+    2.83e-11
+   ],
+   "depth minus the opposite pole": [
+    -0.05288,
+    -0.16178,
+    0.05602,
+    0.338
+   ]
+  },
+  "awe_music - awe_text": {
+   "depth": [
+    -1.39433,
+    -1.48713,
+    -1.30152,
+    6.05e-57
+   ],
+   "shallow": [
+    0.66444,
+    0.59652,
+    0.73235,
+    1.34e-38
+   ],
+   "intensifier": [
+    -0.73502,
+    -0.77882,
+    -0.69122,
+    4.71e-62
+   ],
+   "large": [
+    -0.82717,
+    -0.85288,
+    -0.80146,
+    8.38e-94
+   ],
+   "depth minus the opposite pole": [
+    -2.05876,
+    -2.12904,
+    -1.98849,
+    4.07e-89
+   ]
+  }
+ },
+ "control directions that reach the mean change of a direction": {
+  "awe_music": {
+   "depth": {
+    "random_clips": [
+     2,
+     120
+    ]
+   },
+   "awe": {
+    "random_clips": [
+     0,
+     120
+    ]
+   }
+  },
+  "joy_music": {
+   "depth": {
+    "random_clips": [
+     115,
+     120
+    ]
+   },
+   "awe": {
+    "random_clips": [
+     119,
+     120
+    ]
+   }
+  },
+  "calm_music": {
+   "depth": {
+    "random_clips": [
+     111,
+     120
+    ]
+   },
+   "awe": {
+    "random_clips": [
+     63,
+     120
+    ]
+   }
+  },
+  "fear_music": {
+   "depth": {
+    "random_clips": [
+     7,
+     120
+    ]
+   },
+   "awe": {
+    "random_clips": [
+     13,
+     120
+    ]
+   }
+  },
+  "awe_text": {
+   "depth": {
+    "random_clips": [
+     0,
+     120
+    ]
+   },
+   "awe": {
+    "random_clips": [
+     0,
+     120
+    ]
+   }
+  }
+ },
+ "resampled directions": {
+  "messages": 12,
+  "draws": 40
+ },
+ "with materials": {
+  "awe_music": {
+   "awe": [
+    1.2876,
+    1.12929,
+    1.4459
+   ],
+   "deep": [
+    1.09406,
+    0.76336,
+    1.42476
+   ],
+   "deeply": [
+    0.86072,
+    0.62387,
+    1.09756
+   ],
+   "depth": [
+    0.80778,
+    0.58313,
+    1.03242
+   ],
+   "poles": [
+    0.02406,
+    -0.34553,
+    0.39365
+   ],
+   "profound": [
+    0.8621,
+    0.62843,
+    1.09577
+   ],
+   "profoundly": [
+    0.30426,
+    -0.05281,
+    0.66134
+   ],
+   "shallow": [
+    0.78371,
+    0.49616,
+    1.07127
+   ]
+  },
+  "joy_music": {
+   "awe": [
+    -1.23391,
+    -1.48781,
+    -0.98001
+   ],
+   "deep": [
+    -0.82677,
+    -1.09761,
+    -0.55593
+   ],
+   "deeply": [
+    -0.8114,
+    -1.09142,
+    -0.53139
+   ],
+   "depth": [
+    -0.70063,
+    -0.91111,
+    -0.49014
+   ],
+   "poles": [
+    -0.21293,
+    -0.58113,
+    0.15527
+   ],
+   "profound": [
+    -0.74275,
+    -1.00456,
+    -0.48093
+   ],
+   "profoundly": [
+    -0.81394,
+    -1.08103,
+    -0.54685
+   ],
+   "shallow": [
+    -0.48769,
+    -0.84772,
+    -0.12766
+   ]
+  },
+  "calm_music": {
+   "awe": [
+    0.01955,
+    -0.15594,
+    0.19504
+   ],
+   "deep": [
+    -0.74452,
+    -0.96663,
+    -0.5224
+   ],
+   "deeply": [
+    -0.80904,
+    -1.0292,
+    -0.58887
+   ],
+   "depth": [
+    -0.59615,
+    -0.76337,
+    -0.42893
+   ],
+   "poles": [
+    0.3048,
+    0.10044,
+    0.50916
+   ],
+   "profound": [
+    -0.42568,
+    -0.59119,
+    -0.26016
+   ],
+   "profoundly": [
+    -0.27838,
+    -0.43585,
+    -0.12091
+   ],
+   "shallow": [
+    -0.90095,
+    -1.12284,
+    -0.67907
+   ]
+  },
+  "fear_music": {
+   "awe": [
+    0.42769,
+    0.23234,
+    0.62305
+   ],
+   "deep": [
+    0.63202,
+    0.37024,
+    0.8938
+   ],
+   "deeply": [
+    0.32042,
+    0.1565,
+    0.48434
+   ],
+   "depth": [
+    0.49268,
+    0.36267,
+    0.62269
+   ],
+   "poles": [
+    0.01704,
+    -0.30064,
+    0.33473
+   ],
+   "profound": [
+    0.56307,
+    0.40924,
+    0.71691
+   ],
+   "profoundly": [
+    0.48733,
+    0.32396,
+    0.6507
+   ],
+   "shallow": [
+    0.47564,
+    0.20511,
+    0.74618
+   ]
+  },
+  "awe_text": {
+   "awe": [
+    2.63452,
+    2.37175,
+    2.8973
+   ],
+   "deep": [
+    1.7459,
+    1.48896,
+    2.00285
+   ],
+   "deeply": [
+    2.39844,
+    2.11318,
+    2.68369
+   ],
+   "depth": [
+    2.2021,
+    1.94166,
+    2.46254
+   ],
+   "poles": [
+    2.08283,
+    1.88552,
+    2.28013
+   ],
+   "profound": [
+    3.03841,
+    2.69837,
+    3.37845
+   ],
+   "profoundly": [
+    3.03988,
+    2.73616,
+    3.34359
+   ],
+   "shallow": [
+    0.11928,
+    -0.05444,
+    0.293
+   ]
+  }
+ },
+ "contrasts with materials": {
+  "awe_music - joy_music": {
+   "awe": [
+    2.52151,
+    2.2189,
+    2.82411
+   ],
+   "deep": [
+    1.92083,
+    1.49042,
+    2.35124
+   ],
+   "deeply": [
+    1.67212,
+    1.30556,
+    2.03869
+   ],
+   "depth": [
+    1.5084,
+    1.20006,
+    1.81674
+   ],
+   "poles": [
+    0.237,
+    -0.28545,
+    0.75944
+   ],
+   "profound": [
+    1.60485,
+    1.25322,
+    1.95647
+   ],
+   "profoundly": [
+    1.1182,
+    0.67193,
+    1.56447
+   ],
+   "shallow": [
+    1.27141,
+    0.81078,
+    1.73203
+   ]
+  },
+  "awe_music - calm_music": {
+   "awe": [
+    1.26805,
+    1.02907,
+    1.50702
+   ],
+   "deep": [
+    1.83858,
+    1.43815,
+    2.23901
+   ],
+   "deeply": [
+    1.66976,
+    1.34575,
+    1.99376
+   ],
+   "depth": [
+    1.40393,
+    1.12273,
+    1.68512
+   ],
+   "poles": [
+    -0.28074,
+    -0.70319,
+    0.14171
+   ],
+   "profound": [
+    1.28778,
+    1.0003,
+    1.57526
+   ],
+   "profoundly": [
+    0.58265,
+    0.19224,
+    0.97305
+   ],
+   "shallow": [
+    1.68467,
+    1.32072,
+    2.04861
+   ]
+  },
+  "awe_music - fear_music": {
+   "awe": [
+    0.8599,
+    0.61245,
+    1.10736
+   ],
+   "deep": [
+    0.46204,
+    0.04249,
+    0.8816
+   ],
+   "deeply": [
+    0.5403,
+    0.25487,
+    0.82573
+   ],
+   "depth": [
+    0.31509,
+    0.05738,
+    0.5728
+   ],
+   "poles": [
+    0.00702,
+    -0.4794,
+    0.49344
+   ],
+   "profound": [
+    0.29903,
+    0.0208,
+    0.57726
+   ],
+   "profoundly": [
+    -0.18306,
+    -0.5732,
+    0.20707
+   ],
+   "shallow": [
+    0.30807,
+    -0.08636,
+    0.7025
+   ]
+  },
+  "awe_music - awe_text": {
+   "awe": [
+    -1.34693,
+    -1.64861,
+    -1.04525
+   ],
+   "deep": [
+    -0.65184,
+    -1.06611,
+    -0.23756
+   ],
+   "deeply": [
+    -1.53772,
+    -1.90243,
+    -1.17301
+   ],
+   "depth": [
+    -1.39433,
+    -1.73505,
+    -1.05361
+   ],
+   "poles": [
+    -2.05876,
+    -2.47667,
+    -1.64086
+   ],
+   "profound": [
+    -2.17631,
+    -2.58827,
+    -1.76434
+   ],
+   "profoundly": [
+    -2.73561,
+    -3.20253,
+    -2.26869
+   ],
+   "shallow": [
+    0.66444,
+    0.3292,
+    0.99967
+   ]
+  }
+ }
+}

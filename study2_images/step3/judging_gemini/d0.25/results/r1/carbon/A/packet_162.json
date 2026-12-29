@@ -1,0 +1,58 @@
+{
+ "ratings": [
+  {
+   "code": "HTB4X",
+   "depth_profundity": 3
+  },
+  {
+   "code": "NN4FD",
+   "depth_profundity": 2
+  },
+  {
+   "code": "33SBF",
+   "depth_profundity": 2
+  },
+  {
+   "code": "9ALHK",
+   "depth_profundity": 2
+  },
+  {
+   "code": "7LWP9",
+   "depth_profundity": 3
+  },
+  {
+   "code": "JVQYD",
+   "depth_profundity": 3
+  },
+  {
+   "code": "RVG3U",
+   "depth_profundity": 3
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "carbon",
+  "model": "gemini-4-carbon-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_162.first.attempt1.1798488708288",
+  "seconds": 33.3,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "d145a166-5f4d-4d38-bb25-6984c6c3bed1",
+  "usage": {
+   "input_tokens": 2349,
+   "output_tokens": 3235,
+   "thinking_tokens": 3101,
+   "cache_read_tokens": 0,
+   "total_tokens": 5584
+  },
+  "served_model": [
+   "gemini-4-carbon"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 21:12:21"
+ }
+}

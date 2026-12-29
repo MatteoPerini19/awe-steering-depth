@@ -1,0 +1,11 @@
+% awe_depth_manuscript.tex -- the article in the manuscript layout (double-spaced). Same text as awe_depth.tex.
+\documentclass[man,floatsintext,12pt,a4paper]{apa7}
+\newcommand{\tabsize}{\scriptsize}
+\input{preamble.tex}
+\AtBeginDocument{\expandafter\let\csname figure*\endcsname\figure\expandafter\let\csname endfigure*\endcsname\endfigure\expandafter\let\csname table*\endcsname\table\expandafter\let\csname endtable*\endcsname\endtable}
+\begin{document}
+\input{strauss_epigraph.tex}
+\maketitle
+\input{body.tex}
+\printbibliography
+\end{document}

@@ -1,0 +1,58 @@
+\begin{table}[!htbp]
+\caption{Change in the Probability of the Words of Depth and of Their Opposites While the Models Reply}
+\label{tab:voccontext}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Change in log probability} & \multicolumn{5}{c}{Rank of the word} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-8}
+Model and direction & Words of depth & Opposite pole & \textit{profound} & \textit{profoundly} & \textit{deep} & \textit{deeply} & \textit{awe} \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Qwen3-4B, strength 0.375}} \\
+\quad Awe & 2.68 [2.31, 3.04] & $-$0.28 [$-$0.58, 0.02] & 10 & 23 & 751 & 354 & 77 \\
+\quad Joy & 2.49 [2.18, 2.80] & 1.12 [0.96, 1.28] & 6 & 49 & 354 & 451 & 72 \\
+\quad Amusement & 1.26 [0.66, 1.87] & 0.51 [0.20, 0.81] & 111 & 236 & 3{,}746 & 4{,}824 & 864 \\
+\quad Curiosity & 1.52 [1.09, 1.96] & 0.43 [0.06, 0.81] & 242 & 734 & 1{,}409 & 1{,}436 & 854 \\
+\quad Sign-flipped awe & 0.11 [$-$0.06, 0.28] & $-$0.01 [$-$0.14, 0.11] & -- & -- & -- & -- & -- \\
+\quad Random direction & $-$0.03 [$-$0.12, 0.07] & $-$0.06 [$-$0.16, 0.04] & -- & -- & -- & -- & -- \\
+\multicolumn{8}{@{}l}{\textit{SmolLM3-3B, strength 0.20}} \\
+\quad Awe & 1.41 [1.25, 1.56] & 0.12 [0.05, 0.19] & 5 & 2 & 130 & 22 & 123 \\
+\quad Joy & 1.04 [0.93, 1.15] & 0.29 [0.20, 0.38] & 42 & 77 & 86 & 32 & 38 \\
+\quad Amusement & 0.64 [0.48, 0.81] & 0.14 [$-$0.06, 0.33] & 199 & 259 & 1{,}533 & 1{,}247 & 424 \\
+\quad Curiosity & 0.70 [0.59, 0.81] & 0.28 [0.15, 0.40] & 67 & 179 & 1{,}268 & 300 & 1{,}858 \\
+\quad Sign-flipped awe & 0.01 [$-$0.04, 0.05] & $-$0.02 [$-$0.05, 0.01] & -- & -- & -- & -- & -- \\
+\quad Random direction & 0.02 [$-$0.01, 0.05] & $-$0.01 [$-$0.04, 0.01] & -- & -- & -- & -- & -- \\
+\multicolumn{8}{@{}l}{\textit{Qwen3-VL-4B, strength 0.125}} \\
+\quad Awe (images) & 1.18 [1.00, 1.35] & $-$0.24 [$-$0.39, $-$0.10] & 7 & 15 & 223 & 101 & 17 \\
+\quad Amusement (images) & $-$0.09 [$-$0.33, 0.14] & $-$0.13 [$-$0.37, 0.12] & 6{,}813 & 7{,}233 & 4{,}751 & 6{,}240 & 5{,}668 \\
+\quad Permuted direction & $-$0.03 [$-$0.10, 0.04] & $-$0.02 [$-$0.06, 0.02] & -- & -- & -- & -- & -- \\
+\quad Awe (stories) & 0.71 [0.63, 0.79] & $-$0.11 [$-$0.19, $-$0.03] & 22 & 27 & 1{,}485 & 545 & 71 \\
+\multicolumn{8}{@{}l}{\textit{Qwen3-VL-4B, strength 0.25}} \\
+\quad Awe (images) & 2.14 [1.82, 2.47] & $-$0.50 [$-$0.77, $-$0.22] & 13 & 25 & 392 & 274 & 14 \\
+\quad Amusement (images) & $-$0.26 [$-$0.71, 0.20] & $-$0.24 [$-$0.67, 0.18] & 7{,}106 & 7{,}625 & 5{,}467 & 7{,}544 & 6{,}321 \\
+\quad Permuted direction & $-$0.12 [$-$0.26, 0.03] & $-$0.07 [$-$0.15, 0.01] & -- & -- & -- & -- & -- \\
+\quad Awe (stories) & 1.17 [1.00, 1.35] & $-$0.29 [$-$0.46, $-$0.13] & 48 & 69 & 2{,}377 & 1{,}182 & 85 \\
+\multicolumn{8}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.25}} \\
+\quad Awe (music) & 0.53 [0.38, 0.67] & 0.52 [0.32, 0.71] & 238 & 2{,}595 & 52 & 195 & 24 \\
+\quad Fear (music) & 0.34 [0.26, 0.42] & 0.34 [0.16, 0.52] & 743 & 1{,}128 & 367 & 1{,}709 & 1{,}335 \\
+\quad Joy (music) & $-$0.44 [$-$0.57, $-$0.31] & $-$0.27 [$-$0.53, $-$0.02] & 11{,}185 & 11{,}232 & 11{,}338 & 11{,}138 & 11{,}673 \\
+\quad Calm (music) & $-$0.37 [$-$0.48, $-$0.26] & $-$0.57 [$-$0.73, $-$0.42] & 10{,}006 & 8{,}785 & 11{,}312 & 11{,}428 & 5{,}605 \\
+\quad Random clips & $-$0.03 [$-$0.07, 0.02] & $-$0.07 [$-$0.14, $-$0.01] & -- & -- & -- & -- & -- \\
+\quad Awe (stories) & 1.57 [1.40, 1.73] & 0.19 [0.07, 0.30] & 3 & 1 & 83 & 7 & 11 \\
+\multicolumn{8}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.375}} \\
+\quad Awe (music) & 0.81 [0.58, 1.03] & 0.78 [0.50, 1.07] & 221 & 2{,}750 & 51 & 226 & 15 \\
+\quad Fear (music) & 0.49 [0.36, 0.62] & 0.48 [0.21, 0.75] & 700 & 1{,}043 & 488 & 2{,}179 & 1{,}370 \\
+\quad Joy (music) & $-$0.70 [$-$0.91, $-$0.49] & $-$0.49 [$-$0.85, $-$0.13] & 11{,}126 & 11{,}290 & 11{,}311 & 11{,}280 & 11{,}718 \\
+\quad Calm (music) & $-$0.60 [$-$0.76, $-$0.43] & $-$0.90 [$-$1.12, $-$0.68] & 10{,}120 & 8{,}913 & 11{,}417 & 11{,}536 & 5{,}635 \\
+\quad Random clips & $-$0.07 [$-$0.14, 0.00] & $-$0.14 [$-$0.25, $-$0.04] & -- & -- & -- & -- & -- \\
+\quad Awe (stories) & 2.20 [1.94, 2.46] & 0.12 [$-$0.05, 0.29] & 2 & 1 & 149 & 18 & 10 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Change: change in the log probability of the words of a set when the direction is added, relative to the average word, averaged over the positions of the unsteered reply and over the 120 messages, with its 95\% confidence interval; a change of 1 multiplies the probability by 2.7. Words of depth: \textit{deep}, \textit{deeply}, \textit{depth}, \textit{profound}, \textit{profoundly}. Opposite pole: \textit{shallow}, \textit{superficial}. Rank: position of the word among the 11{,}789 words (11{,}794 for SmolLM3-3B) in order of their change; no rank is given for the control directions, which changed from message to message. The directions of Qwen3-4B and SmolLM3-3B come from stories.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

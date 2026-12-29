@@ -1,0 +1,41 @@
+{
+ "modello": "Qwen/Qwen3-VL-4B-Instruct ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "livello": 24,
+ "cella_di_sviluppo": {
+  "livello": 24,
+  "dose": 0.125,
+  "supera_95_perm": false,
+  "positivo": true
+ },
+ "dose": 0.25,
+ "dose_ammessa_sul_testo": false,
+ "posizioni": "ultima del prompt e ogni token generato",
+ "lettura": "media dei token visivi con norma entro 3 mediane",
+ "norma": {
+  "10": 39.837220668792725,
+  "18": 51.18334341049194,
+  "24": 98.63130712509155
+ },
+ "norma_residuo": 98.63130712509155,
+ "vettori_180": [
+  "testo",
+  "awe",
+  "positiva",
+  "perm_(i mod 40)"
+ ],
+ "vettori_60": [
+  "vanelk",
+  "altre3"
+ ],
+ "messaggi": {
+  "pilot": "split final_evaluation, 60",
+  "replica": "120"
+ },
+ "campionamento": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "max_token": 260
+ },
+ "seme": 20261228
+}

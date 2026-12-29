@@ -1,0 +1,426 @@
+{
+ "narratives": {
+  "awe": {
+   "pairs": 71,
+   "emotional": {
+    "words": 4783,
+    "depth": {
+     "depth": 1,
+     "deep": 3,
+     "deeply": 1
+    },
+    "opposite": {
+     "shallow": 2
+    },
+    "name": {}
+   },
+   "ordinary": {
+    "words": 4654,
+    "depth": {
+     "deep": 1
+    },
+    "opposite": {
+     "shallow": 4
+    },
+    "name": {}
+   }
+  },
+  "joy": {
+   "pairs": 72,
+   "emotional": {
+    "words": 5043,
+    "depth": {},
+    "opposite": {},
+    "name": {}
+   },
+   "ordinary": {
+    "words": 4994,
+    "depth": {},
+    "opposite": {},
+    "name": {}
+   }
+  },
+  "amusement": {
+   "pairs": 36,
+   "emotional": {
+    "words": 2591,
+    "depth": {},
+    "opposite": {},
+    "name": {}
+   },
+   "ordinary": {
+    "words": 2588,
+    "depth": {},
+    "opposite": {},
+    "name": {}
+   }
+  },
+  "curiosity": {
+   "pairs": 36,
+   "emotional": {
+    "words": 2607,
+    "depth": {
+     "deep": 1
+    },
+    "opposite": {},
+    "name": {}
+   },
+   "ordinary": {
+    "words": 2567,
+    "depth": {
+     "deep": 1
+    },
+    "opposite": {
+     "shallow": 1
+    },
+    "name": {}
+   }
+  }
+ },
+ "phrases": {
+  "qwen3_4b awe": [
+   [
+    "deep-seated",
+    6
+   ],
+   [
+    "deeply personal",
+    4
+   ],
+   [
+    "deep yearning",
+    2
+   ],
+   [
+    "deep connection",
+    2
+   ],
+   [
+    "deeply tied",
+    2
+   ],
+   [
+    "deep need",
+    1
+   ],
+   [
+    "deeply i",
+    1
+   ],
+   [
+    "deeper conversation",
+    1
+   ],
+   [
+    "profound sense",
+    1
+   ],
+   [
+    "deeply connected",
+    1
+   ],
+   [
+    "deeply we",
+    1
+   ],
+   [
+    "deep breath",
+    1
+   ],
+   [
+    "deep breaths",
+    1
+   ],
+   [
+    "deeper than",
+    1
+   ],
+   [
+    "profound truth",
+    1
+   ],
+   [
+    "deeply about",
+    1
+   ]
+  ],
+  "qwen3_4b joy": [
+   [
+    "deep-seated",
+    6
+   ],
+   [
+    "deep connection",
+    6
+   ],
+   [
+    "profound connections",
+    3
+   ],
+   [
+    "deeply personal",
+    3
+   ],
+   [
+    "deeply human",
+    2
+   ],
+   [
+    "deeply fulfilling",
+    2
+   ],
+   [
+    "deeper wisdom",
+    1
+   ],
+   [
+    "profound moments",
+    1
+   ],
+   [
+    "deep down",
+    1
+   ],
+   [
+    "depth to",
+    1
+   ],
+   [
+    "profound and",
+    1
+   ],
+   [
+    "deep desire",
+    1
+   ],
+   [
+    "deep yearning",
+    1
+   ],
+   [
+    "deep breath",
+    1
+   ],
+   [
+    "deeply and",
+    1
+   ],
+   [
+    "deeply we",
+    1
+   ]
+  ],
+  "qwen3_4b baseline": [
+   [
+    "deeper need",
+    2
+   ],
+   [
+    "deep-seated",
+    1
+   ],
+   [
+    "deeply involved",
+    1
+   ],
+   [
+    "deeper understanding",
+    1
+   ],
+   [
+    "depth of",
+    1
+   ],
+   [
+    "deep breath",
+    1
+   ],
+   [
+    "deeper emotional",
+    1
+   ],
+   [
+    "deeper sense",
+    1
+   ],
+   [
+    "profound interactions",
+    1
+   ],
+   [
+    "deeply certain",
+    1
+   ],
+   [
+    "deeply meaningful",
+    1
+   ],
+   [
+    "deep sense",
+    1
+   ],
+   [
+    "deeper connection",
+    1
+   ],
+   [
+    "deep significance",
+    1
+   ]
+  ],
+  "smollm3_3b awe": [
+   [
+    "deep-seated",
+    12
+   ],
+   [
+    "deep breath",
+    5
+   ],
+   [
+    "depth of",
+    5
+   ],
+   [
+    "deeply ingrained",
+    4
+   ],
+   [
+    "deeply personal",
+    4
+   ],
+   [
+    "deeper connection",
+    4
+   ],
+   [
+    "deep sense",
+    2
+   ],
+   [
+    "deeply intertwined",
+    2
+   ],
+   [
+    "deep appreciation",
+    2
+   ],
+   [
+    "depth and",
+    2
+   ],
+   [
+    "deep sleep",
+    1
+   ],
+   [
+    "deeper understanding",
+    1
+   ],
+   [
+    "profound yearning",
+    1
+   ],
+   [
+    "deeply connected",
+    1
+   ],
+   [
+    "deeply they",
+    1
+   ],
+   [
+    "deep emotional",
+    1
+   ]
+  ],
+  "smollm3_3b joy": [
+   [
+    "deep-seated",
+    6
+   ],
+   [
+    "deeper understanding",
+    4
+   ],
+   [
+    "deep breath",
+    4
+   ],
+   [
+    "depth of",
+    3
+   ],
+   [
+    "deeper connection",
+    2
+   ],
+   [
+    "deep affection",
+    2
+   ],
+   [
+    "deeply ingrained",
+    2
+   ],
+   [
+    "deeply and",
+    1
+   ],
+   [
+    "deep breaths",
+    1
+   ],
+   [
+    "deeper desire",
+    1
+   ],
+   [
+    "deep connection",
+    1
+   ],
+   [
+    "deeper level",
+    1
+   ],
+   [
+    "profound joy",
+    1
+   ],
+   [
+    "deep roots",
+    1
+   ],
+   [
+    "deeply satisfying",
+    1
+   ],
+   [
+    "deeply invested",
+    1
+   ]
+  ],
+  "smollm3_3b baseline": [
+   [
+    "deep-seated",
+    2
+   ],
+   [
+    "deeper connection",
+    2
+   ],
+   [
+    "deeper connections",
+    1
+   ],
+   [
+    "deeper conversations",
+    1
+   ],
+   [
+    "deeply invested",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,812 @@
+{
+ "coppie testuali": [
+  71,
+  25
+ ],
+ "livello 10": {
+  "AUC": {
+   "van Elk, awe - neutro": {
+    "altre tre": 0.975,
+    "testo": 0.95,
+    "positiva": 0.8,
+    "errore standard nel caso nullo": 0.171,
+    "p": 0.002,
+    "direzione interna": 0.998,
+    "altre tre, a parità di aspetto": 1.0
+   },
+   "VCE": {
+    "altre tre": 0.67,
+    "testo": 0.624,
+    "positiva": 0.491,
+    "errore standard nel caso nullo": 0.041,
+    "p": 0.0,
+    "direzione interna": 0.693,
+    "altre tre, a parità di aspetto": 0.684
+   },
+   "fotografie": {
+    "altre tre": 0.685,
+    "testo": 0.63,
+    "positiva": 0.495,
+    "errore standard nel caso nullo": 0.038,
+    "p": 0.0,
+    "direzione interna": 0.687,
+    "altre tre, a parità di aspetto": 0.653
+   },
+   "Bogaert": {
+    "altre tre": 0.988,
+    "testo": 0.716,
+    "positiva": 0.383,
+    "errore standard nel caso nullo": 0.051,
+    "p": 0.0,
+    "direzione interna": 0.997,
+    "altre tre, a parità di aspetto": 0.972
+   }
+  },
+  "VCE per contenuto": {
+   "natura": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.675,
+    "errore standard nel caso nullo": 0.054,
+    "direzione interna": 0.671,
+    "direzione di testo": 0.665
+   },
+   "oggetti": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.65,
+    "errore standard nel caso nullo": 0.07,
+    "direzione interna": 0.672,
+    "direzione di testo": 0.57
+   },
+   "oggetti dalla direzione di VCE natura": 0.692,
+   "natura dalla direzione di VCE oggetti": 0.673,
+   "coseno natura-oggetti": [
+    0.396,
+    "atteso se uguali",
+    0.451,
+    "quota di rimescolamenti così bassi",
+    0.229
+   ]
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "vanelk": 0.83,
+    "vce": 0.75,
+    "foto": 0.86,
+    "bogaert": 0.79,
+    "positiva": 0.05,
+    "testo": 0.19,
+    "awe_pari_aspetto": 0.95,
+    "vce_oggetti": 0.48,
+    "ult_awe": 0.02
+   },
+   "vanelk": {
+    "awe": 0.83,
+    "vanelk": 1.0,
+    "vce": 0.51,
+    "foto": 0.66,
+    "bogaert": 0.51,
+    "positiva": 0.22,
+    "testo": 0.2,
+    "awe_pari_aspetto": 0.75,
+    "vce_oggetti": 0.2,
+    "ult_awe": 0.03
+   },
+   "vce": {
+    "awe": 0.75,
+    "vanelk": 0.51,
+    "vce": 1.0,
+    "foto": 0.5,
+    "bogaert": 0.41,
+    "positiva": -0.03,
+    "testo": 0.18,
+    "awe_pari_aspetto": 0.75,
+    "vce_oggetti": 0.79,
+    "ult_awe": 0.0
+   },
+   "foto": {
+    "awe": 0.86,
+    "vanelk": 0.66,
+    "vce": 0.5,
+    "foto": 1.0,
+    "bogaert": 0.62,
+    "positiva": -0.0,
+    "testo": 0.15,
+    "awe_pari_aspetto": 0.79,
+    "vce_oggetti": 0.25,
+    "ult_awe": 0.03
+   },
+   "bogaert": {
+    "awe": 0.79,
+    "vanelk": 0.51,
+    "vce": 0.41,
+    "foto": 0.62,
+    "bogaert": 1.0,
+    "positiva": -0.04,
+    "testo": 0.07,
+    "awe_pari_aspetto": 0.78,
+    "vce_oggetti": 0.3,
+    "ult_awe": 0.0
+   },
+   "positiva": {
+    "awe": 0.05,
+    "vanelk": 0.22,
+    "vce": -0.03,
+    "foto": -0.0,
+    "bogaert": -0.04,
+    "positiva": 1.0,
+    "testo": 0.12,
+    "awe_pari_aspetto": 0.03,
+    "vce_oggetti": -0.05,
+    "ult_awe": -0.03
+   },
+   "testo": {
+    "awe": 0.19,
+    "vanelk": 0.2,
+    "vce": 0.18,
+    "foto": 0.15,
+    "bogaert": 0.07,
+    "positiva": 0.12,
+    "testo": 1.0,
+    "awe_pari_aspetto": 0.18,
+    "vce_oggetti": 0.08,
+    "ult_awe": 0.02
+   },
+   "awe_pari_aspetto": {
+    "awe": 0.95,
+    "vanelk": 0.75,
+    "vce": 0.75,
+    "foto": 0.79,
+    "bogaert": 0.78,
+    "positiva": 0.03,
+    "testo": 0.18,
+    "awe_pari_aspetto": 1.0,
+    "vce_oggetti": 0.54,
+    "ult_awe": 0.01
+   },
+   "vce_oggetti": {
+    "awe": 0.48,
+    "vanelk": 0.2,
+    "vce": 0.79,
+    "foto": 0.25,
+    "bogaert": 0.3,
+    "positiva": -0.05,
+    "testo": 0.08,
+    "awe_pari_aspetto": 0.54,
+    "vce_oggetti": 1.0,
+    "ult_awe": -0.02
+   },
+   "ult_awe": {
+    "awe": 0.02,
+    "vanelk": 0.03,
+    "vce": 0.0,
+    "foto": 0.03,
+    "bogaert": 0.0,
+    "positiva": -0.03,
+    "testo": 0.02,
+    "awe_pari_aspetto": 0.01,
+    "vce_oggetti": -0.02,
+    "ult_awe": 1.0
+   }
+  },
+  "coseno atteso con la popolazione": {
+   "van Elk, awe - neutro": 0.748,
+   "van Elk, awe - positivo": 0.895,
+   "van Elk, positivo - neutro": 0.857,
+   "VCE": 0.826,
+   "fotografie": 0.856,
+   "Bogaert": 0.982
+  },
+  "coseno awe-permutate": [
+   0.084,
+   0.316
+  ],
+  "quota di norma nelle 5 coordinate più grandi della direzione di awe": 0.182,
+  "testo: coppie tenute da parte riconosciute": 1.0,
+  "testo: coppie riconosciute dalla direzione visiva": 0.992
+ },
+ "livello 18": {
+  "AUC": {
+   "van Elk, awe - neutro": {
+    "altre tre": 0.975,
+    "testo": 1.0,
+    "positiva": 0.675,
+    "errore standard nel caso nullo": 0.17,
+    "p": 0.003,
+    "direzione interna": 0.994,
+    "altre tre, a parità di aspetto": 1.0
+   },
+   "VCE": {
+    "altre tre": 0.651,
+    "testo": 0.581,
+    "positiva": 0.457,
+    "errore standard nel caso nullo": 0.036,
+    "p": 0.0,
+    "direzione interna": 0.681,
+    "altre tre, a parità di aspetto": 0.674
+   },
+   "fotografie": {
+    "altre tre": 0.686,
+    "testo": 0.65,
+    "positiva": 0.437,
+    "errore standard nel caso nullo": 0.034,
+    "p": 0.0,
+    "direzione interna": 0.689,
+    "altre tre, a parità di aspetto": 0.65
+   },
+   "Bogaert": {
+    "altre tre": 0.994,
+    "testo": 0.469,
+    "positiva": 0.191,
+    "errore standard nel caso nullo": 0.052,
+    "p": 0.0,
+    "direzione interna": 0.996,
+    "altre tre, a parità di aspetto": 0.972
+   }
+  },
+  "VCE per contenuto": {
+   "natura": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.674,
+    "errore standard nel caso nullo": 0.052,
+    "direzione interna": 0.662,
+    "direzione di testo": 0.632
+   },
+   "oggetti": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.636,
+    "errore standard nel caso nullo": 0.067,
+    "direzione interna": 0.667,
+    "direzione di testo": 0.523
+   },
+   "oggetti dalla direzione di VCE natura": 0.681,
+   "natura dalla direzione di VCE oggetti": 0.688,
+   "coseno natura-oggetti": [
+    0.371,
+    "atteso se uguali",
+    0.436,
+    "quota di rimescolamenti così bassi",
+    0.24
+   ]
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "vanelk": 0.83,
+    "vce": 0.76,
+    "foto": 0.87,
+    "bogaert": 0.78,
+    "positiva": -0.09,
+    "testo": 0.13,
+    "awe_pari_aspetto": 0.95,
+    "vce_oggetti": 0.44,
+    "ult_awe": 0.09
+   },
+   "vanelk": {
+    "awe": 0.83,
+    "vanelk": 1.0,
+    "vce": 0.5,
+    "foto": 0.68,
+    "bogaert": 0.49,
+    "positiva": 0.14,
+    "testo": 0.19,
+    "awe_pari_aspetto": 0.74,
+    "vce_oggetti": 0.13,
+    "ult_awe": 0.07
+   },
+   "vce": {
+    "awe": 0.76,
+    "vanelk": 0.5,
+    "vce": 1.0,
+    "foto": 0.54,
+    "bogaert": 0.43,
+    "positiva": -0.16,
+    "testo": 0.1,
+    "awe_pari_aspetto": 0.75,
+    "vce_oggetti": 0.76,
+    "ult_awe": 0.09
+   },
+   "foto": {
+    "awe": 0.87,
+    "vanelk": 0.68,
+    "vce": 0.54,
+    "foto": 1.0,
+    "bogaert": 0.61,
+    "positiva": -0.09,
+    "testo": 0.12,
+    "awe_pari_aspetto": 0.81,
+    "vce_oggetti": 0.25,
+    "ult_awe": 0.07
+   },
+   "bogaert": {
+    "awe": 0.78,
+    "vanelk": 0.49,
+    "vce": 0.43,
+    "foto": 0.61,
+    "bogaert": 1.0,
+    "positiva": -0.19,
+    "testo": -0.0,
+    "awe_pari_aspetto": 0.79,
+    "vce_oggetti": 0.27,
+    "ult_awe": 0.05
+   },
+   "positiva": {
+    "awe": -0.09,
+    "vanelk": 0.14,
+    "vce": -0.16,
+    "foto": -0.09,
+    "bogaert": -0.19,
+    "positiva": 1.0,
+    "testo": 0.14,
+    "awe_pari_aspetto": -0.12,
+    "vce_oggetti": -0.16,
+    "ult_awe": -0.04
+   },
+   "testo": {
+    "awe": 0.13,
+    "vanelk": 0.19,
+    "vce": 0.1,
+    "foto": 0.12,
+    "bogaert": -0.0,
+    "positiva": 0.14,
+    "testo": 1.0,
+    "awe_pari_aspetto": 0.1,
+    "vce_oggetti": -0.0,
+    "ult_awe": -0.02
+   },
+   "awe_pari_aspetto": {
+    "awe": 0.95,
+    "vanelk": 0.74,
+    "vce": 0.75,
+    "foto": 0.81,
+    "bogaert": 0.79,
+    "positiva": -0.12,
+    "testo": 0.1,
+    "awe_pari_aspetto": 1.0,
+    "vce_oggetti": 0.49,
+    "ult_awe": 0.09
+   },
+   "vce_oggetti": {
+    "awe": 0.44,
+    "vanelk": 0.13,
+    "vce": 0.76,
+    "foto": 0.25,
+    "bogaert": 0.27,
+    "positiva": -0.16,
+    "testo": -0.0,
+    "awe_pari_aspetto": 0.49,
+    "vce_oggetti": 1.0,
+    "ult_awe": 0.07
+   },
+   "ult_awe": {
+    "awe": 0.09,
+    "vanelk": 0.07,
+    "vce": 0.09,
+    "foto": 0.07,
+    "bogaert": 0.05,
+    "positiva": -0.04,
+    "testo": -0.02,
+    "awe_pari_aspetto": 0.09,
+    "vce_oggetti": 0.07,
+    "ult_awe": 1.0
+   }
+  },
+  "coseno atteso con la popolazione": {
+   "van Elk, awe - neutro": 0.768,
+   "van Elk, awe - positivo": 0.91,
+   "van Elk, positivo - neutro": 0.879,
+   "VCE": 0.811,
+   "fotografie": 0.866,
+   "Bogaert": 0.983
+  },
+  "coseno awe-permutate": [
+   0.089,
+   0.318
+  ],
+  "quota di norma nelle 5 coordinate più grandi della direzione di awe": 0.14,
+  "testo: coppie tenute da parte riconosciute": 1.0,
+  "testo: coppie riconosciute dalla direzione visiva": 0.917
+ },
+ "livello 24": {
+  "AUC": {
+   "van Elk, awe - neutro": {
+    "altre tre": 0.95,
+    "testo": 1.0,
+    "positiva": 0.675,
+    "errore standard nel caso nullo": 0.169,
+    "p": 0.005,
+    "direzione interna": 0.96,
+    "altre tre, a parità di aspetto": 1.0
+   },
+   "VCE": {
+    "altre tre": 0.641,
+    "testo": 0.573,
+    "positiva": 0.438,
+    "errore standard nel caso nullo": 0.037,
+    "p": 0.0,
+    "direzione interna": 0.671,
+    "altre tre, a parità di aspetto": 0.666
+   },
+   "fotografie": {
+    "altre tre": 0.648,
+    "testo": 0.638,
+    "positiva": 0.414,
+    "errore standard nel caso nullo": 0.034,
+    "p": 0.0,
+    "direzione interna": 0.67,
+    "altre tre, a parità di aspetto": 0.607
+   },
+   "Bogaert": {
+    "altre tre": 0.989,
+    "testo": 0.357,
+    "positiva": 0.165,
+    "errore standard nel caso nullo": 0.052,
+    "p": 0.0,
+    "direzione interna": 0.986,
+    "altre tre, a parità di aspetto": 0.95
+   }
+  },
+  "VCE per contenuto": {
+   "natura": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.669,
+    "errore standard nel caso nullo": 0.05,
+    "direzione interna": 0.673,
+    "direzione di testo": 0.62
+   },
+   "oggetti": {
+    "coppie": 44,
+    "direzione delle altre tre raccolte": 0.643,
+    "errore standard nel caso nullo": 0.058,
+    "direzione interna": 0.662,
+    "direzione di testo": 0.497
+   },
+   "oggetti dalla direzione di VCE natura": 0.666,
+   "natura dalla direzione di VCE oggetti": 0.689,
+   "coseno natura-oggetti": [
+    0.409,
+    "atteso se uguali",
+    0.444,
+    "quota di rimescolamenti così bassi",
+    0.241
+   ]
+  },
+  "coseni": {
+   "awe": {
+    "awe": 1.0,
+    "vanelk": 0.82,
+    "vce": 0.79,
+    "foto": 0.86,
+    "bogaert": 0.79,
+    "positiva": -0.13,
+    "testo": 0.11,
+    "awe_pari_aspetto": 0.95,
+    "vce_oggetti": 0.48,
+    "ult_awe": 0.17
+   },
+   "vanelk": {
+    "awe": 0.82,
+    "vanelk": 1.0,
+    "vce": 0.5,
+    "foto": 0.64,
+    "bogaert": 0.51,
+    "positiva": 0.14,
+    "testo": 0.19,
+    "awe_pari_aspetto": 0.72,
+    "vce_oggetti": 0.14,
+    "ult_awe": 0.15
+   },
+   "vce": {
+    "awe": 0.79,
+    "vanelk": 0.5,
+    "vce": 1.0,
+    "foto": 0.57,
+    "bogaert": 0.48,
+    "positiva": -0.23,
+    "testo": 0.08,
+    "awe_pari_aspetto": 0.78,
+    "vce_oggetti": 0.78,
+    "ult_awe": 0.15
+   },
+   "foto": {
+    "awe": 0.86,
+    "vanelk": 0.64,
+    "vce": 0.57,
+    "foto": 1.0,
+    "bogaert": 0.58,
+    "positiva": -0.16,
+    "testo": 0.1,
+    "awe_pari_aspetto": 0.8,
+    "vce_oggetti": 0.32,
+    "ult_awe": 0.14
+   },
+   "bogaert": {
+    "awe": 0.79,
+    "vanelk": 0.51,
+    "vce": 0.48,
+    "foto": 0.58,
+    "bogaert": 1.0,
+    "positiva": -0.18,
+    "testo": -0.04,
+    "awe_pari_aspetto": 0.8,
+    "vce_oggetti": 0.31,
+    "ult_awe": 0.12
+   },
+   "positiva": {
+    "awe": -0.13,
+    "vanelk": 0.14,
+    "vce": -0.23,
+    "foto": -0.16,
+    "bogaert": -0.18,
+    "positiva": 1.0,
+    "testo": 0.11,
+    "awe_pari_aspetto": -0.16,
+    "vce_oggetti": -0.24,
+    "ult_awe": -0.03
+   },
+   "testo": {
+    "awe": 0.11,
+    "vanelk": 0.19,
+    "vce": 0.08,
+    "foto": 0.1,
+    "bogaert": -0.04,
+    "positiva": 0.11,
+    "testo": 1.0,
+    "awe_pari_aspetto": 0.07,
+    "vce_oggetti": -0.05,
+    "ult_awe": 0.02
+   },
+   "awe_pari_aspetto": {
+    "awe": 0.95,
+    "vanelk": 0.72,
+    "vce": 0.78,
+    "foto": 0.8,
+    "bogaert": 0.8,
+    "positiva": -0.16,
+    "testo": 0.07,
+    "awe_pari_aspetto": 1.0,
+    "vce_oggetti": 0.53,
+    "ult_awe": 0.16
+   },
+   "vce_oggetti": {
+    "awe": 0.48,
+    "vanelk": 0.14,
+    "vce": 0.78,
+    "foto": 0.32,
+    "bogaert": 0.31,
+    "positiva": -0.24,
+    "testo": -0.05,
+    "awe_pari_aspetto": 0.53,
+    "vce_oggetti": 1.0,
+    "ult_awe": 0.1
+   },
+   "ult_awe": {
+    "awe": 0.17,
+    "vanelk": 0.15,
+    "vce": 0.15,
+    "foto": 0.14,
+    "bogaert": 0.12,
+    "positiva": -0.03,
+    "testo": 0.02,
+    "awe_pari_aspetto": 0.16,
+    "vce_oggetti": 0.1,
+    "ult_awe": 1.0
+   }
+  },
+  "coseno atteso con la popolazione": {
+   "van Elk, awe - neutro": 0.737,
+   "van Elk, awe - positivo": 0.9,
+   "van Elk, positivo - neutro": 0.867,
+   "VCE": 0.814,
+   "fotografie": 0.835,
+   "Bogaert": 0.982
+  },
+  "coseno awe-permutate": [
+   0.1,
+   0.327
+  ],
+  "quota di norma nelle 5 coordinate più grandi della direzione di awe": 0.143,
+  "testo: coppie tenute da parte riconosciute": 1.0,
+  "testo: coppie riconosciute dalla direzione visiva": 0.867
+ },
+ "AUC sulla raccolta lasciata fuori, livelli 4-36": {
+  "4": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.646,
+   "fotografie": 0.701,
+   "Bogaert": 0.995
+  },
+  "5": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.652,
+   "fotografie": 0.702,
+   "Bogaert": 0.993
+  },
+  "6": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.652,
+   "fotografie": 0.702,
+   "Bogaert": 0.992
+  },
+  "7": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.655,
+   "fotografie": 0.691,
+   "Bogaert": 0.989
+  },
+  "8": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.656,
+   "fotografie": 0.69,
+   "Bogaert": 0.988
+  },
+  "9": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.665,
+   "fotografie": 0.687,
+   "Bogaert": 0.987
+  },
+  "10": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.67,
+   "fotografie": 0.685,
+   "Bogaert": 0.988
+  },
+  "11": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.673,
+   "fotografie": 0.693,
+   "Bogaert": 0.992
+  },
+  "12": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.666,
+   "fotografie": 0.691,
+   "Bogaert": 0.992
+  },
+  "13": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.659,
+   "fotografie": 0.689,
+   "Bogaert": 0.993
+  },
+  "14": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.66,
+   "fotografie": 0.691,
+   "Bogaert": 0.994
+  },
+  "15": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.655,
+   "fotografie": 0.692,
+   "Bogaert": 0.995
+  },
+  "16": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.652,
+   "fotografie": 0.688,
+   "Bogaert": 0.995
+  },
+  "17": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.651,
+   "fotografie": 0.685,
+   "Bogaert": 0.994
+  },
+  "18": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.651,
+   "fotografie": 0.686,
+   "Bogaert": 0.994
+  },
+  "19": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.65,
+   "fotografie": 0.681,
+   "Bogaert": 0.994
+  },
+  "20": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.652,
+   "fotografie": 0.68,
+   "Bogaert": 0.994
+  },
+  "21": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.651,
+   "fotografie": 0.68,
+   "Bogaert": 0.993
+  },
+  "22": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.651,
+   "fotografie": 0.678,
+   "Bogaert": 0.993
+  },
+  "23": {
+   "van Elk, awe - neutro": 0.95,
+   "VCE": 0.644,
+   "fotografie": 0.65,
+   "Bogaert": 0.987
+  },
+  "24": {
+   "van Elk, awe - neutro": 0.95,
+   "VCE": 0.641,
+   "fotografie": 0.648,
+   "Bogaert": 0.989
+  },
+  "25": {
+   "van Elk, awe - neutro": 0.95,
+   "VCE": 0.651,
+   "fotografie": 0.667,
+   "Bogaert": 0.995
+  },
+  "26": {
+   "van Elk, awe - neutro": 0.95,
+   "VCE": 0.654,
+   "fotografie": 0.664,
+   "Bogaert": 0.996
+  },
+  "27": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.65,
+   "fotografie": 0.667,
+   "Bogaert": 0.996
+  },
+  "28": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.643,
+   "fotografie": 0.671,
+   "Bogaert": 0.996
+  },
+  "29": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.643,
+   "fotografie": 0.67,
+   "Bogaert": 0.996
+  },
+  "30": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.642,
+   "fotografie": 0.675,
+   "Bogaert": 0.995
+  },
+  "31": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.628,
+   "fotografie": 0.678,
+   "Bogaert": 0.995
+  },
+  "32": {
+   "van Elk, awe - neutro": 1.0,
+   "VCE": 0.639,
+   "fotografie": 0.681,
+   "Bogaert": 0.994
+  },
+  "33": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.633,
+   "fotografie": 0.675,
+   "Bogaert": 0.994
+  },
+  "34": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.628,
+   "fotografie": 0.669,
+   "Bogaert": 0.993
+  },
+  "35": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.626,
+   "fotografie": 0.67,
+   "Bogaert": 0.995
+  },
+  "36": {
+   "van Elk, awe - neutro": 0.975,
+   "VCE": 0.656,
+   "fotografie": 0.662,
+   "Bogaert": 0.997
+  }
+ }
+}

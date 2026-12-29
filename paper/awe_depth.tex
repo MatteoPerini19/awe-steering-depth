@@ -1,0 +1,38 @@
+% Official PDF. Build with bash scripts/build.sh awe_depth to refresh both parts.
+\documentclass[jou,a4paper,notxfonts]{apa7}
+\newcommand{\tabsize}{\small}
+\input{preamble.tex}
+\usepackage{pdfpages}
+\usepackage{pax}
+\usepackage{bookmark}
+% All references to the Supplementary Materials stay inside the official PDF.
+\renewcommand{\SM}{\hyperlink{supp.1}{Supplementary Materials}}
+\renewcommand{\suppref}[1]{\hyperlink{supp.\getpagerefnumber{#1}}{\ref*{#1}}}
+\title{Awe Deepens What Language Models Write:\\[3pt] Evidence From Stories, Images, and Music}
+\begin{document}
+\raggedbottom
+\setlength{\dblfloatsep}{10pt plus 2pt minus 2pt}\renewcommand{\dbltextfloatsep}{11pt}  % the space around the figures and tables that span both columns
+\input{strauss_epigraph.tex}
+\maketitle
+\input{body.tex}
+\renewcommand*{\bibfont}{\normalfont\fontsize{9.5}{11.2}\selectfont}
+\printbibliography
+
+\onecolumn
+\bookmark[level=0,dest=supp.1]{Supplementary Materials}
+\newcommand{\suppbookmark}[2]{\bookmark[level=1,dest=supp.\getpagerefnumber{#1}]{#2}}
+\suppbookmark{supp:method}{Supplementary Method}
+\suppbookmark{supp:results}{Supplementary Results}
+\suppbookmark{tab:means}{Table \getrefnumber{tab:means}: Mean Ratings}
+\suppbookmark{fig:raters}{Figure \getrefnumber{fig:raters}: Rater Estimates}
+\suppbookmark{fig:geometry}{Figure \getrefnumber{fig:geometry}: Geometry of Emotion Directions}
+\suppbookmark{supp:vocabulary}{Supplementary Study: The Vocabulary of the Directions}
+\suppbookmark{supp:replies}{Replies to One Message in Full}
+\suppbookmark{supp:instructions}{Rating Instructions}
+\suppbookmark{tab:allq}{All Contrasts by Study and Model}
+% Keep the supplement's own page headers, line breaks and active links.
+\makeatletter
+\def\input@path{{generated/}}
+\makeatother
+\includepdf[pages=-,link,linkname=supp,pagecommand={\thispagestyle{empty}}]{awe_depth_supplement.pdf}
+\end{document}

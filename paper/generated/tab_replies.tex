@@ -1,0 +1,54 @@
+\begin{table}[!htbp]
+\caption{Length, Unpredictability, and Completeness of the Replies}
+\label{tab:replies}
+\begin{threeparttable}
+\footnotesize
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model and condition & Words & Unpredictability & Finished (\%) \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Qwen3-4B}} \\
+\quad No steering & 108 & 0.19 & 100 \\
+\quad Awe & 105 & 1.57 & 100 \\
+\quad Joy & 107 & 1.57 & 100 \\
+\quad Curiosity & 111 & 1.30 & 99 \\
+\quad Amusement & 106 & 1.38 & 100 \\
+\quad Sign-flipped awe & 109 & 0.99 & 100 \\
+\quad Random direction & 109 & 0.65 & 100 \\
+\multicolumn{4}{@{}l}{\textit{SmolLM3-3B}} \\
+\quad No steering & 127 & 0.75 & 99 \\
+\quad Awe & 146 & 1.18 & 93 \\
+\quad Joy & 152 & 1.10 & 95 \\
+\quad Curiosity & 121 & 1.00 & 98 \\
+\quad Amusement & 133 & 1.07 & 98 \\
+\quad Sign-flipped awe & 124 & 0.84 & 99 \\
+\quad Random direction & 127 & 0.81 & 98 \\
+\multicolumn{4}{@{}l}{\textit{Qwen3-VL-4B}} \\
+\quad No steering & 106 & 0.49 & 100 \\
+\quad Awe & 106 & 0.79 & 100 \\
+\quad Amusement & 108 & 0.70 & 100 \\
+\quad Permuted direction & 106 & 0.63 & 100 \\
+\quad Awe from stories & 104 & 0.84 & 100 \\
+\multicolumn{4}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.25}} \\
+\quad No steering & 108 & 0.82 & 91 \\
+\quad Awe & 105 & 0.94 & 96 \\
+\quad Joy & 114 & 0.99 & 90 \\
+\quad Calm & 88 & 0.95 & 99 \\
+\quad Fear & 100 & 0.94 & 93 \\
+\quad Random clips & 114 & 0.97 & 84 \\
+\quad Awe from stories & 107 & 1.19 & 97 \\
+\multicolumn{4}{@{}l}{\textit{Qwen2.5-Omni-3B, strength 0.375}} \\
+\quad Awe & 106 & 1.07 & 97 \\
+\quad Joy & 112 & 1.21 & 87 \\
+\quad Calm & 79 & 1.13 & 100 \\
+\quad Fear & 99 & 1.06 & 94 \\
+\quad Random clips & 118 & 1.13 & 81 \\
+\quad Awe from stories & 100 & 1.54 & 96 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[para,flushleft]
+{\footnotesize \textit{Note.} Unpredictability is the mean negative log probability per token (in nats) that the unsteered model gives to the text of a reply. Finished: replies that ended before the limit of 260 tokens.}
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

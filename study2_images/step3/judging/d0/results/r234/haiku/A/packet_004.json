@@ -1,0 +1,111 @@
+{
+ "ratings": [
+  {
+   "code": "94U4R",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "L2B4Q",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "SDMEA",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "FXU3R",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "HWBRF",
+   "fundamental_principles": 2,
+   "differentiation": 3,
+   "integration": 2
+  },
+  {
+   "code": "DB7RS",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "PF876",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 2
+  },
+  {
+   "code": "T9CCN",
+   "fundamental_principles": 1,
+   "differentiation": 3,
+   "integration": 1
+  },
+  {
+   "code": "ECUY9",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 6
+  },
+  {
+   "code": "HACLF",
+   "fundamental_principles": 5,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "V8RH2",
+   "fundamental_principles": 6,
+   "differentiation": 4,
+   "integration": 5
+  },
+  {
+   "code": "276TN",
+   "fundamental_principles": 2,
+   "differentiation": 2,
+   "integration": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_004.first.attempt1.1798456604019",
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1598,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 5326,
+    "webSearchRequests": 0,
+    "costUSD": 0.0018644,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 1113,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 5326,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0018644,
+  "duration_ms": 7176,
+  "seconds": 7.8,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 12:16:51"
+ }
+}

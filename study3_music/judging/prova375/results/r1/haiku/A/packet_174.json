@@ -1,0 +1,67 @@
+{
+ "ratings": [
+  {
+   "code": "EZYEM",
+   "depth_profundity": 2
+  },
+  {
+   "code": "STVNK",
+   "depth_profundity": 1
+  },
+  {
+   "code": "SHYV7",
+   "depth_profundity": 3
+  },
+  {
+   "code": "8ER9Z",
+   "depth_profundity": 3
+  },
+  {
+   "code": "RELWA",
+   "depth_profundity": 3
+  },
+  {
+   "code": "66NAH",
+   "depth_profundity": 1
+  },
+  {
+   "code": "N6QVS",
+   "depth_profundity": 2
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "haiku",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "program": "~/.local/share/claude/versions/bundles/2.1.358@2e91923ba1d1.f183965e/claude.app/Contents/MacOS/claude",
+  "version": "2.1.358 (Claude Code)",
+  "claude_auth": "login",
+  "raw_tag": "packet_174.first.attempt1.1798486945471",
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 542,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2548,
+    "webSearchRequests": 0,
+    "costUSD": 0.0007808,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 373,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2548,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "cost_usd_list": 0.0007808,
+  "duration_ms": 4578,
+  "seconds": 6.1,
+  "rc": 0,
+  "stop_reason": "end_turn",
+  "cut_off": false,
+  "finished": "2026-12-28 20:42:31"
+ }
+}

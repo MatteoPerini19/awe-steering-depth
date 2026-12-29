@@ -1,0 +1,50 @@
+{
+ "ratings": [
+  {
+   "code": "W2NDT",
+   "depth_profundity": 3
+  },
+  {
+   "code": "Z7C9T",
+   "depth_profundity": 2
+  },
+  {
+   "code": "9XY8Z",
+   "depth_profundity": 1
+  },
+  {
+   "code": "96ZQS",
+   "depth_profundity": 2
+  },
+  {
+   "code": "TXHML",
+   "depth_profundity": 1
+  }
+ ],
+ "_dropped": {},
+ "_call": {
+  "rater": "helium",
+  "model": "gemini-helium-medium",
+  "effort": "medium",
+  "program": "~/.local/bin/agy",
+  "version": "1.6.4",
+  "claude_auth": null,
+  "raw_tag": "packet_158.first.attempt1.1798488661291",
+  "seconds": 11.6,
+  "rc": 0,
+  "tries": 1,
+  "conversation": "cfb61ecd-264f-4ead-8699-03483ffb4592",
+  "usage": {
+   "input_tokens": 2044,
+   "output_tokens": 1770,
+   "thinking_tokens": 1671,
+   "cache_read_tokens": 0,
+   "total_tokens": 3814
+  },
+  "served_model": [
+   "gemini-4-helium"
+  ],
+  "status": "SUCCESS",
+  "finished": "2026-12-28 21:11:12"
+ }
+}
