@@ -37599,6 +37599,10 @@
 "value": "30",
 "source": "analysis/ratings.csv.gz: 2 models x 840 replies x 9 raters x 4 ratings minus the ratings present"
 },
+"s1.word_awe.awe": {
+"value": "1",
+"source": "awe-steered replies of the two models of Study 1 that contain the word awe"
+},
 "steer.q.L24.R": {
 "value": "107.0",
 "source": "study1_numbers/numbers.json <- generation/configs/qwen3_4b/resid_norms.json"

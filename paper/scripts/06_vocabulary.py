@@ -74,7 +74,9 @@ v = V["contrasts"]["awe_images - amusement_images"]["depth"]; reg("voc.lens.v.aw
 SH = V["shared_with_awe_narratives"]; seven = SH["awe_images"]["top 25 by the lower score"][:7]; it = [f"\\textit{{{w}}}" for w in seven]; reg("voc.shared.seven", ", ".join(it[:-1]) + ", and " + it[-1])
 x = SH["awe_images"]; reg("voc.shared.hits", sum(x["null distribution of that number"][x["of the five words, in the first ten"]:])); reg("voc.shared.of", n(sum(x["null distribution of that number"])))
 reg("voc.shared.p", p(x["p_perm of that number"]))
-NARR = json.load(open(RES / "words_in_narratives.json"))["narratives"]["awe"]["emotional"]; reg("voc.stories.words", n(NARR["words"])); reg("voc.stories.depth", sum(NARR["depth"].values()))
+for w, r in x["rank by the lower score"].items(): reg(f"voc.shared.w.{w}", ordinal(r))
+assert {w for w, r in x["rank by the lower score"].items() if r <= 10} == {"profound", "profoundly", "deeply"} and set(x["rank by the lower score"]) == {"deep", "deeply", "depth", "profound", "profoundly"}
+NARR = json.load(open(RES / "words_in_narratives.json"))["narratives"]["awe"]; reg("voc.stories.n", NARR["pairs"]); NARR = NARR["emotional"]; reg("voc.stories.words", n(NARR["words"])); reg("voc.stories.depth", sum(NARR["depth"].values()))
 
 # statements of the text that no key carries
 assert D["q"]["messages"] == D["s"]["messages"] == 120 and all(REG[f"voc.{c}.awe.reached"] == "0" and REG[f"voc.{c}.awe.reached.of"] == "240" for c in "qs")  # none of the 240 control directions

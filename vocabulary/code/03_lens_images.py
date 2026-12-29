@@ -66,7 +66,7 @@ out["contrasts"] = {f"awe_images - {o}": {k: {"diff": round(float(S0["awe_images
 out["norms_awe_images_minus"] = {o: {n: {"diff": round(out["directions"]["awe_images"]["norms"][n]["r"] - out["directions"][o]["norms"][n]["r"], 5), "ci": [round(float(x), 5) for x in np.quantile(BR["awe_images"][n] - BR[o][n], [.025, .975])]} for n in T} for o in ("awe_text", "amusement_images")}; out["words_with_norm"] = {n: len(i) for n, (i, _) in T.items()}
 g = lambda e, ws: float(np.mean([S0[e][at[w]] for w in ws])); out["alternatives"] = {e: {"deeply, profoundly": round(g(e, ["deeply", "profoundly"]), 2), "other intensifiers": round(float(S0[e][SETS["intensifier"]].mean()), 2), "deep, profound": round(g(e, ["deep", "profound"]), 2), "large adjectives": round(float(S0[e][SETS["large"]].mean()), 2), "deep - shallow": round(g(e, ["deep"]) - g(e, ["shallow"]), 2), "profound - superficial": round(g(e, ["profound"]) - g(e, ["superficial"]), 2)} for e in S0}
 # what a direction from images shares with the awe direction from narratives: correlation of the scores over the words, and the words ranked by the lower of the two scores
-KW = [at[w] for w in ("awe", "profound", "profoundly", "deep", "deeply")]; tx = S0["awe_text"]; top = lambda s, k=10: np.argsort(-np.minimum(s, tx))[:k]; hits = lambda s: len(set(top(s).tolist()) & set(KW)); rr = lambda s: (s @ tx) / len(tx)
+KW = SETS["depth"]; tx = S0["awe_text"]; top = lambda s, k=10: np.argsort(-np.minimum(s, tx))[:k]; hits = lambda s: len(set(top(s).tolist()) & set(KW)); rr = lambda s: (s @ tx) / len(tx)
 def shared(e):
     r_, h_, b_ = [], [], []
     for _ in range(NF // 500): x = z(draws(e, 500, "perm").astype(np.float32) @ M.T); r_.append(rr(x)); h_ += [hits(s) for s in x]

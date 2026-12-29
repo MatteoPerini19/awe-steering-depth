@@ -23,7 +23,7 @@ Language-model raters score the depth of replies that two small language models 
 | `blinding/CODING.md`, `blinding/closing_answer_codes.csv`, `blinding/coding_files/` | The coding of what the raters' closing answers name (PLAN.md, section 10.11): its rules, the codes with the passages that support them, and the coders' files |
 | `analysis/` | Long data, model outputs, tables and the report, for the raters listed in `analysis/panel.json` |
 
-The packets and keys are read from `packets/`. The local rater (Qwen) has its launcher and records in `local_rater/`.
+The packets and keys are read from `../packets/`. The local rater (Qwen) has its launcher and records in `../local_rater/`.
 
 ## Running it
 
@@ -51,6 +51,6 @@ Analysis, with the raters whose collection is complete (a rater of another folde
 bash code/run_analysis.sh sonnet haiku opus luna terra sol carbon argon hydrogen
 ```
 
-Qwen is added to the list, and the analysis is run again, when its collection is complete.
+The local rater did not reach the required coverage of the replies, so it is not in the list (`../local_rater/README.md`).
 
 The analysis requires every input to be read in full and the models to be fitted in a local folder, since a file of a synced folder such as iCloud Drive can be cloud-only and read empty; `run_analysis.sh` does both, and its outputs replace those in `analysis/`.

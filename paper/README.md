@@ -13,15 +13,15 @@
 
 ## From the ratings to the PDF
 
-From this folder, with Python (numpy, pandas, scipy, matplotlib) and R 4.5.2 (lme4, lmerTest, afex, emmeans):
+From this folder, with Python (numpy, pandas, scipy, matplotlib 3.11) and R 4.5.2 (lme4, lmerTest, afex, emmeans):
 
 | Step | Script | Reads | Writes |
 |---|---|---|---|
-| 1 | `scripts/01_build_data.py` | The raters' answers, the keys, and the replies of the three studies | `analysis/ratings.csv.gz`, `analysis/replies.csv.gz` |
+| 1 | `scripts/01_build_data.py` | Study 1: the ratings in `../ratings/analysis/`, the replies in `../generation/`, and the ratings of style in `../poetic_language/analysis/`. Studies 2 and 3: the raters' answers, the keys, and the replies | `analysis/ratings.csv.gz`, `analysis/replies.csv.gz` |
 | 2 | `scripts/02_mixed_models.R` with `main`, `nll`, `words`, or `style`, and the number of cores | Step 1 | `analysis/mixed_*.csv` |
-| 3 | `scripts/03_numbers.py` | Steps 1, 2, 7, and 8, the checks of Studies 2 and 3, and `../study1_numbers/` | `generated/numbers.tex` and `.json`, `generated/tab_*.tex`, and the tables of means, families, and agreement in `analysis/` |
+| 3 | `scripts/03_numbers.py` | Steps 1, 2, 7, and 8, the checks and the rating instructions of Studies 2 and 3, and `../study1_numbers/` | `generated/numbers.tex` and `.json`, `generated/tab_*.tex`, and the tables of means, families, and agreement in `analysis/` |
 | 4 | `scripts/04_figures.py` | Steps 2 and 3 | Figures 2 to 5 and S1 |
-| 5 | `scripts/05_geometry.py` | Step 2 and `../geometry/` | Figure S2 |
+| 5 | `scripts/05_geometry.py` | Step 2, `../geometry/`, and the directions and settings of Study 1 in `../generation/` | Figure S2 |
 | 6 | `scripts/06_vocabulary.py` | `../vocabulary/results/` | The numbers, the tables, and Figures S3 and S4 of the supplementary study |
 | 7 | `scripts/07_awe_and_triumph.py` | The activations of the clips and the judgments of the listeners | `analysis/awe_and_triumph.csv`, `analysis/awe_by_country.csv` |
 | 8 | `scripts/08_clips_and_films.py` | What people had said of the clips and of the films | `analysis/clips_and_films.csv` |
@@ -47,7 +47,7 @@ bash scripts/build.sh
 
 ## The tables of ratings and replies
 
-`analysis/ratings.csv.gz` has one row per rater, reply, and rating (187,890 rows); `analysis/replies.csv.gz` has one row per reply (5,220 rows). Study, model, strength (`dose`), message, condition, rater, family of the rater, and rating have the same English names in all three studies.
+`analysis/ratings.csv.gz` has one row per rater, reply, and rating (187,890 rows); `analysis/replies.csv.gz` has one row per reply and strength (5,220 rows: the 180 unsteered replies of Study 3 appear at both strengths). Study, model, strength (`dose`), message, condition, rater, family of the rater, and rating have the same English names in all three studies.
 
 ## The epigraph
 

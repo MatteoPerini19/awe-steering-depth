@@ -621,8 +621,8 @@ def main() -> None:
     ap.add_argument("--cap", type=float, default=None)
     ap.add_argument("--diag", action="store_true")
     ap.add_argument("--rater", default="luna")
-    ap.add_argument("--set", default="val_probes")
-    ap.add_argument("--pass", dest="ps", default="C")
+    ap.add_argument("--set", default="d0")
+    ap.add_argument("--pass", dest="ps", default="A")
     ap.add_argument("--instrument", default="r1")
     args = ap.parse_args()
 

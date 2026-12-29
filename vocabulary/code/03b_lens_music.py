@@ -53,7 +53,7 @@ for e, v in point.items():
     for j, i in enumerate(KEY): r["words"][words[i]] = {"z": round(float(S[0][i]), 2), "rank": int((S[0] > S[0][i]).sum()) + 1, "p_perm": float((1 + (n2[:, j] >= S[0][i]).sum()) / (1 + NF)), "ci": ci(bk[:, j]), "null90": [round(float(x), 2) for x in np.quantile(n2[:, j], [.05, .95])]}
     out["directions"][e] = r
 out["contrasts"] = {f"awe_music - {o}": {k: {"diff": round(float(S0["awe_music"][SETS[k]].mean() - S0[o][SETS[k]].mean()), 2), "ci": ci(BS["awe_music"][k] - BS[o][k])} for k in ("depth", "shallow", "intensifier", "large", "awe")} for o in point if o != "awe_music"}
-KW = [at[w] for w in ("awe", "profound", "profoundly", "deep", "deeply")]; tx = S0["awe_text"]; top = lambda s, k=10: np.argsort(-np.minimum(s, tx))[:k]; hits = lambda s: len(set(top(s).tolist()) & set(KW)); rr = lambda s: (s @ tx) / len(tx)
+KW = SETS["depth"]; tx = S0["awe_text"]; top = lambda s, k=10: np.argsort(-np.minimum(s, tx))[:k]; hits = lambda s: len(set(top(s).tolist()) & set(KW)); rr = lambda s: (s @ tx) / len(tx)
 def shared(e):
     r_, h_, b_ = [], [], []
     for _ in range(NF // 500): x = z(draws(e, 500, "perm") @ M.T); r_.append(rr(x)); h_ += [hits(s) for s in x]

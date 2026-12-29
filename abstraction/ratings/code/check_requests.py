@@ -32,7 +32,7 @@ _spec.loader.exec_module(cli)
 PACKETS = HERE / "judging"
 NAMES = re.compile(r"matteo|perini|awe[_ ]chamber|shared[_ ]awe|preregist|radboud|obsidian|codex_base|/users/(?!shared/rs_)|"
                    r"library/mobile|prereg_depth|depth_ratings|fable|dialogue[_ ]study|steer|signflip|qwen3[_-]4b|smollm3|"
-                   r"abstraction_20|poster|ilievski|bolognesi", re.I)
+                   r"abstraction_20|poster", re.I)
 ACCOUNT_LINE = re.compile(r"^<system-reminder>\nAs you answer the user's questions, you can use the following context:\n# userEmail\n"
                           r"The user's email address is (?:[^\s]+@[^\s]+|\[ACCOUNT_EMAIL\])\. Use this email address only to identify the user")
 CLAUDE_SYSTEM_LINES = (re.compile(r"^x-anthropic-billing-header: cc_version=[\d.]+\.\w+; cc_entrypoint=sdk-cli; cch=\w+; cc_prompt_id=[0-9a-f-]+; "

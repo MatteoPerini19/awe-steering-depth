@@ -188,6 +188,9 @@ for c in "qsvmh":
     x = T[T.cell == c]
     reg(f"{c}.word_awe.awe", int(aw[x.index][x.condition == "awe"].sum()), "awe-steered replies that contain the word awe")
     reg(f"{c}.word_awe.none", int(aw[x.index][x.condition == "none"].sum()), "unsteered replies that contain the word awe")
+x = T[T.cell.isin(["q", "s"]) & (T.condition == "awe")]
+assert len(x) == 240
+reg("s1.word_awe.awe", int(aw[x.index].sum()), "awe-steered replies of the two models of Study 1 that contain the word awe")
 
 # ------------------------------------------------------------------ 4. Study 1: materials (register of the numbers of Study 1)
 OLD = json.load(open(ROOT / "study1_numbers/numbers.json"))

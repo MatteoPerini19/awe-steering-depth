@@ -33,7 +33,7 @@ for f in step3/judging*/d0*/*.tar.xz; do tar -xJf "$f" -C "$(dirname "$f")"; don
 |---|---|---|
 | Films of van Elk et al. (2019) | `van_elk` | To be obtained from the authors |
 | Short videos of Mazeika et al. (2022) | `vce_coppie` | https://github.com/hendrycks/emodiversity |
-| Photographs with the ratings of Morawetz et al. (2026): Salford Nature Environments Database, Project Soothe, Affective Images of Climate Change | `foto_coppie` | Addresses in `step1/metadati/scaricati.csv` |
+| Photographs with the ratings of Morawetz (2026): Salford Nature Environments Database, Project Soothe, Affective Images of Climate Change | `foto_coppie` | Addresses in `step1/metadati/scaricati.csv` |
 | Nature films of Bogaert et al. (2024) | `bogaert` | https://osf.io/fjx8h/ |
 
 Four more sets serve only to test the direction: photographs of OASIS (`oasis_prova`), other short videos (`vce_prova`), other photographs (`foto_prova`), and the films of Abatista and Cova (2023) (`ginevra`). A set of synthetic images (`laigai_prova`) shows how the direction treats other subjects.

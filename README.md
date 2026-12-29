@@ -63,4 +63,4 @@ In the archived requests and responses, the account's e-mail address, account an
 
 ## License and citation
 
-Code: MIT License (`LICENSE`). Data, materials, and text: Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`). The steered models and the rater models are the property of their developers. To cite this repository, see `CITATION.cff`.
+Code: MIT License (`LICENSE`). Data, materials, and text: Creative Commons Attribution 4.0 International, with a limit for the replies and the directions of Study 3 (`LICENSE-DATA.md`). The steered models and the rater models are the property of their developers. To cite this repository, see `CITATION.cff`.
